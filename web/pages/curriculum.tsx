@@ -16,7 +16,7 @@ export default function Curriculum() {
   return (
     <Grid className="page">
       <Column sm={4} md={8} lg={10}><h1 className="type-page mt-4">Kurikulum</h1><p className="type-lead mt-4 text-secondary">Pilih mata pelajaran dan kelas. Angkanya menunjukkan topik yang sudah punya media dari seluruh topik.</p></Column>
-      <Column sm={4} md={4} lg={5} className="mt-8"><ContentSwitcher size="lg" aria-label="Jenjang" selectedIndex={smp ? 1 : 0} onChange={({ name }) => setParams(name === 'smp' ? { jenjang: 'smp' } : {}, { replace: true, preventScrollReset: true })}><Switch name="sd" text="SD/MI" /><Switch name="smp" text="SMP/MTs" /></ContentSwitcher></Column>
+      <Column sm={4} md={4} lg={{ span: 5, offset: 11 }} className="mt-8 self-end"><ContentSwitcher size="lg" aria-label="Jenjang" selectedIndex={smp ? 1 : 0} onChange={({ name }) => setParams(name === 'smp' ? { jenjang: 'smp' } : {}, { replace: true, preventScrollReset: true })}><Switch name="sd" text="SD/MI" /><Switch name="smp" text="SMP/MTs" /></ContentSwitcher></Column>
       <Column sm={4} md={8} lg={16} className="mt-8">
         <div className="grid-cols-[minmax(0,1fr)_2fr] gap-4 bg-line py-3 max-lg:hidden lg:grid" aria-hidden="true"><span className="type-item px-4">Mata pelajaran</span><div className="grid" style={cols}>{grades.map((g) => <span key={g} className="type-item px-4">Kelas {g}</span>)}</div></div>
         <ul>{subjects.map((s) => (

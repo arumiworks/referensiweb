@@ -1,0 +1,17 @@
+{
+  "$schema": "../schema.json",
+  "id": "cari-yang-berbeda",
+  "title": "Cari yang berbeda",
+  "summary": "Temukan satu gambar yang tidak sama dengan yang lain.",
+  "subject": "umum",
+  "grades": [
+    0,
+    1,
+    2
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K2-04"
+  ],
+  "tool": "odd-one",
+  "status": "draft"
+}

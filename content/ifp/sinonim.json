@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema.json",
+  "id": "sinonim",
+  "title": "Sinonim",
+  "summary": "Cocokkan kata dengan kata lain yang artinya sama.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIN-K4-07",
+    "SIGRAK-SD-2026-R1-BIN-K5-02",
+    "SIGRAK-SMP-2026-R1-BIN-K7-01"
+  ],
+  "terms": [
+    {
+      "term": "pintar",
+      "meaning": "pandai"
+    },
+    {
+      "term": "indah",
+      "meaning": "bagus dipandang, elok"
+    },
+    {
+      "term": "gembira",
+      "meaning": "senang"
+    },
+    {
+      "term": "cepat",
+      "meaning": "lekas"
+    },
+    {
+      "term": "rajin",
+      "meaning": "giat"
+    },
+    {
+      "term": "berani",
+      "meaning": "tidak takut"
+    },
+    {
+      "term": "jujur",
+      "meaning": "lurus hati"
+    },
+    {
+      "term": "haus",
+      "meaning": "dahaga"
+    },
+    {
+      "term": "letih",
+      "meaning": "lelah"
+    },
+    {
+      "term": "mungil",
+      "meaning": "kecil"
+    },
+    {
+      "term": "bugar",
+      "meaning": "sehat dan segar"
+    },
+    {
+      "term": "sukar",
+      "meaning": "sulit"
+    }
+  ],
+  "status": "draft"
+}

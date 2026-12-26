@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema.json",
+  "id": "sederhanakan-aljabar",
+  "title": "Menyederhanakan bentuk aljabar",
+  "summary": "Gabungkan suku yang sejenis.",
+  "subject": "matematika",
+  "grades": [
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-MTK-K7-04"
+  ],
+  "generator": "algebra-simplify",
+  "terms": [
+    {
+      "term": "variabel",
+      "meaning": "huruf yang mewakili suatu nilai"
+    },
+    {
+      "term": "koefisien",
+      "meaning": "bilangan yang mengalikan variabel"
+    },
+    {
+      "term": "konstanta",
+      "meaning": "suku yang tidak memuat variabel"
+    },
+    {
+      "term": "suku",
+      "meaning": "bagian bentuk aljabar yang dipisahkan tanda tambah atau kurang"
+    },
+    {
+      "term": "sejenis",
+      "meaning": "sebutan untuk suku dengan variabel dan pangkat yang sama"
+    },
+    {
+      "term": "persamaan",
+      "meaning": "kalimat matematika yang memakai tanda sama dengan"
+    }
+  ],
+  "status": "draft"
+}

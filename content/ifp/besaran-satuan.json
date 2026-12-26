@@ -1,0 +1,81 @@
+{
+  "$schema": "../schema.json",
+  "id": "besaran-satuan",
+  "title": "Pengukuran dan besaran",
+  "summary": "Cocokkan besaran, satuan, dan alat ukurnya.",
+  "subject": "ipa",
+  "grades": [
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K7-01"
+  ],
+  "terms": [
+    {
+      "term": "panjang",
+      "meaning": "besaran pokok dengan satuan meter"
+    },
+    {
+      "term": "massa",
+      "meaning": "besaran pokok dengan satuan kilogram"
+    },
+    {
+      "term": "waktu",
+      "meaning": "besaran pokok dengan satuan sekon"
+    },
+    {
+      "term": "suhu",
+      "meaning": "besaran pokok dengan satuan kelvin"
+    },
+    {
+      "term": "volume",
+      "meaning": "besaran turunan dengan satuan meter kubik"
+    },
+    {
+      "term": "mistar",
+      "meaning": "alat ukur panjang yang umum di kelas"
+    },
+    {
+      "term": "neraca",
+      "meaning": "alat ukur massa"
+    },
+    {
+      "term": "stopwatch",
+      "meaning": "alat ukur waktu yang bisa dihentikan"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Besaran pokok",
+      "items": [
+        "panjang",
+        "massa",
+        "waktu",
+        "suhu",
+        "kuat arus"
+      ]
+    },
+    {
+      "name": "Besaran turunan",
+      "items": [
+        "volume",
+        "luas",
+        "kecepatan",
+        "gaya",
+        "massa jenis"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Sikap ilmiah yang tepat saat hasil percobaan tidak sesuai dugaan",
+      "options": [
+        "mencatat hasil apa adanya",
+        "mengubah data",
+        "menghapus catatan",
+        "meniru data teman"
+      ]
+    }
+  ],
+  "status": "draft"
+}

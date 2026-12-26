@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema.json",
+  "id": "profesi",
+  "title": "Profesi dan alat kerjanya",
+  "summary": "Pasangkan pekerjaan dengan tugas dan alatnya.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIN-K6-04",
+    "SIGRAK-SD-2026-R1-BIN-K5-04",
+    "SIGRAK-MI-2026-R1-BAR-K4-02",
+    "SIGRAK-SD-2026-R1-IPAS-K4-06"
+  ],
+  "terms": [
+    {
+      "term": "guru",
+      "meaning": "membimbing murid belajar"
+    },
+    {
+      "term": "dokter",
+      "meaning": "memeriksa dan mengobati pasien"
+    },
+    {
+      "term": "petani",
+      "meaning": "menanam dan memanen padi atau sayur"
+    },
+    {
+      "term": "nelayan",
+      "meaning": "menangkap ikan di laut"
+    },
+    {
+      "term": "pilot",
+      "meaning": "menerbangkan pesawat"
+    },
+    {
+      "term": "penjahit",
+      "meaning": "membuat pakaian"
+    },
+    {
+      "term": "arsitek",
+      "meaning": "merancang bangunan"
+    },
+    {
+      "term": "masinis",
+      "meaning": "menjalankan kereta api"
+    },
+    {
+      "term": "pemadam",
+      "meaning": "memadamkan kebakaran dan menyelamatkan orang"
+    },
+    {
+      "term": "wartawan",
+      "meaning": "mencari dan menulis berita"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Bekerja di luar ruangan",
+      "items": [
+        "petani",
+        "nelayan",
+        "pemadam kebakaran"
+      ]
+    },
+    {
+      "name": "Bekerja di dalam ruangan",
+      "items": [
+        "penjahit",
+        "kasir",
+        "pustakawan"
+      ]
+    }
+  ],
+  "status": "draft"
+}

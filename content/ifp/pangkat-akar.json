@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema.json",
+  "id": "pangkat-akar",
+  "title": "Pangkat dan akar",
+  "summary": "Latihan sifat pangkat dan akar kuadrat.",
+  "subject": "matematika",
+  "grades": [
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-MTK-K8-01"
+  ],
+  "generator": "powers",
+  "status": "draft"
+}

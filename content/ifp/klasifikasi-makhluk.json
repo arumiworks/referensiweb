@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema.json",
+  "id": "klasifikasi-makhluk",
+  "title": "Klasifikasi makhluk hidup",
+  "summary": "Kelompokkan makhluk hidup dari cirinya.",
+  "subject": "ipa",
+  "grades": [
+    7,
+    10
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K7-06"
+  ],
+  "terms": [
+    {
+      "term": "monera",
+      "meaning": "kelompok makhluk bersel satu tanpa membran inti"
+    },
+    {
+      "term": "protista",
+      "meaning": "kelompok seperti alga dan amoeba yang punya membran inti"
+    },
+    {
+      "term": "fungi",
+      "meaning": "kelompok jamur yang menyerap makanan"
+    },
+    {
+      "term": "plantae",
+      "meaning": "kelompok tumbuhan yang berfotosintesis"
+    },
+    {
+      "term": "animalia",
+      "meaning": "kelompok hewan"
+    },
+    {
+      "term": "takson",
+      "meaning": "tingkatan dalam klasifikasi"
+    },
+    {
+      "term": "spesies",
+      "meaning": "tingkatan klasifikasi yang paling khusus"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Vertebrata",
+      "items": [
+        "ikan",
+        "katak",
+        "burung",
+        "sapi",
+        "ular"
+      ]
+    },
+    {
+      "name": "Invertebrata",
+      "items": [
+        "cacing",
+        "kupu-kupu",
+        "siput",
+        "ubur-ubur",
+        "udang"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Tingkatan klasifikasi hewan dari yang terluas",
+      "steps": [
+        "kingdom",
+        "filum",
+        "kelas",
+        "ordo",
+        "famili",
+        "genus",
+        "spesies"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Nama ilmiah ditulis dengan sistem",
+      "options": [
+        "binomial",
+        "desimal",
+        "kronologis",
+        "alfabet"
+      ]
+    },
+    {
+      "q": "Paus termasuk kelompok",
+      "options": [
+        "mamalia",
+        "ikan",
+        "reptil",
+        "amfibi"
+      ]
+    }
+  ],
+  "status": "draft"
+}

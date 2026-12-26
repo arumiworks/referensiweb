@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema.json",
+  "id": "kebugaran",
+  "title": "Kebugaran jasmani",
+  "summary": "Pilah latihan menurut unsur kebugaran yang dilatih.",
+  "subject": "pjok",
+  "grades": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-PJOK-K4-04",
+    "SIGRAK-SMP-2026-R1-PJOK-K8-04",
+    "SIGRAK-SMP-2026-R1-PJOK-K9-07",
+    "SIGRAK-SMP-2026-R1-PJOK-K7-04",
+    "SIGRAK-SD-2026-R1-PJOK-K5-05",
+    "SIGRAK-SD-2026-R1-PJOK-K6-03"
+  ],
+  "groups": [
+    {
+      "name": "Kekuatan",
+      "items": [
+        "push-up",
+        "plank",
+        "squat"
+      ]
+    },
+    {
+      "name": "Daya tahan",
+      "items": [
+        "lari jarak jauh",
+        "bersepeda lama",
+        "renang"
+      ]
+    },
+    {
+      "name": "Kelentukan",
+      "items": [
+        "cium lutut",
+        "kayang",
+        "peregangan"
+      ]
+    },
+    {
+      "name": "Kelincahan",
+      "items": [
+        "lari zigzag",
+        "lari bolak-balik"
+      ]
+    },
+    {
+      "name": "Keseimbangan",
+      "items": [
+        "berdiri satu kaki",
+        "sikap pesawat terbang"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Denyut nadi biasanya diukur di",
+      "options": [
+        "pergelangan tangan dan leher",
+        "siku dan lutut",
+        "perut",
+        "tumit"
+      ]
+    },
+    {
+      "q": "Anjuran aktivitas fisik untuk anak dan remaja sehari kira-kira",
+      "options": [
+        "60 menit",
+        "5 menit",
+        "10 menit",
+        "5 jam"
+      ]
+    },
+    {
+      "q": "Tanda harus berhenti berolahraga",
+      "options": [
+        "pusing dan nyeri dada",
+        "berkeringat",
+        "napas sedikit cepat",
+        "haus"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Latihan yang aman",
+      "steps": [
+        "pemanasan",
+        "latihan inti",
+        "pendinginan",
+        "minum dan istirahat"
+      ]
+    }
+  ],
+  "note": "Murid dengan kondisi kesehatan tertentu memilih gerak yang sesuai. Jangan membandingkan tubuh murid.",
+  "status": "draft"
+}

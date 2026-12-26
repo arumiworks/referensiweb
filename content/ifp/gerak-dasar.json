@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema.json",
+  "id": "gerak-dasar",
+  "title": "Gerak dasar",
+  "summary": "Pilah gerak berpindah, gerak di tempat, dan gerak dengan benda.",
+  "subject": "pjok",
+  "grades": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-PJOK-K3-01",
+    "SIGRAK-SD-2026-R1-PJOK-K3-02",
+    "SIGRAK-SD-2026-R1-PJOK-K3-03",
+    "SIGRAK-SD-2026-R1-PJOK-K1-02",
+    "SIGRAK-SD-2026-R1-PJOK-K1-01",
+    "SIGRAK-SD-2026-R1-PJOK-K1-03",
+    "SIGRAK-SD-2026-R1-PJOK-K2-01"
+  ],
+  "groups": [
+    {
+      "name": "Berpindah tempat",
+      "items": [
+        "berjalan",
+        "berlari",
+        "melompat",
+        "meluncur"
+      ]
+    },
+    {
+      "name": "Di tempat",
+      "items": [
+        "menekuk",
+        "meliuk",
+        "mengayun",
+        "memutar badan"
+      ]
+    },
+    {
+      "name": "Dengan benda",
+      "items": [
+        "melempar",
+        "menangkap",
+        "menendang",
+        "memukul"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Gerak berpindah tempat disebut",
+      "options": [
+        "lokomotor",
+        "nonlokomotor",
+        "manipulatif",
+        "statis"
+      ]
+    },
+    {
+      "q": "Gerak menendang bola termasuk",
+      "options": [
+        "manipulatif",
+        "lokomotor",
+        "nonlokomotor",
+        "relaksasi"
+      ]
+    },
+    {
+      "q": "Sebelum berolahraga sebaiknya",
+      "options": [
+        "pemanasan",
+        "makan banyak",
+        "tidur",
+        "mandi air panas"
+      ]
+    },
+    {
+      "q": "Mendarat setelah melompat yang aman",
+      "options": [
+        "lutut sedikit ditekuk",
+        "lutut dikunci lurus",
+        "jatuh ke punggung",
+        "satu tangan dulu"
+      ]
+    },
+    {
+      "q": "Setelah berolahraga dianjurkan",
+      "options": [
+        "pendinginan",
+        "langsung duduk diam",
+        "minum es banyak",
+        "tidur di lantai"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Lompat jauh",
+      "steps": [
+        "awalan",
+        "tolakan",
+        "melayang",
+        "mendarat"
+      ]
+    }
+  ],
+  "status": "draft"
+}

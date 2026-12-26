@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema.json",
+  "id": "alat-musik",
+  "title": "Alat musik Nusantara",
+  "summary": "Cocokkan alat musik dengan daerah dan cara mainnya.",
+  "subject": "seni",
+  "grades": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-SM-K4-01",
+    "SIGRAK-SD-2026-R1-SMU-K5-01",
+    "SIGRAK-SMP-2026-R1-SB-MUS-K7-03",
+    "SIGRAK-SMP-2026-R1-SB-MUS-K7-04",
+    "SIGRAK-SD-2026-R1-IPAS-K4-07"
+  ],
+  "terms": [
+    {
+      "term": "angklung",
+      "meaning": "alat musik bambu yang digoyangkan, dari Jawa Barat"
+    },
+    {
+      "term": "sasando",
+      "meaning": "alat musik petik dari Pulau Rote"
+    },
+    {
+      "term": "kolintang",
+      "meaning": "alat musik kayu yang dipukul, dari Minahasa"
+    },
+    {
+      "term": "tifa",
+      "meaning": "alat musik pukul dari Maluku dan Papua"
+    },
+    {
+      "term": "gamelan",
+      "meaning": "kumpulan alat musik perunggu dari Jawa dan Bali"
+    },
+    {
+      "term": "saluang",
+      "meaning": "alat musik tiup dari Minangkabau"
+    },
+    {
+      "term": "sape",
+      "meaning": "alat musik petik suku Dayak"
+    },
+    {
+      "term": "kendang",
+      "meaning": "alat musik pukul pengatur tempo gamelan"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Ritmis",
+      "items": [
+        "kendang",
+        "tifa",
+        "rebana",
+        "triangle"
+      ]
+    },
+    {
+      "name": "Melodis",
+      "items": [
+        "sasando",
+        "pianika",
+        "saluang",
+        "kolintang"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Angklung dimainkan dengan cara",
+      "options": [
+        "digoyangkan",
+        "ditiup",
+        "digesek",
+        "dipetik"
+      ]
+    }
+  ],
+  "status": "draft"
+}

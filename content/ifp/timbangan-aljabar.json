@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema.json",
+  "id": "timbangan-aljabar",
+  "title": "Timbangan aljabar",
+  "summary": "Jaga timbangan tetap seimbang sampai nilai x terlihat.",
+  "subject": "matematika",
+  "grades": [
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-MTK-K7-05"
+  ],
+  "tool": "balance",
+  "generator": "linear",
+  "status": "draft"
+}

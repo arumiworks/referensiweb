@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema.json",
+  "id": "interaksi-sosial",
+  "title": "Interaksi dan lembaga sosial",
+  "summary": "Kenali bentuk hubungan sosial dan cara meredakan konflik.",
+  "subject": "ips",
+  "grades": [
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPS-K7-03",
+    "SIGRAK-SMP-2026-R1-IPS-K8-05",
+    "SIGRAK-SMP-2026-R1-IPS-K9-05"
+  ],
+  "terms": [
+    {
+      "term": "akulturasi",
+      "meaning": "perpaduan budaya tanpa menghilangkan budaya asli"
+    },
+    {
+      "term": "asimilasi",
+      "meaning": "pembauran budaya yang menghasilkan budaya baru"
+    },
+    {
+      "term": "akomodasi",
+      "meaning": "penyesuaian untuk meredakan pertentangan"
+    },
+    {
+      "term": "mediasi",
+      "meaning": "penyelesaian konflik dengan penengah"
+    },
+    {
+      "term": "sosialisasi",
+      "meaning": "proses mempelajari nilai dan norma"
+    },
+    {
+      "term": "mobilitas",
+      "meaning": "perpindahan kedudukan atau tempat"
+    },
+    {
+      "term": "urbanisasi",
+      "meaning": "perpindahan penduduk dari desa ke kota"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Asosiatif",
+      "items": [
+        "kerja sama",
+        "akomodasi",
+        "asimilasi"
+      ]
+    },
+    {
+      "name": "Disosiatif",
+      "items": [
+        "persaingan",
+        "pertentangan",
+        "kontravensi"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Dua teman berselisih soal piket. Langkah pertama yang baik",
+      "options": [
+        "saling mendengarkan",
+        "memilih pihak",
+        "menyebarkan ceritanya",
+        "mendiamkan selamanya"
+      ]
+    }
+  ],
+  "status": "draft"
+}

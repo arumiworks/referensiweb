@@ -1,0 +1,73 @@
+{
+  "$schema": "../schema.json",
+  "id": "seni-panggung",
+  "title": "Tari dan teater",
+  "summary": "Kenali istilah gerak, panggung, dan peran.",
+  "subject": "seni",
+  "grades": [
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-SB-TARI-K7-02",
+    "SIGRAK-SMP-2026-R1-SB-TARI-K7-04",
+    "SIGRAK-SMP-2026-R1-SB-TEATER-K7-04",
+    "SIGRAK-SMP-2026-R1-SB-TEATER-K7-02"
+  ],
+  "terms": [
+    {
+      "term": "wiraga",
+      "meaning": "keterampilan gerak penari"
+    },
+    {
+      "term": "wirama",
+      "meaning": "kesesuaian gerak dengan irama"
+    },
+    {
+      "term": "wirasa",
+      "meaning": "penghayatan dalam menari"
+    },
+    {
+      "term": "pantomim",
+      "meaning": "pertunjukan tanpa kata"
+    },
+    {
+      "term": "monolog",
+      "meaning": "satu pemain berbicara sendiri di panggung"
+    },
+    {
+      "term": "dialog",
+      "meaning": "percakapan antartokoh"
+    },
+    {
+      "term": "blocking",
+      "meaning": "penempatan dan perpindahan pemain"
+    },
+    {
+      "term": "properti",
+      "meaning": "benda yang dipakai saat pentas"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Pola garis yang dilalui penari disebut",
+      "options": [
+        "desain lantai",
+        "tata rias",
+        "tempo",
+        "naskah"
+      ]
+    },
+    {
+      "q": "Lenong adalah teater rakyat dari",
+      "options": [
+        "Betawi",
+        "Bali",
+        "Aceh",
+        "Papua"
+      ]
+    }
+  ],
+  "status": "draft"
+}

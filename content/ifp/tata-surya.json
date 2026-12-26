@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema.json",
+  "id": "tata-surya",
+  "title": "Jelajah tata surya",
+  "summary": "Amati planet mengelilingi Matahari dan bandingkan lamanya.",
+  "subject": "ipas",
+  "grades": [
+    6,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K6-06",
+    "SIGRAK-SMP-2026-R1-IPA-K9-08"
+  ],
+  "lab": "planets",
+  "terms": [
+    {
+      "term": "Merkurius",
+      "meaning": "planet terkecil dan paling dekat dengan Matahari"
+    },
+    {
+      "term": "Venus",
+      "meaning": "planet terpanas di tata surya"
+    },
+    {
+      "term": "Bumi",
+      "meaning": "planet yang kita tinggali"
+    },
+    {
+      "term": "Mars",
+      "meaning": "planet yang tampak merah karena besi berkarat di permukaannya"
+    },
+    {
+      "term": "Jupiter",
+      "meaning": "planet terbesar di tata surya"
+    },
+    {
+      "term": "Saturnus",
+      "meaning": "planet dengan cincin yang paling mudah terlihat"
+    },
+    {
+      "term": "Uranus",
+      "meaning": "planet yang porosnya sangat miring sehingga tampak menggelinding"
+    },
+    {
+      "term": "Neptunus",
+      "meaning": "planet terjauh dari Matahari"
+    },
+    {
+      "term": "Matahari",
+      "meaning": "bintang di pusat tata surya"
+    },
+    {
+      "term": "asteroid",
+      "meaning": "benda berbatu yang banyak ditemukan di antara Mars dan Jupiter"
+    },
+    {
+      "term": "komet",
+      "meaning": "benda es dan debu yang berekor saat mendekati Matahari"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Planet dalam",
+      "items": [
+        "Merkurius",
+        "Venus",
+        "Bumi",
+        "Mars"
+      ]
+    },
+    {
+      "name": "Planet luar",
+      "items": [
+        "Jupiter",
+        "Saturnus",
+        "Uranus",
+        "Neptunus"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Urutan planet dari yang terdekat dengan Matahari",
+      "steps": [
+        "Merkurius",
+        "Venus",
+        "Bumi",
+        "Mars",
+        "Jupiter",
+        "Saturnus",
+        "Uranus",
+        "Neptunus"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Benda langit yang memancarkan cahaya sendiri",
+      "options": [
+        "Matahari",
+        "Bulan",
+        "Venus",
+        "Bumi"
+      ]
+    }
+  ],
+  "status": "draft"
+}

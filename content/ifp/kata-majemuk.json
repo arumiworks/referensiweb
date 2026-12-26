@@ -1,0 +1,73 @@
+{
+  "$schema": "../schema.json",
+  "id": "kata-majemuk",
+  "title": "Rantai kata majemuk",
+  "summary": "Sambungkan dua kata menjadi arti baru.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIN-K4-07",
+    "SIGRAK-SD-2026-R1-BIN-K6-02"
+  ],
+  "terms": [
+    {
+      "term": "rumah sakit",
+      "meaning": "tempat merawat orang yang sakit"
+    },
+    {
+      "term": "kaki tangan",
+      "meaning": "orang yang membantu orang lain, sering dalam arti buruk"
+    },
+    {
+      "term": "buah tangan",
+      "meaning": "oleh-oleh"
+    },
+    {
+      "term": "kambing hitam",
+      "meaning": "orang yang disalahkan padahal tidak bersalah"
+    },
+    {
+      "term": "meja hijau",
+      "meaning": "pengadilan"
+    },
+    {
+      "term": "rendah hati",
+      "meaning": "tidak sombong"
+    },
+    {
+      "term": "besar kepala",
+      "meaning": "sombong"
+    },
+    {
+      "term": "ringan tangan",
+      "meaning": "suka menolong, atau mudah memukul, tergantung kalimatnya"
+    },
+    {
+      "term": "buah bibir",
+      "meaning": "bahan pembicaraan orang"
+    },
+    {
+      "term": "panjang tangan",
+      "meaning": "suka mencuri"
+    }
+  ],
+  "questions": [
+    {
+      "q": "\"Ayah membawa buah tangan dari Medan.\" Artinya",
+      "options": [
+        "oleh-oleh",
+        "buah segar",
+        "sarung tangan",
+        "uang"
+      ]
+    }
+  ],
+  "status": "draft"
+}

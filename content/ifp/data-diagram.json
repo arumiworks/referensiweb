@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema.json",
+  "id": "data-diagram",
+  "title": "Membaca data dan diagram",
+  "summary": "Kenali jenis penyajian data dan pilih yang paling tepat.",
+  "subject": "matematika",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K1-08",
+    "SIGRAK-SD-2026-R1-MTK-K2-08",
+    "SIGRAK-SD-2026-R1-MTK-K3-05",
+    "SIGRAK-SD-2026-R1-MTK-K4-06",
+    "SIGRAK-SD-2026-R1-MTK-K5-08",
+    "SIGRAK-SMP-2026-R1-MTK-K7-08",
+    "SIGRAK-SMP-2026-R1-INF-K8-08"
+  ],
+  "terms": [
+    {
+      "term": "piktogram",
+      "meaning": "penyajian data dengan gambar"
+    },
+    {
+      "term": "tabel",
+      "meaning": "penyajian data dalam baris dan kolom"
+    },
+    {
+      "term": "turus",
+      "meaning": "garis tegak untuk mencatat banyak data"
+    },
+    {
+      "term": "diagram batang",
+      "meaning": "penyajian data dengan batang yang panjangnya berbeda"
+    },
+    {
+      "term": "diagram garis",
+      "meaning": "penyajian data yang menunjukkan perubahan dari waktu ke waktu"
+    },
+    {
+      "term": "diagram lingkaran",
+      "meaning": "penyajian data sebagai bagian dari keseluruhan"
+    },
+    {
+      "term": "survei",
+      "meaning": "cara mengumpulkan data dengan bertanya kepada banyak orang"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Suhu badan pasien tiap jam paling jelas dengan",
+      "options": [
+        "diagram garis",
+        "diagram lingkaran",
+        "piktogram",
+        "turus"
+      ]
+    },
+    {
+      "q": "Satu gambar mewakili 5 buku. Ada 4 gambar, jumlah bukunya",
+      "options": [
+        "20",
+        "9",
+        "4",
+        "25"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "../schema.json",
+  "id": "pencemaran",
+  "title": "Pencemaran lingkungan",
+  "summary": "Pilah sumber pencemar air, udara, dan tanah.",
+  "subject": "ipa",
+  "grades": [
+    4,
+    5,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K7-07",
+    "SIGRAK-SD-2026-R1-IPAS-K4-08",
+    "SIGRAK-SD-2026-R1-BIN-K5-06"
+  ],
+  "groups": [
+    {
+      "name": "Mencemari air",
+      "items": [
+        "limbah detergen",
+        "tumpahan minyak",
+        "sampah di sungai"
+      ]
+    },
+    {
+      "name": "Mencemari udara",
+      "items": [
+        "asap knalpot",
+        "asap pabrik",
+        "pembakaran sampah"
+      ]
+    },
+    {
+      "name": "Mencemari tanah",
+      "items": [
+        "plastik terkubur",
+        "baterai bekas",
+        "pestisida berlebihan"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "polutan",
+      "meaning": "zat yang menyebabkan pencemaran"
+    },
+    {
+      "term": "limbah",
+      "meaning": "sisa kegiatan yang tidak dipakai lagi"
+    },
+    {
+      "term": "eutrofikasi",
+      "meaning": "kelebihan zat hara di air sehingga alga tumbuh pesat"
+    },
+    {
+      "term": "biopori",
+      "meaning": "lubang resapan yang juga menampung sampah organik"
+    },
+    {
+      "term": "daur ulang",
+      "meaning": "mengolah barang bekas menjadi barang baru"
+    },
+    {
+      "term": "kompos",
+      "meaning": "pupuk dari sampah organik"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "../schema.json",
+  "id": "energi",
+  "title": "Bentuk dan sumber energi",
+  "summary": "Telusuri perubahan energi dan sumber yang bisa diperbarui.",
+  "subject": "ipas",
+  "grades": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K3-06",
+    "SIGRAK-SD-2026-R1-IPAS-K4-01",
+    "SIGRAK-SD-2026-R1-IPAS-K6-05"
+  ],
+  "terms": [
+    {
+      "term": "gerak",
+      "meaning": "energi pada benda yang bergerak"
+    },
+    {
+      "term": "cahaya",
+      "meaning": "energi yang membuat kita dapat melihat"
+    },
+    {
+      "term": "bunyi",
+      "meaning": "energi dari benda yang bergetar"
+    },
+    {
+      "term": "panas",
+      "meaning": "energi yang membuat benda menjadi hangat"
+    },
+    {
+      "term": "kimia",
+      "meaning": "energi yang tersimpan dalam makanan dan baterai"
+    },
+    {
+      "term": "listrik",
+      "meaning": "energi dari aliran muatan"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Terbarukan",
+      "items": [
+        "Matahari",
+        "angin",
+        "air",
+        "panas bumi",
+        "biogas"
+      ]
+    },
+    {
+      "name": "Tidak terbarukan",
+      "items": [
+        "minyak bumi",
+        "batu bara",
+        "gas alam"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Perubahan energi pada kipas angin",
+      "options": [
+        "listrik menjadi gerak",
+        "gerak menjadi listrik",
+        "kimia menjadi cahaya",
+        "panas menjadi bunyi"
+      ]
+    },
+    {
+      "q": "Perubahan energi pada panel surya",
+      "options": [
+        "cahaya menjadi listrik",
+        "listrik menjadi cahaya",
+        "gerak menjadi panas",
+        "kimia menjadi gerak"
+      ]
+    }
+  ],
+  "status": "draft"
+}

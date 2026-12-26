@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema.json",
+  "id": "kali-bilangan-bulat",
+  "title": "Perkalian bilangan bulat",
+  "summary": "Latihan menentukan tanda hasil kali bilangan positif dan negatif.",
+  "subject": "matematika",
+  "grades": [
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-MTK-K7-01"
+  ],
+  "generator": "integer-multiply",
+  "status": "draft"
+}

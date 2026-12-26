@@ -1,0 +1,132 @@
+{
+  "$schema": "../schema.json",
+  "id": "serba-tahu",
+  "title": "Serba tahu Indonesia",
+  "summary": "Pengetahuan umum tentang Indonesia untuk cerdas cermat.",
+  "subject": "umum",
+  "grades": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-PP-K3-01",
+    "SIGRAK-SD-2026-R1-IPAS-K4-07",
+    "SIGRAK-SD-2026-R1-IPAS-K5-01"
+  ],
+  "questions": [
+    {
+      "q": "Gunung tertinggi di Indonesia",
+      "options": [
+        "Puncak Jaya",
+        "Semeru",
+        "Rinjani",
+        "Kerinci"
+      ]
+    },
+    {
+      "q": "Danau terluas di Indonesia",
+      "options": [
+        "Toba",
+        "Poso",
+        "Singkarak",
+        "Batur"
+      ]
+    },
+    {
+      "q": "Bunga raksasa dari hutan Bengkulu",
+      "options": [
+        "Rafflesia arnoldii",
+        "melati",
+        "anggrek bulan",
+        "mawar"
+      ]
+    },
+    {
+      "q": "Kadal terbesar di dunia",
+      "options": [
+        "komodo",
+        "tokek",
+        "biawak",
+        "bunglon"
+      ]
+    },
+    {
+      "q": "Mata uang Indonesia",
+      "options": [
+        "rupiah",
+        "ringgit",
+        "baht",
+        "peso"
+      ]
+    },
+    {
+      "q": "Hari Sumpah Pemuda",
+      "options": [
+        "28 Oktober",
+        "10 November",
+        "2 Mei",
+        "21 April"
+      ]
+    },
+    {
+      "q": "Burung pada lambang negara",
+      "options": [
+        "garuda",
+        "merpati",
+        "elang jawa",
+        "cenderawasih"
+      ]
+    },
+    {
+      "q": "Candi Buddha terbesar di dunia",
+      "options": [
+        "Borobudur",
+        "Prambanan",
+        "Mendut",
+        "Sewu"
+      ]
+    },
+    {
+      "q": "Selat antara Jawa dan Sumatra",
+      "options": [
+        "Selat Sunda",
+        "Selat Bali",
+        "Selat Makassar",
+        "Selat Malaka"
+      ]
+    },
+    {
+      "q": "Pulau terkecil dari pilihan ini",
+      "options": [
+        "Bali",
+        "Jawa",
+        "Sumatra",
+        "Kalimantan"
+      ]
+    },
+    {
+      "q": "Wayang kulit terutama berasal dari",
+      "options": [
+        "Jawa",
+        "Papua",
+        "Maluku",
+        "Riau"
+      ]
+    },
+    {
+      "q": "Suku asli Kalimantan yang terkenal dengan rumah panjang",
+      "options": [
+        "Dayak",
+        "Asmat",
+        "Badui",
+        "Sasak"
+      ]
+    }
+  ],
+  "status": "draft"
+}

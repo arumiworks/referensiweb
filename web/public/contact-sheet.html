@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" /><meta name="robots" content="noindex" /><title>Contact sheet</title>
+    <style>
+      body { margin: 0; font: 13px system-ui; display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: 8px; padding: 8px; background: #ccc }
+      figure { margin: 0; overflow: hidden; aspect-ratio: var(--w) / var(--h); position: relative; background: #fff }
+      figcaption { position: absolute; z-index: 1; right: 0; top: 0; background: #ff0; padding: 0 4px }
+      iframe { border: 0; width: calc(var(--w) * 1px); height: calc(var(--h) * 1px); transform-origin: 0 0 }
+    </style>
+  </head>
+  <body>
+    <script type="module">
+      // For agents: every engine side by side. ?mode=lab|tool|<mode>|all & w=1280 & h=720 & cols=3 & from=0 & n=9 & ids=a,b & start=0
+      const p = new URLSearchParams(location.search), num = (k, d) => Number(p.get(k) ?? d)
+      const w = num('w', 1280), h = num('h', 720), cols = num('cols', 3), mode = p.get('mode') ?? 'all'
+      for (const [k, v] of [['w', w], ['h', h], ['cols', cols]]) document.body.style.setProperty(`--${k}`, v)
+      const list = async (m) => { const out = []; for (let page = 1; ; page++) { const r = await (await fetch(`/api/v1/ifp?mode=${m}&page=${page}`)).json(); out.push(...r.items); if (page >= r.pages) return out } }
+      let shows
+      if (mode === 'all') { const { modes } = await (await fetch('/api/v1/meta')).json(); shows = await Promise.all(modes.filter((m) => m.id !== 'lab' && m.id !== 'tool').map(async (m) => { const r = await (await fetch(`/api/v1/ifp?mode=${m.id}`)).json(); return [r.items[num('pick', 0)].id, m.id] })) }
+      else shows = (p.has('ids') ? p.get('ids').split(',') : (await list(mode)).map((i) => i.id)).map((id) => [id, mode])
+      for (const [id, m] of shows.slice(num('from', 0), num('from', 0) + num('n', 9))) {
+        const f = document.createElement('figure'), i = document.createElement('iframe'), c = document.createElement('figcaption')
+        c.textContent = `${id} / ${m}`; i.src = `/main/${id}/${m}?sematan=1${p.get('start') === '0' ? '' : '&mulai=1'}`; f.append(c, i); document.body.append(f)
+        i.style.transform = `scale(${f.clientWidth / w})`
+      }
+    </script>
+  </body>
+</html>

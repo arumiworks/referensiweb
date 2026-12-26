@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema.json",
+  "id": "days-months",
+  "title": "Days and months",
+  "summary": "Urutkan nama hari dan bulan.",
+  "subject": "bahasa-inggris",
+  "grades": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIG-K4-06",
+    "SIGRAK-SMP-2026-R1-BIG-K7-03"
+  ],
+  "terms": [
+    {
+      "term": "Monday",
+      "meaning": "Senin"
+    },
+    {
+      "term": "Tuesday",
+      "meaning": "Selasa"
+    },
+    {
+      "term": "Wednesday",
+      "meaning": "Rabu"
+    },
+    {
+      "term": "Thursday",
+      "meaning": "Kamis"
+    },
+    {
+      "term": "Friday",
+      "meaning": "Jumat"
+    },
+    {
+      "term": "Saturday",
+      "meaning": "Sabtu"
+    },
+    {
+      "term": "Sunday",
+      "meaning": "Minggu"
+    },
+    {
+      "term": "January",
+      "meaning": "Januari"
+    },
+    {
+      "term": "August",
+      "meaning": "Agustus"
+    },
+    {
+      "term": "December",
+      "meaning": "Desember"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Days of the week",
+      "steps": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    {
+      "title": "The first six months",
+      "steps": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June"
+      ]
+    },
+    {
+      "title": "The last six months",
+      "steps": [
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Indonesian Independence Day is in",
+      "options": [
+        "August",
+        "July",
+        "October",
+        "June"
+      ]
+    }
+  ],
+  "status": "draft"
+}

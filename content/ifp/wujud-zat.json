@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema.json",
+  "id": "wujud-zat",
+  "title": "Wujud zat dan perubahannya",
+  "summary": "Naikkan suhu dan amati partikel padat, cair, dan gas.",
+  "subject": "ipas",
+  "grades": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K3-08",
+    "SIGRAK-SMP-2026-R1-IPA-K7-02",
+    "SIGRAK-SMP-2026-R1-IPA-K7-03"
+  ],
+  "lab": "matter",
+  "terms": [
+    {
+      "term": "mencair",
+      "meaning": "perubahan dari padat menjadi cair"
+    },
+    {
+      "term": "membeku",
+      "meaning": "perubahan dari cair menjadi padat"
+    },
+    {
+      "term": "menguap",
+      "meaning": "perubahan dari cair menjadi gas"
+    },
+    {
+      "term": "mengembun",
+      "meaning": "perubahan dari gas menjadi cair"
+    },
+    {
+      "term": "menyublim",
+      "meaning": "perubahan dari padat langsung menjadi gas"
+    },
+    {
+      "term": "mengkristal",
+      "meaning": "perubahan dari gas langsung menjadi padat"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Padat",
+      "items": [
+        "batu",
+        "kayu",
+        "es",
+        "paku"
+      ]
+    },
+    {
+      "name": "Cair",
+      "items": [
+        "air",
+        "minyak goreng",
+        "susu",
+        "kecap"
+      ]
+    },
+    {
+      "name": "Gas",
+      "items": [
+        "udara",
+        "uap air",
+        "asap",
+        "oksigen"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Perubahan yang melepas panas",
+      "options": [
+        "membeku",
+        "mencair",
+        "menguap",
+        "menyublim"
+      ]
+    }
+  ],
+  "status": "draft"
+}

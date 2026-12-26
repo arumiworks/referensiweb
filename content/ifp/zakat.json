@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema.json",
+  "id": "zakat",
+  "title": "Zakat, infak, dan sedekah",
+  "summary": "Hitung zakat dan kenali golongan penerimanya.",
+  "subject": "pai",
+  "grades": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-PAI-K6-04",
+    "SIGRAK-MI-2026-R1-FIK-K5-01",
+    "SIGRAK-MI-2026-R1-FIK-K5-02",
+    "SIGRAK-MTS-2026-R1-FIK-K8-03",
+    "SIGRAK-MI-2026-R1-FIK-K6-07"
+  ],
+  "lab": "zakat",
+  "terms": [
+    {
+      "term": "nisab",
+      "meaning": "batas harta yang wajib dizakati"
+    },
+    {
+      "term": "haul",
+      "meaning": "masa kepemilikan harta selama satu tahun hijriah"
+    },
+    {
+      "term": "muzaki",
+      "meaning": "orang yang membayar zakat"
+    },
+    {
+      "term": "mustahik",
+      "meaning": "orang yang berhak menerima zakat"
+    },
+    {
+      "term": "fakir",
+      "meaning": "orang yang hampir tidak punya penghasilan"
+    },
+    {
+      "term": "amil",
+      "meaning": "pengelola zakat"
+    },
+    {
+      "term": "garim",
+      "meaning": "orang yang terlilit utang untuk keperluan halal"
+    },
+    {
+      "term": "infak",
+      "meaning": "pemberian harta di jalan kebaikan"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Berhak menerima zakat",
+      "items": [
+        "fakir",
+        "miskin",
+        "amil",
+        "mualaf"
+      ]
+    },
+    {
+      "name": "Tidak termasuk penerima",
+      "items": [
+        "orang kaya",
+        "orang tua yang dinafkahi muzaki"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Kadar zakat emas",
+      "options": [
+        "2,5%",
+        "5%",
+        "10%",
+        "20%"
+      ]
+    },
+    {
+      "q": "Banyaknya golongan penerima zakat",
+      "options": [
+        "8",
+        "5",
+        "6",
+        "7"
+      ]
+    }
+  ],
+  "note": "Nisab emas 85 gram dan harga emas di sini hanya contoh. Ikuti ketetapan Baznas atau Kemenag tahun berjalan.",
+  "status": "draft"
+}

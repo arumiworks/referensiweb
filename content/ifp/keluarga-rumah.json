@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema.json",
+  "id": "keluarga-rumah",
+  "title": "Keluargaku di rumah",
+  "summary": "Kenali anggota keluarga dan kebiasaan aman di rumah.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    0,
+    1,
+    2
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIN-K2-04",
+    "SIGRAK-SD-2026-R1-PP-K1-02",
+    "SIGRAK-SD-2026-R1-BIN-K1-08"
+  ],
+  "terms": [
+    {
+      "term": "kakek",
+      "meaning": "ayah dari ayah atau ibu"
+    },
+    {
+      "term": "nenek",
+      "meaning": "ibu dari ayah atau ibu"
+    },
+    {
+      "term": "paman",
+      "meaning": "saudara laki-laki ayah atau ibu"
+    },
+    {
+      "term": "bibi",
+      "meaning": "saudara perempuan ayah atau ibu"
+    },
+    {
+      "term": "sepupu",
+      "meaning": "anak dari paman atau bibi"
+    },
+    {
+      "term": "adik",
+      "meaning": "saudara yang lebih muda"
+    },
+    {
+      "term": "kakak",
+      "meaning": "saudara yang lebih tua"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Aman untuk anak",
+      "items": [
+        "menyiram tanaman",
+        "merapikan mainan",
+        "melipat baju"
+      ]
+    },
+    {
+      "name": "Minta bantuan orang dewasa",
+      "items": [
+        "menyalakan kompor",
+        "memakai pisau besar",
+        "memasang colokan listrik"
+      ]
+    }
+  ],
+  "note": "Bentuk keluarga murid beragam. Pakai kata \"keluarga di rumah\" supaya semua murid merasa disebut.",
+  "status": "draft"
+}

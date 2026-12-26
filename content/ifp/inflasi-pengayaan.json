@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema.json",
+  "id": "inflasi-pengayaan",
+  "title": "Indeks harga dan inflasi",
+  "summary": "Pengayaan: baca perubahan harga dan hitung inflasinya.",
+  "subject": "ips",
+  "grades": [
+    9,
+    10,
+    11
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPS-K9-04"
+  ],
+  "terms": [
+    {
+      "term": "inflasi",
+      "meaning": "kenaikan harga umum yang berlangsung terus"
+    },
+    {
+      "term": "deflasi",
+      "meaning": "penurunan harga umum yang berlangsung terus"
+    },
+    {
+      "term": "indeks",
+      "meaning": "angka pembanding dengan tahun dasar"
+    },
+    {
+      "term": "subsidi",
+      "meaning": "bantuan pemerintah supaya harga terjangkau"
+    },
+    {
+      "term": "moneter",
+      "meaning": "kebijakan bank sentral mengatur uang beredar"
+    },
+    {
+      "term": "fiskal",
+      "meaning": "kebijakan pemerintah lewat pajak dan belanja"
+    }
+  ],
+  "questions": [
+    {
+      "q": "IHK naik dari 100 menjadi 105. Inflasinya",
+      "options": [
+        "5%",
+        "105%",
+        "0,5%",
+        "50%"
+      ]
+    },
+    {
+      "q": "Yang paling dirugikan oleh inflasi",
+      "options": [
+        "orang berpendapatan tetap",
+        "peminjam uang",
+        "pemilik tanah",
+        "penjual emas"
+      ]
+    }
+  ],
+  "status": "draft"
+}

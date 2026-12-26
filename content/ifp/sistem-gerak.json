@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema.json",
+  "id": "sistem-gerak",
+  "title": "Sistem gerak manusia",
+  "summary": "Kenali tulang, sendi, dan otot yang membuat tubuh bergerak.",
+  "subject": "ipa",
+  "grades": [
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K8-02"
+  ],
+  "terms": [
+    {
+      "term": "tengkorak",
+      "meaning": "tulang pelindung otak"
+    },
+    {
+      "term": "rusuk",
+      "meaning": "tulang pelindung jantung dan paru-paru"
+    },
+    {
+      "term": "femur",
+      "meaning": "nama lain tulang paha, tulang terpanjang"
+    },
+    {
+      "term": "bisep",
+      "meaning": "otot lengan atas bagian depan"
+    },
+    {
+      "term": "trisep",
+      "meaning": "otot lengan atas bagian belakang"
+    },
+    {
+      "term": "tendon",
+      "meaning": "jaringan yang menghubungkan otot dengan tulang"
+    },
+    {
+      "term": "ligamen",
+      "meaning": "jaringan yang menghubungkan tulang dengan tulang"
+    },
+    {
+      "term": "skoliosis",
+      "meaning": "kelainan tulang belakang yang melengkung ke samping"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Sendi engsel",
+      "items": [
+        "siku",
+        "lutut",
+        "ruas jari"
+      ]
+    },
+    {
+      "name": "Sendi peluru",
+      "items": [
+        "bahu",
+        "panggul"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Otot jantung bekerja secara",
+      "options": [
+        "tidak sadar",
+        "sadar",
+        "bergantian dengan bisep",
+        "saat olahraga saja"
+      ]
+    }
+  ],
+  "status": "draft"
+}

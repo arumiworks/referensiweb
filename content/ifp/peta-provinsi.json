@@ -1,0 +1,126 @@
+{
+  "$schema": "../schema.json",
+  "id": "peta-provinsi",
+  "title": "Provinsi dan ibu kotanya",
+  "summary": "Cocokkan provinsi dengan ibu kota dan pulaunya.",
+  "subject": "ips",
+  "grades": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K5-01",
+    "SIGRAK-SD-2026-R1-PP-K6-06",
+    "SIGRAK-SMP-2026-R1-PP-K7-06",
+    "SIGRAK-SMP-2026-R1-IPS-K7-02"
+  ],
+  "terms": [
+    {
+      "term": "Aceh",
+      "meaning": "ibu kotanya Banda Aceh"
+    },
+    {
+      "term": "Sumatera Utara",
+      "meaning": "ibu kotanya Medan"
+    },
+    {
+      "term": "Sumatera Barat",
+      "meaning": "ibu kotanya Padang"
+    },
+    {
+      "term": "Jawa Barat",
+      "meaning": "ibu kotanya Bandung"
+    },
+    {
+      "term": "Jawa Tengah",
+      "meaning": "ibu kotanya Semarang"
+    },
+    {
+      "term": "Jawa Timur",
+      "meaning": "ibu kotanya Surabaya"
+    },
+    {
+      "term": "Bali",
+      "meaning": "ibu kotanya Denpasar"
+    },
+    {
+      "term": "Nusa Tenggara Timur",
+      "meaning": "ibu kotanya Kupang"
+    },
+    {
+      "term": "Kalimantan Timur",
+      "meaning": "ibu kotanya Samarinda"
+    },
+    {
+      "term": "Kalimantan Barat",
+      "meaning": "ibu kotanya Pontianak"
+    },
+    {
+      "term": "Sulawesi Selatan",
+      "meaning": "ibu kotanya Makassar"
+    },
+    {
+      "term": "Sulawesi Utara",
+      "meaning": "ibu kotanya Manado"
+    },
+    {
+      "term": "Maluku",
+      "meaning": "ibu kotanya Ambon"
+    },
+    {
+      "term": "Papua",
+      "meaning": "ibu kotanya Jayapura"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Pulau Sumatra",
+      "items": [
+        "Riau",
+        "Jambi",
+        "Bengkulu",
+        "Lampung"
+      ]
+    },
+    {
+      "name": "Pulau Kalimantan",
+      "items": [
+        "Kalimantan Utara",
+        "Kalimantan Selatan",
+        "Kalimantan Tengah"
+      ]
+    },
+    {
+      "name": "Pulau Sulawesi",
+      "items": [
+        "Gorontalo",
+        "Sulawesi Barat",
+        "Sulawesi Tenggara"
+      ]
+    },
+    {
+      "name": "Pulau Papua",
+      "items": [
+        "Papua Selatan",
+        "Papua Tengah",
+        "Papua Barat Daya"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Jumlah provinsi di Indonesia sejak akhir 2022",
+      "options": [
+        "38",
+        "34",
+        "33",
+        "40"
+      ]
+    }
+  ],
+  "status": "draft"
+}

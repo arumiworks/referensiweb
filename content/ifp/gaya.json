@@ -1,0 +1,81 @@
+{
+  "$schema": "../schema.json",
+  "id": "gaya",
+  "title": "Gaya di sekitar kita",
+  "summary": "Dorong gerobak, ubah massanya, dan amati percepatannya.",
+  "subject": "ipas",
+  "grades": [
+    4,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K4-02",
+    "SIGRAK-SMP-2026-R1-IPA-K7-05"
+  ],
+  "lab": "force",
+  "terms": [
+    {
+      "term": "gravitasi",
+      "meaning": "gaya tarik Bumi pada benda"
+    },
+    {
+      "term": "gesek",
+      "meaning": "gaya yang menghambat gerak dua permukaan"
+    },
+    {
+      "term": "magnet",
+      "meaning": "gaya tarik atau tolak pada bahan tertentu seperti besi"
+    },
+    {
+      "term": "otot",
+      "meaning": "gaya dari tubuh manusia atau hewan"
+    },
+    {
+      "term": "pegas",
+      "meaning": "gaya dari benda lentur yang ditarik atau ditekan"
+    },
+    {
+      "term": "listrik",
+      "meaning": "gaya dari benda bermuatan"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Tarikan",
+      "items": [
+        "menimba air",
+        "menarik gerobak",
+        "membuka laci"
+      ]
+    },
+    {
+      "name": "Dorongan",
+      "items": [
+        "menendang bola",
+        "menekan bel",
+        "mendorong meja"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Gaya gesek diperbesar dengan",
+      "options": [
+        "membuat permukaan kasar",
+        "memberi oli",
+        "memakai roda",
+        "menghaluskan permukaan"
+      ]
+    },
+    {
+      "q": "Resultan gaya 20 N ke kanan dan 12 N ke kiri",
+      "options": [
+        "8 N ke kanan",
+        "32 N ke kanan",
+        "8 N ke kiri",
+        "12 N ke kiri"
+      ]
+    }
+  ],
+  "status": "draft"
+}

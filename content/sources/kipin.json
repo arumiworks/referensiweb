@@ -1,0 +1,14 @@
+{
+ "site": "Kipin IFP",
+ "url": "https://www.kipin.id/ifp/",
+ "checked": "2026-12-26",
+ "items": [
+  {
+   "title": "Gim Latihan Soal Estafet",
+   "subject": "Umum",
+   "fit": "same",
+   "ifp": "serba-tahu",
+   "mode": "race"
+  }
+ ]
+}

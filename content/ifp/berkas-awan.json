@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema.json",
+  "id": "berkas-awan",
+  "title": "Mengelola berkas",
+  "summary": "Kenali jenis berkas, folder, dan penyimpanan awan.",
+  "subject": "informatika",
+  "grades": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K7-02",
+    "SIGRAK-SMP-2026-R1-INF-K7-04"
+  ],
+  "groups": [
+    {
+      "name": "Dokumen",
+      "items": [
+        ".docx",
+        ".pdf",
+        ".txt"
+      ]
+    },
+    {
+      "name": "Gambar",
+      "items": [
+        ".jpg",
+        ".png",
+        ".svg"
+      ]
+    },
+    {
+      "name": "Suara",
+      "items": [
+        ".mp3",
+        ".wav"
+      ]
+    },
+    {
+      "name": "Video",
+      "items": [
+        ".mp4",
+        ".mkv"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "folder",
+      "meaning": "wadah untuk mengelompokkan berkas"
+    },
+    {
+      "term": "ekstensi",
+      "meaning": "akhiran nama berkas yang menunjukkan jenisnya"
+    },
+    {
+      "term": "awan",
+      "meaning": "penyimpanan yang dibuka lewat internet"
+    },
+    {
+      "term": "cadangan",
+      "meaning": "salinan data untuk berjaga-jaga"
+    },
+    {
+      "term": "unduh",
+      "meaning": "menyalin berkas dari internet ke perangkat"
+    },
+    {
+      "term": "unggah",
+      "meaning": "mengirim berkas dari perangkat ke internet"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Nama berkas yang paling mudah dicari",
+      "options": [
+        "laporan-panen-2026.docx",
+        "asdf.docx",
+        "baru baru baru.docx",
+        "dokumen1(3).docx"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema.json",
+  "id": "sepak-takraw-tradisi",
+  "title": "Permainan tradisional",
+  "summary": "Kenali permainan daerah dan cara mainnya.",
+  "subject": "pjok",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K4-07",
+    "SIGRAK-SD-2026-R1-PJOK-K4-02",
+    "SIGRAK-SD-2026-R1-PP-K6-05",
+    "SIGRAK-SMP-2026-R1-PJOK-K7-05"
+  ],
+  "terms": [
+    {
+      "term": "engklek",
+      "meaning": "melompat dengan satu kaki di petak yang digambar"
+    },
+    {
+      "term": "gasing",
+      "meaning": "mainan yang diputar dengan tali"
+    },
+    {
+      "term": "egrang",
+      "meaning": "berjalan di atas dua tongkat"
+    },
+    {
+      "term": "congklak",
+      "meaning": "permainan mengisi lubang dengan biji"
+    },
+    {
+      "term": "bakiak",
+      "meaning": "berjalan bersama di atas sandal kayu panjang"
+    },
+    {
+      "term": "kelereng",
+      "meaning": "menyentil bola kaca kecil"
+    },
+    {
+      "term": "layangan",
+      "meaning": "diterbangkan dengan benang dan angin"
+    },
+    {
+      "term": "gobak sodor",
+      "meaning": "melewati garis yang dijaga lawan"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Dimainkan beregu",
+      "items": [
+        "gobak sodor",
+        "tarik tambang",
+        "bakiak",
+        "bentengan"
+      ]
+    },
+    {
+      "name": "Bisa dimainkan sendiri",
+      "items": [
+        "gasing",
+        "layangan",
+        "egrang"
+      ]
+    }
+  ],
+  "status": "draft"
+}

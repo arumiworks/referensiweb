@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema.json",
+  "id": "makanan-sehat",
+  "title": "Isi piringku",
+  "summary": "Pilih menu yang beragam dan bersih.",
+  "subject": "pjok",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-PJOK-K2-04",
+    "SIGRAK-SD-2026-R1-PJOK-K3-08",
+    "SIGRAK-SD-2026-R1-PJOK-K6-04",
+    "SIGRAK-SMP-2026-R1-PJOK-K7-08",
+    "SIGRAK-SD-2026-R1-IPAS-K6-01"
+  ],
+  "groups": [
+    {
+      "name": "Makanan pokok",
+      "items": [
+        "nasi",
+        "jagung",
+        "ubi",
+        "sagu"
+      ]
+    },
+    {
+      "name": "Lauk",
+      "items": [
+        "ikan",
+        "telur",
+        "tempe",
+        "ayam"
+      ]
+    },
+    {
+      "name": "Sayur",
+      "items": [
+        "bayam",
+        "kelor",
+        "buncis"
+      ]
+    },
+    {
+      "name": "Buah",
+      "items": [
+        "pepaya",
+        "pisang",
+        "jeruk"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "karbohidrat",
+      "meaning": "zat gizi sumber tenaga utama"
+    },
+    {
+      "term": "protein",
+      "meaning": "zat gizi untuk pertumbuhan dan perbaikan sel"
+    },
+    {
+      "term": "vitamin",
+      "meaning": "zat gizi pengatur kerja tubuh"
+    },
+    {
+      "term": "mineral",
+      "meaning": "zat seperti kalsium dan zat besi"
+    },
+    {
+      "term": "serat",
+      "meaning": "bagian sayur dan buah yang melancarkan pencernaan"
+    },
+    {
+      "term": "lemak",
+      "meaning": "zat gizi cadangan tenaga"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Minuman terbaik saat haus",
+      "options": [
+        "air putih",
+        "minuman bersoda",
+        "es sirop",
+        "minuman energi"
+      ]
+    },
+    {
+      "q": "Kalsium untuk tulang banyak terdapat pada",
+      "options": [
+        "susu dan ikan teri",
+        "permen",
+        "kerupuk",
+        "teh manis"
+      ]
+    },
+    {
+      "q": "Sebelum makan sebaiknya",
+      "options": [
+        "mencuci tangan dengan sabun",
+        "berlari",
+        "menonton",
+        "tidur"
+      ]
+    }
+  ],
+  "note": "Bahas makanan tanpa menilai berat badan atau bentuk tubuh murid.",
+  "status": "draft"
+}

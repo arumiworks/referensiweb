@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "id": "kemagnetan",
+  "title": "Kemagnetan",
+  "summary": "Kenali sifat magnet dan cara membuatnya.",
+  "subject": "ipa",
+  "grades": [
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K9-07"
+  ],
+  "terms": [
+    {
+      "term": "kutub",
+      "meaning": "ujung magnet yang gayanya paling kuat"
+    },
+    {
+      "term": "kompas",
+      "meaning": "penunjuk arah dengan jarum magnet"
+    },
+    {
+      "term": "induksi",
+      "meaning": "cara membuat magnet dengan mendekatkan bahan ke magnet kuat"
+    },
+    {
+      "term": "elektromagnet",
+      "meaning": "magnet yang dibuat dengan arus listrik"
+    },
+    {
+      "term": "generator",
+      "meaning": "alat pengubah gerak menjadi listrik"
+    },
+    {
+      "term": "transformator",
+      "meaning": "alat untuk menaikkan atau menurunkan tegangan bolak-balik"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Ditarik kuat magnet",
+      "items": [
+        "paku besi",
+        "nikel",
+        "kobalt",
+        "peniti baja"
+      ]
+    },
+    {
+      "name": "Tidak ditarik kuat magnet",
+      "items": [
+        "kertas",
+        "plastik",
+        "aluminium",
+        "kayu",
+        "emas"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Kutub utara didekatkan dengan kutub utara akan",
+      "options": [
+        "tolak-menolak",
+        "tarik-menarik",
+        "berputar",
+        "melemah"
+      ]
+    }
+  ],
+  "status": "draft"
+}

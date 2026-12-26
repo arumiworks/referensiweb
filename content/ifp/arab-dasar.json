@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema.json",
+  "id": "arab-dasar",
+  "title": "Kosakata bahasa Arab",
+  "summary": "Pasangkan kata Arab yang sering dipakai dengan artinya.",
+  "subject": "bahasa-arab",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "topics": [
+    "SIGRAK-MI-2026-R1-BAR-K1-04",
+    "SIGRAK-MI-2026-R1-BAR-K1-08",
+    "SIGRAK-MI-2026-R1-BAR-K2-03",
+    "SIGRAK-MI-2026-R1-BAR-K3-02",
+    "SIGRAK-MI-2026-R1-BAR-K4-02",
+    "SIGRAK-MI-2026-R1-BAR-K5-01"
+  ],
+  "terms": [
+    {
+      "term": "كِتَابٌ",
+      "meaning": "buku"
+    },
+    {
+      "term": "قَلَمٌ",
+      "meaning": "pena"
+    },
+    {
+      "term": "مَدْرَسَةٌ",
+      "meaning": "madrasah atau sekolah"
+    },
+    {
+      "term": "بَيْتٌ",
+      "meaning": "rumah"
+    },
+    {
+      "term": "أُسْتَاذٌ",
+      "meaning": "guru laki-laki"
+    },
+    {
+      "term": "طَبِيبٌ",
+      "meaning": "dokter"
+    },
+    {
+      "term": "أَحْمَرُ",
+      "meaning": "merah"
+    },
+    {
+      "term": "أَزْرَقُ",
+      "meaning": "biru"
+    },
+    {
+      "term": "قِطَّةٌ",
+      "meaning": "kucing"
+    },
+    {
+      "term": "سَمَكٌ",
+      "meaning": "ikan"
+    },
+    {
+      "term": "عَيْنٌ",
+      "meaning": "mata"
+    },
+    {
+      "term": "يَدٌ",
+      "meaning": "tangan"
+    }
+  ],
+  "status": "draft"
+}

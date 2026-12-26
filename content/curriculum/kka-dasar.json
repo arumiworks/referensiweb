@@ -1,0 +1,249 @@
+{
+ "code": "KKA",
+ "name": "Koding dan Kecerdasan Artifisial",
+ "kind": "pilihan",
+ "levels": [
+  "sd",
+  "mi"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K5-01",
+   "subject": "KKA",
+   "grade": 5,
+   "semester": 1,
+   "title": "Berpikir Komputasional: Menemukan Solusi",
+   "hours": 19,
+   "goals": [
+    "Menerapkan pemecahan masalah dalam kehidupan sehari-hari.",
+    "Memahami konsep dekomposisi, pola, abstraksi, dan algoritma.",
+    "Menuliskan urutan instruksi secara logis.",
+    "Menguji dan memperbaiki instruksi yang dibuat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K5-02",
+   "subject": "KKA",
+   "grade": 5,
+   "semester": 1,
+   "title": "Mengenal Teknologi Digital: Canggih, Seru, tetapi Harus Bijak!",
+   "hours": 17,
+   "goals": [
+    "Memahami konsep dasar teknologi digital dan perbedaannya dengan teknologi analog.",
+    "Mengidentifikasi perangkat keras dan perangkat lunak beserta fungsinya.",
+    "Menjelaskan hubungan masukan, proses, dan luaran secara sederhana.",
+    "Memahami risiko dan langkah perlindungan informasi pribadi."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K5-03",
+   "subject": "KKA",
+   "grade": 5,
+   "semester": 2,
+   "title": "Kecerdasan Artifisial: Teman Baru di Dunia Digital",
+   "hours": 16,
+   "goals": [
+    "Menjelaskan pengertian dan contoh kecerdasan artifisial.",
+    "Membandingkan penginderaan manusia dan komputer.",
+    "Membedakan mesin cerdas dan mesin non-cerdas.",
+    "Menganalisis manfaat dan tantangan kecerdasan artifisial dalam kehidupan sehari-hari."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K5-04",
+   "subject": "KKA",
+   "grade": 5,
+   "semester": 2,
+   "title": "Belajar Bersama Kecerdasan Artifisial: Si Cerdas yang Terus Belajar",
+   "hours": 20,
+   "goals": [
+    "Menerapkan konsep klasifikasi dalam kehidupan sehari-hari.",
+    "Memahami cara KA melakukan klasifikasi berdasarkan ciri dan pola.",
+    "Membandingkan klasifikasi manual dan klasifikasi oleh KA.",
+    "Menjelaskan pengaruh kualitas dan keragaman data input terhadap hasil klasifikasi."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K6-01",
+   "subject": "KKA",
+   "grade": 6,
+   "semester": 1,
+   "title": "Strategi dekomposisi dan pola",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu memilih strategi pemecahan masalah berdasarkan pola."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K6-02",
+   "subject": "KKA",
+   "grade": 6,
+   "semester": 1,
+   "title": "Algoritma dan debugging",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu menulis langkah terurut, menemukan kesalahan, dan memperbaikinya."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K6-03",
+   "subject": "KKA",
+   "grade": 6,
+   "semester": 1,
+   "title": "Simulasi koding visual atau unplugged",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu membuat alur keputusan dan pengulangan sederhana."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K6-04",
+   "subject": "KKA",
+   "grade": 6,
+   "semester": 1,
+   "title": "Pengolahan dan visualisasi data",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu mengolah data sederhana serta memilih visualisasi yang tepat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K6-05",
+   "subject": "KKA",
+   "grade": 6,
+   "semester": 1,
+   "title": "Jejak digital dan keamanan",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu menilai risiko privasi, izin, dan jejak digital."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K6-06",
+   "subject": "KKA",
+   "grade": 6,
+   "semester": 2,
+   "title": "Cara AI belajar dari data",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu menjelaskan secara sederhana hubungan data, pola, dan hasil AI."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K6-07",
+   "subject": "KKA",
+   "grade": 6,
+   "semester": 2,
+   "title": "Bias, hak cipta, dan tanggung jawab",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu menilai penggunaan AI berdasarkan keadilan, atribusi, dan dampak."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K6-08",
+   "subject": "KKA",
+   "grade": 6,
+   "semester": 2,
+   "title": "Prompt iteratif",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu memperbaiki instruksi berdasarkan evaluasi hasil."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-04"
+   ],
+   "note": "Memakai perangkat AI ada di CP Fase D. CP Fase C hanya meminta menyimulasikan cara kerjanya dengan benda konkret."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K6-09",
+   "subject": "KKA",
+   "grade": 6,
+   "semester": 2,
+   "title": "Kolaborasi manusia dan AI",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu membandingkan peran manusia dan AI dalam menyelesaikan tugas."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-KKA-K6-10",
+   "subject": "KKA",
+   "grade": 6,
+   "semester": 2,
+   "title": "Proyek akhir KKA",
+   "hours": 4,
+   "goals": [
+    "Peserta didik mampu mengembangkan solusi, mendokumentasikan proses, dan mempresentasikan evaluasi."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-04"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-KKA-C-01",
+   "phase": "C",
+   "element": "Berpikir Komputasional",
+   "text": "Memahami permasalahan sederhana dalam kehidupan sehari-hari, menerapkan pemecahan masalah secara sistematis, serta menuliskan instruksi logis dan terstruktur menggunakan sekumpulan kosakata atau simbol."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-KKA-C-02",
+   "phase": "C",
+   "element": "Literasi Digital",
+   "text": "Memahami konsep dasar, manfaat, dan dampak teknologi digital, memahami sistem komputer tingkat pradasar, menerapkan pengamanan informasi pribadi dalam komunikasi daring, memanfaatkan internet, dan memproduksi serta mendiseminasi konten digital dalam bentuk teks dan gambar."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-KKA-C-03",
+   "phase": "C",
+   "element": "Literasi dan Etika Kecerdasan Artifisial",
+   "text": "Memahami konsep KA sederhana, manfaat dan dampak KA pada kehidupan sehari-hari, prinsip bahwa KA dikembangkan untuk meningkatkan kesejahteraan manusia dan tidak boleh merugikan manusia, mengetahui perbedaan manusia dan komputer dalam melakukan penginderaan, dan mengetahui perbedaan antara mesin cerdas dan mesin non-cerdas. Memahami etika dasar penggunaan KA seperti empati dan tidak menyakiti orang lain."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-KKA-C-04",
+   "phase": "C",
+   "element": "Pemanfaatan dan Pengembangan Kecerdasan Artifisial",
+   "text": "Menyimulasikan secara sederhana kerja KA saat mengenali pola, mengklasifikasi benda konkret berdasarkan sifatnya, dan mengetahui bagaimana prediksi sistem KA dipengaruhi input benda konkret."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema.json",
+  "id": "bagian-tumbuhan",
+  "title": "Bagian tumbuhan dan fotosintesis",
+  "summary": "Cocokkan bagian tumbuhan dengan tugasnya.",
+  "subject": "ipas",
+  "grades": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K8-01"
+  ],
+  "terms": [
+    {
+      "term": "akar",
+      "meaning": "bagian yang menyerap air dan mineral"
+    },
+    {
+      "term": "batang",
+      "meaning": "bagian yang menopang dan mengangkut air serta makanan"
+    },
+    {
+      "term": "daun",
+      "meaning": "tempat utama fotosintesis"
+    },
+    {
+      "term": "bunga",
+      "meaning": "alat perkembangbiakan tumbuhan"
+    },
+    {
+      "term": "buah",
+      "meaning": "bagian yang melindungi biji"
+    },
+    {
+      "term": "stomata",
+      "meaning": "celah kecil di daun untuk pertukaran gas"
+    },
+    {
+      "term": "klorofil",
+      "meaning": "zat hijau daun"
+    },
+    {
+      "term": "xilem",
+      "meaning": "jaringan pengangkut air dari akar ke daun"
+    },
+    {
+      "term": "floem",
+      "meaning": "jaringan pengangkut hasil fotosintesis"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Bahan fotosintesis",
+      "items": [
+        "air",
+        "karbon dioksida"
+      ]
+    },
+    {
+      "name": "Hasil fotosintesis",
+      "items": [
+        "oksigen",
+        "glukosa"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Sumber energi fotosintesis",
+      "options": [
+        "cahaya Matahari",
+        "tanah",
+        "angin",
+        "pupuk"
+      ]
+    }
+  ],
+  "status": "draft"
+}

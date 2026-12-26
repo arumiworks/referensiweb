@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema.json",
+  "id": "jalur-rempah",
+  "title": "Jalur rempah dan kolonialisme",
+  "summary": "Susun peristiwa sejak rempah menarik bangsa Eropa.",
+  "subject": "ips",
+  "grades": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPS-K8-06",
+    "SIGRAK-SD-2026-R1-IPAS-K5-05",
+    "SIGRAK-SD-2026-R1-IPAS-K6-03"
+  ],
+  "terms": [
+    {
+      "term": "cengkih",
+      "meaning": "bunga kering beraroma tajam, asli Maluku Utara"
+    },
+    {
+      "term": "pala",
+      "meaning": "biji beraroma dari Kepulauan Banda"
+    },
+    {
+      "term": "lada",
+      "meaning": "rempah pedas berbentuk butiran kecil"
+    },
+    {
+      "term": "VOC",
+      "meaning": "kongsi dagang Belanda yang berdiri tahun 1602"
+    },
+    {
+      "term": "monopoli",
+      "meaning": "penguasaan perdagangan oleh satu pihak"
+    },
+    {
+      "term": "tanam paksa",
+      "meaning": "aturan menanam tanaman ekspor mulai 1830"
+    },
+    {
+      "term": "rodi",
+      "meaning": "kerja paksa pada masa Belanda"
+    },
+    {
+      "term": "romusa",
+      "meaning": "kerja paksa pada masa Jepang"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Peristiwa masa kolonial",
+      "steps": [
+        "Portugis tiba di Malaka 1511",
+        "VOC berdiri 1602",
+        "VOC dibubarkan 1799",
+        "Tanam paksa dimulai 1830",
+        "Politik Etis 1901",
+        "Jepang datang 1942"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Tokoh yang memimpin Perang Jawa 1825 sampai 1830",
+      "options": [
+        "Pangeran Diponegoro",
+        "Pattimura",
+        "Tuanku Imam Bonjol",
+        "Sultan Agung"
+      ]
+    }
+  ],
+  "status": "draft"
+}

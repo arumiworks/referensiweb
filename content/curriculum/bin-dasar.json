@@ -1,0 +1,846 @@
+{
+ "code": "BIN",
+ "name": "Bahasa Indonesia",
+ "kind": "wajib",
+ "levels": [
+  "sd",
+  "mi"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K1-01",
+   "subject": "BIN",
+   "grade": 1,
+   "semester": 1,
+   "title": "Bunyi Apa?",
+   "hours": 32,
+   "goals": [
+    "Menyimak dan menanggapi bacaan tentang bunyi dan pancaindra secara lisan.",
+    "Mengenali abjad serta merangkai suku kata berawalan huruf b.",
+    "Menulis huruf B dan b serta menulis nama sendiri."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K1-02",
+   "subject": "BIN",
+   "grade": 1,
+   "semester": 1,
+   "title": "Ayo, Bermain!",
+   "hours": 32,
+   "goals": [
+    "Menyimak dan menanggapi bacaan tentang tempat serta aturan bermain.",
+    "Mengenali penggunaan tanda tanya dan tanda seru.",
+    "Membaca dan menulis suku kata yang diawali huruf h dan c."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K1-03",
+   "subject": "BIN",
+   "grade": 1,
+   "semester": 1,
+   "title": "Awas Kuman!",
+   "hours": 31,
+   "goals": [
+    "Menyimak dan menanggapi bacaan tentang cara menjaga kebersihan diri.",
+    "Membaca suku kata dan kata yang diawali huruf k.",
+    "Menulis suku kata serta nama benda atau binatang yang diawali huruf k."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K1-04",
+   "subject": "BIN",
+   "grade": 1,
+   "semester": 1,
+   "title": "Aku Bisa!",
+   "hours": 31,
+   "goals": [
+    "Menyimak, menanggapi, dan menirukan gerakan dalam bacaan tentang aneka gerak.",
+    "Melaksanakan instruksi lisan sederhana.",
+    "Membaca dan menulis suku kata yang diawali huruf l."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K1-05",
+   "subject": "BIN",
+   "grade": 1,
+   "semester": 2,
+   "title": "Teman Baru",
+   "hours": 32,
+   "goals": [
+    "Menyimak dan menanggapi bacaan tentang sikap baik kepada teman.",
+    "Mengenali tanda titik pada akhir kalimat.",
+    "Membaca dan menulis kata-kata yang diawali huruf m."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K1-06",
+   "subject": "BIN",
+   "grade": 1,
+   "semester": 2,
+   "title": "Temanku Berbeda",
+   "hours": 32,
+   "goals": [
+    "Menyimak dan menanggapi bacaan tentang keragaman di sekitar.",
+    "Menghargai perbedaan melalui percakapan dan diskusi sederhana.",
+    "Membaca dan menulis kata yang diawali huruf g."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K1-07",
+   "subject": "BIN",
+   "grade": 1,
+   "semester": 2,
+   "title": "Aku Ingin",
+   "hours": 31,
+   "goals": [
+    "Menyimak dan menanggapi bacaan tentang hidup hemat.",
+    "Membedakan keinginan dan kebutuhan melalui percakapan sederhana.",
+    "Membaca dan menulis kata yang sering ditemui sehari-hari."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K1-08",
+   "subject": "BIN",
+   "grade": 1,
+   "semester": 2,
+   "title": "Di Sekitar Rumah",
+   "hours": 31,
+   "goals": [
+    "Menyimak dan menanggapi bacaan tentang lingkungan serta pekerja di sekitar rumah.",
+    "Membaca kata yang menunjukkan letak dan posisi.",
+    "Menulis kata yang sering ditemui, termasuk nama profesi dan keterangan tempat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K2-01",
+   "subject": "BIN",
+   "grade": 2,
+   "semester": 1,
+   "title": "Mengenal Perasaan",
+   "hours": 37,
+   "goals": [
+    "Menyimak puisi tentang perasaan dengan perhatian dan menjelaskan informasinya.",
+    "Membaca teks fiksi sederhana serta memaknai kosakata tentang perasaan.",
+    "Berbicara, bertanya jawab, dan mengungkapkan perasaan secara santun.",
+    "Menceritakan kembali teks menggunakan gambar berseri.",
+    "Menulis kalimat tentang perasaan dengan huruf kapital dan tanda baca yang tepat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K2-02",
+   "subject": "BIN",
+   "grade": 2,
+   "semester": 1,
+   "title": "Menjaga Kesehatan",
+   "hours": 34,
+   "goals": [
+    "Menyimak informasi tentang kesehatan mata dengan penuh perhatian.",
+    "Membaca teks fiksi tentang kesehatan dan memaknai kosakata baru.",
+    "Mengurutkan gambar dan menceritakan kebiasaan menjaga kesehatan.",
+    "Berdiskusi serta mempresentasikan informasi sederhana tentang olahraga.",
+    "Menulis kalimat berpola subjek-predikat-objek dengan bantuan gambar."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K2-03",
+   "subject": "BIN",
+   "grade": 2,
+   "semester": 1,
+   "title": "Berhati-hati di Mana Saja",
+   "hours": 37,
+   "goals": [
+    "Memahami dan melakukan instruksi lisan sederhana tentang keselamatan.",
+    "Membaca teks serta menjelaskan informasi penting tentang keselamatan.",
+    "Mengidentifikasi dan menggunakan kalimat perintah.",
+    "Membedakan kata depan di dengan imbuhan di- dalam kalimat sederhana.",
+    "Menulis pengalaman dan langkah aman di jalan atau tempat umum."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K2-04",
+   "subject": "BIN",
+   "grade": 2,
+   "semester": 1,
+   "title": "Keluargaku Unik",
+   "hours": 36,
+   "goals": [
+    "Menyimak teks bergambar tentang keluarga dan memasangkannya dengan gambar yang tepat.",
+    "Membaca teks fiksi tentang keluarga serta memaknai kosakata baru.",
+    "Mengidentifikasi kalimat aktif dan pasif.",
+    "Menceritakan pembagian tugas rumah tangga secara santun.",
+    "Menulis teks petunjuk sederhana menggunakan kata kunci."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K2-05",
+   "subject": "BIN",
+   "grade": 2,
+   "semester": 2,
+   "title": "Berteman dalam Keragaman",
+   "hours": 37,
+   "goals": [
+    "Menyimak poster dan fabel tentang keragaman serta menjelaskan informasinya.",
+    "Membaca percakapan dan fabel serta memaknai kosakata baru.",
+    "Mengidentifikasi kata benda, kata sifat, dan antonim.",
+    "Berbicara dan berdiskusi tentang keragaman dengan santun.",
+    "Menulis fabel sederhana dengan ejaan dan tanda baca yang benar."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K2-06",
+   "subject": "BIN",
+   "grade": 2,
+   "semester": 2,
+   "title": "Bijak Memakai Uang",
+   "hours": 34,
+   "goals": [
+    "Menyimak pantun tentang menabung dan mengenali rima.",
+    "Membaca infografik serta teks fiksi tentang penggunaan uang secara bijak.",
+    "Memaknai kosakata baru dan peribahasa sederhana.",
+    "Membedakan keinginan dan keperluan serta menyampaikan gagasan secara lisan.",
+    "Menulis kalimat sederhana tentang pekerjaan dan cara memperoleh uang."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K2-07",
+   "subject": "BIN",
+   "grade": 2,
+   "semester": 2,
+   "title": "Sayang Lingkungan",
+   "hours": 37,
+   "goals": [
+    "Menyimak prosedur daur ulang dan menjelaskan langkahnya secara runtut.",
+    "Membaca puisi lingkungan serta memahami kosakata baru.",
+    "Mengidentifikasi kata ulang dan kalimat imbauan atau ajakan.",
+    "Berdiskusi dan membuat percakapan sederhana tentang lingkungan.",
+    "Menulis puisi atau kalimat ajakan bertema lingkungan dengan ejaan yang tepat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K2-08",
+   "subject": "BIN",
+   "grade": 2,
+   "semester": 2,
+   "title": "Hobi yang Jadi Prestasi",
+   "hours": 36,
+   "goals": [
+    "Menyimak dan mengikuti instruksi sederhana dalam kegiatan kreatif.",
+    "Membaca teks fiksi tentang hobi yang menjadi prestasi dan memaknai kosakata baru.",
+    "Menanggapi serta mempresentasikan informasi dari brosur kegiatan sekolah.",
+    "Menceritakan hubungan antara hobi, latihan, dan prestasi.",
+    "Menulis kalimat tentang hobi menggunakan kata sambung dan serta tetapi."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K3-01",
+   "subject": "BIN",
+   "grade": 3,
+   "semester": 1,
+   "title": "Kawan Seiring",
+   "hours": 54,
+   "goals": [
+    "Menemukan ide pokok dan ide pendukung dalam teks eksposisi.",
+    "Menemukan dan menggunakan kosakata baru dari teks eksposisi dalam kalimat.",
+    "Menceritakan kembali isi serta informasi penting teks eksposisi.",
+    "Menulis kalimat menggunakan tanda titik, koma, seru, tanya, dan huruf kapital secara tepat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K3-02",
+   "subject": "BIN",
+   "grade": 3,
+   "semester": 1,
+   "title": "Yuk, Berpendapat!",
+   "hours": 54,
+   "goals": [
+    "Memahami ide pokok, ide pendukung, dan alasan dalam teks argumentasi.",
+    "Menemukan kosakata baru serta menggunakan KBBI untuk memahami makna denotatif.",
+    "Mengemukakan pendapat setuju atau tidak setuju secara lisan dengan intonasi dan sikap yang sesuai.",
+    "Menceritakan kembali isi teks argumentasi menggunakan kata-kata sendiri.",
+    "Menulis teks argumentasi sederhana dan poster yang memuat pendapat beserta alasannya."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K3-03",
+   "subject": "BIN",
+   "grade": 3,
+   "semester": 2,
+   "title": "Pribadi yang Hebat",
+   "hours": 54,
+   "goals": [
+    "Memahami tokoh, latar, peristiwa, dan isi cerita inspiratif berbentuk teks aural.",
+    "Membaca kosakata baru dengan fasih serta menggunakan tanda baca secara tepat.",
+    "Menemukan ide pokok, ide pendukung, pesan, dan informasi dalam cerita inspiratif.",
+    "Menyampaikan pendapat dan menanggapi diskusi dengan volume, intonasi, pilihan kata, serta gestur yang sesuai.",
+    "Menceritakan kembali dan menulis cerita inspiratif secara runtut menggunakan rangkaian kalimat yang beragam."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K3-04",
+   "subject": "BIN",
+   "grade": 3,
+   "semester": 2,
+   "title": "Menyelamatkan Lingkungan",
+   "hours": 54,
+   "goals": [
+    "Memahami tokoh, latar, alur, dan isi dongeng berbentuk teks aural.",
+    "Membaca dan menggunakan kosakata baru dari dongeng dengan fasih serta ekspresif.",
+    "Menemukan ide pokok, ide pendukung, pesan moral, dan informasi dalam dongeng cetak atau elektronik.",
+    "Menyampaikan pendapat serta menanggapi diskusi tentang dongeng secara santun.",
+    "Menceritakan kembali dan menulis dongeng bertema lingkungan secara runtut dengan kalimat yang beragam."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K4-01",
+   "subject": "BIN",
+   "grade": 4,
+   "semester": 1,
+   "title": "Sudah Besar",
+   "hours": 26,
+   "goals": [
+    "Memaknai teks narasi yang dibacakan dan menjelaskan informasi penting di dalamnya.",
+    "Menggunakan kalimat transitif dan intransitif serta tanda baca secara tepat.",
+    "Memaknai dan menggunakan kosakata baru bermakna denotatif.",
+    "Menulis kalimat dan surat sederhana dengan tulisan tegak bersambung."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K4-02",
+   "subject": "BIN",
+   "grade": 4,
+   "semester": 1,
+   "title": "Di Bawah Atap",
+   "hours": 28,
+   "goals": [
+    "Memahami informasi dan pesan dalam teks narasi tentang tugas di rumah dan sekolah.",
+    "Mengidentifikasi homonim serta menggunakan kata berimbuhan me- secara tepat.",
+    "Berpartisipasi dalam diskusi dan presentasi dengan tata cara yang santun.",
+    "Menulis paragraf deskripsi menggunakan struktur SPOK dan kalimat majemuk."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K4-03",
+   "subject": "BIN",
+   "grade": 4,
+   "semester": 1,
+   "title": "Lihat Sekitar",
+   "hours": 26,
+   "goals": [
+    "Memaknai kosakata dan informasi tentang lalu lintas serta lingkungan sekitar.",
+    "Menulis teks argumentasi berdasarkan alasan yang logis.",
+    "Berpartisipasi aktif dalam diskusi sesuai tata cara dan menggunakan awalan ber- dengan tepat.",
+    "Memahami instruksi lisan serta menulis deskripsi rute atau arah berdasarkan denah."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K4-04",
+   "subject": "BIN",
+   "grade": 4,
+   "semester": 1,
+   "title": "Meliuk dan Menerjang",
+   "hours": 28,
+   "goals": [
+    "Memahami ide pokok pesan lisan serta ide pokok dan pendukung pada teks informatif.",
+    "Berbicara dengan volume dan intonasi yang sesuai konteks.",
+    "Menyusun pertanyaan, melakukan wawancara, dan melaporkan hasilnya.",
+    "Menulis informasi tentang kegiatan gerak dan budaya di lingkungan sekitar."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K4-05",
+   "subject": "BIN",
+   "grade": 4,
+   "semester": 2,
+   "title": "Bertukar atau Membayar",
+   "hours": 26,
+   "goals": [
+    "Memahami pesan dan informasi dari teks narasi serta infografik tentang transaksi dan menabung.",
+    "Menulis nilai uang menggunakan angka dan huruf secara tepat.",
+    "Berdiskusi tentang penggunaan uang dan menabung dengan bahasa serta sikap yang santun.",
+    "Menulis teks prosedur dan pengalaman sederhana berkaitan dengan literasi keuangan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K4-06",
+   "subject": "BIN",
+   "grade": 4,
+   "semester": 2,
+   "title": "Satu Titik",
+   "hours": 28,
+   "goals": [
+    "Mengidentifikasi dan memahami kosakata baru dari teks tentang bentang alam Indonesia.",
+    "Menggunakan kalimat efektif dan memahami makna puisi.",
+    "Menceritakan kembali informasi dari teks narasi dan informatif.",
+    "Menulis puisi dan laporan perjalanan dengan struktur awal, tengah, dan akhir."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K4-07",
+   "subject": "BIN",
+   "grade": 4,
+   "semester": 2,
+   "title": "Asal-Usul",
+   "hours": 28,
+   "goals": [
+    "Memahami teks yang diperdengarkan melalui media audio.",
+    "Memahami pesan dan informasi dalam teks narasi tentang asal-usul dan pembauran budaya.",
+    "Menyampaikan pendapat secara santun dalam diskusi.",
+    "Menulis teks menggunakan rima dan kata penghubung antarkalimat secara tepat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K4-08",
+   "subject": "BIN",
+   "grade": 4,
+   "semester": 2,
+   "title": "Sehatlah Ragaku",
+   "hours": 26,
+   "goals": [
+    "Memahami pesan dan informasi tentang kesehatan dalam teks lisan dan tulis.",
+    "Mengidentifikasi ide pokok serta ide pendukung pada teks informatif dan narasi.",
+    "Menceritakan kembali informasi yang dibaca atau didengar.",
+    "Menulis informasi kesehatan dengan membedakan fakta dan opini serta menerapkan kaidah kebahasaan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K5-01",
+   "subject": "BIN",
+   "grade": 5,
+   "semester": 1,
+   "title": "Aku yang Unik",
+   "hours": 40,
+   "goals": [
+    "Peserta didik dapat mengidentifikasi dan menjelaskan ciri-ciri fisik dan nonfisik seseorang secara jelas dan detail.",
+    "Peserta didik dapat mengapresiasi perbedaan karakter dan nilai-nilai positif setiap individu serta mengungkapkannya dengan bahasa yang baik.",
+    "Peserta didik dapat menyampaikan hasil deskripsinya secara lisan dengan percaya diri.",
+    "Peserta didik dapat menyusun cerita sederhana yang memuat deskripsi ciri-ciri seseorang."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K5-02",
+   "subject": "BIN",
+   "grade": 5,
+   "semester": 1,
+   "title": "Buku Jendela Dunia",
+   "hours": 40,
+   "goals": [
+    "Peserta didik dapat menjelaskan dampak kegiatan membaca buku melalui kegiatan membaca reflektif terhadap kisah Kartini.",
+    "Peserta didik dapat memaparkan proses kreatif dalam penyusunan buku.",
+    "Peserta didik dapat menerapkan langkah-langkah memahami bacaan.",
+    "Peserta didik dapat memilih buku yang disukai secara mandiri dan menjelaskan pemahamannya terhadap isi buku tersebut."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K5-03",
+   "subject": "BIN",
+   "grade": 5,
+   "semester": 1,
+   "title": "Ekspresi Diri Melalui Hobi",
+   "hours": 28,
+   "goals": [
+    "Peserta didik mampu mengidentifikasi dan memahami informasi utama dalam teks.",
+    "Peserta didik dapat menjelaskan informasi dengan kata-kata sendiri tanpa mengubah makna.",
+    "Peserta didik mampu mengidentifikasi makna informasi visual.",
+    "Peserta didik mampu menceritakan sesuatu secara kreatif."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K5-04",
+   "subject": "BIN",
+   "grade": 5,
+   "semester": 2,
+   "title": "Belajar Berwirausaha",
+   "hours": 34,
+   "goals": [
+    "Peserta didik dapat menjelaskan proses munculnya ide wirausaha berdasarkan cerita tentang wirausaha cilik.",
+    "Peserta didik dapat mengidentifikasi tantangan dan masalah yang dihadapi tokoh serta menganalisis pengaruhnya dalam perjalanan usaha tokoh.",
+    "Peserta didik dapat mengevaluasi cara tokoh wirausaha cilik memecahkan masalah dan mengidentifikasi langkah-langkah yang dijalani.",
+    "Peserta didik dapat merefleksikan tindakan tokoh wirausaha cilik dan menghubungkannya dengan pengalaman atau gagasan sendiri sebagai dasar merancang kegiatan wirausaha sederhana.",
+    "Peserta didik dapat menyusun dan memaparkan rancangan ide wirausaha sederhana dengan percaya diri."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K5-05",
+   "subject": "BIN",
+   "grade": 5,
+   "semester": 2,
+   "title": "Cinta Indonesia",
+   "hours": 34,
+   "goals": [
+    "Peserta didik dapat menemukan informasi yang relevan di dalam bacaan.",
+    "Peserta didik dapat menjelaskan hubungan sebab-akibat.",
+    "Peserta didik dapat menuliskan angka, bilangan, dan huruf kapital dengan benar di dalam tulisan.",
+    "Peserta didik dapat menuliskan pengalaman mengunjungi suatu tempat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K5-06",
+   "subject": "BIN",
+   "grade": 5,
+   "semester": 2,
+   "title": "Sayangi Bumi",
+   "hours": 40,
+   "goals": [
+    "Peserta didik dapat mengidentifikasi informasi yang relevan.",
+    "Peserta didik dapat menelusuri kebenaran informasi.",
+    "Peserta didik dapat menafsirkan informasi dan pesan tentang lingkungan dari cerita bisu dengan bahasa sendiri.",
+    "Peserta didik dapat melakukan observasi secara berkelompok di bawah panduan guru.",
+    "Peserta didik dapat menjelaskan hasil observasi.",
+    "Peserta didik dapat menerapkan praktik baik memelihara lingkungan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K6-01",
+   "subject": "BIN",
+   "grade": 6,
+   "semester": 1,
+   "title": "Anak-Anak yang Mengubah Dunia",
+   "hours": 50,
+   "goals": [
+    "Menjawab pertanyaan dari teks eksplanasi sederhana yang disimak.",
+    "Menjawab pertanyaan tersirat dari gambar dan membaca teks eksplanasi dengan lancar.",
+    "Menyampaikan ide atau pendapat secara lisan menggunakan kosakata bervariasi.",
+    "Menulis teks eksplanasi sederhana secara runtut serta menggunakan kata penghubung secara tepat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K6-02",
+   "subject": "BIN",
+   "grade": 6,
+   "semester": 1,
+   "title": "Nusantara Berjuta Cerita",
+   "hours": 58,
+   "goals": [
+    "Menjawab pertanyaan tentang teks sastra bergambar dan nilai dalam cerita rakyat.",
+    "Membaca kata dengan berbagai pola kombinasi huruf dalam cerita rakyat.",
+    "Menyampaikan perasaan dan gagasan berkaitan dengan nilai cerita rakyat menggunakan pilihan kata beragam.",
+    "Menulis cerita rakyat sederhana serta memahami makna denotatif dan konotatif."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K6-03",
+   "subject": "BIN",
+   "grade": 6,
+   "semester": 2,
+   "title": "Temukan Minat, Tunjukkan Bakat",
+   "hours": 42,
+   "goals": [
+    "Menjawab pertanyaan inferensial dari teks hasil wawancara yang disimak.",
+    "Menjawab pertanyaan inferensial dari hasil wawancara visual atau audiovisual.",
+    "Menyajikan gagasan melalui teks hasil wawancara dengan pilihan kata beragam.",
+    "Menulis laporan hasil wawancara dengan memperhatikan kaidah kebahasaan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIN-K6-04",
+   "subject": "BIN",
+   "grade": 6,
+   "semester": 2,
+   "title": "Dari Hobi Menjadi Profesi",
+   "hours": 42,
+   "goals": [
+    "Menjawab pertanyaan inferensial dari laporan hasil observasi yang disimak.",
+    "Membaca teks laporan observasi dengan fasih dan memahami informasi visual atau audiovisual.",
+    "Menyajikan gagasan melalui laporan observasi dengan kosakata deskriptif dan urutan logis.",
+    "Menulis laporan hasil observasi sederhana dengan struktur, ejaan, dan tanda baca yang tepat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-BIN-C-04"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+   "phase": "A",
+   "element": "Menyimak",
+   "text": "Memahami informasi dari teks nonsastra berbentuk teks aural (teks yang dibacakan dan/atau didengarkan) berupa percakapan yang berkaitan dengan diri, keluarga, dan/atau lingkungan sekitar; dan memahami pesan teks sastra berbentuk teks aural."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+   "phase": "A",
+   "element": "Membaca dan Memirsa",
+   "text": "Membaca kata-kata sederhana dengan fasih dari bacaan dan/atau tayangan yang dipirsa tentang diri, keluarga, kesehatan, dan/atau lingkungan sekitar; dan memahami isi bacaan dan/atau tayangan yang dipirsa tentang diri, keluarga, kesehatan, dan/atau lingkungan sekitar."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+   "phase": "A",
+   "element": "Berbicara dan Mempresentasikan",
+   "text": "Merespons dengan bertanya tentang sesuatu, menjawab, dan menanggapi komentar orang lain (teman, pendidik, dan/atau orang dewasa) dengan baik dan santun dalam suatu percakapan tentang diri, keluarga, kesehatan, dan/atau lingkungan sekitar; mengungkapkan perasaan dan gagasan secara lisan dengan atau tanpa bantuan gambar; dan menceritakan kembali isi berbagai tipe teks yang dibaca, dipirsa, atau didengar tentang diri, keluarga, kesehatan, dan/atau lingkungan sekitar."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04",
+   "phase": "A",
+   "element": "Menulis",
+   "text": "Menulis permulaan dengan benar di atas kertas dan/atau melalui media digital; mengembangkan tulisan tangan yang semakin baik; dan menulis berbagai tipe teks sederhana tentang diri, keluarga, dan/atau lingkungan sekitar dengan beberapa kalimat sederhana."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+   "phase": "B",
+   "element": "Menyimak",
+   "text": "Memahami ide pokok suatu informasi dari teks nonsastra berbentuk teks aural (teks yang dibacakan dan/atau didengarkan); dan memahami isi teks sastra berbentuk teks aural."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+   "phase": "B",
+   "element": "Membaca dan Memirsa",
+   "text": "Membaca kata-kata baru dengan fasih dari bacaan dan/atau tayangan yang dipirsa; dan memahami ide pokok, ide pendukung, pesan, dan informasi dalam teks sastra dan nonsastra berbentuk cetak dan/atau elektronik."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+   "phase": "B",
+   "element": "Berbicara dan Mempresentasikan",
+   "text": "Menyajikan pendapat dengan pilihan kata dan sikap tubuh/gestur yang sesuai, menggunakan volume dan intonasi yang tepat sesuai konteks; menanggapi diskusi sesuai tata cara; dan menceritakan kembali isi dan/atau informasi dari berbagai tipe teks yang dibaca, dipirsa, atau didengar."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04",
+   "phase": "B",
+   "element": "Menulis",
+   "text": "Menulis berbagai tipe teks sederhana dengan rangkaian kalimat yang beragam; dan menggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif untuk menulis teks sesuai dengan konteks."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIN-C-01",
+   "phase": "C",
+   "element": "Menyimak",
+   "text": "Menganalisis informasi dari teks nonsastra berbentuk teks aural (teks yang dibacakan dan/atau didengarkan; dan menganalisis isi teks sastra berbentuk teks aural."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIN-C-02",
+   "phase": "C",
+   "element": "Membaca dan Memirsa",
+   "text": "Membaca kata-kata dengan berbagai pola kombinasi huruf dengan fasih dari bacaan dan/atau tayangan yang dipirsa; dan menganalisis informasi serta nilai-nilai dalam teks sastra dan nonsastra berwujud teks visual dan/atau audiovisual."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIN-C-03",
+   "phase": "C",
+   "element": "Berbicara dan Mempresentasikan",
+   "text": "Mempresentasikan gagasan dari berbagai tipe teks dengan efektif dan santun; dan menyampaikan perasaan berdasarkan fakta, imajinasi (dari diri sendiri dan orang lain) secara indah dan menarik dalam bentuk teks sastra dengan penggunaan kosakata secara kreatif."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIN-C-04",
+   "phase": "C",
+   "element": "Menulis",
+   "text": "Menulis berbagai tipe teks sederhana berdasarkan gagasan, hasil pengamatan, pengalaman, dan/atau imajinasi dengan rangkaian kalimat kompleks secara kreatif, menarik, dan/atau indah; dan menggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif dan konotatif."
+  }
+ ]
+}

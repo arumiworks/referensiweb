@@ -1,0 +1,617 @@
+{
+ "code": "PJOK",
+ "name": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+ "kind": "wajib",
+ "levels": [
+  "sd",
+  "mi"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K1-01",
+   "subject": "PJOK",
+   "grade": 1,
+   "semester": 1,
+   "title": "Asyiknya Gerak di Tempat",
+   "hours": 18,
+   "goals": [
+    "Menjelaskan dan mempraktikkan gerak dasar nonlokomotor dalam berbagai situasi."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K1-02",
+   "subject": "PJOK",
+   "grade": 1,
+   "semester": 1,
+   "title": "Serunya Gerak Berpindah Tempat",
+   "hours": 18,
+   "goals": [
+    "Menjelaskan dan mempraktikkan gerak dasar lokomotor dalam berbagai situasi."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K1-03",
+   "subject": "PJOK",
+   "grade": 1,
+   "semester": 1,
+   "title": "Bergerak Menggunakan Benda",
+   "hours": 18,
+   "goals": [
+    "Menjelaskan dan mempraktikkan gerak dasar manipulatif dalam berbagai situasi."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K1-04",
+   "subject": "PJOK",
+   "grade": 1,
+   "semester": 2,
+   "title": "Bermain Bersama",
+   "hours": 18,
+   "goals": [
+    "Menerapkan aturan, bergiliran secara adil, dan bekerja sama dalam aktivitas jasmani serta permainan sederhana."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K1-05",
+   "subject": "PJOK",
+   "grade": 1,
+   "semester": 2,
+   "title": "Sehat dan Bugar",
+   "hours": 18,
+   "goals": [
+    "Menjelaskan dan mempraktikkan aktivitas kebugaran jasmani sederhana."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K1-06",
+   "subject": "PJOK",
+   "grade": 1,
+   "semester": 2,
+   "title": "Sehat dan Aman",
+   "hours": 18,
+   "goals": [
+    "Menjelaskan dan mengidentifikasi gaya hidup aktif dan sehat.",
+    "Menjelaskan situasi serta potensi risiko keselamatan dalam aktivitas jasmani dan kehidupan sehari-hari."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K2-01",
+   "subject": "PJOK",
+   "grade": 2,
+   "semester": 1,
+   "title": "Ayo, Gerakkan Badanmu!",
+   "hours": 27,
+   "goals": [
+    "Mempraktikkan gerak berpindah tempat, gerak di tempat, dan gerak menggunakan objek melalui permainan sederhana.",
+    "Menjelaskan konsep tubuh, ruang, usaha, dan keterhubungan dalam gerak.",
+    "Menunjukkan keberanian, kemandirian, dan keselamatan saat bergerak."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K2-02",
+   "subject": "PJOK",
+   "grade": 2,
+   "semester": 1,
+   "title": "Serunya Bermain!",
+   "hours": 27,
+   "goals": [
+    "Menerapkan fair play dalam permainan sederhana.",
+    "Menerapkan strategi kolaborasi dan komunikasi saat bermain.",
+    "Mempraktikkan keterampilan gerak dalam permainan tradisional dan permainan bola sederhana."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K2-03",
+   "subject": "PJOK",
+   "grade": 2,
+   "semester": 2,
+   "title": "Sehatkan Badanmu!",
+   "hours": 17,
+   "goals": [
+    "Mempraktikkan permainan untuk melatih kecepatan.",
+    "Mempraktikkan aktivitas untuk meningkatkan kelentukan.",
+    "Mempraktikkan latihan keseimbangan dengan aman.",
+    "Mengenali perubahan tubuh setelah aktivitas fisik."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K2-04",
+   "subject": "PJOK",
+   "grade": 2,
+   "semester": 2,
+   "title": "Pilih Makanan Sehatmu",
+   "hours": 16,
+   "goals": [
+    "Mengidentifikasi komponen makanan bergizi seimbang.",
+    "Membaca informasi sederhana pada label makanan.",
+    "Memilih makanan sehat dalam kehidupan sehari-hari.",
+    "Menjelaskan hubungan makanan dengan kesehatan dan aktivitas."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K2-05",
+   "subject": "PJOK",
+   "grade": 2,
+   "semester": 2,
+   "title": "Bergerak dengan Aman",
+   "hours": 21,
+   "goals": [
+    "Mengidentifikasi situasi dan potensi risiko saat beraktivitas fisik.",
+    "Menerapkan aturan keselamatan di sekolah, rumah, dan ruang publik.",
+    "Menentukan cara mencari bantuan dari orang dewasa atau petugas kesehatan.",
+    "Menunjukkan tanggung jawab terhadap keselamatan diri dan orang lain."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K3-01",
+   "subject": "PJOK",
+   "grade": 3,
+   "semester": 1,
+   "title": "Aktivitas Variasi Pola Gerak Dasar Lokomotor",
+   "hours": 16,
+   "goals": [
+    "Menjelaskan dan mempraktikkan variasi pola gerak dasar lokomotor secara benar, aman, kreatif, mandiri, dan bekerja sama."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K3-02",
+   "subject": "PJOK",
+   "grade": 3,
+   "semester": 1,
+   "title": "Aktivitas Variasi Pola Gerak Dasar Nonlokomotor",
+   "hours": 15,
+   "goals": [
+    "Menjelaskan dan mempraktikkan variasi pola gerak dasar nonlokomotor secara benar, aman, kreatif, mandiri, dan bekerja sama."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K3-03",
+   "subject": "PJOK",
+   "grade": 3,
+   "semester": 1,
+   "title": "Aktivitas Variasi Pola Gerak Dasar Manipulatif",
+   "hours": 15,
+   "goals": [
+    "Menjelaskan dan mempraktikkan variasi pola gerak dasar manipulatif secara benar, aman, kreatif, mandiri, dan bekerja sama."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K3-04",
+   "subject": "PJOK",
+   "grade": 3,
+   "semester": 1,
+   "title": "Aktivitas Gerak Dominan Senam",
+   "hours": 8,
+   "goals": [
+    "Menjelaskan dan mempraktikkan pola gerak dominan senam secara benar, aman, mandiri, dan bekerja sama."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K3-05",
+   "subject": "PJOK",
+   "grade": 3,
+   "semester": 2,
+   "title": "Aktivitas Gerak Berirama",
+   "hours": 8,
+   "goals": [
+    "Menjelaskan dan mempraktikkan variasi langkah kaki dan ayunan lengan dalam aktivitas gerak berirama secara benar dan aman."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K3-06",
+   "subject": "PJOK",
+   "grade": 3,
+   "semester": 2,
+   "title": "Aktivitas Pengenalan Air",
+   "hours": 34,
+   "goals": [
+    "Menjelaskan dan mempraktikkan gerak dasar aktivitas air meliputi posisi badan, gerakan kaki, gerakan lengan, dan pengambilan napas dengan memperhatikan keselamatan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K3-07",
+   "subject": "PJOK",
+   "grade": 3,
+   "semester": 2,
+   "title": "Aktivitas Kebugaran untuk Kesehatan",
+   "hours": 6,
+   "goals": [
+    "Menjelaskan dan mempraktikkan latihan kebugaran jasmani untuk kesehatan, terutama kekuatan serta daya tahan otot."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K3-08",
+   "subject": "PJOK",
+   "grade": 3,
+   "semester": 2,
+   "title": "Aktivitas Fisik, Istirahat, Waktu Luang, dan Gizi Seimbang",
+   "hours": 6,
+   "goals": [
+    "Menjelaskan dan menerapkan keseimbangan aktivitas fisik, istirahat, pengisian waktu luang, serta pemilihan makanan bergizi sesuai pola hidup sehat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K4-01",
+   "subject": "PJOK",
+   "grade": 4,
+   "semester": 1,
+   "title": "Ayo, Bergerak!",
+   "hours": 19,
+   "goals": [
+    "Memperagakan konsep gerak dalam situasi gerak yang baru.",
+    "Memecahkan masalah gerak berdasarkan tantangan yang diberikan.",
+    "Menerapkan keterampilan gerak fundamental sesuai potensi dan kreativitas.",
+    "Menunjukkan kemandirian dan gotong royong dalam aktivitas gerak."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K4-02",
+   "subject": "PJOK",
+   "grade": 4,
+   "semester": 1,
+   "title": "Ayo, Bermain!",
+   "hours": 16,
+   "goals": [
+    "Menyesuaikan strategi gerak melalui aktivitas permainan.",
+    "Memperagakan konsep gerak dalam permainan modifikasi.",
+    "Menerapkan peraturan untuk mengembangkan fair play.",
+    "Mengidentifikasi faktor yang membuat aktivitas jasmani menyenangkan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K4-03",
+   "subject": "PJOK",
+   "grade": 4,
+   "semester": 1,
+   "title": "Ayo, Merangkai Gerak!",
+   "hours": 19,
+   "goals": [
+    "Menerapkan konsep gerak dalam rangkaian gerak.",
+    "Merangkai gerak dalam aktivitas gerak berirama.",
+    "Merangkai gerak dalam aktivitas senam dan bela diri pencak silat.",
+    "Menunjukkan berbagai peran secara terhormat untuk mencapai keberhasilan bersama."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K4-04",
+   "subject": "PJOK",
+   "grade": 4,
+   "semester": 2,
+   "title": "Ayo, Bugarkan Tubuhmu!",
+   "hours": 39,
+   "goals": [
+    "Mengenali aktivitas fisik yang berhubungan dengan kesehatan dan kebugaran.",
+    "Mengidentifikasi faktor yang membuat aktivitas fisik menyenangkan.",
+    "Memilih dan berpartisipasi dalam aktivitas fisik secara sukarela.",
+    "Menyesuaikan strategi gerak untuk meningkatkan capaian kebugaran."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K4-05",
+   "subject": "PJOK",
+   "grade": 4,
+   "semester": 2,
+   "title": "Hidup yang Menyehatkan",
+   "hours": 15,
+   "goals": [
+    "Menjelaskan risiko gaya hidup tidak sehat.",
+    "Mengeksplorasi pola makan sehat dan gizi seimbang untuk menunjang aktivitas sehari-hari.",
+    "Memilih dan mempraktikkan perilaku makan bergizi seimbang.",
+    "Mengidentifikasi dan mempraktikkan penanganan cedera ringan sesuai prinsip pertolongan pertama."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K5-01",
+   "subject": "PJOK",
+   "grade": 5,
+   "semester": 1,
+   "title": "Eksplorasi Gerak",
+   "hours": 29,
+   "goals": [
+    "Menyesuaikan keterampilan gerak dalam berbagai situasi.",
+    "Memodifikasi keterampilan gerak sesuai tantangan.",
+    "Menerapkan dan mentransfer strategi gerak ke situasi berbeda."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K5-02",
+   "subject": "PJOK",
+   "grade": 5,
+   "semester": 1,
+   "title": "Berpikir Cerdas, Bergerak Taktis",
+   "hours": 25,
+   "goals": [
+    "Memeriksa konsep ruang, usaha, dan hubungan dalam gerak.",
+    "Memperkirakan strategi gerak dalam permainan.",
+    "Menguji dan mengevaluasi efektivitas strategi gerak."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K5-03",
+   "subject": "PJOK",
+   "grade": 5,
+   "semester": 2,
+   "title": "Aturan Baru Permainan Seru",
+   "hours": 18,
+   "goals": [
+    "Menjelaskan konsep dasar permainan.",
+    "Menjelaskan prinsip modifikasi dan permainan inklusif.",
+    "Merancang aturan alternatif permainan.",
+    "Menguji dan memperbaiki permainan yang dirancang."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K5-04",
+   "subject": "PJOK",
+   "grade": 5,
+   "semester": 2,
+   "title": "Komunitas Kesehatan",
+   "hours": 18,
+   "goals": [
+    "Mengidentifikasi faktor yang memengaruhi partisipasi dalam komunitas.",
+    "Menjelaskan manfaat komunitas olahraga bagi kesehatan kardiovaskular.",
+    "Menjelaskan manfaat aktivitas komunitas bagi kesehatan mental.",
+    "Berpartisipasi positif dengan peran dan tanggung jawab."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K5-05",
+   "subject": "PJOK",
+   "grade": 5,
+   "semester": 2,
+   "title": "Menjadi Sehat dan Aktif",
+   "hours": 18,
+   "goals": [
+    "Menjelaskan dampak gaya hidup tidak sehat.",
+    "Membaca dan memahami informasi pada label gizi.",
+    "Menentukan kebutuhan gizi harian secara sederhana.",
+    "Memilih kebiasaan aktivitas fisik dan makanan yang lebih sehat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K6-01",
+   "subject": "PJOK",
+   "grade": 6,
+   "semester": 1,
+   "title": "Jago Bergerak: Taktik Juara",
+   "hours": 20,
+   "goals": [
+    "Menyesuaikan keterampilan gerak dasar dalam kondisi permainan atau aktivitas fisik yang lebih kompleks.",
+    "Mentransfer strategi gerak secara efektif ke dalam situasi permainan baru.",
+    "Melakukan investigasi terstruktur tentang pengaruh variasi konsep gerak terhadap efektivitas keterampilan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K6-02",
+   "subject": "PJOK",
+   "grade": 6,
+   "semester": 1,
+   "title": "Sahabat Lapangan: Serunya Main Adil dan Kompak!",
+   "hours": 19,
+   "goals": [
+    "Menganalisis kelebihan dan kekurangan strategi gerak serta mengomunikasikan evaluasinya.",
+    "Mengevaluasi dampak aturan atau modifikasi permainan terhadap partisipasi dan inklusivitas.",
+    "Mengevaluasi peran dan kontribusi diri serta teman dalam keberhasilan tim."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K6-03",
+   "subject": "PJOK",
+   "grade": 6,
+   "semester": 1,
+   "title": "Energi Super: Rahasia Tubuh Sehat dan Kuat",
+   "hours": 15,
+   "goals": [
+    "Berpartisipasi aktif dalam aktivitas jasmani bervariasi dan menjelaskan dampaknya terhadap jantung, paru-paru, dan suasana hati.",
+    "Merancang strategi pencegahan perilaku sedenter berdasarkan rekomendasi aktivitas jasmani."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K6-04",
+   "subject": "PJOK",
+   "grade": 6,
+   "semester": 2,
+   "title": "Makanan Sehat: Bahan Bakar untuk Bergerak",
+   "hours": 31,
+   "goals": [
+    "Menganalisis hubungan gaya hidup, risiko kesehatan, dan aktivitas pencegahannya.",
+    "Menganalisis kebutuhan gizi seimbang dan sumber energi untuk aktivitas jasmani.",
+    "Merancang menu sehat harian sesuai kebutuhan aktivitas jasmani."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PJOK-K6-05",
+   "subject": "PJOK",
+   "grade": 6,
+   "semester": 2,
+   "title": "Pahlawan Cilik: Siap Menolong dan Jaga Diri",
+   "hours": 11,
+   "goals": [
+    "Mempraktikkan penanganan cedera sedang sesuai prosedur pertolongan pertama dalam simulasi."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-04"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-01",
+   "phase": "A",
+   "element": "Terampil Bergerak",
+   "text": "Mempraktikkan keterampilan gerak fundamental dan menerapkannya dalam berbagai situasi gerak yang berbeda; mengeksplorasi berbagai strategi gerak; dan mengeksplorasi berbagai konsep gerak serta menyimpulkan efektivitasnya."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-02",
+   "phase": "A",
+   "element": "Belajar Melalui Gerak",
+   "text": "Menaati peraturan untuk menumbuhkan fair play di dalam berbagai aktivitas jasmani; menerapkan strategi kolaborasi ketika berpartisipasi dalam aktivitas jasmani."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-03",
+   "phase": "A",
+   "element": "Bergaya Hidup Aktif",
+   "text": "Berpartisipasi di dalam berbagai aktivitas jasmani dan mengidentifikasi manfaatnya."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-04",
+   "phase": "A",
+   "element": "Memilih Hidup yang Menyehatkan",
+   "text": "Mengenali gaya hidup aktif dan sehat; mengenali manfaat komponen makanan bergizi seimbang; serta mengenali situasi dan potensi yang berisiko terhadap kesehatan dan keselamatan serta strategi mencari bantuan kepada orang dewasa terpercaya."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-01",
+   "phase": "B",
+   "element": "Terampil Bergerak",
+   "text": "Menghaluskan keterampilan gerak fundamental dan menerapkannya dalam situasi gerak yang baru; menyesuaikan strategi gerak untuk mendapatkan capaian keterampilan gerak; dan memperagakan berbagai konsep gerak yang dapat diterapkan dalam rangkaian gerak."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-02",
+   "phase": "B",
+   "element": "Belajar Melalui Gerak",
+   "text": "Menerapkan strategi gerak sederhana dan memecahkan masalah gerak; menerapkan peraturan untuk menumbuhkan fair play di dalam berbagai aktivitas jasmani; dan berpartisipasi secara positif dalam kelompok atau tim di dalam berbagai aktivitas jasmani."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-03",
+   "phase": "B",
+   "element": "Bergaya Hidup Aktif",
+   "text": "Berpartisipasi dalam berbagai aktivitas jasmani dan mengenali faktor-faktor yang menyebabkan aktivitas jasmani menyenangkan."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-04",
+   "phase": "B",
+   "element": "Memilih Hidup yang Menyehatkan",
+   "text": "Mengenali risiko kesehatan akibat gaya hidup dan berbagai aktivitas jasmani untuk pencegahannya; mengidentifikasi pola makan sehat dan bergizi seimbang sesuai rekomendasi kesehatan untuk menunjang aktivitas sehari-hari; dan mempraktikkan penanganan cedera ringan sesuai pemahaman tentang prinsip pertolongan pertama."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-01",
+   "phase": "C",
+   "element": "Terampil Bergerak",
+   "text": "Menyesuaikan keterampilan gerak melintasi berbagai situasi gerak; mentransfer strategi gerak yang sudah dikuasai ke dalam berbagai situasi gerak yang berbeda; dan menginvestigasi berbagai konsep gerak yang dapat diterapkan untuk meningkatkan capaian keterampilan gerak"
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-02",
+   "phase": "C",
+   "element": "Belajar Melalui Gerak",
+   "text": "Menguji efektivitas penerapan strategi gerak dalam berbagai situasi gerak; merancang peraturan alternatif dan modifikasi permainan untuk mendukung fair play dan partisipasi inklusif; dan menjalankan berbagai peran untuk mencapai keberhasilan kelompok atau tim di dalam berbagai aktivitas jasmani."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-03",
+   "phase": "C",
+   "element": "Bergaya Hidup Aktif",
+   "text": "Berpartisipasi dalam aktivitas jasmani dan menjelaskan pengaruh aktivitas jasmani yang teratur terhadap kesehatan; mengidentifikasi rekomendasi aktivitas jasmani serta pencegahan perilaku sedenter."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-04",
+   "phase": "C",
+   "element": "Memilih Hidup yang Menyehatkan",
+   "text": "Mengidentifikasi dan menghubungkan antara gaya hidup, risiko kesehatan, dan aktivitas pencegahannya sesuai rekomendasi otoritas kesehatan; menjelaskan pola makan sehat untuk menunjang aktivitas jasmani berdasarkan informasi kandungan gizi pada makanan; dan mempraktikkan penanganan cedera sedang sesuai pemahaman tentang prinsip pertolongan pertama."
+  }
+ ]
+}

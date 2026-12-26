@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema.json",
+  "id": "situs-web",
+  "title": "Membuat halaman web",
+  "summary": "Kenali bagian halaman web dan kode dasarnya.",
+  "subject": "informatika",
+  "grades": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K9-02",
+    "SIGRAK-SMP-2026-R1-INF-K9-03"
+  ],
+  "terms": [
+    {
+      "term": "HTML",
+      "meaning": "bahasa untuk menyusun isi halaman web"
+    },
+    {
+      "term": "CSS",
+      "meaning": "bahasa untuk mengatur tampilan halaman web"
+    },
+    {
+      "term": "domain",
+      "meaning": "nama alamat situs"
+    },
+    {
+      "term": "hosting",
+      "meaning": "tempat menyimpan berkas situs"
+    },
+    {
+      "term": "hyperlink",
+      "meaning": "tautan ke halaman lain"
+    },
+    {
+      "term": "h1",
+      "meaning": "tanda untuk judul utama"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Tanda untuk paragraf dalam HTML",
+      "options": [
+        "p",
+        "img",
+        "a",
+        "table"
+      ]
+    },
+    {
+      "q": "Tanda untuk gambar dalam HTML",
+      "options": [
+        "img",
+        "p",
+        "h1",
+        "ul"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Membuat situs kelas",
+      "steps": [
+        "tentukan tujuan",
+        "gambar rancangan",
+        "tulis isi",
+        "susun halaman",
+        "uji",
+        "terbitkan"
+      ]
+    }
+  ],
+  "status": "draft"
+}

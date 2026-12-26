@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema.json",
+  "id": "pengolah-dokumen",
+  "title": "Dokumen, salindia, dan gambar",
+  "summary": "Kenali perintah umum pengolah kata, presentasi, dan gambar.",
+  "subject": "informatika",
+  "grades": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K7-04",
+    "SIGRAK-SMP-2026-R1-INF-K8-05",
+    "SIGRAK-SMP-2026-R1-KKA-K7-04",
+    "SIGRAK-SMP-2026-R1-INF-K9-02",
+    "SIGRAK-SMP-2026-R1-KKA-K7-08"
+  ],
+  "groups": [
+    {
+      "name": "Pengolah kata",
+      "items": [
+        "daftar isi",
+        "kepala dan kaki halaman",
+        "spasi baris"
+      ]
+    },
+    {
+      "name": "Presentasi",
+      "items": [
+        "transisi",
+        "tata letak salindia",
+        "catatan pembicara"
+      ]
+    },
+    {
+      "name": "Penyunting gambar",
+      "items": [
+        "potong gambar",
+        "lapisan",
+        "kecerahan"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Ctrl + C",
+      "meaning": "menyalin"
+    },
+    {
+      "term": "Ctrl + V",
+      "meaning": "menempel"
+    },
+    {
+      "term": "Ctrl + X",
+      "meaning": "memotong"
+    },
+    {
+      "term": "Ctrl + Z",
+      "meaning": "membatalkan langkah terakhir"
+    },
+    {
+      "term": "Ctrl + B",
+      "meaning": "menebalkan huruf"
+    },
+    {
+      "term": "Ctrl + S",
+      "meaning": "menyimpan"
+    },
+    {
+      "term": "Ctrl + P",
+      "meaning": "mencetak"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Salindia yang mudah dibaca",
+      "options": [
+        "satu gagasan dan huruf besar",
+        "penuh paragraf",
+        "sepuluh warna",
+        "huruf sangat kecil"
+      ]
+    },
+    {
+      "q": "Memakai gambar orang lain sebaiknya",
+      "options": [
+        "mencantumkan sumber dan memeriksa izinnya",
+        "menghapus namanya",
+        "mengaku milik sendiri",
+        "mengubah warnanya saja"
+      ]
+    }
+  ],
+  "status": "draft"
+}

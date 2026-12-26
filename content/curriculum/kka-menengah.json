@@ -1,0 +1,407 @@
+{
+ "code": "KKA",
+ "name": "Koding dan Kecerdasan Artifisial",
+ "kind": "pilihan",
+ "levels": [
+  "smp",
+  "mts"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K7-01",
+   "subject": "KKA",
+   "grade": 7,
+   "semester": 1,
+   "title": "Pemecahan Masalah secara Sistematis",
+   "hours": 10,
+   "goals": [
+    "Murid mampu mengenali masalah sederhana dalam kehidupan masyarakat.",
+    "Murid mampu memecahkan masalah dengan langkah dekomposisi, pola, abstraksi, dan algoritma.",
+    "Murid mampu menyajikan langkah penyelesaian masalah secara sistematis."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K7-02",
+   "subject": "KKA",
+   "grade": 7,
+   "semester": 1,
+   "title": "Menulis Instruksi dan Program Blok",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menuliskan instruksi yang runtut dan jelas.",
+    "Murid mampu menyusun program sederhana dengan bahasa pemrograman blok.",
+    "Murid mampu menguji program dan memperbaiki kesalahannya."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K7-03",
+   "subject": "KKA",
+   "grade": 7,
+   "semester": 1,
+   "title": "Kecerdasan Artifisial di Sekitar Kita",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengenali contoh kecerdasan artifisial dalam kehidupan sehari-hari.",
+    "Murid mampu menjelaskan manfaat kecerdasan artifisial bagi masyarakat.",
+    "Murid mampu menjelaskan dampak kecerdasan artifisial pada kehidupan masyarakat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K7-04",
+   "subject": "KKA",
+   "grade": 7,
+   "semester": 1,
+   "title": "Membuat Salindia Presentasi",
+   "hours": 8,
+   "goals": [
+    "Murid mampu merancang isi salindia sesuai tujuan presentasi.",
+    "Murid mampu membuat salindia yang menarik dan mudah dipahami.",
+    "Murid mampu membagikan salindia kepada audiens."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K7-05",
+   "subject": "KKA",
+   "grade": 7,
+   "semester": 2,
+   "title": "Pengelolaan Data Sederhana",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengumpulkan data sederhana dari lingkungan sekitar.",
+    "Murid mampu mengelompokkan dan menyimpan data dengan rapi.",
+    "Murid mampu menggunakan data untuk memecahkan masalah sederhana."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K7-06",
+   "subject": "KKA",
+   "grade": 7,
+   "semester": 2,
+   "title": "Indra Manusia dan Sensor Komputer",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan cara manusia menggabungkan informasi dari beberapa indra.",
+    "Murid mampu menyebutkan jenis sensor pada perangkat digital.",
+    "Murid mampu membandingkan cara manusia dan KA menggabungkan informasi dari beberapa sensor."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K7-07",
+   "subject": "KKA",
+   "grade": 7,
+   "semester": 2,
+   "title": "Menggunakan Perangkat KA Sederhana",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menggunakan perangkat KA sederhana sesuai petunjuk.",
+    "Murid mampu menuliskan input yang jelas ke dalam sistem KA.",
+    "Murid mampu memeriksa hasil keluaran KA dengan kritis."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K7-08",
+   "subject": "KKA",
+   "grade": 7,
+   "semester": 2,
+   "title": "Membuat Infografis",
+   "hours": 10,
+   "goals": [
+    "Murid mampu memilih informasi penting untuk infografis.",
+    "Murid mampu merancang tata letak infografis.",
+    "Murid mampu membuat dan menyebarkan infografis dengan bertanggung jawab."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K8-01",
+   "subject": "KKA",
+   "grade": 8,
+   "semester": 1,
+   "title": "Program dengan Percabangan dan Perulangan",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menggunakan percabangan dalam program.",
+    "Murid mampu menggunakan perulangan dalam program.",
+    "Murid mampu menggunakan variabel untuk menyimpan data dalam program."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K8-02",
+   "subject": "KKA",
+   "grade": 8,
+   "semester": 1,
+   "title": "Cara Komputer Memaknai Data Sensor",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan cara sensor mengubah keadaan sekitar menjadi data.",
+    "Murid mampu menjelaskan cara komputer memaknai data dari sensor.",
+    "Murid mampu memberi contoh pengenalan gambar dan suara oleh KA."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K8-03",
+   "subject": "KKA",
+   "grade": 8,
+   "semester": 1,
+   "title": "Kualitas Data dan Kecerdasan Artifisial",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan ciri data yang berkualitas.",
+    "Murid mampu menjelaskan pengaruh kualitas data terhadap hasil KA.",
+    "Murid mampu memeriksa data yang tidak lengkap atau keliru."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K8-04",
+   "subject": "KKA",
+   "grade": 8,
+   "semester": 1,
+   "title": "Membuat Konten Audio",
+   "hours": 8,
+   "goals": [
+    "Murid mampu merancang naskah konten audio.",
+    "Murid mampu merekam dan menyunting audio sederhana.",
+    "Murid mampu menyebarkan konten audio dengan bertanggung jawab."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K8-05",
+   "subject": "KKA",
+   "grade": 8,
+   "semester": 2,
+   "title": "Menulis Input Bermakna untuk Sistem KA",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan unsur input yang bermakna bagi sistem KA.",
+    "Murid mampu menuliskan input yang memuat tujuan, konteks, dan batasan.",
+    "Murid mampu memperbaiki input berdasarkan hasil keluaran KA."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K8-06",
+   "subject": "KKA",
+   "grade": 8,
+   "semester": 2,
+   "title": "Etika Penggunaan Kecerdasan Artifisial",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjaga data pribadi saat menggunakan KA.",
+    "Murid mampu menjelaskan bahwa KA adalah alat bantu yang tidak boleh dipercaya sepenuhnya.",
+    "Murid mampu menerapkan etika penggunaan KA dalam tugas sekolah."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K8-07",
+   "subject": "KKA",
+   "grade": 8,
+   "semester": 2,
+   "title": "Mengelola Data untuk Masalah Masyarakat",
+   "hours": 10,
+   "goals": [
+    "Murid mampu merumuskan masalah sederhana di masyarakat yang dapat diselesaikan dengan data.",
+    "Murid mampu mengelola data dengan lembar kerja atau program.",
+    "Murid mampu menuliskan instruksi untuk mengolah data menjadi informasi."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K8-08",
+   "subject": "KKA",
+   "grade": 8,
+   "semester": 2,
+   "title": "Membuat Konten Video",
+   "hours": 8,
+   "goals": [
+    "Murid mampu merancang naskah dan papan cerita video.",
+    "Murid mampu merekam dan menyunting video sederhana.",
+    "Murid mampu menyebarkan konten video dengan bertanggung jawab."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K9-01",
+   "subject": "KKA",
+   "grade": 9,
+   "semester": 1,
+   "title": "Bias, Halusinasi, dan Keluaran KA yang Salah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan bahwa KA dapat menghasilkan keluaran yang salah, bias, atau halusinasi.",
+    "Murid mampu memeriksa keluaran KA dengan sumber lain yang tepercaya.",
+    "Murid mampu menggunakan perangkat KA dengan kritis."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-03",
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K9-02",
+   "subject": "KKA",
+   "grade": 9,
+   "semester": 1,
+   "title": "Menganalisis Konten Deep Fake",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan apa itu deep fake.",
+    "Murid mampu mengenali ciri deep fake dalam bentuk gambar, audio, atau video.",
+    "Murid mampu menyikapi konten deep fake dengan bertanggung jawab."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K9-03",
+   "subject": "KKA",
+   "grade": 9,
+   "semester": 1,
+   "title": "Proyek Koding untuk Masalah Masyarakat",
+   "hours": 10,
+   "goals": [
+    "Murid mampu merancang solusi untuk masalah sederhana di masyarakat secara sistematis.",
+    "Murid mampu menuliskan program sebagai solusi masalah.",
+    "Murid mampu menguji, memperbaiki, dan mempresentasikan program."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K9-04",
+   "subject": "KKA",
+   "grade": 9,
+   "semester": 1,
+   "title": "Menyebarkan Konten Digital dengan Bertanggung Jawab",
+   "hours": 8,
+   "goals": [
+    "Murid mampu memilih saluran penyebaran konten digital sesuai sasaran.",
+    "Murid mampu menghargai hak cipta saat memproduksi dan menyebarkan konten.",
+    "Murid mampu menilai tanggapan audiens terhadap konten."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K9-05",
+   "subject": "KKA",
+   "grade": 9,
+   "semester": 2,
+   "title": "Merancang Solusi dengan Bantuan KA",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menggunakan perangkat KA untuk membantu merancang solusi.",
+    "Murid mampu menuliskan rangkaian input bermakna untuk tugas yang bertahap.",
+    "Murid mampu menilai bagian solusi yang perlu dikerjakan sendiri tanpa KA."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K9-06",
+   "subject": "KKA",
+   "grade": 9,
+   "semester": 2,
+   "title": "Proyek Konten Digital dengan Bantuan KA",
+   "hours": 10,
+   "goals": [
+    "Murid mampu merencanakan konten digital berupa audio, video, salindia, atau infografis.",
+    "Murid mampu menggunakan perangkat KA secara kritis untuk membantu produksi konten.",
+    "Murid mampu memproduksi dan menyebarkan konten digital dengan bertanggung jawab."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-02",
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-KKA-K9-07",
+   "subject": "KKA",
+   "grade": 9,
+   "semester": 2,
+   "title": "Kecerdasan Artifisial dan Masa Depan Masyarakat",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menganalisis manfaat dan dampak KA pada kehidupan masyarakat.",
+    "Murid mampu menjelaskan sikap yang tepat agar tidak bergantung pada KA.",
+    "Murid mampu menyampaikan pendapat tentang penggunaan KA yang bertanggung jawab."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-03"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-01",
+   "phase": "D",
+   "element": "Berpikir Komputasional",
+   "text": "Menerapkan pengelolaan data, pemecahan masalah sederhana dalam kehidupan masyarakat secara sistematis, dan menuliskan instruksi."
+  },
+  {
+   "code": "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-02",
+   "phase": "D",
+   "element": "Literasi Digital",
+   "text": "Memproduksi dan mendiseminasi konten digital berupa audio, video, slide, dan infografis."
+  },
+  {
+   "code": "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-03",
+   "phase": "D",
+   "element": "Literasi dan Etika Kecerdasan Artifisial",
+   "text": "Memahami perbedaan cara manusia dan KA menggabungkan informasi dari beberapa perangkat penginderaan atau sensor, memahami bagaimana komputer memaknai informasi dari perangkat penginderaan atau sensor, memahami kualitas data, serta manfaat dan dampak KA pada kehidupan masyarakat. Memahami etika penggunaan KA dalam kehidupan sehari-hari seperti menjaga data pribadi dalam menggunakan KA, KA adalah sebagai alat bantu sehingga manusia tidak boleh tergantung dan percaya sepenuhnya pada KA karena KA masih sangat mungkin menghasilkan output yang salah, bias, atau melakukan halusinasi, serta menganalisis konten deep fake dalam bentuk gambar, audio, atau video."
+  },
+  {
+   "code": "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-04",
+   "phase": "D",
+   "element": "Pemanfaatan dan Pengembangan Kecerdasan Artifisial",
+   "text": "Menggunakan perangkat KA sederhana dengan kritis dan mampu menuliskan input bermakna ke dalam sistem KA."
+  }
+ ]
+}

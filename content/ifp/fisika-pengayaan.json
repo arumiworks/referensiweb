@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema.json",
+  "id": "fisika-pengayaan",
+  "title": "Fisika lanjutan",
+  "summary": "Pengayaan: momentum, medan listrik, dan energi inti.",
+  "subject": "ipa",
+  "grades": [
+    10,
+    11,
+    12
+  ],
+  "topics": [],
+  "terms": [
+    {
+      "term": "momentum",
+      "meaning": "hasil kali massa dan kecepatan"
+    },
+    {
+      "term": "impuls",
+      "meaning": "hasil kali gaya dan selang waktu"
+    },
+    {
+      "term": "kapasitor",
+      "meaning": "komponen penyimpan muatan listrik"
+    },
+    {
+      "term": "interferensi",
+      "meaning": "perpaduan dua gelombang atau lebih"
+    },
+    {
+      "term": "fusi",
+      "meaning": "penggabungan inti ringan menjadi inti lebih berat"
+    },
+    {
+      "term": "fisi",
+      "meaning": "pembelahan inti berat menjadi inti lebih ringan"
+    },
+    {
+      "term": "relativitas",
+      "meaning": "teori Einstein tentang ruang, waktu, dan gravitasi"
+    },
+    {
+      "term": "termodinamika",
+      "meaning": "ilmu tentang panas, usaha, dan energi"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Sumber energi Matahari berasal dari reaksi",
+      "options": [
+        "fusi",
+        "fisi",
+        "pembakaran",
+        "elektrolisis"
+      ]
+    },
+    {
+      "q": "Pada tumbukan lenting sempurna, yang juga kekal selain momentum",
+      "options": [
+        "energi kinetik",
+        "gaya",
+        "panas",
+        "percepatan"
+      ]
+    }
+  ],
+  "status": "draft"
+}

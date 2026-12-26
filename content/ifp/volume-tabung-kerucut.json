@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema.json",
+  "id": "volume-tabung-kerucut",
+  "title": "Volume tabung dan kerucut",
+  "summary": "Bandingkan volume tabung dan kerucut dengan alas dan tinggi yang sama.",
+  "subject": "matematika",
+  "grades": [
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-MTK-K9-01",
+    "SIGRAK-SMP-2026-R1-MTK-K9-02"
+  ],
+  "generator": "solids",
+  "status": "draft"
+}

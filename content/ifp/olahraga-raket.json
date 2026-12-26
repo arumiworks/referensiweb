@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema.json",
+  "id": "olahraga-raket",
+  "title": "Bulu tangkis, tenis, dan tenis meja",
+  "summary": "Bandingkan pukulan, alat, dan aturan tiga olahraga raket.",
+  "subject": "pjok",
+  "grades": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-PJOK-K8-02",
+    "SIGRAK-SMP-2026-R1-PJOK-K9-02"
+  ],
+  "groups": [
+    {
+      "name": "Bulu tangkis",
+      "items": [
+        "kok",
+        "lob",
+        "dropshot",
+        "pukulan jarum jam"
+      ]
+    },
+    {
+      "name": "Tenis meja",
+      "items": [
+        "bet",
+        "bola plastik kecil",
+        "meja",
+        "servis memantul di meja sendiri"
+      ]
+    },
+    {
+      "name": "Tenis lapangan",
+      "items": [
+        "bola berbulu",
+        "lapangan rumput",
+        "ace"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "lob",
+      "meaning": "pukulan melambung tinggi ke belakang lapangan lawan"
+    },
+    {
+      "term": "netting",
+      "meaning": "pukulan pendek tepat di atas net"
+    },
+    {
+      "term": "forehand",
+      "meaning": "pukulan dengan telapak tangan menghadap ke depan"
+    },
+    {
+      "term": "backhand",
+      "meaning": "pukulan dengan punggung tangan menghadap ke depan"
+    },
+    {
+      "term": "raket",
+      "meaning": "alat pemukul kok"
+    },
+    {
+      "term": "bet",
+      "meaning": "alat pemukul tenis meja"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Jumlah poin satu gim bulu tangkis",
+      "options": [
+        "21",
+        "11",
+        "15",
+        "25"
+      ]
+    },
+    {
+      "q": "Jumlah poin satu gim tenis meja",
+      "options": [
+        "11",
+        "21",
+        "15",
+        "6"
+      ]
+    }
+  ],
+  "note": "Aturan poin bisa berubah. Cocokkan dengan aturan induk olahraga yang berlaku.",
+  "status": "draft"
+}

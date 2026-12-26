@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema.json",
+  "id": "cerita-rakyat",
+  "title": "Cerita rakyat Nusantara",
+  "summary": "Cocokkan cerita dengan daerah asalnya dan susun alurnya.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIN-K6-02",
+    "SIGRAK-SMP-2026-R1-BIN-K7-02",
+    "SIGRAK-SMP-2026-R1-BIG-K8-06"
+  ],
+  "terms": [
+    {
+      "term": "Malin Kundang",
+      "meaning": "cerita anak yang melupakan ibunya, dari Sumatera Barat"
+    },
+    {
+      "term": "Sangkuriang",
+      "meaning": "cerita asal-usul Tangkuban Parahu, dari Jawa Barat"
+    },
+    {
+      "term": "Danau Toba",
+      "meaning": "cerita pemuda dan ikan ajaib, dari Sumatera Utara"
+    },
+    {
+      "term": "Timun Mas",
+      "meaning": "cerita anak perempuan yang melawan raksasa, dari Jawa Tengah"
+    },
+    {
+      "term": "Roro Jonggrang",
+      "meaning": "cerita seribu candi dari sekitar Prambanan"
+    },
+    {
+      "term": "Keong Mas",
+      "meaning": "cerita putri yang berubah menjadi keong, dari Jawa Timur"
+    },
+    {
+      "term": "Bawang Merah Bawang Putih",
+      "meaning": "cerita dua saudari yang berbeda sifat, dikenal di berbagai daerah"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Alur cerita",
+      "steps": [
+        "pengenalan tokoh",
+        "masalah muncul",
+        "masalah memuncak",
+        "masalah mereda",
+        "penyelesaian"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Pesan cerita Malin Kundang",
+      "options": [
+        "menghormati orang tua",
+        "rajin menabung",
+        "suka menolong hewan",
+        "berani berlayar"
+      ]
+    },
+    {
+      "q": "Tokoh yang berwatak baik disebut",
+      "options": [
+        "protagonis",
+        "antagonis",
+        "figuran",
+        "narator"
+      ]
+    },
+    {
+      "q": "Cerita yang tokohnya hewan disebut",
+      "options": [
+        "fabel",
+        "mite",
+        "biografi",
+        "berita"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "id": "kpk-fpb",
+  "title": "KPK dan FPB",
+  "summary": "Tentukan kelipatan persekutuan terkecil dan faktor persekutuan terbesar.",
+  "subject": "matematika",
+  "grades": [
+    5
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K5-02"
+  ],
+  "generator": "gcd-lcm",
+  "terms": [
+    {
+      "term": "kelipatan",
+      "meaning": "hasil kali suatu bilangan dengan 1, 2, 3, dan seterusnya"
+    },
+    {
+      "term": "faktor",
+      "meaning": "bilangan yang membagi habis bilangan lain"
+    },
+    {
+      "term": "prima",
+      "meaning": "bilangan yang hanya punya dua faktor, yaitu 1 dan dirinya sendiri"
+    },
+    {
+      "term": "KPK",
+      "meaning": "kelipatan persekutuan yang paling kecil"
+    },
+    {
+      "term": "FPB",
+      "meaning": "faktor persekutuan yang paling besar"
+    },
+    {
+      "term": "faktorisasi",
+      "meaning": "cara menulis bilangan sebagai perkalian bilangan prima"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Bilangan prima",
+      "items": [
+        "2",
+        "3",
+        "5",
+        "7",
+        "11",
+        "13"
+      ]
+    },
+    {
+      "name": "Bukan bilangan prima",
+      "items": [
+        "1",
+        "4",
+        "6",
+        "9",
+        "12",
+        "15"
+      ]
+    }
+  ],
+  "status": "draft"
+}

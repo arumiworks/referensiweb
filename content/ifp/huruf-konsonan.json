@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema.json",
+  "id": "huruf-konsonan",
+  "title": "Huruf konsonan awal",
+  "summary": "Pasangkan nama benda dengan huruf depannya.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    0,
+    1
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIN-K1-01",
+    "SIGRAK-SD-2026-R1-BIN-K1-02"
+  ],
+  "groups": [
+    {
+      "name": "Diawali b",
+      "items": [
+        "bola",
+        "buku",
+        "baju",
+        "bebek"
+      ]
+    },
+    {
+      "name": "Diawali d",
+      "items": [
+        "domba",
+        "dadu",
+        "daun",
+        "dasi"
+      ]
+    },
+    {
+      "name": "Diawali g",
+      "items": [
+        "gajah",
+        "gigi",
+        "gula",
+        "gitar"
+      ]
+    },
+    {
+      "name": "Diawali k",
+      "items": [
+        "kuda",
+        "kaki",
+        "kopi",
+        "kucing"
+      ]
+    },
+    {
+      "name": "Diawali l",
+      "items": [
+        "lampu",
+        "lidah",
+        "labu",
+        "lemari"
+      ]
+    },
+    {
+      "name": "Diawali m",
+      "items": [
+        "meja",
+        "mata",
+        "madu",
+        "mobil"
+      ]
+    },
+    {
+      "name": "Diawali s",
+      "items": [
+        "sapi",
+        "sepatu",
+        "susu",
+        "sikat"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Huruf depan kata \"gajah\"",
+      "options": [
+        "g",
+        "j",
+        "h",
+        "a"
+      ]
+    },
+    {
+      "q": "Kata yang diawali huruf m",
+      "options": [
+        "meja",
+        "baju",
+        "dadu",
+        "sapi"
+      ]
+    }
+  ],
+  "status": "draft"
+}

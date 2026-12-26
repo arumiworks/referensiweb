@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema.json",
+  "id": "listrik-statis",
+  "title": "Listrik statis",
+  "summary": "Pahami muatan dari penggaris yang digosok rambut.",
+  "subject": "ipa",
+  "grades": [
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K9-05"
+  ],
+  "terms": [
+    {
+      "term": "proton",
+      "meaning": "partikel bermuatan positif di inti atom"
+    },
+    {
+      "term": "elektron",
+      "meaning": "partikel bermuatan negatif"
+    },
+    {
+      "term": "neutron",
+      "meaning": "partikel tanpa muatan"
+    },
+    {
+      "term": "coulomb",
+      "meaning": "satuan muatan listrik"
+    },
+    {
+      "term": "elektroskop",
+      "meaning": "alat untuk mengetahui adanya muatan"
+    },
+    {
+      "term": "petir",
+      "meaning": "pelepasan muatan besar antara awan dan Bumi"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Muatan sejenis akan",
+      "options": [
+        "tolak-menolak",
+        "tarik-menarik",
+        "diam",
+        "habis"
+      ]
+    },
+    {
+      "q": "Plastik digosok kain wol menjadi bermuatan negatif karena",
+      "options": [
+        "menerima elektron",
+        "melepas elektron",
+        "menerima proton",
+        "melepas neutron"
+      ]
+    },
+    {
+      "q": "Tempat aman saat petir",
+      "options": [
+        "di dalam bangunan",
+        "di bawah pohon",
+        "di lapangan",
+        "di tepi laut"
+      ]
+    }
+  ],
+  "status": "draft"
+}

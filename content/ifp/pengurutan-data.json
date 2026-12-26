@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema.json",
+  "id": "pengurutan-data",
+  "title": "Pengurutan data",
+  "summary": "Lihat cara komputer membandingkan dan menukar data.",
+  "subject": "informatika",
+  "grades": [
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K8-03",
+    "SIGRAK-SMP-2026-R1-INF-K9-04"
+  ],
+  "lab": "sorting",
+  "questions": [
+    {
+      "q": "Hasil urut naik dari 5, 2, 9, 1",
+      "options": [
+        "1, 2, 5, 9",
+        "9, 5, 2, 1",
+        "2, 1, 5, 9",
+        "5, 2, 1, 9"
+      ]
+    },
+    {
+      "q": "Setelah satu putaran penuh pengurutan gelembung (naik), yang pasti di tempatnya",
+      "options": [
+        "nilai terbesar di akhir",
+        "nilai terkecil di awal",
+        "semua nilai",
+        "nilai tengah"
+      ]
+    },
+    {
+      "q": "Pencarian biner membutuhkan data yang",
+      "options": [
+        "sudah terurut",
+        "acak",
+        "kosong",
+        "kembar semua"
+      ]
+    },
+    {
+      "q": "Mencari 1 nama di 100 data terurut dengan pencarian biner perlu paling banyak",
+      "options": [
+        "7 langkah",
+        "100 langkah",
+        "50 langkah",
+        "25 langkah"
+      ]
+    },
+    {
+      "q": "Yang ditukar pada pengurutan gelembung",
+      "options": [
+        "dua data bersebelahan",
+        "data pertama dan terakhir",
+        "semua data",
+        "tidak ada"
+      ]
+    },
+    {
+      "q": "Tujuan mengurutkan data",
+      "options": [
+        "lebih mudah dicari",
+        "menghapus data",
+        "menambah data",
+        "menyandikan data"
+      ]
+    }
+  ],
+  "status": "draft"
+}

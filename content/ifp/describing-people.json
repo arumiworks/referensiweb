@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema.json",
+  "id": "describing-people",
+  "title": "Describing people and things",
+  "summary": "Pakai kata sifat untuk menggambarkan orang dan benda.",
+  "subject": "bahasa-inggris",
+  "grades": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIG-K2-07",
+    "SIGRAK-SMP-2026-R1-BIG-K7-01",
+    "SIGRAK-SMP-2026-R1-BIG-K9-01"
+  ],
+  "terms": [
+    {
+      "term": "tall",
+      "meaning": "tinggi (orang)"
+    },
+    {
+      "term": "short",
+      "meaning": "pendek"
+    },
+    {
+      "term": "curly",
+      "meaning": "keriting"
+    },
+    {
+      "term": "straight",
+      "meaning": "lurus"
+    },
+    {
+      "term": "friendly",
+      "meaning": "ramah"
+    },
+    {
+      "term": "brave",
+      "meaning": "berani"
+    },
+    {
+      "term": "heavy",
+      "meaning": "berat"
+    },
+    {
+      "term": "round",
+      "meaning": "bulat"
+    },
+    {
+      "term": "clever",
+      "meaning": "pandai"
+    },
+    {
+      "term": "quiet",
+      "meaning": "pendiam"
+    }
+  ],
+  "questions": [
+    {
+      "q": "The opposite of \"tall\"",
+      "options": [
+        "short",
+        "long",
+        "big",
+        "old"
+      ]
+    },
+    {
+      "q": "She has long … hair.",
+      "options": [
+        "straight",
+        "tall",
+        "heavy",
+        "round"
+      ]
+    },
+    {
+      "q": "The box is very … I can't lift it.",
+      "options": [
+        "heavy",
+        "light",
+        "friendly",
+        "curly"
+      ]
+    }
+  ],
+  "status": "draft"
+}

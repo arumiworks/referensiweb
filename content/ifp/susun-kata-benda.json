@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema.json",
+  "id": "susun-kata-benda",
+  "title": "Susun nama benda",
+  "summary": "Susun huruf menjadi nama benda di rumah dan sekolah.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    1,
+    2,
+    3
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIN-K1-08",
+    "SIGRAK-SD-2026-R1-BIN-K2-04"
+  ],
+  "terms": [
+    {
+      "term": "meja",
+      "meaning": "tempat menulis dan menaruh buku"
+    },
+    {
+      "term": "kursi",
+      "meaning": "tempat untuk duduk"
+    },
+    {
+      "term": "lampu",
+      "meaning": "benda yang menerangi ruangan"
+    },
+    {
+      "term": "lemari",
+      "meaning": "tempat menyimpan pakaian"
+    },
+    {
+      "term": "sapu",
+      "meaning": "alat untuk membersihkan lantai"
+    },
+    {
+      "term": "payung",
+      "meaning": "pelindung saat hujan"
+    },
+    {
+      "term": "sepeda",
+      "meaning": "kendaraan roda dua yang dikayuh"
+    },
+    {
+      "term": "bantal",
+      "meaning": "alas kepala saat tidur"
+    },
+    {
+      "term": "piring",
+      "meaning": "alas untuk makan"
+    },
+    {
+      "term": "jendela",
+      "meaning": "lubang pada dinding untuk udara dan cahaya"
+    },
+    {
+      "term": "pensil",
+      "meaning": "alat tulis yang bisa dihapus"
+    },
+    {
+      "term": "gunting",
+      "meaning": "alat untuk memotong kertas"
+    }
+  ],
+  "status": "draft"
+}

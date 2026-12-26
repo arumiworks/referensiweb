@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema.json",
+  "id": "puasa",
+  "title": "Memahami puasa",
+  "summary": "Pilah yang membatalkan puasa dan jenis puasa.",
+  "subject": "pai",
+  "grades": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-PAI-K5-04",
+    "SIGRAK-MI-2026-R1-FIK-K3-01",
+    "SIGRAK-MI-2026-R1-FIK-K3-02",
+    "SIGRAK-MTS-2026-R1-FIK-K8-01",
+    "SIGRAK-MTS-2026-R1-FIK-K8-02"
+  ],
+  "groups": [
+    {
+      "name": "Membatalkan puasa",
+      "items": [
+        "makan dengan sengaja",
+        "minum dengan sengaja",
+        "muntah disengaja"
+      ]
+    },
+    {
+      "name": "Tidak membatalkan",
+      "items": [
+        "lupa makan",
+        "mandi",
+        "tidur siang",
+        "sikat gigi dengan hati-hati"
+      ]
+    },
+    {
+      "set": 2,
+      "name": "Puasa wajib",
+      "items": [
+        "Ramadan",
+        "nazar",
+        "kafarat"
+      ]
+    },
+    {
+      "set": 2,
+      "name": "Puasa sunah",
+      "items": [
+        "Senin dan Kamis",
+        "Arafah",
+        "Syawal",
+        "Asyura"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "sahur",
+      "meaning": "makan sebelum fajar"
+    },
+    {
+      "term": "imsak",
+      "meaning": "waktu bersiap menahan diri menjelang subuh"
+    },
+    {
+      "term": "takjil",
+      "meaning": "hidangan pembuka saat berbuka"
+    },
+    {
+      "term": "tarawih",
+      "meaning": "salat sunah malam di bulan Ramadan"
+    },
+    {
+      "term": "fidyah",
+      "meaning": "pengganti puasa bagi yang tidak mampu berpuasa tetap"
+    },
+    {
+      "term": "qada",
+      "meaning": "mengganti puasa di hari lain"
+    }
+  ],
+  "status": "draft"
+}

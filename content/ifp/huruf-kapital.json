@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema.json",
+  "id": "huruf-kapital",
+  "title": "Huruf kapital dan tanda baca",
+  "summary": "Pilih penulisan yang mengikuti ejaan.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIN-K3-01",
+    "SIGRAK-SD-2026-R1-BIN-K4-01",
+    "SIGRAK-SMP-2026-R1-BIN-K7-06"
+  ],
+  "questions": [
+    {
+      "q": "Penulisan yang benar",
+      "options": [
+        "Kami pergi ke Pulau Lombok.",
+        "kami pergi ke Pulau Lombok.",
+        "Kami pergi ke pulau lombok.",
+        "Kami Pergi ke pulau Lombok."
+      ]
+    },
+    {
+      "q": "Tanda baca di akhir kalimat tanya",
+      "options": [
+        "tanda tanya",
+        "titik",
+        "koma",
+        "tanda seru"
+      ]
+    },
+    {
+      "q": "\"Siti membeli apel … jeruk, dan mangga.\" Tanda yang tepat",
+      "options": [
+        "koma",
+        "titik",
+        "titik dua",
+        "tanda seru"
+      ]
+    },
+    {
+      "q": "Penulisan nama hari yang benar",
+      "options": [
+        "hari Senin",
+        "hari senin",
+        "Hari senin",
+        "hari SENIN"
+      ]
+    },
+    {
+      "q": "Penulisan gelar dan nama yang benar",
+      "options": [
+        "Dokter Rina",
+        "dokter rina",
+        "dokter Rina sakit",
+        "DOKTER rina"
+      ]
+    },
+    {
+      "q": "Penulisan yang benar untuk petikan langsung",
+      "options": [
+        "Ibu berkata, \"Ayo makan.\"",
+        "Ibu berkata \"ayo makan\".",
+        "Ibu berkata, ayo makan.",
+        "ibu berkata: \"ayo Makan\""
+      ]
+    },
+    {
+      "q": "Kata yang perlu huruf kapital",
+      "options": [
+        "indonesia",
+        "meja",
+        "sekolah",
+        "buku"
+      ]
+    },
+    {
+      "q": "\"Tolong tutup pintunya\" diakhiri dengan",
+      "options": [
+        "tanda seru",
+        "tanda tanya",
+        "koma",
+        "titik dua"
+      ]
+    }
+  ],
+  "status": "draft"
+}

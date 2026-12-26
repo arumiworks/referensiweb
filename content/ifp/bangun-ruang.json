@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema.json",
+  "id": "bangun-ruang",
+  "title": "Mengenal bangun ruang",
+  "summary": "Kenali bangun ruang dari sisi, rusuk, dan titik sudutnya.",
+  "subject": "matematika",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K2-03",
+    "SIGRAK-SD-2026-R1-MTK-K6-03",
+    "SIGRAK-SMP-2026-R1-MTK-K7-07"
+  ],
+  "terms": [
+    {
+      "term": "kubus",
+      "meaning": "bangun ruang dengan enam sisi berbentuk persegi yang sama besar"
+    },
+    {
+      "term": "balok",
+      "meaning": "bangun ruang dengan tiga pasang sisi persegi panjang"
+    },
+    {
+      "term": "tabung",
+      "meaning": "bangun ruang dengan dua alas lingkaran dan satu sisi lengkung"
+    },
+    {
+      "term": "kerucut",
+      "meaning": "bangun ruang dengan satu alas lingkaran dan satu titik puncak"
+    },
+    {
+      "term": "bola",
+      "meaning": "bangun ruang tanpa rusuk dan tanpa titik sudut"
+    },
+    {
+      "term": "limas",
+      "meaning": "bangun ruang dengan satu alas dan sisi tegak segitiga yang bertemu di puncak"
+    },
+    {
+      "term": "prisma",
+      "meaning": "bangun ruang dengan dua alas yang sama dan sejajar"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Banyak rusuk pada kubus",
+      "options": [
+        "12",
+        "8",
+        "6",
+        "10"
+      ]
+    },
+    {
+      "q": "Banyak titik sudut pada balok",
+      "options": [
+        "8",
+        "12",
+        "6",
+        "4"
+      ]
+    },
+    {
+      "q": "Kaleng susu berbentuk",
+      "options": [
+        "tabung",
+        "kubus",
+        "limas",
+        "bola"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "Punya sisi lengkung",
+      "items": [
+        "tabung",
+        "kerucut",
+        "bola"
+      ]
+    },
+    {
+      "name": "Semua sisinya datar",
+      "items": [
+        "kubus",
+        "balok",
+        "limas",
+        "prisma"
+      ]
+    }
+  ],
+  "status": "draft"
+}

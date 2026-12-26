@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "id": "school-words",
+  "title": "My school day",
+  "summary": "Susun kata benda di sekolah dalam bahasa Inggris.",
+  "subject": "bahasa-inggris",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIG-K1-07",
+    "SIGRAK-SD-2026-R1-BIG-K3-05",
+    "SIGRAK-SMP-2026-R1-BIG-K7-03"
+  ],
+  "terms": [
+    {
+      "term": "book",
+      "meaning": "buku"
+    },
+    {
+      "term": "ruler",
+      "meaning": "penggaris"
+    },
+    {
+      "term": "eraser",
+      "meaning": "penghapus"
+    },
+    {
+      "term": "pencil",
+      "meaning": "pensil"
+    },
+    {
+      "term": "chalk",
+      "meaning": "kapur tulis"
+    },
+    {
+      "term": "library",
+      "meaning": "perpustakaan"
+    },
+    {
+      "term": "canteen",
+      "meaning": "kantin"
+    },
+    {
+      "term": "classroom",
+      "meaning": "ruang kelas"
+    },
+    {
+      "term": "teacher",
+      "meaning": "guru"
+    },
+    {
+      "term": "student",
+      "meaning": "murid"
+    },
+    {
+      "term": "schoolyard",
+      "meaning": "halaman sekolah"
+    },
+    {
+      "term": "schedule",
+      "meaning": "jadwal"
+    }
+  ],
+  "status": "draft"
+}

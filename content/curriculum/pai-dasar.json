@@ -1,0 +1,1071 @@
+{
+ "code": "PAI",
+ "name": "Pendidikan Agama Islam dan Budi Pekerti",
+ "kind": "wajib",
+ "levels": [
+  "sd"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K1-01",
+   "subject": "PAI",
+   "grade": 1,
+   "semester": 1,
+   "title": "Makharijul Huruf dan Huruf Hijaiyah Berharakat",
+   "hours": 15,
+   "goals": [
+    "Membaca huruf hijaiyah sesuai makharijul huruf secara bertahap.",
+    "Membedakan bunyi huruf hijaiyah dan tanda harakat fathah, kasrah, serta damah.",
+    "Menunjukkan ketekunan dan keberanian saat berlatih membaca huruf hijaiyah berharakat."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-01"
+   ],
+   "note": "Makharijul huruf tidak disebut di CP Fase A. CP-nya meminta membaca dan membedakan huruf hijaiah berharakat."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K1-02",
+   "subject": "PAI",
+   "grade": 1,
+   "semester": 1,
+   "title": "Rukun Iman",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan pengertian rukun iman secara sederhana.",
+    "Menyebutkan dan meyakini enam rukun iman dengan urut.",
+    "Menunjukkan perilaku yang mencerminkan keimanan dalam kehidupan sehari-hari."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K1-03",
+   "subject": "PAI",
+   "grade": 1,
+   "semester": 1,
+   "title": "Akhlak terhadap Allah Swt. dengan Menyucikan-Nya",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan makna menyucikan Allah Swt. secara sederhana.",
+    "Menerapkan ucapan dan perilaku yang menunjukkan pengagungan kepada Allah Swt.",
+    "Membiasakan sikap bersih, santun, dan tertib sebagai wujud akhlak kepada Allah Swt."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K1-04",
+   "subject": "PAI",
+   "grade": 1,
+   "semester": 1,
+   "title": "Rukun Islam dan Syahadatain",
+   "hours": 12,
+   "goals": [
+    "Menjelaskan lima rukun Islam dengan bahasa sederhana.",
+    "Melafalkan dua kalimat syahadat dengan benar.",
+    "Menerapkan sikap bangga dan taat sebagai seorang muslim."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K1-05",
+   "subject": "PAI",
+   "grade": 1,
+   "semester": 1,
+   "title": "Kisah Keteladanan Nabi Adam a.s.",
+   "hours": 9,
+   "goals": [
+    "Menceritakan kisah Nabi Adam a.s. secara runtut dan sederhana.",
+    "Menjelaskan nilai keteladanan Nabi Adam a.s.",
+    "Menerapkan sikap mau mengakui kesalahan dan memohon ampun."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K1-06",
+   "subject": "PAI",
+   "grade": 1,
+   "semester": 2,
+   "title": "Huruf Hijaiyah Bersambung Dua Huruf dan Surah Al-Fatihah",
+   "hours": 15,
+   "goals": [
+    "Membaca bentuk dua huruf hijaiyah yang bersambung dengan benar.",
+    "Membedakan bentuk huruf hijaiyah tunggal dan bersambung.",
+    "Menghafal dan melafalkan Surah Al-Fatihah dengan tertib."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K1-07",
+   "subject": "PAI",
+   "grade": 1,
+   "semester": 2,
+   "title": "Iman kepada Allah Swt.",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan makna iman kepada Allah Swt. secara sederhana.",
+    "Meyakini Allah Swt. sebagai pencipta dan pemelihara seluruh makhluk.",
+    "Menunjukkan rasa syukur atas ciptaan dan nikmat Allah Swt."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K1-08",
+   "subject": "PAI",
+   "grade": 1,
+   "semester": 2,
+   "title": "Akhlak terhadap Allah Swt. dengan Memuji-Nya",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan makna memuji Allah Swt. secara sederhana.",
+    "Menerapkan ucapan pujian kepada Allah Swt. pada situasi yang tepat.",
+    "Membiasakan rasa syukur dan rendah hati dalam kehidupan sehari-hari."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K1-09",
+   "subject": "PAI",
+   "grade": 1,
+   "semester": 2,
+   "title": "Tata Cara Bersuci: Wudu, Tayamum, dan Istinja",
+   "hours": 12,
+   "goals": [
+    "Menjelaskan tujuan dan ketentuan dasar bersuci.",
+    "Mempraktikkan urutan wudu, tayamum, dan istinja secara benar.",
+    "Menerapkan kebiasaan menjaga kebersihan diri dan lingkungan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K1-10",
+   "subject": "PAI",
+   "grade": 1,
+   "semester": 2,
+   "title": "Kisah Keteladanan Nabi Idris a.s.",
+   "hours": 9,
+   "goals": [
+    "Menceritakan kisah Nabi Idris a.s. secara runtut dan sederhana.",
+    "Menjelaskan nilai keteladanan Nabi Idris a.s. dalam belajar dan bekerja.",
+    "Menerapkan sikap rajin, tekun, dan jujur."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K2-01",
+   "subject": "PAI",
+   "grade": 2,
+   "semester": 1,
+   "title": "Huruf Hijaiyah Bersambung Tiga Huruf atau Lebih, Surah An-Nas, dan Surah Al-Falaq",
+   "hours": 15,
+   "goals": [
+    "Membaca rangkaian tiga huruf hijaiyah atau lebih dengan benar.",
+    "Membedakan bentuk huruf hijaiyah pada awal, tengah, dan akhir rangkaian.",
+    "Menghafal dan melafalkan Surah An-Nas serta Surah Al-Falaq dengan tertib."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K2-02",
+   "subject": "PAI",
+   "grade": 2,
+   "semester": 1,
+   "title": "Asmaulhusna Ar-Rahman, Ar-Rahim, As-Salam, dan Al-Mu'min",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan arti Asmaulhusna Ar-Rahman, Ar-Rahim, As-Salam, dan Al-Mu'min.",
+    "Meyakini kasih sayang, keselamatan, dan perlindungan Allah Swt.",
+    "Menunjukkan perilaku penyayang, damai, dan dapat dipercaya."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K2-03",
+   "subject": "PAI",
+   "grade": 2,
+   "semester": 1,
+   "title": "Akhlak terhadap Diri Sendiri: Pola Hidup Bersih dan Sehat",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan pentingnya pola hidup bersih dan sehat.",
+    "Menerapkan kebiasaan menjaga kebersihan tubuh, pakaian, makanan, dan lingkungan.",
+    "Membiasakan perilaku sehat secara mandiri dan bertanggung jawab."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K2-04",
+   "subject": "PAI",
+   "grade": 2,
+   "semester": 1,
+   "title": "Salat Fardu",
+   "hours": 12,
+   "goals": [
+    "Menjelaskan pengertian dan waktu salat fardu.",
+    "Mempraktikkan gerakan dan bacaan salat fardu secara bertahap.",
+    "Menerapkan kebiasaan melaksanakan salat dengan tertib dan disiplin."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K2-05",
+   "subject": "PAI",
+   "grade": 2,
+   "semester": 1,
+   "title": "Kisah Keteladanan Nabi Nuh a.s.",
+   "hours": 9,
+   "goals": [
+    "Menceritakan kisah dakwah Nabi Nuh a.s. secara runtut.",
+    "Menjelaskan nilai kesabaran dan keteguhan Nabi Nuh a.s.",
+    "Menerapkan sikap sabar, taat, dan tidak mudah menyerah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K2-06",
+   "subject": "PAI",
+   "grade": 2,
+   "semester": 2,
+   "title": "Huruf Hijaiyah Bersambung Dua Kata, Surah Al-Ikhlas, dan Hadis tentang Kebersihan",
+   "hours": 15,
+   "goals": [
+    "Membaca rangkaian huruf hijaiyah dalam dua kata dengan benar.",
+    "Menghafal dan melafalkan Surah Al-Ikhlas secara tertib.",
+    "Menjelaskan pesan hadis tentang kebersihan dan menerapkannya."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K2-07",
+   "subject": "PAI",
+   "grade": 2,
+   "semester": 2,
+   "title": "Iman kepada Malaikat Allah",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan pengertian iman kepada malaikat Allah.",
+    "Meyakini keberadaan malaikat dan mengenal tugas-tugas utamanya.",
+    "Menunjukkan perilaku disiplin dan berhati-hati sebagai wujud keimanan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K2-08",
+   "subject": "PAI",
+   "grade": 2,
+   "semester": 2,
+   "title": "Akhlak terhadap Diri Sendiri: Terbiasa Berdoa",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan makna dan manfaat berdoa.",
+    "Menerapkan doa pada kegiatan sehari-hari dengan adab yang benar.",
+    "Membiasakan berdoa dengan sungguh-sungguh dan penuh harap kepada Allah Swt."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K2-09",
+   "subject": "PAI",
+   "grade": 2,
+   "semester": 2,
+   "title": "Zikir dan Berdoa setelah Salat",
+   "hours": 12,
+   "goals": [
+    "Menjelaskan makna zikir dan doa setelah salat.",
+    "Mempraktikkan bacaan zikir dan doa sederhana setelah salat.",
+    "Menerapkan kebiasaan berzikir dan berdoa dengan tertib."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K2-10",
+   "subject": "PAI",
+   "grade": 2,
+   "semester": 2,
+   "title": "Kisah Keteladanan Nabi Ibrahim a.s.",
+   "hours": 9,
+   "goals": [
+    "Menceritakan kisah Nabi Ibrahim a.s. secara runtut.",
+    "Menjelaskan keteguhan tauhid dan ketaatan Nabi Ibrahim a.s.",
+    "Menerapkan sikap berani membela kebenaran dan taat kepada Allah Swt."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-A-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K3-01",
+   "subject": "PAI",
+   "grade": 3,
+   "semester": 1,
+   "title": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Mad Tabi'i, dan Surah Al-Kausar",
+   "hours": 13,
+   "goals": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan mad tabi'i dengan benar.",
+    "Menghafal dan menjelaskan pesan pokok Surah Al-Kausar."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-01"
+   ],
+   "note": "Hukum bacaan mad tabi'i tidak disebut di CP Fase B. CP-nya meminta membaca dan membedakan huruf hijaiah bersambung."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K3-02",
+   "subject": "PAI",
+   "grade": 3,
+   "semester": 1,
+   "title": "Sifat-Sifat Allah Swt.",
+   "hours": 11,
+   "goals": [
+    "Menjelaskan sifat-sifat kesempurnaan Allah Swt.",
+    "Meyakini bahwa Allah Swt. memiliki sifat yang sempurna dan berbeda dari makhluk.",
+    "Menunjukkan perilaku taat dan rendah hati sebagai wujud keimanan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K3-03",
+   "subject": "PAI",
+   "grade": 3,
+   "semester": 1,
+   "title": "Akhlak terhadap Allah Swt. dengan Berbaik Sangka kepada-Nya",
+   "hours": 10,
+   "goals": [
+    "Menjelaskan makna berbaik sangka kepada Allah Swt.",
+    "Menerapkan sikap optimis, sabar, dan bersyukur dalam menghadapi keadaan.",
+    "Membiasakan berdoa dan berusaha sebagai wujud husnuzan kepada Allah Swt."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K3-04",
+   "subject": "PAI",
+   "grade": 3,
+   "semester": 1,
+   "title": "Azan dan Ikamah",
+   "hours": 10,
+   "goals": [
+    "Menjelaskan pengertian, fungsi, dan ketentuan azan serta ikamah.",
+    "Mempraktikkan lafal azan dan ikamah dengan urut dan benar.",
+    "Menerapkan sikap tertib ketika mendengar azan dan bersiap melaksanakan salat."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K3-05",
+   "subject": "PAI",
+   "grade": 3,
+   "semester": 1,
+   "title": "Kelahiran dan Masa Kanak-Kanak Nabi Muhammad saw.",
+   "hours": 10,
+   "goals": [
+    "Menceritakan kelahiran dan masa kanak-kanak Nabi Muhammad saw. secara runtut.",
+    "Menjelaskan lingkungan keluarga dan pengalaman penting masa kecil Nabi Muhammad saw.",
+    "Menerapkan nilai jujur, mandiri, dan penyayang dari kisah tersebut."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K3-06",
+   "subject": "PAI",
+   "grade": 3,
+   "semester": 2,
+   "title": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Izhar Halqi, dan Hadis tentang Kewajiban Salat",
+   "hours": 15,
+   "goals": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan izhar halqi dengan benar.",
+    "Menjelaskan pesan hadis tentang kewajiban salat dan menerapkannya."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-01"
+   ],
+   "note": "Hukum bacaan izhar halqi tidak disebut di CP Fase B. CP-nya meminta membaca dan membedakan huruf hijaiah bersambung."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K3-07",
+   "subject": "PAI",
+   "grade": 3,
+   "semester": 2,
+   "title": "Iman kepada Kitab-Kitab Allah Swt.",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan pengertian iman kepada kitab-kitab Allah Swt.",
+    "Meyakini kitab-kitab Allah Swt. dan mengenal nabi penerimanya.",
+    "Menunjukkan sikap mencintai Al-Qur'an sebagai kitab suci umat Islam."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K3-08",
+   "subject": "PAI",
+   "grade": 3,
+   "semester": 2,
+   "title": "Akhlak terhadap Orang Tua",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan kedudukan dan jasa orang tua.",
+    "Menerapkan sikap hormat, patuh, santun, dan membantu orang tua.",
+    "Membiasakan mendoakan serta berterima kasih kepada orang tua."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K3-09",
+   "subject": "PAI",
+   "grade": 3,
+   "semester": 2,
+   "title": "Ketentuan dan Praktik Salat Jumat",
+   "hours": 12,
+   "goals": [
+    "Menjelaskan pengertian, hukum, syarat, dan ketentuan salat Jumat.",
+    "Mempraktikkan urutan pelaksanaan salat Jumat secara benar.",
+    "Menerapkan adab menuju masjid dan mengikuti khutbah dengan tertib."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K3-10",
+   "subject": "PAI",
+   "grade": 3,
+   "semester": 2,
+   "title": "Masa Remaja dan Pernikahan Nabi Muhammad saw.",
+   "hours": 9,
+   "goals": [
+    "Menceritakan masa remaja dan pernikahan Nabi Muhammad saw. secara runtut.",
+    "Menjelaskan sifat Al-Amin serta tanggung jawab Nabi Muhammad saw.",
+    "Menerapkan nilai jujur, amanah, rajin, dan bertanggung jawab."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K4-01",
+   "subject": "PAI",
+   "grade": 4,
+   "semester": 1,
+   "title": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Idgam Bigunnah dan Bilagunnah, serta Surah An-Nasr",
+   "hours": 15,
+   "goals": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan idgam bigunnah dan idgam bilagunnah.",
+    "Menghafal dan menjelaskan pesan pokok Surah An-Nasr."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-01"
+   ],
+   "note": "Hukum bacaan idgam tidak disebut di CP Fase B. CP-nya meminta membaca dan membedakan huruf hijaiah bersambung."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K4-02",
+   "subject": "PAI",
+   "grade": 4,
+   "semester": 1,
+   "title": "Asmaulhusna Al-Gaffar, Al-Wahhab, Al-Fattah, dan Al-Latif",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan arti Asmaulhusna Al-Gaffar, Al-Wahhab, Al-Fattah, dan Al-Latif.",
+    "Meyakini ampunan, karunia, pertolongan, dan kelembutan Allah Swt.",
+    "Menunjukkan perilaku pemaaf, dermawan, optimis, dan lemah lembut."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K4-03",
+   "subject": "PAI",
+   "grade": 4,
+   "semester": 1,
+   "title": "Akhlak terhadap Keluarga",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan hak, kewajiban, dan peran anggota keluarga.",
+    "Menerapkan sikap hormat, peduli, saling membantu, dan bertanggung jawab dalam keluarga.",
+    "Membiasakan komunikasi santun dan penyelesaian masalah secara damai."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K4-04",
+   "subject": "PAI",
+   "grade": 4,
+   "semester": 1,
+   "title": "Salat Sunah Rawatib, Duha, dan Tahajud",
+   "hours": 12,
+   "goals": [
+    "Menjelaskan pengertian dan ketentuan salat sunah rawatib, Duha, dan Tahajud.",
+    "Mempraktikkan tata cara salat sunah tersebut secara benar.",
+    "Menerapkan kebiasaan beribadah secara disiplin dan ikhlas."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K4-05",
+   "subject": "PAI",
+   "grade": 4,
+   "semester": 1,
+   "title": "Kerasulan dan Dakwah Nabi Muhammad saw. Periode Makkah",
+   "hours": 9,
+   "goals": [
+    "Menceritakan peristiwa pengangkatan Nabi Muhammad saw. menjadi rasul.",
+    "Menjelaskan tahapan dan tantangan dakwah Nabi Muhammad saw. pada periode Makkah.",
+    "Menerapkan nilai teguh, sabar, berani, dan santun dalam menyampaikan kebenaran."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K4-06",
+   "subject": "PAI",
+   "grade": 4,
+   "semester": 2,
+   "title": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Iqlab dan Ikhfa, serta Hadis tentang Menjaga Hubungan Baik",
+   "hours": 15,
+   "goals": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan iqlab dan ikhfa dengan benar.",
+    "Menjelaskan pesan hadis tentang menjaga hubungan baik terhadap sesama."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-01"
+   ],
+   "note": "Hukum bacaan iqlab dan ikhfa tidak disebut di CP Fase B. CP-nya meminta membaca dan membedakan huruf hijaiah bersambung."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K4-07",
+   "subject": "PAI",
+   "grade": 4,
+   "semester": 2,
+   "title": "Iman kepada Rasul-Rasul Allah Swt.",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan pengertian iman kepada rasul-rasul Allah Swt.",
+    "Meyakini tugas dan sifat wajib para rasul.",
+    "Menunjukkan perilaku jujur, amanah, menyampaikan kebenaran, dan cerdas."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K4-08",
+   "subject": "PAI",
+   "grade": 4,
+   "semester": 2,
+   "title": "Akhlak terhadap Guru",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan jasa dan kedudukan guru.",
+    "Menerapkan sikap hormat, santun, patuh, dan bersungguh-sungguh dalam belajar.",
+    "Membiasakan berterima kasih serta mendoakan guru."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K4-09",
+   "subject": "PAI",
+   "grade": 4,
+   "semester": 2,
+   "title": "Balig dan Tanggung Jawab yang Menyertainya (Taklif)",
+   "hours": 12,
+   "goals": [
+    "Menjelaskan pengertian, tanda, dan ketentuan balig.",
+    "Menjelaskan tanggung jawab keagamaan setelah balig.",
+    "Menerapkan kebiasaan menjaga kebersihan, kehormatan diri, dan disiplin ibadah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K4-10",
+   "subject": "PAI",
+   "grade": 4,
+   "semester": 2,
+   "title": "Hijrah Nabi Muhammad saw.",
+   "hours": 9,
+   "goals": [
+    "Menceritakan sebab, proses, dan tujuan hijrah Nabi Muhammad saw.",
+    "Menjelaskan peran para sahabat dan pertolongan Allah Swt. dalam peristiwa hijrah.",
+    "Menerapkan nilai perencanaan, keberanian, persaudaraan, dan tawakal."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-B-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K5-01",
+   "subject": "PAI",
+   "grade": 5,
+   "semester": 1,
+   "title": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Mim Sukun, dan Surah Al-'Asr",
+   "hours": 16,
+   "goals": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan hukum bacaan mim sukun dengan benar.",
+    "Membaca dan menjelaskan pesan pokok Surah Al-'Asr."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-01"
+   ],
+   "note": "Hukum bacaan mim sukun tidak disebut di CP Fase C. CP-nya meminta membaca dan membedakan huruf hijaiah bersambung."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K5-02",
+   "subject": "PAI",
+   "grade": 5,
+   "semester": 1,
+   "title": "Asmaulhusna Al-Halim, Asy-Syakur, Al-Hakim, dan Al-Wadud",
+   "hours": 10,
+   "goals": [
+    "Menjelaskan arti Asmaulhusna Al-Halim, Asy-Syakur, Al-Hakim, dan Al-Wadud.",
+    "Meyakini kesantunan, penghargaan, kebijaksanaan, dan kasih sayang Allah Swt.",
+    "Menunjukkan perilaku santun, bersyukur, bijaksana, dan penuh kasih."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K5-03",
+   "subject": "PAI",
+   "grade": 5,
+   "semester": 1,
+   "title": "Akhlak terhadap Allah Swt. dengan Berdoa dan Bertawakal kepada-Nya",
+   "hours": 10,
+   "goals": [
+    "Menjelaskan makna berdoa dan bertawakal kepada Allah Swt.",
+    "Menerapkan ikhtiar, doa, dan tawakal secara seimbang.",
+    "Membiasakan sikap optimis, sabar, dan menerima hasil dengan lapang."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K5-04",
+   "subject": "PAI",
+   "grade": 5,
+   "semester": 1,
+   "title": "Puasa Wajib dan Sunah",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan pengertian, hukum, syarat, rukun, dan ketentuan puasa wajib serta sunah.",
+    "Menerapkan tata cara puasa dengan benar dan bertanggung jawab.",
+    "Menunjukkan sikap sabar, disiplin, jujur, dan peduli selama berpuasa."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K5-05",
+   "subject": "PAI",
+   "grade": 5,
+   "semester": 1,
+   "title": "Kepemimpinan Nabi Muhammad saw. di Madinah",
+   "hours": 9,
+   "goals": [
+    "Menceritakan peran Nabi Muhammad saw. sebagai pemimpin di Madinah.",
+    "Menjelaskan upaya membangun masyarakat yang rukun, adil, dan saling melindungi.",
+    "Menerapkan nilai kepemimpinan, musyawarah, persaudaraan, dan tanggung jawab."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K5-06",
+   "subject": "PAI",
+   "grade": 5,
+   "semester": 2,
+   "title": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Qalqalah, dan Hadis tentang Berbuat Baik kepada Orang Tua dan Guru",
+   "hours": 15,
+   "goals": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan qalqalah dengan benar.",
+    "Menjelaskan pesan hadis tentang berbuat baik kepada orang tua dan guru."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-01"
+   ],
+   "note": "Hukum bacaan qalqalah tidak disebut di CP Fase C. CP-nya meminta membaca dan membedakan huruf hijaiah bersambung."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K5-07",
+   "subject": "PAI",
+   "grade": 5,
+   "semester": 2,
+   "title": "Iman kepada Hari Akhir",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan pengertian dan tahapan peristiwa hari akhir.",
+    "Meyakini adanya hari akhir dan pertanggungjawaban amal.",
+    "Menunjukkan perilaku hati-hati, jujur, dan gemar berbuat baik."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K5-08",
+   "subject": "PAI",
+   "grade": 5,
+   "semester": 2,
+   "title": "Akhlak terhadap Teman",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan hak dan kewajiban dalam pertemanan.",
+    "Menerapkan sikap saling menghormati, menolong, jujur, dan menjaga perasaan teman.",
+    "Membiasakan menyelesaikan perbedaan tanpa kekerasan dan perundungan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K5-09",
+   "subject": "PAI",
+   "grade": 5,
+   "semester": 2,
+   "title": "Makanan dan Minuman yang Halal dan Haram",
+   "hours": 12,
+   "goals": [
+    "Menjelaskan pengertian serta dasar penetapan makanan dan minuman halal dan haram.",
+    "Membedakan contoh makanan dan minuman halal, haram, serta syubhat.",
+    "Menerapkan sikap teliti, bersih, sehat, dan bertanggung jawab dalam memilih konsumsi."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K5-10",
+   "subject": "PAI",
+   "grade": 5,
+   "semester": 2,
+   "title": "Perjanjian Hudaibiah, Fathu Makkah, dan Haji Wada",
+   "hours": 9,
+   "goals": [
+    "Menceritakan Perjanjian Hudaibiah, Fathu Makkah, dan Haji Wada secara kronologis.",
+    "Menjelaskan strategi damai, sikap pemaaf, dan pesan persamaan manusia.",
+    "Menerapkan nilai cinta damai, menepati janji, pemaaf, dan persaudaraan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K6-01",
+   "subject": "PAI",
+   "grade": 6,
+   "semester": 1,
+   "title": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Gunnah, dan Surah Al-Insyirah",
+   "hours": 15,
+   "goals": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan gunnah dengan benar.",
+    "Membaca dan menjelaskan pesan pokok Surah Al-Insyirah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-01"
+   ],
+   "note": "Hukum bacaan gunnah tidak disebut di CP Fase C. CP-nya meminta membaca dan membedakan huruf hijaiah bersambung."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K6-02",
+   "subject": "PAI",
+   "grade": 6,
+   "semester": 1,
+   "title": "Asmaulhusna Al-Waliy, Al-Hamid, Al-'Adl, dan As-Sabur",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan arti Asmaulhusna Al-Waliy, Al-Hamid, Al-'Adl, dan As-Sabur.",
+    "Meyakini perlindungan, keterpujian, keadilan, dan kesabaran Allah Swt.",
+    "Menunjukkan perilaku saling melindungi, terpuji, adil, dan sabar."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K6-03",
+   "subject": "PAI",
+   "grade": 6,
+   "semester": 1,
+   "title": "Akhlak terhadap Tetangga dan Nonmuslim",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan hak tetangga dan prinsip berakhlak baik kepada nonmuslim.",
+    "Menerapkan sikap menghormati, menolong, adil, dan menjaga kerukunan.",
+    "Membiasakan kerja sama dalam kebaikan tanpa mencampuradukkan akidah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K6-04",
+   "subject": "PAI",
+   "grade": 6,
+   "semester": 1,
+   "title": "Zakat, Infak, dan Sedekah",
+   "hours": 12,
+   "goals": [
+    "Menjelaskan pengertian, hukum, ketentuan, dan perbedaan zakat, infak, serta sedekah.",
+    "Menerapkan cara sederhana menghitung dan menyalurkan zakat sesuai ketentuan.",
+    "Menunjukkan sikap peduli, dermawan, ikhlas, dan bertanggung jawab."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K6-05",
+   "subject": "PAI",
+   "grade": 6,
+   "semester": 1,
+   "title": "Kisah Keteladanan Abu Bakar As-Siddiq dan Umar bin Khattab",
+   "hours": 9,
+   "goals": [
+    "Menceritakan kepemimpinan Abu Bakar As-Siddiq dan Umar bin Khattab.",
+    "Menjelaskan jasa serta nilai keteladanan kedua khalifah.",
+    "Menerapkan sikap jujur, tegas, adil, sederhana, dan bertanggung jawab."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K6-06",
+   "subject": "PAI",
+   "grade": 6,
+   "semester": 2,
+   "title": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Tafkhim dan Tarqiq, serta Hadis tentang Berbuat Baik terhadap Teman",
+   "hours": 12,
+   "goals": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan tafkhim dan tarqiq dengan benar.",
+    "Menjelaskan pesan hadis tentang berbuat baik terhadap teman."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-01"
+   ],
+   "note": "Hukum bacaan tafkhim dan tarqiq tidak disebut di CP Fase C. CP-nya meminta membaca dan membedakan huruf hijaiah bersambung."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K6-07",
+   "subject": "PAI",
+   "grade": 6,
+   "semester": 2,
+   "title": "Iman kepada Qada dan Qadar",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan pengertian qada dan qadar serta keterkaitannya dengan ikhtiar.",
+    "Meyakini ketetapan Allah Swt. dengan tetap berusaha dan berdoa.",
+    "Menunjukkan sikap sabar, optimis, tawakal, dan bertanggung jawab."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K6-08",
+   "subject": "PAI",
+   "grade": 6,
+   "semester": 2,
+   "title": "Akhlak terhadap Hewan dan Lingkungan",
+   "hours": 6,
+   "goals": [
+    "Menjelaskan tanggung jawab manusia terhadap hewan dan lingkungan.",
+    "Menerapkan perilaku menyayangi hewan serta menjaga kebersihan dan kelestarian alam.",
+    "Membiasakan penggunaan sumber daya secara hemat dan bertanggung jawab."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K6-09",
+   "subject": "PAI",
+   "grade": 6,
+   "semester": 2,
+   "title": "Wakaf: Pengertian, Dasar Hukum, dan Jenis",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan pengertian, dasar hukum, rukun, syarat, dan jenis wakaf.",
+    "Membedakan wakaf dari zakat, infak, dan sedekah.",
+    "Menunjukkan sikap peduli dan memahami manfaat wakaf bagi kemaslahatan umum."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAI-K6-10",
+   "subject": "PAI",
+   "grade": 6,
+   "semester": 2,
+   "title": "Kisah Keteladanan Utsman bin Affan dan Ali bin Abi Talib",
+   "hours": 6,
+   "goals": [
+    "Menceritakan kepemimpinan Utsman bin Affan dan Ali bin Abi Talib.",
+    "Menjelaskan jasa serta nilai keteladanan kedua khalifah.",
+    "Menerapkan sikap dermawan, santun, berilmu, berani, dan adil."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAI-C-05"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-A-01",
+   "phase": "A",
+   "element": "Al-Qur'an Hadis",
+   "text": "Membaca dan membedakan huruf hijaiah berharakat, huruf hijaiah bersambung; menghafal Surah al-Fātiḥah, beberapa surah pendek Al-Qur'an, dan hadis tentang kebersihan."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-A-02",
+   "phase": "A",
+   "element": "Akidah",
+   "text": "Menjelaskan dan meyakini rukun iman, iman kepada Allah Swt., beberapa asmaulhusna, dan iman kepada malaikat."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-A-03",
+   "phase": "A",
+   "element": "Akhlak",
+   "text": "Menerapkan akhlak terhadap Allah Swt. dengan menyucikan dan memuji-Nya, dan akhlak terhadap diri sendiri."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-A-04",
+   "phase": "A",
+   "element": "Fikih",
+   "text": "Menerapkan rukun Islam, syahadatain, tata cara bersuci, salat fardu, zikir dan berdoa setelah salat."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-A-05",
+   "phase": "A",
+   "element": "Sejarah Peradaban Islam",
+   "text": "Menceritakan kisah keteladanan beberapa nabi dan rasul."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-B-01",
+   "phase": "B",
+   "element": "Al-Qur'an Hadis",
+   "text": "Membaca, menulis, dan membedakan huruf hijaiah bersambung; menghafal dan menjelaskan beberapa surah pendek, hadis tentang kewajiban salat dan menjaga hubungan baik dengan sesama."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-B-02",
+   "phase": "B",
+   "element": "Akidah",
+   "text": "Menjelaskan dan meyakini sifat-sifat Allah Swt., iman kepada kitab-kitab Allah Swt., beberapa asmaulhusna, dan iman kepada rasul-rasul Allah Swt."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-B-03",
+   "phase": "B",
+   "element": "Akhlak",
+   "text": "Menerapkan akhlak terhadap Allah Swt. dengan berbaik sangka kepada-Nya, akhlak terhadap orang tua, keluarga, dan guru."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-B-04",
+   "phase": "B",
+   "element": "Fikih",
+   "text": "Menerapkan azan dan ikamah, salat jumat dan salat sunah; menjelaskan balig dan tanggung jawab yang menyertainya (taklīf)."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-B-05",
+   "phase": "B",
+   "element": "Sejarah Peradaban Islam",
+   "text": "Menceritakan dan menjelaskan kisah Nabi Muhammad saw. sebelum dan sesudah menjadi rasul periode Makkah."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-C-01",
+   "phase": "C",
+   "element": "Al-Qur'an Hadis",
+   "text": "Membaca, menulis, dan membedakan huruf hijaiah bersambung; menjelaskan beberapa surah pendek dan hadis tentang berbuat baik kepada orang tua, guru, dan teman."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-C-02",
+   "phase": "C",
+   "element": "Akidah",
+   "text": "Menjelaskan dan meyakini beberapa asmaulhusna, iman kepada hari akhir, iman kepada qadā' dan qadar."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-C-03",
+   "phase": "C",
+   "element": "Akhlak",
+   "text": "Menerapkan akhlak terhadap Allah Swt. dengan berdoa dan bertawakal kepada-Nya, akhlak terhadap teman, tetangga, non-muslim, hewan, dan tumbuhan."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-C-04",
+   "phase": "C",
+   "element": "Fikih",
+   "text": "Menerapkan puasa wajib dan sunah, makanan minuman yang halal dan haram, zakat, infak, sedekah, dan wakaf."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAI-C-05",
+   "phase": "C",
+   "element": "Sejarah Peradaban Islam",
+   "text": "Menceritakan dan menjelaskan kisah Nabi Muhammad saw. periode Madinah dan khulafaurasyidin."
+  }
+ ]
+}

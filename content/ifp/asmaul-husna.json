@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema.json",
+  "id": "asmaul-husna",
+  "title": "Asmaulhusna",
+  "summary": "Pasangkan nama Allah dengan artinya.",
+  "subject": "pai",
+  "grades": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-PAI-K2-02",
+    "SIGRAK-SD-2026-R1-PAI-K4-02",
+    "SIGRAK-SD-2026-R1-PAI-K5-02",
+    "SIGRAK-SD-2026-R1-PAI-K6-02",
+    "SIGRAK-SMP-2026-R1-PAI-K7-03"
+  ],
+  "terms": [
+    {
+      "term": "Ar-Rahman",
+      "meaning": "Yang Maha Pengasih"
+    },
+    {
+      "term": "Ar-Rahim",
+      "meaning": "Yang Maha Penyayang"
+    },
+    {
+      "term": "As-Salam",
+      "meaning": "Yang Maha Memberi Kesejahteraan"
+    },
+    {
+      "term": "Al-Mu'min",
+      "meaning": "Yang Maha Memberi Keamanan"
+    },
+    {
+      "term": "Al-Gaffar",
+      "meaning": "Yang Maha Pengampun"
+    },
+    {
+      "term": "Al-Wahhab",
+      "meaning": "Yang Maha Pemberi Karunia"
+    },
+    {
+      "term": "Al-Fattah",
+      "meaning": "Yang Maha Pembuka"
+    },
+    {
+      "term": "Al-Latif",
+      "meaning": "Yang Mahalembut"
+    },
+    {
+      "term": "Al-Halim",
+      "meaning": "Yang Maha Penyantun"
+    },
+    {
+      "term": "Asy-Syakur",
+      "meaning": "Yang Maha Mensyukuri"
+    },
+    {
+      "term": "Al-Hakim",
+      "meaning": "Yang Mahabijaksana"
+    },
+    {
+      "term": "Al-Wadud",
+      "meaning": "Yang Maha Mengasihi"
+    },
+    {
+      "term": "Al-Hamid",
+      "meaning": "Yang Maha Terpuji"
+    },
+    {
+      "term": "Al-'Adl",
+      "meaning": "Yang Mahaadil"
+    },
+    {
+      "term": "As-Sabur",
+      "meaning": "Yang Mahasabar"
+    },
+    {
+      "term": "Al-'Alim",
+      "meaning": "Yang Maha Mengetahui"
+    },
+    {
+      "term": "Al-Bashir",
+      "meaning": "Yang Maha Melihat"
+    },
+    {
+      "term": "As-Sami'",
+      "meaning": "Yang Maha Mendengar"
+    }
+  ],
+  "status": "draft"
+}

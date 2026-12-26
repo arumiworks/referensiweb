@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "id": "asam-basa",
+  "title": "Laboratorium asam dan basa",
+  "summary": "Campurkan bahan rumah dan baca pH-nya dengan indikator.",
+  "subject": "ipa",
+  "grades": [
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K7-03"
+  ],
+  "lab": "ph",
+  "terms": [
+    {
+      "term": "asam",
+      "meaning": "zat dengan pH di bawah 7"
+    },
+    {
+      "term": "basa",
+      "meaning": "zat dengan pH di atas 7"
+    },
+    {
+      "term": "netral",
+      "meaning": "keadaan dengan pH 7"
+    },
+    {
+      "term": "indikator",
+      "meaning": "bahan yang berubah warna menurut pH"
+    },
+    {
+      "term": "lakmus",
+      "meaning": "kertas penguji yang merah dalam asam dan biru dalam basa"
+    },
+    {
+      "term": "netralisasi",
+      "meaning": "reaksi asam dan basa yang menghasilkan garam dan air"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Asam",
+      "items": [
+        "air jeruk nipis",
+        "cuka",
+        "asam lambung",
+        "air aki"
+      ]
+    },
+    {
+      "name": "Basa",
+      "items": [
+        "air sabun",
+        "larutan soda kue",
+        "obat mag",
+        "air kapur"
+      ]
+    }
+  ],
+  "note": "Percobaan di layar memakai nilai pH rata-rata. Jangan mencampur pembersih rumah tangga sungguhan.",
+  "status": "draft"
+}

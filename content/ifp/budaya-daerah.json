@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema.json",
+  "id": "budaya-daerah",
+  "title": "Keragaman budaya",
+  "summary": "Pasangkan tarian, rumah adat, dan pakaian dengan daerahnya.",
+  "subject": "ips",
+  "grades": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K4-07",
+    "SIGRAK-SD-2026-R1-PP-K5-03",
+    "SIGRAK-SMP-2026-R1-IPS-K8-05",
+    "SIGRAK-SMP-2026-R1-PP-K7-04",
+    "SIGRAK-SD-2026-R1-PP-K6-05"
+  ],
+  "terms": [
+    {
+      "term": "Saman",
+      "meaning": "tarian duduk berbaris dari Aceh"
+    },
+    {
+      "term": "Kecak",
+      "meaning": "tarian dengan seruan \"cak\" dari Bali"
+    },
+    {
+      "term": "Piring",
+      "meaning": "tarian membawa piring dari Sumatera Barat"
+    },
+    {
+      "term": "Reog",
+      "meaning": "pertunjukan topeng besar dari Ponorogo"
+    },
+    {
+      "term": "Tor-tor",
+      "meaning": "tarian dari Batak, Sumatera Utara"
+    },
+    {
+      "term": "Gadang",
+      "meaning": "rumah adat Minangkabau beratap seperti tanduk"
+    },
+    {
+      "term": "Tongkonan",
+      "meaning": "rumah adat Toraja"
+    },
+    {
+      "term": "Honai",
+      "meaning": "rumah adat bulat dari Papua"
+    },
+    {
+      "term": "Joglo",
+      "meaning": "rumah adat Jawa"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Tari",
+      "items": [
+        "Saman",
+        "Kecak",
+        "Jaipong",
+        "Pendet"
+      ]
+    },
+    {
+      "name": "Rumah adat",
+      "items": [
+        "Tongkonan",
+        "Honai",
+        "Joglo",
+        "Lamin"
+      ]
+    },
+    {
+      "name": "Makanan khas",
+      "items": [
+        "rendang",
+        "papeda",
+        "gudeg",
+        "pempek"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Papeda adalah makanan khas",
+      "options": [
+        "Papua dan Maluku",
+        "Jawa Barat",
+        "Aceh",
+        "Lampung"
+      ]
+    }
+  ],
+  "status": "draft"
+}

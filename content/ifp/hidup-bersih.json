@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema.json",
+  "id": "hidup-bersih",
+  "title": "Hidup bersih dan sehat",
+  "summary": "Biasakan cuci tangan, sikat gigi, dan 3M.",
+  "subject": "pjok",
+  "grades": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-PJOK-K1-05",
+    "SIGRAK-SD-2026-R1-PJOK-K4-05",
+    "SIGRAK-SD-2026-R1-PJOK-K5-04",
+    "SIGRAK-SD-2026-R1-PAI-K2-03",
+    "SIGRAK-SD-2026-R1-BIG-K6-02",
+    "SIGRAK-SD-2026-R1-BIN-K1-03"
+  ],
+  "sequences": [
+    {
+      "title": "Mencuci tangan",
+      "steps": [
+        "basahi tangan",
+        "pakai sabun",
+        "gosok sela jari",
+        "bilas",
+        "keringkan"
+      ]
+    },
+    {
+      "title": "Menggosok gigi",
+      "steps": [
+        "siapkan sikat",
+        "beri pasta gigi",
+        "sikat semua sisi",
+        "sikat lidah pelan",
+        "berkumur"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "Mencegah demam berdarah",
+      "items": [
+        "menguras bak mandi",
+        "menutup tempat air",
+        "mendaur ulang barang bekas"
+      ]
+    },
+    {
+      "name": "Mengundang nyamuk",
+      "items": [
+        "membiarkan ban berisi air",
+        "menggantung baju kotor",
+        "tidak menguras vas"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Nyamuk penyebar demam berdarah",
+      "options": [
+        "Aedes aegypti",
+        "Anopheles",
+        "Culex",
+        "kutu busuk"
+      ]
+    },
+    {
+      "q": "Waktu menyikat gigi yang dianjurkan",
+      "options": [
+        "setelah sarapan dan sebelum tidur",
+        "sekali seminggu",
+        "saat sakit gigi",
+        "siang saja"
+      ]
+    },
+    {
+      "q": "Menutup mulut saat batuk sebaiknya dengan",
+      "options": [
+        "siku bagian dalam atau tisu",
+        "telapak tangan",
+        "buku teman",
+        "tidak perlu"
+      ]
+    }
+  ],
+  "status": "draft"
+}

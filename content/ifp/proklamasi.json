@@ -1,0 +1,89 @@
+{
+  "$schema": "../schema.json",
+  "id": "proklamasi",
+  "title": "Menuju proklamasi",
+  "summary": "Urutkan peristiwa dan kenali tokohnya.",
+  "subject": "ips",
+  "grades": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K6-03",
+    "SIGRAK-SMP-2026-R1-PP-K7-05",
+    "SIGRAK-SMP-2026-R1-PP-K7-01"
+  ],
+  "sequences": [
+    {
+      "title": "Peristiwa 1945",
+      "steps": [
+        "BPUPK bersidang pertama 29 Mei",
+        "Pidato Soekarno 1 Juni",
+        "PPKI dibentuk Agustus",
+        "Jepang menyerah 15 Agustus",
+        "Peristiwa Rengasdengklok 16 Agustus",
+        "Proklamasi 17 Agustus",
+        "UUD disahkan 18 Agustus"
+      ]
+    },
+    {
+      "title": "Tonggak kebangsaan",
+      "steps": [
+        "Budi Utomo 1908",
+        "Sumpah Pemuda 1928",
+        "Proklamasi 1945",
+        "Konferensi Meja Bundar 1949"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Soekarno",
+      "meaning": "pembaca teks proklamasi dan presiden pertama"
+    },
+    {
+      "term": "Hatta",
+      "meaning": "wakil presiden pertama"
+    },
+    {
+      "term": "Sayuti Melik",
+      "meaning": "pengetik naskah proklamasi"
+    },
+    {
+      "term": "Fatmawati",
+      "meaning": "penjahit bendera pusaka"
+    },
+    {
+      "term": "Laksamana Maeda",
+      "meaning": "pemilik rumah tempat naskah dirumuskan"
+    },
+    {
+      "term": "Radjiman",
+      "meaning": "ketua BPUPK"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Naskah proklamasi dibacakan pada pukul",
+      "options": [
+        "10.00",
+        "06.00",
+        "12.00",
+        "17.00"
+      ]
+    },
+    {
+      "q": "Proklamasi dibacakan di",
+      "options": [
+        "Jalan Pegangsaan Timur 56",
+        "Rengasdengklok",
+        "Istana Bogor",
+        "Lapangan Ikada"
+      ]
+    }
+  ],
+  "status": "draft"
+}

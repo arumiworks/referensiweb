@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema.json",
+  "id": "internet-benda",
+  "title": "Internet untuk segala",
+  "summary": "Kenali sensor, aktuator, dan cara benda terhubung.",
+  "subject": "informatika",
+  "grades": [
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-KKA-K7-06",
+    "SIGRAK-SMP-2026-R1-KKA-K8-02",
+    "SIGRAK-SMP-2026-R1-INF-K8-01"
+  ],
+  "terms": [
+    {
+      "term": "sensor",
+      "meaning": "bagian yang menangkap keadaan sekitar"
+    },
+    {
+      "term": "aktuator",
+      "meaning": "bagian yang bergerak atau bertindak"
+    },
+    {
+      "term": "mikrokontroler",
+      "meaning": "komputer kecil pengendali alat"
+    },
+    {
+      "term": "Arduino",
+      "meaning": "papan mikrokontroler yang banyak dipakai belajar"
+    },
+    {
+      "term": "servo",
+      "meaning": "motor yang bisa diatur sudut putarnya"
+    },
+    {
+      "term": "LED",
+      "meaning": "lampu kecil hemat energi"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Sensor",
+      "items": [
+        "suhu",
+        "cahaya",
+        "gerak",
+        "kelembapan"
+      ]
+    },
+    {
+      "name": "Aktuator",
+      "items": [
+        "motor",
+        "lampu",
+        "sirene",
+        "pompa air"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Cara kerja penyiram otomatis",
+      "steps": [
+        "sensor membaca tanah kering",
+        "data dikirim ke mikrokontroler",
+        "program memutuskan",
+        "pompa menyala",
+        "tanah basah dan pompa mati"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Lampu jalan yang menyala saat gelap memakai sensor",
+      "options": [
+        "cahaya",
+        "suara",
+        "berat",
+        "warna"
+      ]
+    },
+    {
+      "q": "Pintu otomatis minimarket memakai sensor",
+      "options": [
+        "gerak",
+        "rasa",
+        "kelembapan",
+        "bau"
+      ]
+    }
+  ],
+  "status": "draft"
+}

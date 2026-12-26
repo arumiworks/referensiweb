@@ -1,0 +1,396 @@
+{
+ "code": "INF",
+ "name": "Informatika",
+ "kind": "wajib",
+ "levels": [
+  "smp",
+  "mts"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K7-01",
+   "subject": "INF",
+   "grade": 7,
+   "semester": 1,
+   "title": "Berpikir Komputasional dalam Kehidupan Sehari-hari",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan empat fondasi berpikir komputasional: dekomposisi, pengenalan pola, abstraksi, dan algoritma.",
+    "Murid mampu memecah masalah sehari-hari menjadi bagian-bagian yang lebih kecil.",
+    "Murid mampu menyusun langkah penyelesaian masalah secara runtut."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K7-02",
+   "subject": "INF",
+   "grade": 7,
+   "semester": 1,
+   "title": "Komponen, Fungsi, dan Cara Kerja Komputer",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menyebutkan komponen perangkat keras komputer beserta fungsinya.",
+    "Murid mampu menjelaskan peran perangkat lunak dan sistem operasi.",
+    "Murid mampu mendeskripsikan alur kerja komputer dari masukan, pemrosesan, penyimpanan, sampai keluaran."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K7-03",
+   "subject": "INF",
+   "grade": 7,
+   "semester": 1,
+   "title": "Mesin Pencari dan Kredibilitas Informasi",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan cara kerja mesin pencari di internet.",
+    "Murid mampu menggunakan kata kunci yang tepat untuk menemukan informasi.",
+    "Murid mampu menilai kualitas informasi dan kredibilitas sumber informasi digital."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K7-04",
+   "subject": "INF",
+   "grade": 7,
+   "semester": 1,
+   "title": "Pengolah Dokumen",
+   "hours": 8,
+   "goals": [
+    "Murid mampu membuat dokumen dengan aplikasi pengolah dokumen.",
+    "Murid mampu memformat teks, paragraf, dan halaman dokumen.",
+    "Murid mampu menyisipkan tabel dan gambar ke dalam dokumen."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K7-05",
+   "subject": "INF",
+   "grade": 7,
+   "semester": 2,
+   "title": "Himpunan Data Terstruktur",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengenali himpunan data terstruktur dalam kehidupan sehari-hari.",
+    "Murid mampu membedakan data terstruktur dan data tidak terstruktur.",
+    "Murid mampu menyajikan data sederhana dalam bentuk tabel."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K7-06",
+   "subject": "INF",
+   "grade": 7,
+   "semester": 2,
+   "title": "Lembar Kerja Pengolah Data",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan konsep lembar kerja: sel, baris, kolom, dan rentang.",
+    "Murid mampu memasukkan dan memformat data pada lembar kerja.",
+    "Murid mampu menggunakan rumus aritmetika sederhana pada lembar kerja."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01",
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K7-07",
+   "subject": "INF",
+   "grade": 7,
+   "semester": 2,
+   "title": "Kata Sandi Aman dan Rekam Jejak Digital",
+   "hours": 10,
+   "goals": [
+    "Murid mampu membuat kata sandi yang aman.",
+    "Murid mampu menjelaskan pentingnya menjaga rekam jejak digital.",
+    "Murid mampu memilah informasi yang bersifat privat dan publik."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K7-08",
+   "subject": "INF",
+   "grade": 7,
+   "semester": 2,
+   "title": "Instruksi dan Pseudocode Sederhana",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menuliskan instruksi dengan kosakata terbatas atau simbol.",
+    "Murid mampu menuliskan algoritma sederhana dalam format pseudocode.",
+    "Murid mampu menguji urutan instruksi dan memperbaikinya."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K8-01",
+   "subject": "INF",
+   "grade": 8,
+   "semester": 1,
+   "title": "Jaringan Lokal dan Internet",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan konsep jaringan lokal dan internet.",
+    "Murid mampu membedakan konektivitas kabel dan nirkabel.",
+    "Murid mampu menjelaskan penerapan jaringan dalam kehidupan sehari-hari."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K8-02",
+   "subject": "INF",
+   "grade": 8,
+   "semester": 1,
+   "title": "Media Pers Digital, Fakta, Opini, dan Hoaks",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengenal ekosistem media pers digital.",
+    "Murid mampu membedakan fakta, opini, dan hoaks.",
+    "Murid mampu memeriksa kebenaran informasi sebelum membagikannya."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K8-03",
+   "subject": "INF",
+   "grade": 8,
+   "semester": 1,
+   "title": "Berpikir Komputasional untuk Data Berstruktur",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menerapkan berpikir komputasional pada persoalan dengan himpunan data berstruktur sederhana.",
+    "Murid mampu menjelaskan cara mencari data pada himpunan data bervolume kecil.",
+    "Murid mampu mengurutkan data dengan langkah yang runtut."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K8-04",
+   "subject": "INF",
+   "grade": 8,
+   "semester": 1,
+   "title": "Rumus dan Fungsi Lembar Kerja",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menggunakan fungsi statistik dasar pada lembar kerja.",
+    "Murid mampu menggunakan referensi sel relatif dan absolut.",
+    "Murid mampu menggunakan fungsi logika sederhana untuk mengolah data."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01",
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K8-05",
+   "subject": "INF",
+   "grade": 8,
+   "semester": 2,
+   "title": "Presentasi Digital",
+   "hours": 8,
+   "goals": [
+    "Murid mampu membuat salindia dengan aplikasi presentasi.",
+    "Murid mampu menata teks, gambar, dan grafik agar salindia mudah dipahami.",
+    "Murid mampu menyampaikan presentasi dengan runtut."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K8-06",
+   "subject": "INF",
+   "grade": 8,
+   "semester": 2,
+   "title": "Pseudocode dengan Percabangan dan Perulangan",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menuliskan percabangan dalam pseudocode.",
+    "Murid mampu menuliskan perulangan dalam pseudocode.",
+    "Murid mampu menelusuri jalannya pseudocode untuk memeriksa hasilnya."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K8-07",
+   "subject": "INF",
+   "grade": 8,
+   "semester": 2,
+   "title": "Ruang Publik Virtual, Toleransi, dan Empati",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengenali jenis ruang publik virtual.",
+    "Murid mampu menerapkan toleransi dan empati saat berinteraksi di dunia digital.",
+    "Murid mampu menjelaskan dampak perundungan digital dan cara menghadapinya."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K8-08",
+   "subject": "INF",
+   "grade": 8,
+   "semester": 2,
+   "title": "Menyajikan dan Membaca Data dengan Grafik",
+   "hours": 10,
+   "goals": [
+    "Murid mampu memilih jenis grafik yang sesuai dengan data.",
+    "Murid mampu membuat grafik dari data pada lembar kerja.",
+    "Murid mampu menarik kesimpulan sederhana dari data yang disajikan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K9-01",
+   "subject": "INF",
+   "grade": 9,
+   "semester": 1,
+   "title": "Berpikir Komputasional untuk Masalah Komputasi",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menerapkan berpikir komputasional pada masalah komputasi.",
+    "Murid mampu memodelkan hubungan antarobjek dengan graf sederhana.",
+    "Murid mampu membandingkan beberapa cara penyelesaian dan memilih yang paling efisien."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K9-02",
+   "subject": "INF",
+   "grade": 9,
+   "semester": 1,
+   "title": "Produksi Konten Digital",
+   "hours": 10,
+   "goals": [
+    "Murid mampu merencanakan konten digital sesuai tujuan dan sasaran.",
+    "Murid mampu memanfaatkan perangkat teknologi digital untuk memproduksi konten.",
+    "Murid mampu menilai dan memperbaiki konten yang dibuat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K9-03",
+   "subject": "INF",
+   "grade": 9,
+   "semester": 1,
+   "title": "Diseminasi Konten Digital",
+   "hours": 8,
+   "goals": [
+    "Murid mampu memilih saluran yang tepat untuk menyebarkan konten digital.",
+    "Murid mampu menghargai hak cipta saat menyebarkan konten.",
+    "Murid mampu menyebarkan konten dengan memperhatikan etika dan keamanan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K9-04",
+   "subject": "INF",
+   "grade": 9,
+   "semester": 1,
+   "title": "Pseudocode untuk Mengolah Data",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menuliskan pseudocode untuk mengolah himpunan data sederhana.",
+    "Murid mampu menggabungkan urutan, percabangan, dan perulangan dalam satu solusi.",
+    "Murid mampu menguji pseudocode dengan beberapa contoh data."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K9-05",
+   "subject": "INF",
+   "grade": 9,
+   "semester": 2,
+   "title": "Keamanan Perangkat dari Malware",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menyebutkan jenis malware dan cara penyebarannya.",
+    "Murid mampu menerapkan langkah pengamanan perangkat dari malware.",
+    "Murid mampu mengenali tanda perangkat yang terkena malware."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K9-06",
+   "subject": "INF",
+   "grade": 9,
+   "semester": 2,
+   "title": "Data Pribadi, Identitas Digital, dan Kesadaran Penuh",
+   "hours": 8,
+   "goals": [
+    "Murid mampu melindungi data pribadi dan identitas digital.",
+    "Murid mampu mengatur privasi akun dan aplikasi.",
+    "Murid mampu menggunakan teknologi digital dengan kesadaran penuh (mindfulness)."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-INF-K9-07",
+   "subject": "INF",
+   "grade": 9,
+   "semester": 2,
+   "title": "Proyek Mengolah Data untuk Masalah Sehari-hari",
+   "hours": 12,
+   "goals": [
+    "Murid mampu merumuskan masalah sehari-hari yang dapat diselesaikan dengan data.",
+    "Murid mampu mengolah data dengan lembar kerja untuk menyelesaikan masalah.",
+    "Murid mampu menyajikan hasil pengolahan data dengan aplikasi presentasi."
+   ],
+   "outcomes": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01",
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01",
+   "phase": "D",
+   "element": "Berpikir Komputasional",
+   "text": "Menerapkan berpikir komputasional untuk problem dalam kehidupan sehari-hari maupun dalam menghadapi masalah komputasi; memahami konsep himpunan data terstruktur dalam kehidupan sehari-hari; memahami konsep lembar kerja pengolah data; menerapkan berpikir komputasional dalam menyelesaikan persoalan yang mengandung himpunan data berstruktur sederhana dengan volume kecil; serta menuliskan sekumpulan instruksi dengan menggunakan sekumpulan kosakata terbatas atau simbol dalam format pseudocode."
+  },
+  {
+   "code": "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02",
+   "phase": "D",
+   "element": "Literasi Digital",
+   "text": "Memahami cara kerja dan penggunaan mesin pencari di internet; mengetahui kualitas informasi dan kredibilitas sumber informasi digital; mengenal ekosistem media pers digital; membedakan fakta, opini, dan hoaks; memahami pemanfaatan perangkat teknologi pengolah dokumen, lembar kerja, dan presentasi; mampu mendeskripsikan komponen, fungsi, dan cara kerja komputer; memahami konsep dan penerapan konektivitas jaringan lokal dan internet baik kabel maupun nirkabel; mengetahui jenis ruang publik virtual; memahami pemanfaatan perangkat teknologi digital untuk produksi dan diseminasi konten; memahami pentingnya menjaga rekam jejak digital, mengamalkan toleransi dan empati di dunia digital, memahami dampak perundungan digital, membuat kata sandi yang aman; memahami pengamanan perangkat dari berbagai jenis malware, memilah informasi yang bersifat privat dan publik, melindungi data pribadi dan identitas digital serta memiliki kesadaran penuh (mindfulness) dalam dunia digital."
+  }
+ ]
+}

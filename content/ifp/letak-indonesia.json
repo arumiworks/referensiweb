@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema.json",
+  "id": "letak-indonesia",
+  "title": "Letak Indonesia",
+  "summary": "Pahami letak geografis dan astronomis Indonesia.",
+  "subject": "ips",
+  "grades": [
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K5-01",
+    "SIGRAK-SMP-2026-R1-IPS-K7-02"
+  ],
+  "questions": [
+    {
+      "q": "Dua benua yang mengapit Indonesia",
+      "options": [
+        "Asia dan Australia",
+        "Asia dan Afrika",
+        "Eropa dan Asia",
+        "Amerika dan Australia"
+      ]
+    },
+    {
+      "q": "Dua samudra yang mengapit Indonesia",
+      "options": [
+        "Hindia dan Pasifik",
+        "Atlantik dan Hindia",
+        "Arktik dan Pasifik",
+        "Atlantik dan Arktik"
+      ]
+    },
+    {
+      "q": "Letak astronomis Indonesia kira-kira",
+      "options": [
+        "6° LU sampai 11° LS dan 95° BT sampai 141° BT",
+        "6° LS sampai 11° LU dan 95° BB sampai 141° BB",
+        "23° LU sampai 23° LS",
+        "0° sampai 90° BT"
+      ]
+    },
+    {
+      "q": "Kota yang dilewati garis khatulistiwa",
+      "options": [
+        "Pontianak",
+        "Surabaya",
+        "Denpasar",
+        "Medan"
+      ]
+    },
+    {
+      "q": "Jumlah zona waktu di Indonesia",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ]
+    },
+    {
+      "q": "Pukul 10.00 WIB sama dengan",
+      "options": [
+        "11.00 WITA",
+        "09.00 WITA",
+        "10.00 WIT",
+        "13.00 WIT"
+      ]
+    },
+    {
+      "q": "Garis yang membedakan sebaran hewan di Indonesia bagian barat dan tengah",
+      "options": [
+        "garis Wallace",
+        "garis Khatulistiwa",
+        "garis bujur nol",
+        "garis pantai"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "Waktu Indonesia Barat",
+      "items": [
+        "Aceh",
+        "Jakarta",
+        "Pontianak"
+      ]
+    },
+    {
+      "name": "Waktu Indonesia Tengah",
+      "items": [
+        "Bali",
+        "Makassar",
+        "Samarinda"
+      ]
+    },
+    {
+      "name": "Waktu Indonesia Timur",
+      "items": [
+        "Ambon",
+        "Jayapura",
+        "Ternate"
+      ]
+    }
+  ],
+  "status": "draft"
+}

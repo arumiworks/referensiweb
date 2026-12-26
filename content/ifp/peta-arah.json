@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema.json",
+  "id": "peta-arah",
+  "title": "Peta dan arah mata angin",
+  "summary": "Baca legenda, arah, dan bagian peta.",
+  "subject": "ips",
+  "grades": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K4-03",
+    "SIGRAK-SMP-2026-R1-IPS-K7-02",
+    "SIGRAK-SD-2026-R1-IPAS-K3-07"
+  ],
+  "terms": [
+    {
+      "term": "legenda",
+      "meaning": "keterangan arti simbol di peta"
+    },
+    {
+      "term": "skala",
+      "meaning": "perbandingan jarak di peta dengan jarak sebenarnya"
+    },
+    {
+      "term": "orientasi",
+      "meaning": "penunjuk arah utara pada peta"
+    },
+    {
+      "term": "atlas",
+      "meaning": "kumpulan peta dalam bentuk buku"
+    },
+    {
+      "term": "globe",
+      "meaning": "tiruan bola Bumi"
+    },
+    {
+      "term": "inset",
+      "meaning": "peta kecil yang menunjukkan letak wilayah"
+    },
+    {
+      "term": "kontur",
+      "meaning": "garis yang menghubungkan tempat dengan ketinggian sama"
+    },
+    {
+      "term": "denah",
+      "meaning": "gambar letak suatu tempat dalam wilayah sempit"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Matahari terbit dari arah",
+      "options": [
+        "timur",
+        "barat",
+        "utara",
+        "selatan"
+      ]
+    },
+    {
+      "q": "Menghadap utara, tangan kananmu menunjuk",
+      "options": [
+        "timur",
+        "barat",
+        "selatan",
+        "utara"
+      ]
+    },
+    {
+      "q": "Warna biru di peta umumnya berarti",
+      "options": [
+        "perairan",
+        "gunung",
+        "jalan",
+        "hutan"
+      ]
+    }
+  ],
+  "status": "draft"
+}

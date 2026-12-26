@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema.json",
+  "id": "banding-bilangan",
+  "title": "Lebih banyak atau lebih sedikit",
+  "summary": "Bandingkan dua bilangan sampai 20.",
+  "subject": "matematika",
+  "grades": [
+    1
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K1-01",
+    "SIGRAK-SD-2026-R1-MTK-K1-05"
+  ],
+  "generator": "compare-20",
+  "status": "draft"
+}

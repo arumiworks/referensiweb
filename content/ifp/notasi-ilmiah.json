@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema.json",
+  "id": "notasi-ilmiah",
+  "title": "Notasi ilmiah",
+  "summary": "Tulis bilangan yang sangat besar dengan ringkas.",
+  "subject": "matematika",
+  "grades": [
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-MTK-K8-02"
+  ],
+  "generator": "scientific",
+  "status": "draft"
+}

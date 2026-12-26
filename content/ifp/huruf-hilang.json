@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema.json",
+  "id": "huruf-hilang",
+  "title": "Huruf yang hilang",
+  "summary": "Lengkapi nama benda yang satu hurufnya hilang.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    0,
+    1,
+    2
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIN-K1-02",
+    "SIGRAK-SD-2026-R1-BIN-K1-08"
+  ],
+  "questions": [
+    {
+      "q": "k_cing",
+      "options": [
+        "u",
+        "a",
+        "o",
+        "i"
+      ]
+    },
+    {
+      "q": "_yam",
+      "options": [
+        "a",
+        "i",
+        "u",
+        "e"
+      ]
+    },
+    {
+      "q": "bu_u",
+      "options": [
+        "k",
+        "t",
+        "s",
+        "r"
+      ]
+    },
+    {
+      "q": "sep_da",
+      "options": [
+        "e",
+        "a",
+        "i",
+        "o"
+      ]
+    },
+    {
+      "q": "pi_ang",
+      "options": [
+        "s",
+        "t",
+        "r",
+        "l"
+      ]
+    },
+    {
+      "q": "me_a",
+      "options": [
+        "j",
+        "s",
+        "k",
+        "t"
+      ]
+    },
+    {
+      "q": "kelin_i",
+      "options": [
+        "c",
+        "s",
+        "t",
+        "k"
+      ]
+    },
+    {
+      "q": "pa_ung",
+      "options": [
+        "y",
+        "l",
+        "g",
+        "r"
+      ]
+    },
+    {
+      "q": "se_atu",
+      "options": [
+        "p",
+        "b",
+        "m",
+        "t"
+      ]
+    },
+    {
+      "q": "gaj_h",
+      "options": [
+        "a",
+        "e",
+        "i",
+        "u"
+      ]
+    }
+  ],
+  "status": "draft"
+}

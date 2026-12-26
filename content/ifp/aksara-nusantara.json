@@ -1,0 +1,85 @@
+{
+  "$schema": "../schema.json",
+  "id": "aksara-nusantara",
+  "title": "Aksara Nusantara",
+  "summary": "Kenali aksara daerah dan wilayah asalnya.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K4-07",
+    "SIGRAK-SMP-2026-R1-PP-K8-06"
+  ],
+  "terms": [
+    {
+      "term": "Hanacaraka",
+      "meaning": "aksara Jawa, dibuka dengan ha na ca ra ka"
+    },
+    {
+      "term": "Lontara",
+      "meaning": "aksara Bugis dan Makassar"
+    },
+    {
+      "term": "Kaganga",
+      "meaning": "aksara dari Sumatra bagian selatan"
+    },
+    {
+      "term": "Pegon",
+      "meaning": "huruf Arab untuk menulis bahasa Jawa atau Sunda"
+    },
+    {
+      "term": "Jawi",
+      "meaning": "huruf Arab untuk menulis bahasa Melayu"
+    },
+    {
+      "term": "Surat Batak",
+      "meaning": "aksara dari Sumatra Utara"
+    },
+    {
+      "term": "Aksara Bali",
+      "meaning": "aksara yang dekat dengan aksara Jawa dan dipakai di Bali"
+    },
+    {
+      "term": "Aksara Sunda",
+      "meaning": "aksara baku untuk bahasa Sunda"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Jumlah aksara dasar Jawa (carakan)",
+      "options": [
+        "20",
+        "26",
+        "33",
+        "10"
+      ]
+    },
+    {
+      "q": "Bahan tulis naskah lama di Bali dan Jawa",
+      "options": [
+        "daun lontar",
+        "plastik",
+        "kaca",
+        "wol"
+      ]
+    },
+    {
+      "q": "Bacaan baris pertama carakan",
+      "options": [
+        "ha na ca ra ka",
+        "da ta sa wa la",
+        "pa dha ja ya nya",
+        "ma ga ba tha nga"
+      ]
+    }
+  ],
+  "note": "Bentuk huruf belum ditampilkan. Tambahkan contoh tulisan dari buku bahasa daerah di sekolahmu.",
+  "status": "draft"
+}

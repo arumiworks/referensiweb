@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema.json",
+  "id": "sudut-segitiga",
+  "title": "Sudut dalam segitiga",
+  "summary": "Cari sudut ketiga karena jumlah sudut segitiga 180 derajat.",
+  "subject": "matematika",
+  "grades": [
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-MTK-K7-06"
+  ],
+  "generator": "triangle-angle",
+  "status": "draft"
+}

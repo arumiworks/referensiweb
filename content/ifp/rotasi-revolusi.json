@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema.json",
+  "id": "rotasi-revolusi",
+  "title": "Rotasi dan revolusi Bumi",
+  "summary": "Bedakan akibat putaran Bumi pada poros dan pada orbitnya.",
+  "subject": "ipas",
+  "grades": [
+    6,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K6-06",
+    "SIGRAK-SMP-2026-R1-IPA-K9-08"
+  ],
+  "terms": [
+    {
+      "term": "rotasi",
+      "meaning": "perputaran benda langit pada porosnya"
+    },
+    {
+      "term": "revolusi",
+      "meaning": "perputaran benda langit mengelilingi benda lain"
+    },
+    {
+      "term": "poros",
+      "meaning": "garis khayal tempat Bumi berputar"
+    },
+    {
+      "term": "orbit",
+      "meaning": "lintasan benda langit"
+    },
+    {
+      "term": "gravitasi",
+      "meaning": "gaya tarik yang menjaga planet tetap di lintasannya"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Akibat rotasi Bumi",
+      "items": [
+        "siang dan malam",
+        "perbedaan waktu",
+        "Matahari tampak bergerak"
+      ]
+    },
+    {
+      "name": "Akibat revolusi Bumi",
+      "items": [
+        "pergantian musim",
+        "perbedaan panjang siang",
+        "perubahan rasi bintang"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Lama rotasi Bumi kira-kira",
+      "options": [
+        "24 jam",
+        "30 hari",
+        "12 jam",
+        "365 hari"
+      ]
+    },
+    {
+      "q": "Lama revolusi Bumi kira-kira",
+      "options": [
+        "365 hari",
+        "24 jam",
+        "30 hari",
+        "100 hari"
+      ]
+    }
+  ],
+  "status": "draft"
+}

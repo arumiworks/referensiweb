@@ -1,0 +1,17 @@
+{
+  "$schema": "../schema.json",
+  "id": "nilai-tempat",
+  "title": "Nilai tempat",
+  "summary": "Temukan angka yang menempati ribuan, ratusan, puluhan, atau satuan.",
+  "subject": "matematika",
+  "grades": [
+    3,
+    4
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K3-01",
+    "SIGRAK-SD-2026-R1-MTK-K4-01"
+  ],
+  "generator": "place-value",
+  "status": "draft"
+}

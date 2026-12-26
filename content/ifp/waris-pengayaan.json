@@ -1,0 +1,73 @@
+{
+  "$schema": "../schema.json",
+  "id": "waris-pengayaan",
+  "title": "Pembagian waris",
+  "summary": "Pengayaan: kenali bagian tetap dalam hukum waris Islam.",
+  "subject": "pai",
+  "grades": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "topics": [
+    "SIGRAK-MTS-2026-R1-FIK-K9-08"
+  ],
+  "terms": [
+    {
+      "term": "Istri tanpa anak",
+      "meaning": "seperempat, bertambah karena pewaris tidak punya anak"
+    },
+    {
+      "term": "Istri dengan anak",
+      "meaning": "seperdelapan"
+    },
+    {
+      "term": "Suami tanpa anak",
+      "meaning": "setengah, bertambah karena pewaris tidak punya anak"
+    },
+    {
+      "term": "Suami dengan anak",
+      "meaning": "seperempat, berkurang karena pewaris punya anak"
+    },
+    {
+      "term": "Satu anak perempuan tanpa anak laki-laki",
+      "meaning": "setengah untuk anak tunggal perempuan"
+    },
+    {
+      "term": "Ibu dengan anak pewaris",
+      "meaning": "seperenam"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Sebelum harta dibagi, yang didahulukan",
+      "options": [
+        "biaya jenazah, utang, dan wasiat",
+        "pesta",
+        "membagi rata",
+        "menjual rumah"
+      ]
+    },
+    {
+      "q": "Batas wasiat paling banyak",
+      "options": [
+        "1/3 harta",
+        "1/2 harta",
+        "seluruh harta",
+        "1/8 harta"
+      ]
+    },
+    {
+      "q": "Ahli waris yang mendapat sisa disebut",
+      "options": [
+        "asabah",
+        "mustahik",
+        "amil",
+        "wali"
+      ]
+    }
+  ],
+  "note": "Hanya untuk latihan. Kasus nyata perlu dibahas dengan ahli waris dan ulama atau pengadilan agama.",
+  "status": "draft"
+}

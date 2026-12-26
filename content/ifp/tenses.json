@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema.json",
+  "id": "tenses",
+  "title": "Tense terminal",
+  "summary": "Pilih bentuk waktu yang sesuai dengan keterangannya.",
+  "subject": "bahasa-inggris",
+  "grades": [
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-BIG-K7-03",
+    "SIGRAK-SMP-2026-R1-BIG-K8-02",
+    "SIGRAK-SMP-2026-R1-BIG-K9-02"
+  ],
+  "groups": [
+    {
+      "name": "Now",
+      "items": [
+        "I am reading",
+        "She is cooking",
+        "They are playing"
+      ]
+    },
+    {
+      "name": "Every day",
+      "items": [
+        "I read",
+        "She cooks",
+        "They play"
+      ]
+    },
+    {
+      "name": "Yesterday",
+      "items": [
+        "I read a book last night",
+        "She cooked",
+        "They played"
+      ]
+    },
+    {
+      "name": "Tomorrow",
+      "items": [
+        "I will read",
+        "She will cook",
+        "They are going to play"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "She … TV now.",
+      "options": [
+        "is watching",
+        "watches",
+        "watched",
+        "will watch"
+      ]
+    },
+    {
+      "q": "They … football every Sunday.",
+      "options": [
+        "play",
+        "plays",
+        "playing",
+        "played"
+      ]
+    },
+    {
+      "q": "I … my grandmother tomorrow.",
+      "options": [
+        "will visit",
+        "visited",
+        "visits",
+        "am visited"
+      ]
+    },
+    {
+      "q": "He … his homework an hour ago.",
+      "options": [
+        "finished",
+        "finishes",
+        "finish",
+        "will finish"
+      ]
+    },
+    {
+      "q": "Water … at 100 °C.",
+      "options": [
+        "boils",
+        "boil",
+        "is boiling now",
+        "boiled tomorrow"
+      ]
+    },
+    {
+      "q": "Look! The baby …",
+      "options": [
+        "is sleeping",
+        "sleeps every day",
+        "slept",
+        "sleep"
+      ]
+    }
+  ],
+  "status": "draft"
+}

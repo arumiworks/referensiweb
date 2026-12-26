@@ -1,0 +1,17 @@
+{
+  "$schema": "../schema.json",
+  "id": "garis-bilangan",
+  "title": "Garis bilangan",
+  "summary": "Lompat di garis bilangan untuk memahami tambah dan kurang bilangan bulat.",
+  "subject": "matematika",
+  "grades": [
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-MTK-K7-01"
+  ],
+  "lab": "number-line",
+  "generator": "integers",
+  "status": "draft"
+}

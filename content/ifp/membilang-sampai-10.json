@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema.json",
+  "id": "membilang-sampai-10",
+  "title": "Membilang sampai 10",
+  "summary": "Hitung gambar yang muncul, lalu pilih bilangannya.",
+  "subject": "matematika",
+  "grades": [
+    0,
+    1
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K1-01"
+  ],
+  "generator": "count-10",
+  "status": "draft"
+}

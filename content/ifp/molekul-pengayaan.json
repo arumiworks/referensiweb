@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema.json",
+  "id": "molekul-pengayaan",
+  "title": "Atom dan bentuk molekul",
+  "summary": "Pengayaan: cocokkan molekul dengan bentuknya.",
+  "subject": "ipa",
+  "grades": [
+    10,
+    11
+  ],
+  "topics": [],
+  "terms": [
+    {
+      "term": "CO₂",
+      "meaning": "molekul berbentuk garis lurus"
+    },
+    {
+      "term": "H₂O",
+      "meaning": "molekul berbentuk sudut"
+    },
+    {
+      "term": "NH₃",
+      "meaning": "molekul berbentuk piramida segitiga"
+    },
+    {
+      "term": "CH₄",
+      "meaning": "molekul berbentuk tetrahedral"
+    },
+    {
+      "term": "BF₃",
+      "meaning": "molekul berbentuk segitiga datar"
+    },
+    {
+      "term": "SF₆",
+      "meaning": "molekul berbentuk oktahedral"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Ikatan karena pemakaian elektron bersama",
+      "options": [
+        "kovalen",
+        "ion",
+        "logam",
+        "hidrogen"
+      ]
+    },
+    {
+      "q": "Ikatan pada NaCl",
+      "options": [
+        "ion",
+        "kovalen",
+        "logam",
+        "van der Waals"
+      ]
+    },
+    {
+      "q": "Partikel yang mengelilingi inti atom",
+      "options": [
+        "elektron",
+        "proton",
+        "neutron",
+        "foton"
+      ]
+    },
+    {
+      "q": "Nomor atom menunjukkan jumlah",
+      "options": [
+        "proton",
+        "neutron",
+        "molekul",
+        "massa"
+      ]
+    }
+  ],
+  "status": "draft"
+}

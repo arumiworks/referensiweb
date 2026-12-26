@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema.json",
+  "id": "resep-dapur",
+  "title": "Takaran resep dapur",
+  "summary": "Ubah jumlah porsi dan lihat semua bahan ikut berubah dengan perbandingan tetap.",
+  "subject": "matematika",
+  "grades": [
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K6-02",
+    "SIGRAK-SMP-2026-R1-MTK-K7-03",
+    "SIGRAK-SD-2026-R1-IPAS-K6-01"
+  ],
+  "lab": "recipe",
+  "generator": "ratio",
+  "status": "draft"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema.json",
+  "id": "luas-segitiga",
+  "title": "Luas segitiga dan jajar genjang",
+  "summary": "Hitung luas dari alas dan tinggi.",
+  "subject": "matematika",
+  "grades": [
+    5
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K5-05"
+  ],
+  "generator": "triangle-area",
+  "status": "draft"
+}

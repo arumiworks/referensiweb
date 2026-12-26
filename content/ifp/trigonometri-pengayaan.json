@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema.json",
+  "id": "trigonometri-pengayaan",
+  "title": "Lingkaran satuan",
+  "summary": "Putar titik di lingkaran satuan dan baca sinus serta kosinusnya.",
+  "subject": "matematika",
+  "grades": [
+    10,
+    11
+  ],
+  "topics": [],
+  "lab": "trig",
+  "terms": [
+    {
+      "term": "sinus",
+      "meaning": "perbandingan sisi depan sudut dengan sisi miring"
+    },
+    {
+      "term": "kosinus",
+      "meaning": "perbandingan sisi samping sudut dengan sisi miring"
+    },
+    {
+      "term": "tangen",
+      "meaning": "perbandingan sisi depan dengan sisi samping sudut"
+    },
+    {
+      "term": "sudut elevasi",
+      "meaning": "sudut dari garis mendatar ke arah atas"
+    },
+    {
+      "term": "sudut depresi",
+      "meaning": "sudut dari garis mendatar ke arah bawah"
+    },
+    {
+      "term": "radian",
+      "meaning": "satuan sudut dari panjang busur dibagi jari-jari"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Nilai sin 30°",
+      "options": [
+        "1/2",
+        "1",
+        "1/2 √3",
+        "0"
+      ]
+    },
+    {
+      "q": "Nilai cos 60°",
+      "options": [
+        "1/2",
+        "0",
+        "1",
+        "1/2 √2"
+      ]
+    }
+  ],
+  "status": "draft"
+}

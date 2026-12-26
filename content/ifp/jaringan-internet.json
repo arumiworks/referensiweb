@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema.json",
+  "id": "jaringan-internet",
+  "title": "Jaringan dan internet",
+  "summary": "Pasangkan perangkat jaringan dengan tugasnya.",
+  "subject": "informatika",
+  "grades": [
+    7,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K8-01"
+  ],
+  "terms": [
+    {
+      "term": "router",
+      "meaning": "perangkat yang menghubungkan jaringan berbeda"
+    },
+    {
+      "term": "switch",
+      "meaning": "perangkat penghubung beberapa komputer dalam satu jaringan"
+    },
+    {
+      "term": "modem",
+      "meaning": "perangkat pengubah sinyal dari penyedia internet"
+    },
+    {
+      "term": "server",
+      "meaning": "komputer yang melayani permintaan komputer lain"
+    },
+    {
+      "term": "WiFi",
+      "meaning": "jaringan lokal tanpa kabel"
+    },
+    {
+      "term": "bandwidth",
+      "meaning": "banyaknya data yang bisa lewat tiap detik"
+    },
+    {
+      "term": "protokol",
+      "meaning": "aturan komunikasi antarkomputer"
+    },
+    {
+      "term": "peramban",
+      "meaning": "aplikasi untuk membuka situs"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Topologi dengan semua komputer terhubung ke satu pusat",
+      "options": [
+        "bintang",
+        "cincin",
+        "bus",
+        "jala"
+      ]
+    },
+    {
+      "q": "Jaringan di satu ruang kelas termasuk",
+      "options": [
+        "LAN",
+        "WAN",
+        "MAN",
+        "satelit"
+      ]
+    },
+    {
+      "q": "Awalan alamat situs yang lebih aman",
+      "options": [
+        "https://",
+        "http://",
+        "ftp://",
+        "file://"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "Media kabel",
+      "items": [
+        "UTP",
+        "serat optik",
+        "koaksial"
+      ]
+    },
+    {
+      "name": "Media nirkabel",
+      "items": [
+        "WiFi",
+        "Bluetooth",
+        "satelit"
+      ]
+    }
+  ],
+  "status": "draft"
+}

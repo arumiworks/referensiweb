@@ -1,0 +1,886 @@
+{
+ "code": "FIK",
+ "name": "Fikih",
+ "kind": "wajib",
+ "levels": [
+  "mi"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K1-01",
+   "subject": "FIK",
+   "grade": 1,
+   "semester": 1,
+   "title": "Rukun Islam",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menyebutkan lima rukun Islam.",
+    "Murid mampu menjelaskan arti setiap rukun Islam secara sederhana.",
+    "Murid mampu menunjukkan semangat melaksanakan rukun Islam."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K1-02",
+   "subject": "FIK",
+   "grade": 1,
+   "semester": 1,
+   "title": "Kalimah Syahadatain",
+   "hours": 10,
+   "goals": [
+    "Murid mampu meniru dan melafalkan kalimah syahadatain.",
+    "Murid mampu menjelaskan syahadat sebagai rukun Islam pertama.",
+    "Murid mampu melafalkan syahadat dengan fasih."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K1-03",
+   "subject": "FIK",
+   "grade": 1,
+   "semester": 1,
+   "title": "Najis dan Cara Menyucikannya",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengenal benda-benda najis.",
+    "Murid mampu meniru cara menyucikan najis."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K1-04",
+   "subject": "FIK",
+   "grade": 1,
+   "semester": 1,
+   "title": "Wudu",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menyebutkan urutan wudu.",
+    "Murid mampu meniru praktik wudu dengan benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K1-05",
+   "subject": "FIK",
+   "grade": 1,
+   "semester": 2,
+   "title": "Istinja'",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti istinja'.",
+    "Murid mampu meniru cara istinja' dengan benar.",
+    "Murid mampu menerapkan adab di kamar kecil."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K1-06",
+   "subject": "FIK",
+   "grade": 1,
+   "semester": 2,
+   "title": "Salat Fardu Lima Waktu",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menyebutkan salat fardu lima waktu dan jumlah rakaatnya.",
+    "Murid mampu menyebutkan waktu salat fardu.",
+    "Murid mampu menunjukkan semangat melaksanakan salat."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K1-07",
+   "subject": "FIK",
+   "grade": 1,
+   "semester": 2,
+   "title": "Gerakan Salat",
+   "hours": 8,
+   "goals": [
+    "Murid mampu meniru gerakan salat dengan benar.",
+    "Murid mampu mengurutkan gerakan salat."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K1-08",
+   "subject": "FIK",
+   "grade": 1,
+   "semester": 2,
+   "title": "Bacaan Salat",
+   "hours": 8,
+   "goals": [
+    "Murid mampu melafalkan bacaan salat.",
+    "Murid mampu menghafal bacaan salat."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K2-01",
+   "subject": "FIK",
+   "grade": 2,
+   "semester": 1,
+   "title": "Tata Cara Salat Fardu",
+   "hours": 10,
+   "goals": [
+    "Murid mampu meniru tata cara salat fardu dengan gerakan dan bacaan yang benar.",
+    "Murid mampu menyebutkan syarat dan rukun salat secara sederhana.",
+    "Murid mampu mempraktikkan salat fardu."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K2-02",
+   "subject": "FIK",
+   "grade": 2,
+   "semester": 1,
+   "title": "Azan",
+   "hours": 10,
+   "goals": [
+    "Murid mampu meniru dan melafalkan azan.",
+    "Murid mampu menjelaskan arti dan fungsi azan.",
+    "Murid mampu menjawab azan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K2-03",
+   "subject": "FIK",
+   "grade": 2,
+   "semester": 1,
+   "title": "Ikamah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu meniru dan melafalkan ikamah.",
+    "Murid mampu membedakan azan dan ikamah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K2-04",
+   "subject": "FIK",
+   "grade": 2,
+   "semester": 1,
+   "title": "Zikir Sesudah Salat",
+   "hours": 8,
+   "goals": [
+    "Murid mampu melafalkan bacaan zikir sesudah salat.",
+    "Murid mampu membiasakan zikir sesudah salat."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K2-05",
+   "subject": "FIK",
+   "grade": 2,
+   "semester": 2,
+   "title": "Salat Berjemaah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti dan keutamaan salat berjemaah.",
+    "Murid mampu meniru praktik salat berjemaah.",
+    "Murid mampu mengatur saf dengan benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K2-06",
+   "subject": "FIK",
+   "grade": 2,
+   "semester": 2,
+   "title": "Imam dan Makmum",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menyebutkan syarat imam dan makmum secara sederhana.",
+    "Murid mampu meniru cara menjadi makmum.",
+    "Murid mampu menjelaskan cara mengingatkan imam yang lupa."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K2-07",
+   "subject": "FIK",
+   "grade": 2,
+   "semester": 2,
+   "title": "Doa Sesudah Salat",
+   "hours": 8,
+   "goals": [
+    "Murid mampu melafalkan doa sesudah salat.",
+    "Murid mampu membiasakan berdoa sesudah salat."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K2-08",
+   "subject": "FIK",
+   "grade": 2,
+   "semester": 2,
+   "title": "Praktik Ibadah Sehari-hari",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mempraktikkan wudu, salat, dan zikir secara berurutan.",
+    "Murid mampu menilai praktik ibadahnya sendiri."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K3-01",
+   "subject": "FIK",
+   "grade": 3,
+   "semester": 1,
+   "title": "Puasa Ramadan",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menyebutkan arti dan hukum puasa Ramadan.",
+    "Murid mampu menyebutkan syarat dan rukun puasa.",
+    "Murid mampu menyebutkan tata cara pelaksanaan puasa Ramadan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K3-02",
+   "subject": "FIK",
+   "grade": 3,
+   "semester": 1,
+   "title": "Hal yang Membatalkan Puasa",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menyebutkan hal yang membatalkan puasa.",
+    "Murid mampu menyebutkan sunah dalam berpuasa.",
+    "Murid mampu menunjukkan semangat berpuasa."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K3-03",
+   "subject": "FIK",
+   "grade": 3,
+   "semester": 1,
+   "title": "Salat Jumat",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menyebutkan syarat dan ketentuan salat Jumat.",
+    "Murid mampu meniru tata cara salat Jumat."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K3-04",
+   "subject": "FIK",
+   "grade": 3,
+   "semester": 1,
+   "title": "Salat Sunah Rawatib",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan salat sunah rawatib.",
+    "Murid mampu meniru tata cara salat sunah rawatib."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K3-05",
+   "subject": "FIK",
+   "grade": 3,
+   "semester": 2,
+   "title": "Salat Sunah Duha dan Tahajud",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan salat Duha dan Tahajud.",
+    "Murid mampu meniru tata cara salat Duha.",
+    "Murid mampu menyebutkan waktu salat Tahajud."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K3-06",
+   "subject": "FIK",
+   "grade": 3,
+   "semester": 2,
+   "title": "Salat Idulfitri dan Iduladha",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan salat Idulfitri dan Iduladha.",
+    "Murid mampu meniru tata cara salat id.",
+    "Murid mampu menyebutkan sunah-sunah pada hari raya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K3-07",
+   "subject": "FIK",
+   "grade": 3,
+   "semester": 2,
+   "title": "Rukhsah: Salat Jamak",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan arti rukhsah dalam salat.",
+    "Murid mampu menyebutkan ketentuan salat jamak."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K3-08",
+   "subject": "FIK",
+   "grade": 3,
+   "semester": 2,
+   "title": "Rukhsah: Salat Qasar",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menyebutkan ketentuan salat qasar.",
+    "Murid mampu membedakan salat jamak dan qasar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K4-01",
+   "subject": "FIK",
+   "grade": 4,
+   "semester": 1,
+   "title": "Salat bagi Orang Sakit",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menyebutkan keringanan salat bagi orang sakit.",
+    "Murid mampu meniru tata cara salat sambil duduk dan berbaring.",
+    "Murid mampu menjelaskan bahwa salat tetap wajib dalam keadaan sakit."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K4-02",
+   "subject": "FIK",
+   "grade": 4,
+   "semester": 1,
+   "title": "Khitan",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menyebutkan arti dan hukum khitan.",
+    "Murid mampu menyebutkan tata cara dan hikmah khitan.",
+    "Murid mampu menjelaskan hubungan khitan dengan kebersihan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K4-03",
+   "subject": "FIK",
+   "grade": 4,
+   "semester": 1,
+   "title": "Tanda-tanda Balig",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menyebutkan tanda-tanda balig.",
+    "Murid mampu menjelaskan kewajiban setelah balig."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K4-04",
+   "subject": "FIK",
+   "grade": 4,
+   "semester": 1,
+   "title": "Hadas Besar",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan arti hadas besar.",
+    "Murid mampu menyebutkan penyebab hadas besar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K4-05",
+   "subject": "FIK",
+   "grade": 4,
+   "semester": 2,
+   "title": "Mandi Wajib",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menyebutkan sebab-sebab mandi wajib.",
+    "Murid mampu menyebutkan rukun dan tata cara mandi wajib.",
+    "Murid mampu menyebutkan niat mandi wajib."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K4-06",
+   "subject": "FIK",
+   "grade": 4,
+   "semester": 2,
+   "title": "Hikmah Salat Jumat dan Salat Sunah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan hikmah salat Jumat.",
+    "Murid mampu menjelaskan hikmah salat sunah.",
+    "Murid mampu menyusun jadwal ibadah sunah pribadi."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K4-07",
+   "subject": "FIK",
+   "grade": 4,
+   "semester": 2,
+   "title": "Hikmah Puasa Ramadan",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan hikmah puasa Ramadan.",
+    "Murid mampu menerapkan nilai puasa dalam kehidupan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K4-08",
+   "subject": "FIK",
+   "grade": 4,
+   "semester": 2,
+   "title": "Menjaga Kesucian Diri setelah Balig",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan tanggung jawab menjaga kesucian diri setelah balig.",
+    "Murid mampu menerapkan kebiasaan bersuci."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K5-01",
+   "subject": "FIK",
+   "grade": 5,
+   "semester": 1,
+   "title": "Zakat Fitrah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti dan hukum zakat fitrah.",
+    "Murid mampu menyebutkan ketentuan zakat fitrah.",
+    "Murid mampu menyebutkan golongan penerima zakat."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K5-02",
+   "subject": "FIK",
+   "grade": 5,
+   "semester": 1,
+   "title": "Infak dan Sedekah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti infak dan sedekah.",
+    "Murid mampu membedakan zakat fitrah, infak, dan sedekah.",
+    "Murid mampu menunjukkan semangat berinfak dan bersedekah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K5-03",
+   "subject": "FIK",
+   "grade": 5,
+   "semester": 1,
+   "title": "Jual Beli",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan arti dan rukun jual beli.",
+    "Murid mampu menceritakan pengalaman praktik jual beli."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K5-04",
+   "subject": "FIK",
+   "grade": 5,
+   "semester": 1,
+   "title": "Hewan Kurban",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan arti dan hukum kurban.",
+    "Murid mampu mengklasifikasikan jenis-jenis hewan kurban."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K5-05",
+   "subject": "FIK",
+   "grade": 5,
+   "semester": 2,
+   "title": "Hikmah Kurban",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menyebutkan hikmah pelaksanaan kurban.",
+    "Murid mampu menjelaskan pembagian daging kurban.",
+    "Murid mampu menunjukkan sikap peduli melalui kurban."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K5-06",
+   "subject": "FIK",
+   "grade": 5,
+   "semester": 2,
+   "title": "Pinjam Meminjam",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti pinjam meminjam.",
+    "Murid mampu mengilustrasikan ketentuan pinjam meminjam.",
+    "Murid mampu menerapkan adab pinjam meminjam."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K5-07",
+   "subject": "FIK",
+   "grade": 5,
+   "semester": 2,
+   "title": "Makanan dan Minuman Halal",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan ketentuan makanan dan minuman halal.",
+    "Murid mampu memilih makanan dan minuman halal."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K5-08",
+   "subject": "FIK",
+   "grade": 5,
+   "semester": 2,
+   "title": "Makanan dan Minuman Haram",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan ketentuan makanan dan minuman haram.",
+    "Murid mampu menjelaskan akibat mengonsumsi yang haram."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K6-01",
+   "subject": "FIK",
+   "grade": 6,
+   "semester": 1,
+   "title": "Haji",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti dan hukum haji.",
+    "Murid mampu menyebutkan rukun dan wajib haji.",
+    "Murid mampu mengurutkan tata cara haji."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K6-02",
+   "subject": "FIK",
+   "grade": 6,
+   "semester": 1,
+   "title": "Umrah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti dan hukum umrah.",
+    "Murid mampu mengurutkan tata cara umrah.",
+    "Murid mampu membedakan haji dan umrah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K6-03",
+   "subject": "FIK",
+   "grade": 6,
+   "semester": 1,
+   "title": "Gasab",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan arti gasab.",
+    "Murid mampu menjelaskan pentingnya menghindari gasab."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K6-04",
+   "subject": "FIK",
+   "grade": 6,
+   "semester": 1,
+   "title": "Barang Temuan (Luqathah)",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan arti luqathah.",
+    "Murid mampu menjelaskan ketentuan barang temuan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K6-05",
+   "subject": "FIK",
+   "grade": 6,
+   "semester": 2,
+   "title": "Mempraktikkan Manasik Haji",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mempraktikkan urutan manasik haji sederhana.",
+    "Murid mampu merefleksikan nilai ibadah haji."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K6-06",
+   "subject": "FIK",
+   "grade": 6,
+   "semester": 2,
+   "title": "Jujur dalam Jual Beli",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan pentingnya kejujuran dalam jual beli.",
+    "Murid mampu menerapkan kejujuran dalam praktik jual beli."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K6-07",
+   "subject": "FIK",
+   "grade": 6,
+   "semester": 2,
+   "title": "Zakat, Infak, Sedekah, dan Kurban",
+   "hours": 6,
+   "goals": [
+    "Murid mampu membandingkan zakat fitrah, infak, sedekah, dan kurban.",
+    "Murid mampu menyusun rencana berbagi."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-FIK-K6-08",
+   "subject": "FIK",
+   "grade": 6,
+   "semester": 2,
+   "title": "Menjaga Hak Orang Lain",
+   "hours": 6,
+   "goals": [
+    "Murid mampu menjelaskan ketentuan pinjam meminjam, gasab, dan barang temuan.",
+    "Murid mampu menerapkan sikap menjaga hak orang lain."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-02"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01",
+   "phase": "A",
+   "element": "Pemahaman Konsep",
+   "text": "Menyebutkan rukun Islam; meniru dan melafalkan kalimah syahadatain; meniru praktik taharah, salat fardu, salat berjemaah; meniru dan melafalkan azan dan ikamah serta bacaan zikir sesudah salat."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-02",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Melakukan pengamatan ibadah sebagai pengamalan rukun Islam serta mencatat hasil pengamatan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-03",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Mengidentifikasi dan menyusun daftar pertanyaan yang akan digunakan untuk menggali data terhadap permasalahan fikih ibadah yang diangkat sebagai masalah penelitian."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-04",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Mencari informasi dari beberapa sumber primer maupun sekunder melalui wawancara, observasi dan lain sebagainya untuk menjawab pertanyaan yang disajikan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-05",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Menganalisis data dengan melakukan komparasi antara ketentuan ibadah sesuai syariat dengan realitas yang dilakukan seseorang."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-06",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Menarasikan temuan hasil investigasi berupa kritik sosial dari sebuah fenomena sosial keagamaan yang terjadi di masyarakat, kemudian merefleksikan hasil temuannya kepada diri mereka sendiri agar menjadi muslim yang semakin baik."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-07",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Menyajikan informasi secara lisan, tulisan, dan/atau media lain dalam bentuk digital maupun nondigital."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01",
+   "phase": "B",
+   "element": "Pemahaman Konsep",
+   "text": "Menyebutkan tata cara pelaksanaan puasa Ramadan; meniru tata cara salat Jumat dan beberapa salat sunah; menyebutkan rukhsah pada salat; menyebutkan tata cara khitan, tanda-tanda balig beserta cara bersuci dari hadas besar."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-02",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Melakukan pengamatan ibadah sebagai pengamalan rukun Islam serta mencatat hasil pengamatan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-03",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Mengidentifikasi dan menyusun daftar pertanyaan yang akan digunakan untuk menggali data terhadap permasalahan fikih ibadah yang diangkat sebagai masalah penelitian."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-04",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Mencari informasi dari beberapa sumber primer maupun sekunder melalui wawancara, observasi dan lain sebagainya untuk menjawab pertanyaan yang disajikan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-05",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Menganalisis data dengan melakukan komparasi antara ketentuan ibadah sesuai syariat dengan realitas yang dilakukan seseorang."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-06",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Menarasikan temuan hasil investigasi berupa kritik sosial berupa kritik sosial dari sebuah fenomena sosial keagamaan yang terjadi di masyarakat, kemudian merefleksikan hasil temuannya kepada diri mereka sendiri agar menjadi muslim yang semakin baik."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-07",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Menyajikan informasi secara lisan, tulisan, dan/atau media lain dalam bentuk digital maupun nondigital."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-01",
+   "phase": "C",
+   "element": "Pemahaman Konsep",
+   "text": "Membedakan zakat fitrah, infak dan sedekah; mengklasifikasikan jenis-jenis hewan kurban; menyebutkan hikmah dari pelaksanaan kurban; mengurutkan pelaksanaan tata cara haji dan umrah; menjelaskan ketentuan halal dan haram."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-02",
+   "phase": "C",
+   "element": "Pemahaman Konsep",
+   "text": "Menceritakan pengalaman praktik jual beli; mengilustrasikan ketentuan pinjam meminjam; menjelaskan pentingnya menghindari perbuatan gasab, ketentuan barang temuan/luqathah."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-03",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Melakukan pengamatan ibadah sebagai pengamalan rukun Islam dan kegiatan muamalah yang terjadi di masyarakat serta mencatat hasil pengamatan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-04",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Mengidentifikasi dan menyusun daftar pertanyaan yang akan digunakan untuk menggali data terhadap permasalahan fikih ibadah dan muamalah yang diangkat sebagai masalah penelitian."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-05",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Mencari informasi dari beberapa sumber primer maupun sekunder melalui wawancara, observasi dan lain sebagainya untuk menjawab pertanyaan yang disajikan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-06",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Menganalisis data dengan melakukan komparasi antara ketentuan ibadah dan muamalah yang sesuai syariat dengan realitas yang dilakukan seseorang."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-07",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Menarasikan temuan hasil investigasi berupa kritik sosial berupa kritik sosial dari sebuah fenomena sosial keagamaan yang terjadi di masyarakat, kemudian merefleksikan hasil temuannya kepada diri mereka sendiri agar menjadi muslim yang semakin baik."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-08",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Menyajikan informasi secara lisan, tulisan, dan/atau media lain dalam bentuk digital maupun nondigital."
+  }
+ ]
+}

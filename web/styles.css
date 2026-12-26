@@ -26,8 +26,8 @@
   --color-muted: var(--cds-layer-01);
   --color-line: var(--cds-border-subtle-00);
   --color-line-strong: var(--cds-border-strong-01);
-  --color-action: var(--cds-button-primary);
-  --color-action-hover: var(--cds-button-primary-hover);
+  --color-action: var(--cds-button-primary, #0f62fe);
+  --color-action-hover: var(--cds-button-primary-hover, #0050e6);
   --color-picked: var(--cds-background-selected);
   --color-error: var(--cds-support-error);
   --color-error-soft: #fff1f1;

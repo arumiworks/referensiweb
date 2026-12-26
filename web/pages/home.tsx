@@ -72,7 +72,7 @@ export default function Home() {
             : !data ? <div className={CARDS}>{Array.from({ length: 8 }, (_, i) => <CardSkeleton key={i} />)}</div>
             : data.total === 0 ? <div className="py-8"><p className="type-group">Belum ada media yang cocok</p><p className="type-lead mt-2 text-secondary">Coba kata yang lebih umum atau hapus salah satu saringan.</p></div>
             : <motion.ul layout className={CARDS} aria-busy={loading} style={{ opacity: loading ? 0.6 : 1 }}>{data.items.map((i, k) => <motion.li key={i.id} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: Math.min(k, 8) * 0.03 }}><Card i={i} /></motion.li>)}</motion.ul>}
-          {data && data.pages > 1 && <div className="mt-8 flex justify-center"><PaginationNav aria-label="Halaman katalog" size="lg" totalItems={data.pages} page={data.page - 1} itemsShown={5} translateWithId={(id) => PAGES[id] ?? id} onChange={(n) => { if (n + 1 === data.page) return; set('page', n ? `${n + 1}` : ''); list.current?.scrollIntoView() }} /></div>}
+          {data && data.pages > 1 && <div className="mt-8 flex justify-center"><PaginationNav aria-label="Halaman katalog" size="lg" totalItems={data.pages} page={data.page - 1} itemsShown={5} disableOverflow translateWithId={(id) => PAGES[id] ?? id} onChange={(n) => { if (n + 1 === data.page) return; set('page', n ? `${n + 1}` : ''); list.current?.scrollIntoView() }} /></div>}
         </Column></Grid>
       </section>
     </>

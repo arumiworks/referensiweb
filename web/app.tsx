@@ -29,5 +29,5 @@ export function App() {
     </Routes></Suspense></Guard>
   )
   if (play) return routes
-  return <><Header /><main id="isi">{routes}</main><Footer /></>
+  return <div className="flex min-h-dvh flex-col"><Header /><main id="isi" className="flex-1">{routes}</main><Footer /></div>
 }

@@ -66,7 +66,7 @@
 
   /* The play screen. Everything inside is sized in em, so one rule scales it from phone to 86 inch panel. */
   .play {
-    font-size: clamp(15px, min(1.15vw, 2vh), 40px);
+    font-size: clamp(15px, min(1.25vw, 2.2vh), 40px);
     height: 100dvh; display: grid; grid-template-rows: auto minmax(0, 1fr) auto;
     user-select: none; -webkit-user-select: none; overscroll-behavior: none; background: var(--color-muted);
   }

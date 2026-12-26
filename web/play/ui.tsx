@@ -22,7 +22,7 @@ export function Choice<T extends string | number>({ label, value, options, onCha
   return <div role="group" aria-label={label}><p className="mb-[0.3em] font-medium">{label}</p><div className="flex flex-wrap gap-[0.4em]">{options.map(([v, n]) => <button key={v} type="button" aria-pressed={value === v} onClick={() => onChange(v)} className={cn('min-h-[max(2.8em,44px)] rounded-sm border px-[0.9em] font-medium', value === v ? 'border-primary bg-primary text-on-primary' : 'border-line-strong bg-surface')}>{n}</button>)}</div></div>
 }
 export const Act = ({ children, onClick, disabled, quiet }: { children: ReactNode; onClick: () => void; disabled?: boolean; quiet?: boolean }) =>
-  <button type="button" onClick={onClick} disabled={disabled} className={cn('t-answer min-h-[max(2.8em,48px)] rounded-sm border-2 px-[1.2em] disabled:opacity-50', quiet ? 'border-line-strong bg-surface' : 'border-primary bg-primary text-on-primary')}>{children}</button>
+  <button type="button" onClick={onClick} disabled={disabled} className={cn('t-answer min-h-[max(2.8em,48px)] shrink-0 rounded-sm border-2 px-[1.2em] disabled:opacity-50', quiet ? 'border-line-strong bg-surface' : 'border-primary bg-primary text-on-primary')}>{children}</button>
 export const Fact = ({ name, value }: { name: string; value: ReactNode }) => <div className="flex items-baseline justify-between gap-[1em] border-b border-line py-[0.35em]"><dt className="text-secondary">{name}</dt><dd className="tnum text-right text-[1.15em] font-semibold">{value}</dd></div>
 
 /** Board on the left, controls on the right (below on a narrow screen). */
@@ -30,8 +30,8 @@ export function Bench({ board, children }: { board: ReactNode; children: ReactNo
   return (
     <div className="grid h-full min-h-0 grid-rows-[minmax(0,1.1fr)_minmax(0,1fr)] lg:grid-cols-[minmax(0,1.7fr)_minmax(18em,1fr)] lg:grid-rows-1">
       <div className="relative min-h-0 min-w-0 overflow-hidden bg-surface">{board}</div>
-      <div className="flex min-h-0 flex-col gap-[1em] overflow-y-auto border-line bg-muted p-[1.2em] max-lg:border-t lg:border-l">{children}</div>
+      <div className="flex min-h-0 flex-col gap-[0.8em] overflow-y-auto border-line bg-muted p-[1em] max-lg:border-t lg:border-l">{children}</div>
     </div>
   )
 }
-export const say = (n: number, d = 2) => n.toLocaleString('id-ID', { maximumFractionDigits: d }).replace('-', '−')
+export const say = (n: number, d = 2) => n.toLocaleString('id-ID', { maximumFractionDigits: d, signDisplay: 'negative' }).replace('-', '−')

@@ -8,7 +8,7 @@ import { Die } from './dice.tsx'
 
 const SIZE = 6
 const LAST = SIZE * SIZE
-const JUMPS: Record<number, number> = { 3: 14, 8: 20, 17: 28, 16: 5, 26: 11, 34: 22 }
+const JUMPS: Record<number, number> = { 3: 14, 8: 20, 18: 31, 16: 5, 26: 11, 34: 22 }
 const cell = (n: number) => { const row = Math.floor((n - 1) / SIZE); const c = (n - 1) % SIZE; return { x: (row % 2 ? SIZE - 1 - c : c) + 0.5, y: SIZE - 1 - row + 0.5 } }
 
 export default function Snakes({ ifp, teams, setStatus, finish }: PlayProps) {
@@ -40,7 +40,7 @@ export default function Snakes({ ifp, teams, setStatus, finish }: PlayProps) {
   return (
     <div className="grid h-full min-h-0 grid-rows-[minmax(0,1fr)_minmax(0,1fr)] gap-[1em] p-[1em] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:grid-rows-1">
       <svg viewBox="-0.1 -0.1 6.2 6.2" className="mx-auto h-full max-w-full" role="img" aria-label="Papan ular tangga 36 petak">
-        {Array.from({ length: LAST }, (_, i) => { const { x, y } = cell(i + 1); return <g key={i}><rect x={x - 0.48} y={y - 0.48} width="0.96" height="0.96" rx="0.05" fill={i === LAST - 1 ? '#0a0a0a' : (i + Math.floor(i / SIZE)) % 2 ? '#fff' : '#ececec'} stroke="#e5e5e5" strokeWidth="0.02" /><text x={x - 0.4} y={y - 0.2} fontSize="0.22" fill={i === LAST - 1 ? '#fff' : '#525252'}>{i + 1}</text></g> })}
+        {Array.from({ length: LAST }, (_, i) => { const { x, y } = cell(i + 1); return <g key={i}><rect x={x - 0.48} y={y - 0.48} width="0.96" height="0.96" rx="0.05" fill={i === LAST - 1 ? '#0a0a0a' : (x + y) % 2 === 1 ? '#fff' : '#ececec'} stroke="#e5e5e5" strokeWidth="0.02" /><text x={x - 0.4} y={y - 0.2} fontSize="0.22" fill={i === LAST - 1 ? '#fff' : '#525252'}>{i + 1}</text></g> })}
         {Object.entries(JUMPS).map(([a, b]) => {
           const p = cell(Number(a)), z = cell(b)
           if (b > Number(a)) { const dx = z.x - p.x, dy = z.y - p.y, l = Math.hypot(dx, dy), nx = (-dy / l) * 0.13, ny = (dx / l) * 0.13; return <g key={a} stroke="#8a6a3f" strokeWidth="0.06" strokeLinecap="round"><path d={`M${p.x + nx} ${p.y + ny}L${z.x + nx} ${z.y + ny}M${p.x - nx} ${p.y - ny}L${z.x - nx} ${z.y - ny}`} />{Array.from({ length: Math.round(l / 0.3) }, (_, i) => { const t = (i + 0.5) / Math.round(l / 0.3); return <path key={i} d={`M${p.x + dx * t + nx} ${p.y + dy * t + ny}L${p.x + dx * t - nx} ${p.y + dy * t - ny}`} /> })}</g> }

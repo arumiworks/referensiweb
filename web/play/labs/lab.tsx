@@ -15,11 +15,9 @@ export function Lab({ board, missions, children, setStatus, finish }: Pick<PlayP
   return (
     <Bench board={board}>
       <section className="rounded-md border border-line bg-surface p-[1em]" aria-label="Misi">
-        <p className="text-[1.2em] leading-snug"><b className="font-semibold">Misi {n + 1}.</b> {m.ask}</p>
-        <p role="status" className={state === 'no' ? 'mt-[0.5em] text-error' : 'mt-[0.5em]'}>{state === 'ok' ? m.why : state === 'no' ? 'Belum tepat. Ubah nilainya, lalu periksa lagi.' : ''}</p>
-        <div className="mt-[0.6em]">{state === 'ok'
-          ? <Act onClick={() => { if (last) finish({ summary: `${missions.length} misi selesai.`, review: missions.map((x) => ({ q: x.ask, a: x.why })) }); else { setN(n + 1); setState('try') } }}>{last ? 'Selesai' : 'Misi berikutnya'}</Act>
-          : <Act onClick={() => setState(m.ok ? 'ok' : 'no')}>Periksa</Act>}</div>
+        <div className="flex items-start justify-between gap-[1em]"><p className="text-[1.15em] leading-snug"><b className="font-semibold">Misi {n + 1}.</b> {m.ask}</p>{state !== 'ok' && <Act onClick={() => setState(m.ok ? 'ok' : 'no')}>Periksa</Act>}</div>
+        <p role="status" className={state === 'try' ? 'sr-only' : state === 'no' ? 'mt-[0.5em] text-error' : 'mt-[0.5em]'}>{state === 'ok' ? m.why : state === 'no' ? 'Belum tepat. Ubah nilainya, lalu periksa lagi.' : ''}</p>
+        {state === 'ok' && <div className="mt-[0.6em]"><Act onClick={() => { if (last) finish({ summary: `${missions.length} misi selesai.`, review: missions.map((x) => ({ q: x.ask, a: x.why })) }); else { setN(n + 1); setState('try') } }}>{last ? 'Selesai' : 'Misi berikutnya'}</Act></div>}
       </section>
       {children}
     </Bench>

@@ -6,6 +6,7 @@ Pictures, clips and 3D models for the IFPs, made by agents that are good at them
 |---|---|
 | `MASTER.md` | **The mandatory design guide**: look, age bands, colour, the cast, motion |
 | `AGENTS.md` | How to take a task and deliver it |
+| `../docs/START-PROMPTS.md` | A prompt to paste into a new agent session |
 | `INDEX.md` | Every task with a complete prompt, ready to paste. Generated |
 | `style.json` | The words of the master design that go into each prompt |
 | `tasks/` | One file per task |

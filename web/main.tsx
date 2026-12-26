@@ -4,6 +4,7 @@ import { BrowserRouter } from 'react-router'
 import { App } from './app.tsx'
 import { MotionProvider } from './lib/motion.tsx'
 import './styles.css'
+import './carbon.scss'
 
 // After a deploy, an open page can ask for a file that no longer exists. Load the new version once.
 addEventListener('vite:preloadError', (e) => {

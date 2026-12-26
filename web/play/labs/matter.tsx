@@ -13,7 +13,7 @@ export function Circuit(p: LabProps) {
   const R = mode === 'seri' ? r1 + r2 : mode === 'paralel' ? (r1 * r2) / (r1 + r2) : r1, I = on ? v / R : 0
   const p1 = mode === 'seri' ? I * I * r1 : on ? (v * v) / r1 : 0, p2 = mode === 'seri' ? I * I * r2 : on && mode === 'paralel' ? (v * v) / r2 : 0
   useFrame((dt) => setT((x) => (x + dt * Math.min(I, 6) * 6) % 10), !still && on)
-  const bulb = (x: number, y: number, w: number) => <g transform={`translate(${x} ${y})`}><circle r={7 + Math.min(12, w * 1.2)} fill="#fde047" opacity={Math.min(0.75, w / 12)} /><circle r="6" fill={w > 0 ? '#fef08a' : '#fff'} stroke={C.ink} strokeWidth="1" /><path d="M-4.2-4.2 4.2 4.2M4.2-4.2-4.2 4.2" stroke={C.ink} strokeWidth="0.8" /></g>
+  const bulb = (x: number, y: number, w: number) => <g transform={`translate(${x} ${y})`}><circle r={7 + Math.min(12, w * 1.2)} fill="#fde047" opacity={Math.min(0.75, w / 12)} /><circle r="6" fill={w > 0 ? '#fddc69' : '#fff'} stroke={C.ink} strokeWidth="1" /><path d="M-4.2-4.2 4.2 4.2M4.2-4.2-4.2 4.2" stroke={C.ink} strokeWidth="0.8" /></g>
   const wire = mode === 'paralel' ? ['M-40 20V-25H0V-5M0 7V20H-40', 'M0-25H36V-5M36 7V20H0'] : ['M-40 20V-25H36V20H-40']
   return (
     <Lab {...p} missions={[
@@ -35,7 +35,7 @@ export function Circuit(p: LabProps) {
 }
 
 const LIQUIDS = [['Air jeruk nipis', 2], ['Cuka dapur', 3], ['Kopi', 5], ['Air murni', 7], ['Larutan soda kue', 8], ['Air sabun', 10], ['Pembersih lantai basa', 12]] as const
-const PH = ['#dc2626', '#dc2626', '#ea580c', '#f97316', '#f59e0b', '#facc15', '#a3e635', '#22c55e', '#14b8a6', '#0ea5e9', '#2563eb', '#4338ca', '#6d28d9', '#6d28d9', '#581c87']
+const PH = ['#da1e28', '#da1e28', '#eb6200', '#ff832b', '#f1c21b', '#f1c21b', '#a3e635', '#22c55e', '#14b8a6', '#0ea5e9', '#0f62fe', '#4338ca', '#6929c4', '#6929c4', '#581c87']
 export function Ph(p: LabProps) {
   const [i, setI] = useState(3), [dip, setDip] = useState<string[]>([])
   const [name, ph] = LIQUIDS[i]!, seen = dip.includes(name)
@@ -46,19 +46,19 @@ export function Ph(p: LabProps) {
       { ask: 'Cari cairan yang paling asam di meja ini.', ok: seen && i === 0, why: 'Makin kecil pH, makin asam. Air jeruk nipis sekitar pH 2.' },
       { ask: 'Cari cairan yang mengubah lakmus merah menjadi biru.', ok: seen && ph > 7, why: 'Basa mengubah lakmus merah menjadi biru.' },
     ]} board={<svg viewBox="-60 -44 120 92" className="size-full" role="img" aria-label="Uji pH">
-      <path d="M-22-12V24Q-22 30-16 30H16Q22 30 22 24V-12" fill="none" stroke={C.ink} strokeWidth="1.6" /><path d="M-21 0H21V24Q21 29 16 29H-16Q-21 29-21 24z" fill={['#fef3c7', '#fafafa', '#78350f', '#e0f2fe', '#f5f5f5', '#dbeafe', '#dcfce7'][i]} />
+      <path d="M-22-12V24Q-22 30-16 30H16Q22 30 22 24V-12" fill="none" stroke={C.ink} strokeWidth="1.6" /><path d="M-21 0H21V24Q21 29 16 29H-16Q-21 29-21 24z" fill={['#fcf4d6', '#f4f4f4', '#78350f', '#e5f6ff', '#f4f4f4', '#d0e2ff', '#defbe6'][i]} />
       <motion.g key={name + String(seen)} initial={{ y: seen ? -20 : 0 }} animate={{ y: seen ? 0 : -16 }}><rect x="-3" y="-38" width="6" height="52" fill="#fff" stroke={C.grey} strokeWidth="0.5" />{seen && <rect x="-3" y="0" width="6" height="14" fill={PH[ph]} />}</motion.g>
       {PH.map((c, k) => <g key={k} transform={`translate(${-52.5 + k * 7.5} 36)`}><rect x="-3.6" width="7.2" height="6" fill={c} stroke={seen && k === ph ? C.ink : 'none'} strokeWidth="1.2" /><text y="10.5" fontSize="4" textAnchor="middle" fontWeight={seen && k === ph ? 700 : 400}>{k}</text></g>)}</svg>}>
       <Choice label="Cairan" value={i} options={LIQUIDS.map((l, k) => [k, l[0]] as const)} onChange={setI} />
-      <button type="button" disabled={seen} onClick={() => setDip([...dip, name])} className="t-answer min-h-[2.8em] rounded-sm border-2 border-line-strong bg-surface disabled:opacity-50">Celupkan indikator</button>
+      <button type="button" disabled={seen} onClick={() => setDip([...dip, name])} className="t-answer min-h-[2.8em] border-2 border-line-strong bg-surface disabled:opacity-50">Celupkan indikator</button>
       <dl><Fact name="pH" value={seen ? `sekitar ${ph}` : '?'} /><Fact name="Sifat" value={seen ? kind : '?'} /><Fact name="Lakmus merah" value={seen ? (ph > 7 ? 'menjadi biru' : 'tetap merah') : '?'} /><Fact name="Lakmus biru" value={seen ? (ph < 7 ? 'menjadi merah' : 'tetap biru') : '?'} /></dl>
       <p className="t-small text-secondary">Nilai pH nyata bisa sedikit berbeda menurut merek dan kepekatannya. Jangan mencampur bahan pembersih di rumah.</p>
     </Lab>
   )
 }
 
-const THINGS = [['Kayu', 0.6, C.wood], ['Es', 0.92, '#bae6fd'], ['Telur segar', 1.05, '#fed7aa'], ['Batu', 2.6, '#737373'], ['Besi', 7.9, '#3f3f46']] as const
-const FLUIDS = [['Air', 1, C.water], ['Air garam pekat', 1.15, '#60a5fa'], ['Minyak goreng', 0.92, '#fde68a']] as const
+const THINGS = [['Kayu', 0.6, C.wood], ['Es', 0.92, '#bae6ff'], ['Telur segar', 1.05, '#fed7aa'], ['Batu', 2.6, '#6f6f6f'], ['Besi', 7.9, '#393939']] as const
+const FLUIDS = [['Air', 1, C.water], ['Air garam pekat', 1.15, '#4589ff'], ['Minyak goreng', 0.92, '#fddc69']] as const
 export function Density(p: LabProps) {
   const [i, setI] = useState(0), [vol, setVol] = useState(100), [f, setF] = useState(0)
   const [name, rho, c] = THINGS[i]!, [, rf, fc] = FLUIDS[f]!
@@ -95,7 +95,7 @@ export function Thermometer(p: LabProps) {
   )
 }
 
-const MIX: Record<string, [string, string]> = { '': ['#ffffff', 'putih'], m: ['#dc2626', 'merah'], k: ['#facc15', 'kuning'], b: ['#1d4ed8', 'biru'], km: ['#f97316', 'jingga'], bk: ['#16a34a', 'hijau'], bm: ['#7e22ce', 'ungu'], bkm: ['#78350f', 'cokelat'] }
+const MIX: Record<string, [string, string]> = { '': ['#ffffff', 'putih'], m: ['#da1e28', 'merah'], k: ['#f1c21b', 'kuning'], b: ['#0f62fe', 'biru'], km: ['#ff832b', 'jingga'], bk: ['#16a34a', 'hijau'], bm: ['#8a3ffc', 'ungu'], bkm: ['#78350f', 'cokelat'] }
 export const mixOf = (s: string[]) => MIX[[...s].sort().join('')]!
 export function ColorMix(p: LabProps) {
   const [s, setS] = useState<string[]>([]), [tone, setTone] = useState(0)
@@ -107,7 +107,7 @@ export function ColorMix(p: LabProps) {
     <Lab {...p} missions={[
       { ask: 'Buat warna hijau.', ok: name === 'hijau', why: 'Hijau dari campuran biru dan kuning.' }, { ask: 'Buat warna jingga.', ok: name === 'jingga', why: 'Jingga dari campuran merah dan kuning.' }, { ask: 'Buat warna ungu.', ok: name === 'ungu', why: 'Ungu dari campuran merah dan biru.' },
       ...(young ? [] : [{ ask: 'Buat biru yang lebih muda.', ok: name === 'biru' && tone > 0, why: 'Menambah putih membuat warna lebih muda.' }]),
-    ]} board={<div className="grid h-full grid-rows-[1fr_auto] gap-[1em] p-[1.4em]"><motion.div className="grid place-items-center rounded-md border-2 border-line-strong" animate={{ backgroundColor: hex }}><div className="size-full rounded-sm" style={{ background: shade }} /></motion.div><div className="grid grid-cols-3 gap-[1em]">{[['m', 'Merah'], ['k', 'Kuning'], ['b', 'Biru']].map(([k, n]) => <button key={k} type="button" aria-pressed={s.includes(k!)} onClick={() => flip(k!)} className={`flex min-h-[4em] items-center justify-center gap-[0.6em] rounded-md border-2 text-[1.3em] font-medium ${s.includes(k!) ? 'border-primary bg-primary text-on-primary' : 'border-line-strong'}`}><span className="size-[1.6em] rounded-full border-2 border-white" style={{ background: MIX[k!]![0] }} />{n}</button>)}</div></div>}>
+    ]} board={<div className="grid h-full grid-rows-[1fr_auto] gap-[1em] p-[1.4em]"><motion.div className="grid place-items-center border-2 border-line-strong" animate={{ backgroundColor: hex }}><div className="size-full" style={{ background: shade }} /></motion.div><div className="grid grid-cols-3 gap-[1em]">{[['m', 'Merah'], ['k', 'Kuning'], ['b', 'Biru']].map(([k, n]) => <button key={k} type="button" aria-pressed={s.includes(k!)} onClick={() => flip(k!)} className={`flex min-h-[4em] items-center justify-center gap-[0.6em] border-2 text-[1.3em] font-medium ${s.includes(k!) ? 'border-ink bg-ink text-on-ink' : 'border-line-strong'}`}><span className="size-[1.6em] rounded-full border-2 border-white" style={{ background: MIX[k!]![0] }} />{n}</button>)}</div></div>}>
       <Slider label="Gelap ke terang" value={tone} min={-3} max={3} onChange={setTone} format={(v) => (v === 0 ? 'asli' : v > 0 ? `tambah putih ${v}` : `tambah hitam ${-v}`)} />
       <dl><Fact name="Hasil" value={`${name}${tone > 0 ? ' muda' : tone < 0 ? ' tua' : ''}`} /></dl>
       <p className="t-small text-secondary">Ini campuran warna cat. Campuran warna cahaya di layar hasilnya berbeda.</p>
@@ -140,7 +140,7 @@ export function Matter(p: LabProps) {
       { ask: 'Buat susunan partikel teratur dan rapat.', ok: state === 'padat', why: 'Pada zat padat, partikel hanya bergetar di tempatnya.' },
       { ask: 'Buat zat yang volumenya tetap tetapi bentuknya mengikuti wadah.', ok: state === 'cair', why: 'Partikel zat cair berdekatan, tetapi bisa saling bergeser.' },
       { ask: 'Buat gas yang mengisi wadah separuh lebar.', ok: state === 'gas' && box === 50, why: 'Gas selalu mengisi seluruh wadah, jadi mudah dimampatkan.' },
-    ]} board={<svg viewBox="-6 -6 112 64" className="size-full" role="img" aria-label={`Partikel air berwujud ${state}`}><path d="M0-4V50H100V-4" fill="none" stroke={C.ink} strokeWidth="1.4" />{state === 'gas' && <path d={`M${box}-4V50`} stroke={C.ink} strokeWidth="1.8" />}{pts.current.map((q, i) => <circle key={i} cx={still && state === 'padat' ? home[i]!.x : q.x} cy={still && state === 'padat' ? home[i]!.y : q.y} r="2.9" fill={state === 'padat' ? '#60a5fa' : state === 'cair' ? C.blue : C.orange} />)}</svg>}>
+    ]} board={<svg viewBox="-6 -6 112 64" className="size-full" role="img" aria-label={`Partikel air berwujud ${state}`}><path d="M0-4V50H100V-4" fill="none" stroke={C.ink} strokeWidth="1.4" />{state === 'gas' && <path d={`M${box}-4V50`} stroke={C.ink} strokeWidth="1.8" />}{pts.current.map((q, i) => <circle key={i} cx={still && state === 'padat' ? home[i]!.x : q.x} cy={still && state === 'padat' ? home[i]!.y : q.y} r="2.9" fill={state === 'padat' ? '#4589ff' : state === 'cair' ? C.blue : C.orange} />)}</svg>}>
       <Slider label="Suhu air" value={c} min={-30} max={150} step={5} unit="°C" onChange={setC} />{state === 'gas' && <Slider label="Lebar wadah" value={box} min={50} max={100} step={10} unit="%" onChange={setBox} />}
       <dl><Fact name="Wujud" value={state} /><Fact name="Jarak partikel" value={{ padat: 'sangat rapat', cair: 'rapat', gas: 'berjauhan' }[state]} /><Fact name="Gerak partikel" value={{ padat: 'bergetar di tempat', cair: 'saling bergeser', gas: 'bebas dan cepat' }[state]} /></dl>
       <p className="t-small text-secondary">Titik lebur dan didih memakai tekanan 1 atm. Partikel digambar jauh lebih besar dari aslinya.</p>
@@ -163,7 +163,7 @@ export function FoodWeb(p: LabProps) {
       { ask: 'Hilangkan semua katak. Perhatikan belalang dan ular.', ok: v[2] === 0 && v[1] > 0 && v[3] > 0, why: 'Belalang bertambah karena pemangsanya hilang, ular berkurang karena kehilangan makanan.' },
       { ask: 'Kembalikan katak, lalu hilangkan padi.', ok: v[0] === 0 && v[2] > 0, why: 'Tanpa produsen, semua konsumen di atasnya ikut berkurang.' },
       { ask: 'Buat belalang bertambah tanpa menyentuh jumlah belalang.', ok: v[1] === 50 && trend(1) === 'bertambah', why: 'Belalang bertambah kalau makanannya banyak atau pemangsanya sedikit.' },
-    ]} board={<div className="grid h-full grid-cols-4 items-end gap-[1em] p-[1.4em]">{N.map(([n, e, role], i) => <div key={n} className="flex h-full flex-col items-center justify-end gap-[0.4em]"><div className="flex min-h-0 w-full flex-1 items-end justify-center gap-[0.5em]"><span className="w-[30%] rounded-t-sm bg-line" style={{ height: `${v[i]}%` }} title="sekarang" /><motion.span className="w-[30%] rounded-t-sm bg-primary" initial={false} animate={{ height: `${after[i]}%` }} /></div><span className="text-[3.4em] leading-none" style={{ opacity: v[i] === 0 ? 0.2 : 1 }}>{e}</span><b className="font-medium">{n}</b><span className="t-small text-center text-secondary">{role}</span><span className="font-medium">{trend(i)}</span></div>)}</div>}>
+    ]} board={<div className="grid h-full grid-cols-4 items-end gap-[1em] p-[1.4em]">{N.map(([n, e, role], i) => <div key={n} className="flex h-full flex-col items-center justify-end gap-[0.4em]"><div className="flex min-h-0 w-full flex-1 items-end justify-center gap-[0.5em]"><span className="w-[30%] bg-line" style={{ height: `${v[i]}%` }} title="sekarang" /><motion.span className="w-[30%] bg-ink" initial={false} animate={{ height: `${after[i]}%` }} /></div><span className="text-[3.4em] leading-none" style={{ opacity: v[i] === 0 ? 0.2 : 1 }}>{e}</span><b className="font-medium">{n}</b><span className="t-small text-center text-secondary">{role}</span><span className="font-medium">{trend(i)}</span></div>)}</div>}>
       {N.map(([n], i) => <Slider key={n} label={n} value={v[i]!} min={0} max={100} step={10} onChange={set(i)} />)}
       <p>Batang abu-abu: jumlah awal. Batang hitam: perkiraan musim berikutnya.</p>
       <p>Padi → belalang → katak → ular. Panah menunjukkan arah aliran energi.</p>

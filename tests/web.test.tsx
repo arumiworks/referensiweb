@@ -86,7 +86,7 @@ describe('games reach the end', () => {
   it('balloon pops the right answer', async () => { expect((await play('balloon', 1, (r) => { const q = r.querySelector('.t-question')!.textContent; btn(r).find((b) => answers.has(`${q}|${b.getAttribute('aria-label')}`))?.click() })).summary).toContain('10 dari 10') })
   it('matching, sorting and ordering finish without a slip', async () => {
     expect((await play('match', 1, (r) => { const left = btn(r.querySelector('[aria-label="Istilah"]')!)[0]!; left.click(); const m = ifp.terms.find((t) => t.term === left.textContent)!.meaning; act(() => {}); setTimeout(() => btn(r.querySelector('[aria-label="Arti"]')!).find((b) => b.textContent === m)?.click(), 100) })).summary).toMatch(/^(\d+) dari \1 /)
-    expect((await play('order', 1, (r) => { const title = r.querySelector('h2')!.textContent, s = ifp.sequences.find((x) => x.title === title)!; const placed = r.querySelectorAll('ol li.bg-primary').length; btn(r).find((b) => b.textContent === s.steps[placed])?.click() })).summary).toContain('tanpa perbaikan')
+    expect((await play('order', 1, (r) => { const title = r.querySelector('h2')!.textContent, s = ifp.sequences.find((x) => x.title === title)!; const placed = r.querySelectorAll('ol li.bg-correct').length; btn(r).find((b) => b.textContent === s.steps[placed])?.click() })).summary).toContain('tanpa perbaikan')
   })
   it('letters fall into place with hints', async () => { expect((await play('unscramble', 1, (r) => btn(r).find((b) => b.textContent === 'Beri satu huruf')?.click())).summary).toContain('0 dari') })
   it('memory finds every pair', async () => {

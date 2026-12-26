@@ -1,68 +1,62 @@
+@layer theme, base, carbon, components, utilities;
 @import 'tailwindcss';
-@import 'tw-animate-css';
-@import '@fontsource-variable/geist';
 
-/* Tokens come from DESIGN.md. Light theme only. */
+@font-face {
+  font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 100 700; font-display: swap;
+  src: url('@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-ext-wght-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 100 700; font-display: swap;
+  src: url('@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Names used by Tailwind classes. Every value comes from Carbon, see DESIGN.md. */
 @theme {
   --color-*: initial;
   --color-white: #ffffff;
   --color-transparent: transparent;
   --color-current: currentColor;
-  --color-primary: #0a0a0a;
-  --color-on-primary: #ffffff;
-  --color-primary-hover: #333333;
-  --color-secondary: #525252;
-  --color-tertiary: #6b6b6b;
-  --color-surface: #ffffff;
-  --color-muted: #f5f5f5;
-  --color-line: #e5e5e5;
-  --color-line-strong: #8a8a8a;
-  --color-inverse: #0a0a0a;
-  --color-on-inverse: #fafafa;
-  --color-inverse-muted: #a3a3a3;
-  --color-inverse-line: #2e2e2e;
-  --color-error: #b42318;
-  /* Play board only. Always shown together with a shape, see docs/ifp-design-system.md. */
-  --color-team-1: #1d4ed8;
-  --color-team-2: #b93a08;
-  --color-team-3: #15803d;
-  --color-team-4: #7e22ce;
-  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+  --color-ink: var(--cds-text-primary);
+  --color-on-ink: var(--cds-text-inverse);
+  --color-secondary: var(--cds-text-secondary);
+  --color-tertiary: var(--cds-text-helper);
+  --color-surface: var(--cds-background);
+  --color-muted: var(--cds-layer-01);
+  --color-line: var(--cds-border-subtle-00);
+  --color-line-strong: var(--cds-border-strong-01);
+  --color-action: var(--cds-button-primary, #0f62fe);
+  --color-action-hover: var(--cds-button-primary-hover, #0050e6);
+  --color-picked: var(--cds-background-selected);
+  --color-error: var(--cds-support-error);
+  --color-error-soft: #fff1f1;
+  --color-correct: #198038;
+  --color-night: #161616;
+  /* Play board only. Always shown together with a shape. Blue, green and red already mean something else. */
+  --color-team-1: #6929c4;
+  --color-team-2: #ba4e00;
+  --color-team-3: #007d79;
+  --color-team-4: #d02670;
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, '.SFNSText-Regular', sans-serif;
   --radius-*: initial;
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 20px;
   --radius-full: 9999px;
-  --shadow-float: 0 24px 48px -16px rgb(0 0 0 / 0.22), 0 2px 6px rgb(0 0 0 / 0.06);
-  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out-soft: cubic-bezier(0, 0, 0.38, 0.9);
 }
 
 @layer base {
   *, ::before, ::after { border-color: var(--color-line); }
-  html { color-scheme: light; scroll-behavior: smooth; }
-  body { @apply bg-surface text-primary antialiased; font-family: var(--font-sans); line-height: 1.55; }
-  h1, h2, h3 { text-wrap: balance; font-weight: 400; letter-spacing: -0.03em; line-height: 1.15; }
-  h3 { letter-spacing: -0.02em; line-height: 1.25; }
+  html { color-scheme: light; scroll-behavior: smooth; scroll-padding-top: 4rem; }
+  body { background: var(--color-surface); color: var(--color-ink); font-family: var(--font-sans); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { text-wrap: balance; }
   button, a, select, input, summary { touch-action: manipulation; }
   button:not(:disabled), summary, select { cursor: pointer; }
-  :focus-visible { outline: 2px solid var(--color-primary); outline-offset: 3px; }
 }
 
 @layer components {
-  .wrap { width: 100%; max-width: 1280px; margin-inline: auto; padding-inline: 24px; }
-  /* Dot raster behind product previews, never behind paragraphs. */
-  .raster { position: relative; isolation: isolate; }
-  .raster::after {
-    content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0.5;
-    background: radial-gradient(circle, var(--color-line-strong) 1px, transparent 1.3px) 0 0 / 10px 10px;
-    mask-image: radial-gradient(circle at 75% 80%, #000, transparent 65%);
-  }
-  .grid-lines::before {
-    content: ''; position: absolute; z-index: -1; inset: 0 max(24px, (100% - 1232px) / 2);
-    background: linear-gradient(90deg, var(--color-line) 1px, transparent 1px) 0 0 / 25% 100%;
-    border-right: 1px solid var(--color-line);
-    mask-image: linear-gradient(transparent, #000 15% 85%, transparent);
-  }
+  /* Carbon stacks the crumbs on a phone. Ours are short. */
+  .cds--breadcrumb { display: flex; flex-wrap: wrap; }
+  .page { padding-block: 2rem 5rem; margin-top: 3rem; }
 
   /* The play screen. Everything inside is sized in em, so one rule scales it from phone to 86 inch panel. */
   .play {
@@ -70,8 +64,11 @@
     height: 100dvh; display: grid; grid-template: auto minmax(0, 1fr) auto / minmax(0, 1fr);
     user-select: none; -webkit-user-select: none; overscroll-behavior: none; background: var(--color-muted);
   }
-  .play .t-question { font-size: 2em; line-height: 1.2; letter-spacing: -0.02em; text-wrap: balance; }
+  .play :focus-visible { outline: 2px solid var(--cds-focus); outline-offset: 2px; }
+  .play .t-question { font-size: 2em; line-height: 1.25; text-wrap: balance; }
   .play .t-question.long { font-size: 1.55em; }
+  .play .compact .t-question { font-size: 1.6em; }
+  .play .compact .t-question.long { font-size: 1.3em; }
   .play .t-answer { font-size: 1.35em; line-height: 1.2; font-weight: 500; }
   .play .t-small { font-size: 0.95em; }
   .play .key { min-height: 3.6em; }

@@ -42,14 +42,14 @@ export default function Trace({ setStatus, finish }: PlayProps) {
   return (
     <Bench board={
       <svg ref={svg} viewBox="0 0 100 100" className="size-full touch-none" role="img" aria-label={`Bentuk ${c}`} onPointerDown={(e) => { down.current = true; e.currentTarget.setPointerCapture(e.pointerId); setInk([...ink, '']); move(e) }} onPointerMove={move} onPointerUp={() => { down.current = false }}>
-        {strokes.map((d, i) => <path key={d} d={d} fill="none" stroke={i < stroke ? '#0a0a0a' : '#e5e5e5'} strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />)}
-        {!done && <path ref={guide} d={strokes[stroke]} fill="none" stroke="#8a8a8a" strokeWidth="0.8" strokeDasharray="2 2.5" />}
-        {!done && ink.map((p, i) => <polyline key={i} points={p} fill="none" stroke="#1d4ed8" strokeWidth="4" strokeLinecap="round" opacity="0.6" />)}
-        {dot && <g transform={`translate(${dot.x} ${dot.y})`}><circle r="4.6" fill="#0a0a0a" /><text y="1.8" fontSize="5" textAnchor="middle" fill="#fff" fontWeight="600">{stroke + 1}</text></g>}
+        {strokes.map((d, i) => <path key={d} d={d} fill="none" stroke={i < stroke ? '#161616' : '#e0e0e0'} strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />)}
+        {!done && <path ref={guide} d={strokes[stroke]} fill="none" stroke="#8d8d8d" strokeWidth="0.8" strokeDasharray="2 2.5" />}
+        {!done && ink.map((p, i) => <polyline key={i} points={p} fill="none" stroke="#0f62fe" strokeWidth="4" strokeLinecap="round" opacity="0.6" />)}
+        {dot && <g transform={`translate(${dot.x} ${dot.y})`}><circle r="4.6" fill="#161616" /><text y="1.8" fontSize="5" textAnchor="middle" fill="#fff" fontWeight="600">{stroke + 1}</text></g>}
       </svg>}>
       <p className="text-[1.3em] leading-snug">{done ? 'Selesai. Sebutkan benda yang diawali bentuk ini.' : 'Mulai dari titik hitam, lalu ikuti garis putus-putus.'}</p>
       <Choice label="Bentuk" value={set} options={[['huruf', 'Huruf'], ['angka', 'Angka']]} onChange={(v) => { setSet(v); pick(v === 'huruf' ? 'A' : '1') }} />
-      <div className="grid grid-cols-7 gap-[0.3em]">{keys.map((k) => <button key={k} type="button" aria-pressed={c === k} onClick={() => pick(k)} className={cn('min-h-[2.4em] rounded-sm border text-[1.15em] font-medium', c === k ? 'border-primary bg-primary text-on-primary' : ready.includes(k) ? 'border-line bg-line' : 'border-line-strong bg-surface')}>{k}</button>)}</div>
+      <div className="grid grid-cols-7 gap-[0.3em]">{keys.map((k) => <button key={k} type="button" aria-pressed={c === k} onClick={() => pick(k)} className={cn('min-h-[2.4em] border text-[1.15em] font-medium', c === k ? 'border-ink bg-ink text-on-ink' : ready.includes(k) ? 'border-line bg-line' : 'border-line-strong bg-surface')}>{k}</button>)}</div>
       <div className="flex gap-[0.5em]"><Act quiet onClick={() => pick(c)}>Ulangi</Act><Act onClick={() => pick(keys[(keys.indexOf(c) + 1) % keys.length]!)}>Berikutnya</Act></div>
     </Bench>
   )

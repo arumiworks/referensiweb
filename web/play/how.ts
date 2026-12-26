@@ -19,7 +19,7 @@ export const HOW: Record<Mode, [string, string, string]> = {
   unscramble: ['Baca petunjuknya.', 'Sentuh huruf sesuai urutan.', 'Sentuh huruf yang sudah terpasang untuk melepasnya.'],
   wordsearch: ['Baca petunjuk di samping.', 'Sentuh huruf pertama, lalu huruf terakhir katanya.', 'Kata bisa mendatar, menurun, atau miring.'],
   crossword: ['Pilih satu petunjuk.', 'Ketik jawabannya dengan papan huruf.', 'Huruf yang bersilang membantu kata lain.'],
-  secret: ['Baca petunjuk, lalu tebak katanya.', 'Kotak hitam berarti huruf dan tempatnya tepat.', 'Kotak bergaris putus berarti hurufnya ada di tempat lain.'],
+  secret: ['Baca petunjuk, lalu tebak katanya.', 'Kotak hijau berarti huruf dan tempatnya tepat.', 'Kotak bergaris putus berarti hurufnya ada di tempat lain.'],
   sort: ['Sentuh satu kartu, atau seret langsung.', 'Letakkan di kelompok yang tepat.', 'Jelaskan alasan pilihanmu.'],
   order: ['Baca semua kartu dulu.', 'Sentuh kartu dari yang paling awal.', 'Kartu yang belum tepat akan kembali.'],
 }

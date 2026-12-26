@@ -45,18 +45,18 @@ export default function Congklak({ setStatus, finish }: PlayProps) {
   }
   const end = (x: number[]) => { const a = x[7]! + seeds(0, x), c = x[15]! + seeds(1, x); finish({ winners: a === c ? [0, 1] : [a > c ? 0 : 1], summary: `Biji di lumbung ${a} dan ${c}.` }) }
   const hole = (i: number) => (
-    <motion.button key={i} type="button" onClick={() => tap(i)} disabled={!!at || !mine(i, turn) || !b[i]} animate={{ scale: at?.at === i ? 1.08 : 1 }} aria-label={`Lubang ${TEAMS[i < 7 ? 0 : 1]!.name}, ${b[i]} biji`} className={cn('relative grid aspect-square min-h-0 w-full place-items-center rounded-full border-[0.3em] bg-[#5b3a1a]', mine(i, turn) && !at && b[i] ? 'border-white' : at?.at === i ? 'border-[#f59e0b]' : 'border-[#7a5128]')}>
+    <motion.button key={i} type="button" onClick={() => tap(i)} disabled={!!at || !mine(i, turn) || !b[i]} animate={{ scale: at?.at === i ? 1.08 : 1 }} aria-label={`Lubang ${TEAMS[i < 7 ? 0 : 1]!.name}, ${b[i]} biji`} className={cn('relative grid aspect-square min-h-0 w-full place-items-center rounded-full border-[0.3em] max-sm:border-[0.12em] bg-[#5b3a1a]', mine(i, turn) && !at && b[i] ? 'border-white' : at?.at === i ? 'border-[#f59e0b]' : 'border-[#7a5128]')}>
       <span className="grid w-[62%] grid-cols-4 gap-[8%]">{Array.from({ length: Math.min(b[i]!, 12) }, (_, k) => <span key={k} className="aspect-square rounded-full bg-[#fef3c7]" />)}</span>
       <b className="tnum absolute -bottom-[0.2em] rounded-sm bg-white px-[0.4em] text-[1.1em] font-semibold">{b[i]}</b>
     </motion.button>
   )
-  const store = (i: number, t: number) => <div className="flex flex-col items-center justify-center gap-[0.6em] rounded-[3em] bg-[#5b3a1a] text-white"><TeamShape team={t} color="#fff" className="size-[2em]" /><b className="tnum text-[2.6em] font-semibold">{b[i]}</b><span>Lumbung</span></div>
+  const store = (i: number, t: number) => <div className="flex flex-col items-center justify-center gap-[0.6em] rounded-[3em] bg-[#5b3a1a] max-sm:rounded-[1em] text-white"><TeamShape team={t} color="#fff" className="size-[2em]" /><b className="tnum text-[2.6em] font-semibold">{b[i]}</b><span className="max-sm:sr-only">Lumbung</span></div>
   return (
     <div className="grid h-full content-center gap-[1em] p-[1.2em]">
       <p className="text-center text-[1.3em]" role="status">{at ? `Biji di tangan: ${at.hand}` : `${TEAMS[turn]!.name}, pilih lubang di baris ${turn ? 'atas' : 'bawah'}.`}</p>
-      <div className="grid grid-cols-[1fr_7.5fr_1fr] gap-[1em] rounded-[4em] bg-[#8a5a2b] p-[1.2em]">
+      <div className="grid grid-cols-[1fr_7.5fr_1fr] gap-[1em] rounded-[4em] bg-[#8a5a2b] p-[1.2em] max-sm:gap-[0.4em] max-sm:rounded-[1.5em] max-sm:p-[0.6em]">
         {store(15, 1)}
-        <div className="grid gap-[1.4em]"><div className="grid grid-cols-7 gap-[0.7em]">{[14, 13, 12, 11, 10, 9, 8].map(hole)}</div><div className="grid grid-cols-7 gap-[0.7em]">{[0, 1, 2, 3, 4, 5, 6].map(hole)}</div></div>
+        <div className="grid gap-[1.4em]"><div className="grid grid-cols-7 gap-[0.7em] max-sm:gap-[0.2em]">{[14, 13, 12, 11, 10, 9, 8].map(hole)}</div><div className="grid grid-cols-7 gap-[0.7em] max-sm:gap-[0.2em]">{[0, 1, 2, 3, 4, 5, 6].map(hole)}</div></div>
         {store(7, 0)}
       </div>
       <p className="text-center text-secondary">Biji terakhir di lumbung sendiri: main lagi. Di lubang berisi: ambil dan teruskan. Di lubang kosong milik sendiri: ambil biji di seberangnya.</p>

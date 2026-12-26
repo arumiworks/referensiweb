@@ -2,7 +2,7 @@ import { motion } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
 import { AnswerPad } from '../answer-pad.tsx'
 import { useAfter, useMaker, useMissed } from '../hooks.ts'
-import { TEAMS, TeamName, TeamShape } from '../teams.tsx'
+import { SHAPES, TEAMS, TeamName } from '../teams.tsx'
 import type { PlayProps } from '../types.ts'
 import { Die } from './dice.tsx'
 
@@ -47,7 +47,7 @@ export default function Snakes({ ifp, teams, setStatus, finish }: PlayProps) {
           const mx = (p.x + z.x) / 2, my = (p.y + z.y) / 2
           return <g key={a}><path d={`M${p.x} ${p.y}Q${mx + 0.7} ${(p.y + my) / 2} ${mx} ${my}T${z.x} ${z.y}`} fill="none" stroke="#15803d" strokeWidth="0.16" strokeLinecap="round" /><circle cx={p.x} cy={p.y} r="0.15" fill="#15803d" /><circle cx={p.x - 0.05} cy={p.y - 0.04} r="0.03" fill="#fff" /><circle cx={p.x + 0.05} cy={p.y - 0.04} r="0.03" fill="#fff" /></g>
         })}
-        {pos.map((n, t) => { const { x, y } = cell(n); return <motion.g key={t} initial={false} animate={{ x: x - 0.32 + (t % 2) * 0.34, y: y - 0.14 + Math.floor(t / 2) * 0.28 }} transition={{ duration: 0.22 }}><circle cx="0.16" cy="0.16" r="0.19" fill="#fff" stroke="#0a0a0a" strokeWidth="0.02" /><svg width="0.32" height="0.32" x="0" y="0"><TeamShape team={t} /></svg></motion.g> })}
+        {pos.map((n, t) => { const { x, y } = cell(n); return <motion.g key={t} initial={false} animate={{ x: x - 0.32 + (t % 2) * 0.34, y: y - 0.14 + Math.floor(t / 2) * 0.28 }} transition={{ duration: 0.22 }}><circle cx="0.16" cy="0.16" r="0.19" fill="#fff" stroke="#0a0a0a" strokeWidth="0.02" /><g transform="scale(0.01333)" fill={TEAMS[t]!.color}>{SHAPES[t]}</g></motion.g> })}
       </svg>
       <div className="flex min-h-0 flex-col gap-[0.8em]">
         <div className="flex flex-wrap gap-[0.4em]">{pos.map((n, t) => <TeamName key={t} team={t} score={n} active={t === turn} />)}</div>

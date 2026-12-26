@@ -8,7 +8,8 @@ export const TEAMS = [
   { name: 'Tim Wajik', color: 'var(--color-team-4)', bg: 'bg-team-4', text: 'text-team-4', border: 'border-team-4' },
 ] as const
 
-const SHAPES = [
+/** Bare shapes on a 24 by 24 field, for use inside another drawing. */
+export const SHAPES = [
   <circle key="0" cx="12" cy="12" r="9" />, <rect key="1" x="3.5" y="3.5" width="17" height="17" rx="1.5" />,
   <path key="2" d="M12 2.8 22 20.5H2z" />, <path key="3" d="M12 1.8 22.2 12 12 22.2 1.8 12z" />,
 ]

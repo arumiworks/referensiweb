@@ -21,10 +21,10 @@ type Phase = 'intro' | 'play' | 'done'
  * The one frame every IFP lives in: goal on top, board in the middle, controls at the bottom edge
  * where children and seated players can reach them. Engines only draw the board.
  */
-export function PlayShell({ ifp, mode, goal, embedded }: { ifp: Ifp; mode: Mode; goal?: string; embedded: boolean }) {
+export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; mode: Mode; goal?: string; embedded: boolean; autoStart?: boolean }) {
   const m = MODES[mode]
   const [min, max] = m.teams
-  const [phase, setPhase] = useState<Phase>('intro')
+  const [phase, setPhase] = useState<Phase>(autoStart ? 'play' : 'intro')
   const [teams, setTeams] = useState<number>(min)
   const [round, setRound] = useState(0)
   const [status, setStatus] = useState('')

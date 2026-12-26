@@ -14,5 +14,5 @@ export default function Play() {
   if (error || (data && !data.modes.includes(mode as Mode))) return <Notice title="Permainan ini tidak ada." body="Pilih permainan lain dari katalog." action={{ label: 'Buka katalog', to: '/' }} />
   if (!data || data.ifp.id !== id) return <Loading />
   const goal = data.topics[0]?.goals[0]
-  return <PlayShell key={`${id}/${mode}`} ifp={data.ifp} mode={mode as Mode} {...(goal ? { goal } : {})} embedded={params.get('sematan') === '1'} />
+  return <PlayShell key={`${id}/${mode}`} ifp={data.ifp} mode={mode as Mode} {...(goal ? { goal } : {})} embedded={params.get('sematan') === '1'} autoStart={params.get('mulai') === '1'} />
 }

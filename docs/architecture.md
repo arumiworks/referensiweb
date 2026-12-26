@@ -16,4 +16,4 @@ tests/        Vitest: content and games (Node), api (workerd), web (jsdom)
 
 **Play board.** `web/play/shell.tsx` owns the goal, team choice, status line, result and controls. An engine gets `{ ifp, teams, setStatus, finish }` and draws only the board. Labs share `labs/lab.tsx` (missions) and `ui.tsx` (sliders, choices).
 
-**Routes.** `/`, `/ifp/:id`, `/main/:id/:mode` (add `?sematan=1` for iframes), `/kurikulum`, `/kurikulum/:id`, `/sumber`.
+**Routes.** `/`, `/ifp/:id`, `/main/:id/:mode` (`?sematan=1` for iframes, `?mulai=1` skips the start screen), `/kurikulum`, `/kurikulum/:id`, `/sumber`.

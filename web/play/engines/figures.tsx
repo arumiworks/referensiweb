@@ -1,4 +1,4 @@
-import { TEAMS, TeamShape } from '../teams.tsx'
+import { SHAPES, TEAMS } from '../teams.tsx'
 
 /** Flat player figure used by every race, so all games look like one family. */
 export function Player({ team, className, arms = 'down', sack }: { team: number; className?: string; arms?: 'down' | 'pull' | 'climb'; sack?: boolean }) {
@@ -12,7 +12,7 @@ export function Player({ team, className, arms = 'down', sack }: { team: number;
       {arms === 'pull' && <path d="M22 36 52 45M38 36l16 8" stroke="#d9a066" strokeWidth="6" strokeLinecap="round" />}
       {arms === 'climb' && <path d="M20 34 27 8M40 34 33 8" stroke="#d9a066" strokeWidth="6" strokeLinecap="round" />}
       {sack && <path d="M13 55q17 7 34 0l3 38q-20 7-40 0z" fill="#c9a77c" stroke="#8a6a3f" strokeWidth="2" />}
-      <g transform="translate(22 38) scale(.67)"><TeamShape team={team} color="#fff" /></g>
+      <g transform="translate(22 38) scale(.67)" fill="#fff">{SHAPES[team]}</g>
     </svg>
   )
 }

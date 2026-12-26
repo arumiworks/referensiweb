@@ -38,5 +38,5 @@ jobs:
           pnpm exec wrangler d1 execute DB --remote --yes --file=.sync.sql
           pnpm exec wrangler deploy --name pusat-ifp-preview | tee deploy.txt
           URL=$(grep -oE 'https://[^ ]+\.workers\.dev' deploy.txt | head -1)
-          curl -fsS --retry 5 --retry-all-errors "$URL/api/v1/meta" | head -c 300
+          curl -fsS --retry 5 --retry-all-errors "$URL/api/v1/meta" | head -c 300; echo
           echo "::notice title=Preview::${URL:-address not found}"

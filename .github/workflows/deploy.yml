@@ -43,5 +43,5 @@ jobs:
           set -o pipefail
           pnpm exec wrangler deploy | tee deploy.txt
           URL=$(grep -oE 'https://[^ ]+\.workers\.dev' deploy.txt | head -1)
-          curl -fsS --retry 5 --retry-all-errors "$URL/api/v1/meta" | head -c 300
+          curl -fsS --retry 5 --retry-all-errors "$URL/api/v1/meta" | head -c 300; echo
           echo "::notice title=Live::${URL:-address not found}"

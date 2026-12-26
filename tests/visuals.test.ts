@@ -13,7 +13,7 @@ describe('visuals', () => {
   it('picks an age band', () => { expect(bandOf([1])).toBe('early'); expect(bandOf([4])).toBe('middle'); expect(bandOf([7, 8])).toBe('teen') })
   it('never gives the answer away in a picture question', () => {
     const base = ifps.find((i) => i.terms.length > 4)!, term = base.terms[0]!.term
-    const q = fixedQuestions({ ...base, media: [{ id: 'x', slot: 'term', term, url: '/x.webp', alt: 'gambar' }] }).filter((x) => x.figure?.kind === 'image')
+    const q = fixedQuestions({ ...base, media: [{ id: 'x', slot: 'term', term, url: '/x.webp', alt: 'gambar' }] }, () => 0.5).filter((x) => x.figure?.kind === 'image')
     expect(q).toHaveLength(1); expect(q[0]!.q.toLowerCase()).not.toContain(term.toLowerCase())
   })
 })

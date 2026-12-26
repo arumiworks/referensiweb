@@ -1,0 +1,442 @@
+{
+ "code": "SKI",
+ "name": "Sejarah Kebudayaan Islam",
+ "kind": "wajib",
+ "levels": [
+  "mts"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K7-01",
+   "subject": "SKI",
+   "grade": 7,
+   "semester": 1,
+   "title": "Dakwah Rasulullah saw. pada Periode Makkah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan kondisi masyarakat Arab sebelum Islam.",
+    "Murid mampu menjelaskan tahapan dakwah Rasulullah saw. di Makkah.",
+    "Murid mampu menganalisis prinsip rahmatan lil 'alamin dalam dakwah Rasulullah saw.",
+    "Murid mampu merefleksikan akhlak Rasulullah saw. dalam berdakwah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K7-02",
+   "subject": "SKI",
+   "grade": 7,
+   "semester": 1,
+   "title": "Tantangan Dakwah di Makkah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan reaksi kaum Quraisy terhadap dakwah Rasulullah saw.",
+    "Murid mampu menjelaskan peristiwa penting pada akhir periode Makkah.",
+    "Murid mampu menyusun pertanyaan 5W 1H dan mencari informasi dari berbagai sumber.",
+    "Murid mampu menyimpulkan ibrah dari tantangan dakwah di Makkah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K7-03",
+   "subject": "SKI",
+   "grade": 7,
+   "semester": 1,
+   "title": "Hijrah dan Membangun Masyarakat Madinah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan peristiwa hijrah Rasulullah saw. ke Madinah.",
+    "Murid mampu menjelaskan langkah awal Rasulullah saw. membangun masyarakat Madinah.",
+    "Murid mampu menganalisis makna persaudaraan kaum Muhajirin dan Ansar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K7-04",
+   "subject": "SKI",
+   "grade": 7,
+   "semester": 1,
+   "title": "Peradaban Masyarakat Madinah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan pembinaan masyarakat Madinah di bidang akidah, ibadah, ekonomi, dan sosial.",
+    "Murid mampu mengumpulkan informasi tentang peristiwa penting periode Madinah.",
+    "Murid mampu merefleksikan ibrah dakwah Rasulullah saw. di Madinah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K7-05",
+   "subject": "SKI",
+   "grade": 7,
+   "semester": 2,
+   "title": "Prestasi Abu Bakar ash-Shiddiq dan Umar bin Khattab",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan proses pengangkatan dan prestasi Abu Bakar ash-Shiddiq.",
+    "Murid mampu menjelaskan proses pengangkatan dan prestasi Umar bin Khattab.",
+    "Murid mampu mengapresiasi prestasi Khulafaurasyidin dalam membangun peradaban Islam."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K7-06",
+   "subject": "SKI",
+   "grade": 7,
+   "semester": 2,
+   "title": "Prestasi Usman bin Affan dan Ali bin Abi Thalib",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan proses pengangkatan dan prestasi Usman bin Affan.",
+    "Murid mampu menjelaskan proses pengangkatan, prestasi, dan tantangan masa Ali bin Abi Thalib.",
+    "Murid mampu menyajikan prestasi Khulafaurasyidin dalam bentuk infografik."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K7-07",
+   "subject": "SKI",
+   "grade": 7,
+   "semester": 2,
+   "title": "Berdirinya Daulah Umayyah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan proses berdirinya Daulah Umayyah.",
+    "Murid mampu mengidentifikasi khalifah-khalifah besar Daulah Umayyah.",
+    "Murid mampu menganalisis sistem pemerintahan Daulah Umayyah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K7-08",
+   "subject": "SKI",
+   "grade": 7,
+   "semester": 2,
+   "title": "Perkembangan Peradaban Islam pada Masa Daulah Umayyah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menganalisis kemajuan peradaban Islam pada masa Daulah Umayyah.",
+    "Murid mampu menganalisis sebab kemunduran Daulah Umayyah.",
+    "Murid mampu menyajikan hasil analisis kemajuan dan kemunduran Daulah Umayyah secara lisan atau tulisan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K8-01",
+   "subject": "SKI",
+   "grade": 8,
+   "semester": 1,
+   "title": "Ulama dan Ilmuwan Muslim Daulah Umayyah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu mengidentifikasi ulama dan ilmuwan muslim pada masa Daulah Umayyah.",
+    "Murid mampu menganalisis peran ulama dan ilmuwan muslim masa Daulah Umayyah dalam memajukan peradaban Islam.",
+    "Murid mampu meneladan semangat ulama dan ilmuwan Daulah Umayyah dalam belajar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K8-02",
+   "subject": "SKI",
+   "grade": 8,
+   "semester": 1,
+   "title": "Keteladanan Kepemimpinan Umar bin Abdul Aziz",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan riwayat hidup Umar bin Abdul Aziz.",
+    "Murid mampu menganalisis kebijakan Umar bin Abdul Aziz selama memimpin.",
+    "Murid mampu merefleksikan keteladanan kepemimpinan Umar bin Abdul Aziz."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K8-03",
+   "subject": "SKI",
+   "grade": 8,
+   "semester": 1,
+   "title": "Berdirinya Daulah Abbasiyah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan proses berdirinya Daulah Abbasiyah.",
+    "Murid mampu mengidentifikasi khalifah-khalifah besar Daulah Abbasiyah.",
+    "Murid mampu menyusun garis waktu Daulah Abbasiyah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K8-04",
+   "subject": "SKI",
+   "grade": 8,
+   "semester": 1,
+   "title": "Perkembangan Peradaban Islam pada Masa Daulah Abbasiyah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menganalisis kemajuan peradaban Islam pada masa Daulah Abbasiyah.",
+    "Murid mampu menganalisis sebab kemunduran Daulah Abbasiyah.",
+    "Murid mampu membandingkan peradaban Daulah Umayyah dan Daulah Abbasiyah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K8-05",
+   "subject": "SKI",
+   "grade": 8,
+   "semester": 2,
+   "title": "Ulama Daulah Abbasiyah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu mengidentifikasi ulama fikih dan hadis pada masa Daulah Abbasiyah.",
+    "Murid mampu menganalisis peran ulama dalam perkembangan ilmu agama.",
+    "Murid mampu meneladan semangat belajar para ulama."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K8-06",
+   "subject": "SKI",
+   "grade": 8,
+   "semester": 2,
+   "title": "Ilmuwan Muslim Daulah Abbasiyah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu mengidentifikasi ilmuwan muslim pada masa Daulah Abbasiyah dan karyanya.",
+    "Murid mampu menganalisis pengaruh karya ilmuwan muslim bagi perkembangan ilmu pengetahuan dunia.",
+    "Murid mampu menyajikan profil ilmuwan muslim secara kolaboratif."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K8-07",
+   "subject": "SKI",
+   "grade": 8,
+   "semester": 2,
+   "title": "Peradaban Islam pada Masa Daulah Ayyubiyah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan proses berdirinya Daulah Ayyubiyah.",
+    "Murid mampu menganalisis kemajuan dan kemunduran peradaban Islam pada masa Daulah Ayyubiyah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K8-08",
+   "subject": "SKI",
+   "grade": 8,
+   "semester": 2,
+   "title": "Ilmuwan Daulah Ayyubiyah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengidentifikasi ulama dan ilmuwan pada masa Daulah Ayyubiyah serta karyanya.",
+    "Murid mampu meneladan semangat ilmuwan Daulah Ayyubiyah dalam memajukan ilmu."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K9-01",
+   "subject": "SKI",
+   "grade": 9,
+   "semester": 1,
+   "title": "Masuknya Islam ke Indonesia",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menganalisis teori masuknya Islam ke Indonesia.",
+    "Murid mampu menjelaskan saluran penyebaran Islam di Indonesia.",
+    "Murid mampu menyimpulkan proses masuknya Islam berdasarkan sumber yang telah diverifikasi."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K9-02",
+   "subject": "SKI",
+   "grade": 9,
+   "semester": 1,
+   "title": "Kerajaan Islam di Indonesia",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan perkembangan kerajaan Islam di berbagai daerah di Indonesia.",
+    "Murid mampu mengidentifikasi peninggalan kerajaan Islam.",
+    "Murid mampu mengumpulkan informasi tentang peninggalan sejarah Islam di daerahnya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K9-03",
+   "subject": "SKI",
+   "grade": 9,
+   "semester": 1,
+   "title": "Wali Sanga dan Dakwah yang Harmonis",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengidentifikasi tokoh Wali Sanga dan daerah dakwahnya.",
+    "Murid mampu menganalisis strategi dakwah Wali Sanga melalui budaya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K9-04",
+   "subject": "SKI",
+   "grade": 9,
+   "semester": 1,
+   "title": "Meneladan Dakwah Wali Sanga",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengidentifikasi dakwah Sunan Kudus, Sunan Muria, dan Sunan Gunung Jati.",
+    "Murid mampu menganalisis nilai harmoni dalam dakwah Wali Sanga.",
+    "Murid mampu meneladan dakwah Wali Sanga dalam kehidupan masa kini."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K9-05",
+   "subject": "SKI",
+   "grade": 9,
+   "semester": 2,
+   "title": "Peran Pesantren dalam Dakwah Islam di Indonesia",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan sejarah dan unsur pesantren.",
+    "Murid mampu menganalisis peran pesantren dalam dakwah Islam dan perjuangan bangsa.",
+    "Murid mampu mewawancarai pengasuh atau alumni pesantren dan menyajikan hasilnya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K9-06",
+   "subject": "SKI",
+   "grade": 9,
+   "semester": 2,
+   "title": "Islam dan Kearifan Lokal",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan hubungan Islam dan kearifan lokal di Indonesia.",
+    "Murid mampu menunjukkan sikap tanggung jawab dalam menjaga nilai kearifan lokal.",
+    "Murid mampu merencanakan projek apresiasi kearifan lokal secara kolaboratif."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K9-07",
+   "subject": "SKI",
+   "grade": 9,
+   "semester": 2,
+   "title": "Tokoh Pendiri Muhammadiyah dan Nahdlatul Ulama",
+   "hours": 6,
+   "goals": [
+    "Murid mampu menjelaskan riwayat perjuangan K.H. Ahmad Dahlan dan K.H. Hasyim Asy'ari.",
+    "Murid mampu merefleksikan keteladanan K.H. Ahmad Dahlan dan K.H. Hasyim Asy'ari sebagai pendiri Muhammadiyah dan Nahdlatul Ulama."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MTS-2026-R1-SKI-K9-08",
+   "subject": "SKI",
+   "grade": 9,
+   "semester": 2,
+   "title": "Tokoh Pendiri Organisasi Islam di Berbagai Daerah",
+   "hours": 6,
+   "goals": [
+    "Murid mampu menjelaskan perjuangan tokoh pendiri organisasi kemasyarakatan Islam di berbagai daerah.",
+    "Murid mampu merefleksikan keteladanan tokoh pendiri organisasi kemasyarakatan Islam di berbagai daerah.",
+    "Murid mampu merencanakan projek lanjutan tentang tokoh Islam di daerahnya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MTS-9941-2025-SKI-D-01"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-PAI-BA-MTS-9941-2025-SKI-D-01",
+   "phase": "D",
+   "element": "Pemahaman Konsep",
+   "text": "Merefleksikan sejarah dakwah Rasulullah saw. dalam menumbuhkembangkan prinsip rahmatan lil ’alamin pada periode Makkah; merefleksikan sejarah dakwah Rasulullah saw. dalam membangun peradaban masyarakat Madinah; mengapresiasi prestasi Khulafaurasyidin dalam membangun peradaban Islam; menganalisis perkembangan peradaban Islam pada masa Daulah Umayyah; menganalisis perkembangan peradaban Islam pada masa Daulah Abbasiyah; meneladan ulama/ilmuwan muslim Daulah Umayyah dalam memajukan peradaban Islam; meneladan ulama/ilmuwan muslim Daulah Abbasiyah dalam memajukan peradaban Islam; merefleksikan keteladanan kepemimpinan Umar bin Abdul Aziz; menganalisis peradaban Islam pada masa Daulah Ayyubiyah; meneladan ilmuwan Daulah Ayyubiyah; menganalisis sejarah perkembangan Islam di Indonesia; meneladan Wali Sanga dalam dakwah Islam yang harmonis; menganalisis peran lembaga pesantren dalam dakwah Islam di Indonesia; menumbuhkan sikap tangggung jawab dan berperan aktif dalam mengapresiasi nilai kearifan lokal; merefleksikan keteladanan dari tokoh pendiri organisasi kemasyarakatan Islam Indonesia."
+  },
+  {
+   "code": "CP-PAI-BA-MTS-9941-2025-SKI-D-02",
+   "phase": "D",
+   "element": "Keterampilan Proses",
+   "text": "Murid mencermati fenomena kehidupan sehari-hari terkait sejarah kebudayaan Islam."
+  },
+  {
+   "code": "CP-PAI-BA-MTS-9941-2025-SKI-D-03",
+   "phase": "D",
+   "element": "Keterampilan Proses",
+   "text": "Murid menyusun pertanyaan tentang hal yang ingin diketahui dengan rumus 5W 1H (what: apa, who: siapa, when: kapan, where: dimana, why: mengapa, dan how: bagaimana) dan memprediksi jawaban atas pertanyaan."
+  },
+  {
+   "code": "CP-PAI-BA-MTS-9941-2025-SKI-D-04",
+   "phase": "D",
+   "element": "Keterampilan Proses",
+   "text": "Murid mencari informasi dari sumber primer dan sekunder melalui web/sumber online dengan studi pustaka, studi dokumen atau arsip, wawancara, observasi."
+  },
+  {
+   "code": "CP-PAI-BA-MTS-9941-2025-SKI-D-05",
+   "phase": "D",
+   "element": "Keterampilan Proses",
+   "text": "Murid menyeleksi sumber, memverifikasi, triangulasi terhadap akurasi data dan fakta sejarah, menginterpretasi data dan fakta sejarah."
+  },
+  {
+   "code": "CP-PAI-BA-MTS-9941-2025-SKI-D-06",
+   "phase": "D",
+   "element": "Keterampilan Proses",
+   "text": "Murid menarasikan dari hasil pengumpulan informasi terhadap permasalahan terkait materi pelajaran."
+  },
+  {
+   "code": "CP-PAI-BA-MTS-9941-2025-SKI-D-07",
+   "phase": "D",
+   "element": "Keterampilan Proses",
+   "text": "Murid menyajikan informasi Sejarah Kebudayaan Islam secara lisan, tulisan dalam bentuk digital dan/atau nondigital."
+  },
+  {
+   "code": "CP-PAI-BA-MTS-9941-2025-SKI-D-08",
+   "phase": "D",
+   "element": "Keterampilan Proses",
+   "text": "Murid mengevaluasi pengalaman belajar, mengambil ibrah dari peristiwa sejarah, dan merencanakan projek lanjutan secara kolaboratif."
+  }
+ ]
+}

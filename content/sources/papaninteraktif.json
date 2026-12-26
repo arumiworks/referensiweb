@@ -1,0 +1,295 @@
+{
+ "site": "Papan Interaktif",
+ "url": "https://papaninteraktif.com/",
+ "checked": "2026-12-26",
+ "items": [
+  {
+   "title": "My Wonderful School!",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "aturan-norma",
+   "mode": "sort"
+  },
+  {
+   "title": "Dream Job City",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "profesi",
+   "mode": "match"
+  },
+  {
+   "title": "My Amazing Self",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "panca-indra",
+   "mode": "sort"
+  },
+  {
+   "title": "My Happy Family",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "keluarga-rumah",
+   "mode": "sort"
+  },
+  {
+   "title": "Bawal Junior",
+   "subject": "PAUD",
+   "fit": "topic",
+   "ifp": "kosakata-hewan"
+  },
+  {
+   "title": "Ambulans",
+   "subject": "PAUD",
+   "fit": "topic",
+   "ifp": "pertolongan-pertama"
+  },
+  {
+   "title": "Basket Angka Junior",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "membilang-sampai-10",
+   "mode": "balloon"
+  },
+  {
+   "title": "Water Hero Junior",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "pipa-air",
+   "mode": "tool"
+  },
+  {
+   "title": "Chicken Race Junior",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "huruf-konsonan",
+   "mode": "race"
+  },
+  {
+   "title": "Junior Race Academy",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "tambah-sampai-10",
+   "mode": "race"
+  },
+  {
+   "title": "Color Link Junior",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "satu-garis",
+   "mode": "tool"
+  },
+  {
+   "title": "Lab Warna",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "warna-bentuk",
+   "mode": "lab"
+  },
+  {
+   "title": "Sayuran",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "tebak-buah",
+   "mode": "sort"
+  },
+  {
+   "title": "Tarik Dino",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "banding-bilangan",
+   "mode": "tug"
+  },
+  {
+   "title": "Tatap Hap",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "cari-yang-berbeda",
+   "mode": "tool"
+  },
+  {
+   "title": "Cocok Logi",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "bangun-datar",
+   "mode": "memory"
+  },
+  {
+   "title": "Mesin Gacha",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "gacha-angka",
+   "mode": "tool"
+  },
+  {
+   "title": "Pendekar Balon",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "huruf-hilang",
+   "mode": "balloon"
+  },
+  {
+   "title": "Detektif",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "cari-yang-berbeda",
+   "mode": "tool"
+  },
+  {
+   "title": "Damkar",
+   "subject": "PAUD",
+   "fit": "topic",
+   "ifp": "profesi"
+  },
+  {
+   "title": "Jalur Huruf",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "jejak-huruf",
+   "mode": "tool"
+  },
+  {
+   "title": "Satu Garis",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "satu-garis",
+   "mode": "tool"
+  },
+  {
+   "title": "Gabung Ceria",
+   "subject": "PAUD",
+   "fit": "topic",
+   "ifp": "warna-bentuk"
+  },
+  {
+   "title": "Dunia Hewan",
+   "subject": "PAUD",
+   "fit": "same",
+   "ifp": "suara-gerak-hewan",
+   "mode": "quiz"
+  },
+  {
+   "title": "Gebuk Guling Matematika",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "perkalian-dasar",
+   "mode": "tug"
+  },
+  {
+   "title": "Kata Gol!",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "susun-kata-benda",
+   "mode": "secret"
+  },
+  {
+   "title": "Puzzle Gambar",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "geser-gambar",
+   "mode": "tool"
+  },
+  {
+   "title": "Banua Fruit Blast",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "tambah-kurang-100",
+   "mode": "balloon"
+  },
+  {
+   "title": "Doodle AI",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "sketsa-bebas",
+   "mode": "tool"
+  },
+  {
+   "title": "Tarik Tambang: Kuis Multimapel",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "serba-tahu",
+   "mode": "tug"
+  },
+  {
+   "title": "NusaBoard: Peta Pikiran",
+   "subject": "Lintas mapel",
+   "fit": "none",
+   "why": "Alat membuat peta pikiran, bukan media dengan isi pelajaran."
+  },
+  {
+   "title": "Wonder Math Arena",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "operasi-campuran",
+   "mode": "grid"
+  },
+  {
+   "title": "Ketapel Sakti",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "kata-baku",
+   "mode": "balloon"
+  },
+  {
+   "title": "Bee English Arena",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "kosakata-hewan",
+   "mode": "race"
+  },
+  {
+   "title": "Si Pemanah",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "perkalian-dasar",
+   "mode": "balloon"
+  },
+  {
+   "title": "Perang Antariksa: Duel Matematika",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "pembagian-dasar",
+   "mode": "tug"
+  },
+  {
+   "title": "Sciencelink",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "rantai-makanan",
+   "mode": "match"
+  },
+  {
+   "title": "Si Taktik",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "congklak",
+   "mode": "tool"
+  },
+  {
+   "title": "Jejak Angka",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "pola-bilangan",
+   "mode": "lane"
+  },
+  {
+   "title": "Heli Rescue",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "berpikir-komputasional",
+   "mode": "lane"
+  },
+  {
+   "title": "Jalan Kancil",
+   "subject": "Lintas mapel",
+   "fit": "same",
+   "ifp": "robot-pengantar",
+   "mode": "tool"
+  },
+  {
+   "title": "AI Basketball",
+   "subject": "Lintas mapel",
+   "fit": "none",
+   "why": "Memakai kamera untuk membaca gerak murid. Sengaja dilewati demi privasi murid."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema.json",
+  "id": "pegas-hooke",
+  "title": "Pegas dan hukum Hooke",
+  "summary": "Gantungkan beban dan ukur pertambahan panjang pegas.",
+  "subject": "ipa",
+  "grades": [
+    9,
+    10,
+    11
+  ],
+  "topics": [],
+  "lab": "spring",
+  "questions": [
+    {
+      "q": "Pegas bertambah 2 cm oleh gaya 10 N. Oleh gaya 30 N bertambah",
+      "options": [
+        "6 cm",
+        "3 cm",
+        "5 cm",
+        "12 cm"
+      ]
+    },
+    {
+      "q": "Rumus hukum Hooke",
+      "options": [
+        "F = k × Δx",
+        "F = m × v",
+        "V = I × R",
+        "P = F : A"
+      ]
+    },
+    {
+      "q": "Satuan tetapan pegas",
+      "options": [
+        "N/m",
+        "kg/m",
+        "m/s",
+        "N × m"
+      ]
+    },
+    {
+      "q": "Pegas yang kaku memiliki nilai k",
+      "options": [
+        "besar",
+        "kecil",
+        "nol",
+        "negatif"
+      ]
+    },
+    {
+      "q": "Benda yang bersifat lentur",
+      "options": [
+        "karet gelang",
+        "kaca",
+        "batu",
+        "plastisin"
+      ]
+    },
+    {
+      "q": "Bila beban dilepas dan pegas kembali semula, sifatnya disebut",
+      "options": [
+        "elastis",
+        "plastis",
+        "magnetis",
+        "cair"
+      ]
+    }
+  ],
+  "status": "draft"
+}

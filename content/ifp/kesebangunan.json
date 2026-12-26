@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema.json",
+  "id": "kesebangunan",
+  "title": "Kongruen dan sebangun",
+  "summary": "Bedakan bangun yang kongruen dan yang hanya sebangun.",
+  "subject": "matematika",
+  "grades": [
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-MTK-K9-04",
+    "SIGRAK-SMP-2026-R1-MTK-K9-03"
+  ],
+  "terms": [
+    {
+      "term": "kongruen",
+      "meaning": "dua bangun yang bentuk dan ukurannya sama"
+    },
+    {
+      "term": "sebangun",
+      "meaning": "dua bangun dengan sudut sama dan sisi sebanding"
+    },
+    {
+      "term": "bersesuaian",
+      "meaning": "sebutan untuk sisi atau sudut yang letaknya sepadan"
+    },
+    {
+      "term": "skala",
+      "meaning": "perbandingan ukuran gambar dengan ukuran sebenarnya"
+    },
+    {
+      "term": "rasio",
+      "meaning": "perbandingan dua besaran"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Dua persegi berukuran berbeda pasti",
+      "options": [
+        "sebangun",
+        "kongruen",
+        "tidak sebangun",
+        "sama luas"
+      ]
+    },
+    {
+      "q": "Foto diperbesar 2 kali. Luasnya menjadi",
+      "options": [
+        "4 kali",
+        "2 kali",
+        "8 kali",
+        "tetap"
+      ]
+    },
+    {
+      "q": "Dua segitiga dengan tiga sisi sama panjang pasti",
+      "options": [
+        "kongruen",
+        "sama kaki",
+        "siku-siku",
+        "berbeda luas"
+      ]
+    },
+    {
+      "q": "Sisi 3 cm dan 6 cm bersesuaian dengan 5 cm dan … cm",
+      "options": [
+        "10",
+        "8",
+        "9",
+        "12"
+      ]
+    }
+  ],
+  "status": "draft"
+}

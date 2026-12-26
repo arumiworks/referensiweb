@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema.json",
+  "id": "operasi-campuran",
+  "title": "Operasi hitung campuran",
+  "summary": "Tentukan operasi mana yang dikerjakan lebih dulu.",
+  "subject": "matematika",
+  "grades": [
+    5
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K5-01"
+  ],
+  "generator": "mixed",
+  "status": "draft"
+}

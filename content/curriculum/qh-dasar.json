@@ -1,0 +1,924 @@
+{
+ "code": "QH",
+ "name": "Al-Qur'an Hadis",
+ "kind": "wajib",
+ "levels": [
+  "mi"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K1-01",
+   "subject": "QH",
+   "grade": 1,
+   "semester": 1,
+   "title": "Huruf Hijaiyah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu mengenal dan melafalkan huruf hijaiyah dengan benar.",
+    "Murid mampu menulis huruf hijaiyah secara terpisah.",
+    "Murid mampu membedakan huruf hijaiyah yang bentuknya mirip."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K1-02",
+   "subject": "QH",
+   "grade": 1,
+   "semester": 1,
+   "title": "Surah al-Fatihah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu membaca Surah al-Fatihah dengan benar.",
+    "Murid mampu menghafal Surah al-Fatihah.",
+    "Murid mampu menjelaskan isi pokok Surah al-Fatihah secara sederhana."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K1-03",
+   "subject": "QH",
+   "grade": 1,
+   "semester": 1,
+   "title": "Hadis tentang Kebersihan",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal hadis tentang kebersihan.",
+    "Murid mampu menjelaskan isi hadis tentang kebersihan.",
+    "Murid mampu menerapkan hidup bersih dalam kehidupan sehari-hari."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K1-04",
+   "subject": "QH",
+   "grade": 1,
+   "semester": 1,
+   "title": "Harakat Fathah, Kasrah, dan Dammah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengenal harakat fathah, kasrah, dan dammah.",
+    "Murid mampu membaca huruf hijaiyah berharakat."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K1-05",
+   "subject": "QH",
+   "grade": 1,
+   "semester": 2,
+   "title": "Huruf Hijaiyah Bersambung",
+   "hours": 10,
+   "goals": [
+    "Murid mampu mengenal bentuk huruf hijaiyah di awal, tengah, dan akhir kata.",
+    "Murid mampu menulis huruf hijaiyah bersambung.",
+    "Murid mampu membaca kata dengan huruf bersambung."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K1-06",
+   "subject": "QH",
+   "grade": 1,
+   "semester": 2,
+   "title": "Surah an-Nas dan al-Falaq",
+   "hours": 10,
+   "goals": [
+    "Murid mampu membaca Surah an-Nas dan al-Falaq dengan benar.",
+    "Murid mampu menghafal Surah an-Nas dan al-Falaq.",
+    "Murid mampu menjelaskan isi pokok kedua surah dan menerapkannya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K1-07",
+   "subject": "QH",
+   "grade": 1,
+   "semester": 2,
+   "title": "Hadis tentang Keutamaan Belajar",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal hadis tentang keutamaan belajar.",
+    "Murid mampu menjelaskan isi hadis tentang keutamaan belajar.",
+    "Murid mampu menunjukkan semangat belajar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K1-08",
+   "subject": "QH",
+   "grade": 1,
+   "semester": 2,
+   "title": "Tanwin dan Sukun",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengenal tanda tanwin dan sukun.",
+    "Murid mampu membaca kata bertanwin dan bersukun."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K2-01",
+   "subject": "QH",
+   "grade": 2,
+   "semester": 1,
+   "title": "Tasydid dan Mad",
+   "hours": 10,
+   "goals": [
+    "Murid mampu mengenal tanda tasydid dan tanda panjang.",
+    "Murid mampu membaca kata bertasydid dan berharakat panjang.",
+    "Murid mampu menulis kata bertasydid."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K2-02",
+   "subject": "QH",
+   "grade": 2,
+   "semester": 1,
+   "title": "Surah al-Ikhlas dan al-Lahab",
+   "hours": 10,
+   "goals": [
+    "Murid mampu membaca dan menghafal Surah al-Ikhlas dan al-Lahab.",
+    "Murid mampu menjelaskan isi pokok kedua surah.",
+    "Murid mampu menerapkan pesan kedua surah dalam kehidupan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K2-03",
+   "subject": "QH",
+   "grade": 2,
+   "semester": 1,
+   "title": "Hadis tentang Berbakti kepada Orang Tua",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal hadis tentang berbakti kepada orang tua.",
+    "Murid mampu menjelaskan isi hadis.",
+    "Murid mampu menerapkan sikap berbakti kepada orang tua."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K2-04",
+   "subject": "QH",
+   "grade": 2,
+   "semester": 1,
+   "title": "Hukum Bacaan Gunnah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengenal hukum bacaan gunnah.",
+    "Murid mampu membaca bacaan gunnah dengan benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K2-05",
+   "subject": "QH",
+   "grade": 2,
+   "semester": 2,
+   "title": "Alif Lam Qamariyah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu mengenal hukum bacaan alif lam qamariyah.",
+    "Murid mampu menunjukkan contoh alif lam qamariyah.",
+    "Murid mampu membaca alif lam qamariyah dengan benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K2-06",
+   "subject": "QH",
+   "grade": 2,
+   "semester": 2,
+   "title": "Surah an-Nasr dan al-Kafirun",
+   "hours": 10,
+   "goals": [
+    "Murid mampu membaca dan menghafal Surah an-Nasr dan al-Kafirun.",
+    "Murid mampu menjelaskan isi pokok kedua surah.",
+    "Murid mampu menerapkan pesan kedua surah dalam kehidupan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K2-07",
+   "subject": "QH",
+   "grade": 2,
+   "semester": 2,
+   "title": "Alif Lam Syamsiyah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengenal hukum bacaan alif lam syamsiyah.",
+    "Murid mampu membedakan alif lam syamsiyah dan qamariyah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K2-08",
+   "subject": "QH",
+   "grade": 2,
+   "semester": 2,
+   "title": "Surah al-Kautsar dan al-Ma'un",
+   "hours": 8,
+   "goals": [
+    "Murid mampu membaca dan menghafal Surah al-Kautsar dan al-Ma'un.",
+    "Murid mampu menjelaskan isi pokok kedua surah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K3-01",
+   "subject": "QH",
+   "grade": 3,
+   "semester": 1,
+   "title": "Kalkalah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan hukum bacaan kalkalah.",
+    "Murid mampu menyebutkan huruf-huruf kalkalah.",
+    "Murid mampu membaca bacaan kalkalah dengan benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K3-02",
+   "subject": "QH",
+   "grade": 3,
+   "semester": 1,
+   "title": "Surah Quraisy dan al-Fil",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menghafal dan menulis Surah Quraisy dan al-Fil.",
+    "Murid mampu menjelaskan arti dan isi kandungan kedua surah.",
+    "Murid mampu menerapkan pesan kedua surah dalam kehidupan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K3-03",
+   "subject": "QH",
+   "grade": 3,
+   "semester": 1,
+   "title": "Hadis tentang Salat Berjemaah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal dan menulis hadis tentang salat berjemaah.",
+    "Murid mampu menjelaskan arti dan isi hadis.",
+    "Murid mampu membiasakan salat berjemaah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K3-04",
+   "subject": "QH",
+   "grade": 3,
+   "semester": 1,
+   "title": "Mad Tabi'i",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan hukum bacaan mad tabi'i.",
+    "Murid mampu membaca mad tabi'i dengan panjang yang benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K3-05",
+   "subject": "QH",
+   "grade": 3,
+   "semester": 2,
+   "title": "Izhar Halqi",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan hukum bacaan izhar halqi.",
+    "Murid mampu menyebutkan huruf-huruf izhar halqi.",
+    "Murid mampu membaca izhar halqi dengan benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K3-06",
+   "subject": "QH",
+   "grade": 3,
+   "semester": 2,
+   "title": "Surah al-Humazah dan al-'Asr",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menghafal dan menulis Surah al-Humazah dan al-'Asr.",
+    "Murid mampu menjelaskan arti dan isi kandungan kedua surah.",
+    "Murid mampu menerapkan pesan kedua surah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K3-07",
+   "subject": "QH",
+   "grade": 3,
+   "semester": 2,
+   "title": "Hadis tentang Persaudaraan",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal dan menulis hadis tentang persaudaraan.",
+    "Murid mampu menjelaskan arti dan isi hadis.",
+    "Murid mampu menunjukkan sikap persaudaraan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K3-08",
+   "subject": "QH",
+   "grade": 3,
+   "semester": 2,
+   "title": "Hadis tentang Takwa",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal hadis tentang takwa.",
+    "Murid mampu menjelaskan arti dan isi hadis serta menerapkannya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K4-01",
+   "subject": "QH",
+   "grade": 4,
+   "semester": 1,
+   "title": "Ikhfa' Hakiki",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan hukum bacaan ikhfa' hakiki.",
+    "Murid mampu menyebutkan huruf-huruf ikhfa'.",
+    "Murid mampu membaca ikhfa' hakiki dengan benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K4-02",
+   "subject": "QH",
+   "grade": 4,
+   "semester": 1,
+   "title": "Surah at-Takatsur dan al-Qari'ah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menghafal dan menulis Surah at-Takatsur dan al-Qari'ah.",
+    "Murid mampu menjelaskan arti dan isi kandungan kedua surah.",
+    "Murid mampu menerapkan pesan kedua surah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K4-03",
+   "subject": "QH",
+   "grade": 4,
+   "semester": 1,
+   "title": "Hadis tentang Niat",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal dan menulis hadis tentang niat.",
+    "Murid mampu menjelaskan arti dan isi hadis.",
+    "Murid mampu membiasakan niat yang baik."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K4-04",
+   "subject": "QH",
+   "grade": 4,
+   "semester": 1,
+   "title": "Iqlab",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan hukum bacaan iqlab.",
+    "Murid mampu membaca iqlab dengan benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K4-05",
+   "subject": "QH",
+   "grade": 4,
+   "semester": 2,
+   "title": "Idgam Bigunnah dan Idgam Bilagunnah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan hukum bacaan idgam bigunnah dan bilagunnah.",
+    "Murid mampu membedakan idgam bigunnah dan bilagunnah.",
+    "Murid mampu membaca keduanya dengan benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K4-06",
+   "subject": "QH",
+   "grade": 4,
+   "semester": 2,
+   "title": "Surah al-'Adiyat dan az-Zalzalah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menghafal dan menulis Surah al-'Adiyat dan az-Zalzalah.",
+    "Murid mampu menjelaskan arti dan isi kandungan kedua surah.",
+    "Murid mampu menerapkan pesan kedua surah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K4-07",
+   "subject": "QH",
+   "grade": 4,
+   "semester": 2,
+   "title": "Hadis tentang Silaturahmi",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal dan menulis hadis tentang silaturahmi.",
+    "Murid mampu menjelaskan arti dan isi hadis serta menerapkannya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K4-08",
+   "subject": "QH",
+   "grade": 4,
+   "semester": 2,
+   "title": "Mengamalkan Kandungan Surah-surah Pendek",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan kembali isi kandungan surah-surah pendek yang dipelajari.",
+    "Murid mampu menyusun rencana mengamalkan isi surah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K5-01",
+   "subject": "QH",
+   "grade": 5,
+   "semester": 1,
+   "title": "Hukum Mim Sukun",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan hukum bacaan mim sukun.",
+    "Murid mampu membedakan ikhfa' syafawi, idgam mimi, dan izhar syafawi.",
+    "Murid mampu membaca hukum mim sukun dengan benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K5-02",
+   "subject": "QH",
+   "grade": 5,
+   "semester": 1,
+   "title": "Ayat tentang Ciri-ciri Orang Munafik",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menghafal dan menulis ayat tentang ciri-ciri orang munafik.",
+    "Murid mampu menjelaskan arti dan isi kandungan ayat.",
+    "Murid mampu menghindari sifat-sifat orang munafik."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K5-03",
+   "subject": "QH",
+   "grade": 5,
+   "semester": 1,
+   "title": "Hadis tentang Ciri-ciri Orang Munafik",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal dan menulis hadis tentang tanda-tanda orang munafik.",
+    "Murid mampu menjelaskan arti dan isi hadis.",
+    "Murid mampu bersikap jujur, menepati janji, dan amanah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K5-04",
+   "subject": "QH",
+   "grade": 5,
+   "semester": 1,
+   "title": "Ayat tentang Menyayangi Anak Yatim",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal ayat tentang menyayangi anak yatim.",
+    "Murid mampu menjelaskan arti dan isi kandungan ayat."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K5-05",
+   "subject": "QH",
+   "grade": 5,
+   "semester": 2,
+   "title": "Waqaf dan Wasal",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan pengertian waqaf dan wasal.",
+    "Murid mampu mengenal tanda-tanda waqaf.",
+    "Murid mampu membaca ayat dengan waqaf dan wasal yang benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K5-06",
+   "subject": "QH",
+   "grade": 5,
+   "semester": 2,
+   "title": "Hadis tentang Menyayangi Anak Yatim",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menghafal dan menulis hadis tentang menyayangi anak yatim.",
+    "Murid mampu menjelaskan arti dan isi hadis.",
+    "Murid mampu menunjukkan kepedulian kepada anak yatim."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K5-07",
+   "subject": "QH",
+   "grade": 5,
+   "semester": 2,
+   "title": "Ayat tentang Keutamaan Memberi",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal ayat tentang keutamaan memberi.",
+    "Murid mampu menjelaskan arti dan isi kandungan ayat."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K5-08",
+   "subject": "QH",
+   "grade": 5,
+   "semester": 2,
+   "title": "Hadis tentang Keutamaan Memberi",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal dan menulis hadis tentang keutamaan memberi.",
+    "Murid mampu menjelaskan arti dan isi hadis serta menerapkannya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K6-01",
+   "subject": "QH",
+   "grade": 6,
+   "semester": 1,
+   "title": "Ra' Tafkhim dan Tarqiq",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan hukum bacaan ra' tafkhim dan tarqiq.",
+    "Murid mampu membedakan ra' tafkhim dan tarqiq.",
+    "Murid mampu membaca ra' dengan benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K6-02",
+   "subject": "QH",
+   "grade": 6,
+   "semester": 1,
+   "title": "Ayat tentang Amal Saleh",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menghafal dan menulis ayat tentang amal saleh.",
+    "Murid mampu menjelaskan arti dan isi kandungan ayat.",
+    "Murid mampu merencanakan amal saleh dalam kehidupan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K6-03",
+   "subject": "QH",
+   "grade": 6,
+   "semester": 1,
+   "title": "Hadis tentang Amal Saleh",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal dan menulis hadis tentang amal saleh.",
+    "Murid mampu menjelaskan arti dan isi hadis.",
+    "Murid mampu menerapkan amal saleh."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K6-04",
+   "subject": "QH",
+   "grade": 6,
+   "semester": 1,
+   "title": "Jawazul Wajhain",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan pengertian jawazul wajhain.",
+    "Murid mampu membaca contoh jawazul wajhain."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K6-05",
+   "subject": "QH",
+   "grade": 6,
+   "semester": 2,
+   "title": "Menghafal dan Menulis Ayat Pilihan",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal ayat-ayat yang telah dipelajari.",
+    "Murid mampu menulis ayat-ayat tersebut dengan benar."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K6-06",
+   "subject": "QH",
+   "grade": 6,
+   "semester": 2,
+   "title": "Mengamalkan Hadis Pilihan",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menghafal hadis-hadis yang telah dipelajari.",
+    "Murid mampu menerapkan isi hadis dalam kehidupan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K6-07",
+   "subject": "QH",
+   "grade": 6,
+   "semester": 2,
+   "title": "Praktik Membaca Al-Qur'an dengan Tajwid",
+   "hours": 6,
+   "goals": [
+    "Murid mampu menerapkan hukum tajwid dalam membaca Al-Qur'an.",
+    "Murid mampu mengevaluasi bacaan sendiri dan teman."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-QH-K6-08",
+   "subject": "QH",
+   "grade": 6,
+   "semester": 2,
+   "title": "Mengamalkan Kandungan Ayat dalam Kehidupan",
+   "hours": 6,
+   "goals": [
+    "Murid mampu mengaitkan isi kandungan ayat dengan kehidupan sehari-hari.",
+    "Murid mampu mengomunikasikan pengalaman mengamalkan ayat."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-QH-C-02"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-01",
+   "phase": "A",
+   "element": "Pemahaman Konsep",
+   "text": "Mengenal dan menulis huruf hijaiyah secara terpisah dan bersambung beserta tanda bacanya; menerapkan hukum Gunnah; Alif Lam Qamariyah dan Alif Lam Syamsiyah sebagai bekal dalam mempraktikan bacaan Al-Qur’an dengan baik dan benar."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-02",
+   "phase": "A",
+   "element": "Pemahaman Konsep",
+   "text": "Menghafal dan menjelaskan surah-surah pendek pilihan serta menerapkannya dalam kehidupan sehari-hari."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-03",
+   "phase": "A",
+   "element": "Pemahaman Konsep",
+   "text": "Menghafal dan menjelaskan hadis tentang kebersihan; keutamaan belajar; dan berbakti pada kedua orang tua, serta menerapkan isi kandungannya dalam kehidupan sehari-hari."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-04",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Murid mengamati fenomena, fakta dan peristiwa secara sederhana kemudian mencatat hasil pengamatannya."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-05",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Dengan bantuan guru, murid membuat pertanyaan-pertanyaan ilmiah terkait konten yang diamati."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-06",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Murid merencanakan langkah-langkah operasional terhadap pertanyaan yang diajukan dan melakukan penyelidikan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-07",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Dengan bantuan guru, murid mengolah data dan informasi yang diperoleh."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-08",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Murid melakukan evaluasi dan merefleksi terhadap proses penyelidikan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-09",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Murid mengomunikasikan hasil penyelidikan baik secara lisan maupun tulisan dalam berbagai media."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-01",
+   "phase": "B",
+   "element": "Pemahaman Konsep",
+   "text": "Menerapkan hukum bacaan kalkalah, mad tabi’i, izhar halqi, ikhfa’ hakiki, idgam bigunnah, idgam bilagunnah, dan iqlab sebagai bekal dalam praktik membaca Al-Qur’an dengan baik dan benar."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-02",
+   "phase": "B",
+   "element": "Pemahaman Konsep",
+   "text": "Menghafal dan menulis surah-surah pendek/pilihan; menjelaskan arti dan isi kandungannya agar dapat menerapkan dalam kehidupan sehari-hari."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-03",
+   "phase": "B",
+   "element": "Pemahaman Konsep",
+   "text": "Menghafal dan menulis hadis tentang salat berjemaah, persaudaraan, takwa, niat, dan silaturahmi, menjelaskan arti serta isi kandungannya, agar dapat menerapkan dalam kehidupan sehari-hari."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-04",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Murid mengamati dan mengidentifikasi fenomena, fakta dan peristiwa secara sederhana kemudian mencatat hasil pengamatannya."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-05",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Dengan bantuan guru, murid membuat pertanyaan terkait hal-hal yang ingin diketahuinya serta membuat prediksi berdasarkan pengetahuan yang dimiliki."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-06",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Murid merencanakan langkah-langkah operasional terhadap pertanyaan yang diajukan dan melakukan observasi."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-07",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Dengan bantuan guru, murid mengolah data dan informasi yang diperoleh dalam bentuk gambar atau diagram, kemudian membandingkan antara hasil dan prediksi dengan penjelasan yang memadai."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-08",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Murid melakukan evaluasi terhadap proses-proses yang telah dilalui maupun hasil yang didapatkan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-09",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Murid menyajikan hasil baik secara lisan maupun tulisan melalui berbagai media."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-01",
+   "phase": "C",
+   "element": "Pemahaman Konsep",
+   "text": "Menerapkan hukum bacaan mim sukun, waqaf wasal, dan hukum ra’ tafkhim dan tarqiq, jawazul wajhain dalam praktik membaca Al-Qur’an dengan baik dan benar."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-02",
+   "phase": "C",
+   "element": "Pemahaman Konsep",
+   "text": "Menghafal dan menulis ayat/surah dalam Al-Qur’an tentang ciri-ciri orang munafik, menyayangi anak yatim, keutamaan memberi, amal saleh; menjelaskan arti dan isi kandungannya agar dapat menerapkan dalam kehidupan sehari-hari."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-03",
+   "phase": "C",
+   "element": "Pemahaman Konsep",
+   "text": "Menghafal dan menulis hadis tentang ciri-ciri orang munafik, menyayangi anak yatim, keutamaan memberi, dan amal saleh; menjelaskan arti dan isi kandungannya agar dapat menerapkan dalam kehidupan sehari-hari."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-04",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Murid mengamati fenomena, fakta dan peristiwa secara sederhana yang relevan dengan Al-Qur’an dan Hadis; mengidentifikasi dan mengklasifikasikan, kemudian mencatat hasil pengamatan dan mencari sisi persamaan atau perbedaan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-05",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Dengan bantuan guru, murid membuat pertanyaan ilmiah yang mengarah pada konten yang disajikan serta memprediksi jawaban."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-06",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Dengan bantuan guru, murid melakukan langkah-langkah kongkrit dalam menemukan jawaban yang diajukan melalui observasi dan penyelidikan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-07",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Dengan bantuan guru, murid mengolah data dan informasi yang diperoleh dalam bentuk gambar atau diagram, kemudian membandingkan antara hasil dan prediksi dengan penjelasan yang memadai."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-08",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Murid melakukan evaluasi terhadap proses-proses yang telah dilalui maupun hasil yang didapatkan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-09",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Murid menyajikan hasil baik secara lisan maupun tulisan melalui berbagai media."
+  }
+ ]
+}

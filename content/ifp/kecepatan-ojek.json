@@ -1,0 +1,17 @@
+{
+  "$schema": "../schema.json",
+  "id": "kecepatan-ojek",
+  "title": "Kecepatan, jarak, dan waktu",
+  "summary": "Bantu pengemudi menghitung jarak, waktu, dan kecepatan.",
+  "subject": "matematika",
+  "grades": [
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K6-02",
+    "SIGRAK-SMP-2026-R1-IPA-K7-05"
+  ],
+  "generator": "speed",
+  "status": "draft"
+}

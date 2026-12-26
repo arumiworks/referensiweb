@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema.json",
+  "id": "siaga-bencana",
+  "title": "Siaga bencana",
+  "summary": "Pilih tindakan yang aman sebelum, saat, dan setelah bencana.",
+  "subject": "ips",
+  "grades": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPS-K9-02",
+    "SIGRAK-SD-2026-R1-PJOK-K6-05",
+    "SIGRAK-SD-2026-R1-BIN-K2-03"
+  ],
+  "questions": [
+    {
+      "q": "Saat gempa dan berada di dalam kelas",
+      "options": [
+        "berlindung di bawah meja dan lindungi kepala",
+        "berlari ke dekat jendela",
+        "naik lift",
+        "berdiri di bawah lampu"
+      ]
+    },
+    {
+      "q": "Setelah gempa kuat di tepi pantai, segera",
+      "options": [
+        "menuju tempat tinggi",
+        "melihat laut",
+        "menunggu di rumah tepi pantai",
+        "memotret ombak"
+      ]
+    },
+    {
+      "q": "Saat ada asap kebakaran di dalam ruangan",
+      "options": [
+        "merunduk dan keluar lewat jalur evakuasi",
+        "berdiri tegak",
+        "bersembunyi di lemari",
+        "membuka semua kipas"
+      ]
+    },
+    {
+      "q": "Nomor darurat terpadu di Indonesia",
+      "options": [
+        "112",
+        "123",
+        "999",
+        "100"
+      ]
+    },
+    {
+      "q": "Isi tas siaga yang tepat",
+      "options": [
+        "air minum, senter, obat, dokumen",
+        "mainan besar",
+        "buku satu rak",
+        "pakaian pesta"
+      ]
+    },
+    {
+      "q": "Titik kumpul sebaiknya berada",
+      "options": [
+        "di tempat terbuka jauh dari bangunan",
+        "di bawah papan reklame",
+        "di tangga",
+        "di basemen"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Langkah saat gempa di kelas",
+      "steps": [
+        "merunduk",
+        "berlindung di bawah meja",
+        "lindungi kepala",
+        "tunggu guncangan berhenti",
+        "keluar dengan tertib",
+        "berkumpul di titik kumpul"
+      ]
+    }
+  ],
+  "note": "Sesuaikan dengan jalur evakuasi dan jenis bencana di daerahmu. Layanan 112 belum aktif di semua daerah.",
+  "status": "draft"
+}

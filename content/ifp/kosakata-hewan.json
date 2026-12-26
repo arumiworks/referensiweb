@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema.json",
+  "id": "kosakata-hewan",
+  "title": "Animals",
+  "summary": "Pasangkan nama hewan dalam bahasa Inggris dengan artinya.",
+  "subject": "bahasa-inggris",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIG-K2-06",
+    "SIGRAK-SD-2026-R1-BIG-K6-03",
+    "SIGRAK-SMP-2026-R1-BIG-K8-03"
+  ],
+  "terms": [
+    {
+      "term": "cat",
+      "meaning": "kucing"
+    },
+    {
+      "term": "bird",
+      "meaning": "burung"
+    },
+    {
+      "term": "rabbit",
+      "meaning": "kelinci"
+    },
+    {
+      "term": "elephant",
+      "meaning": "gajah"
+    },
+    {
+      "term": "monkey",
+      "meaning": "monyet"
+    },
+    {
+      "term": "snake",
+      "meaning": "ular"
+    },
+    {
+      "term": "horse",
+      "meaning": "kuda"
+    },
+    {
+      "term": "duck",
+      "meaning": "bebek"
+    },
+    {
+      "term": "tiger",
+      "meaning": "harimau"
+    },
+    {
+      "term": "turtle",
+      "meaning": "kura-kura"
+    },
+    {
+      "term": "butterfly",
+      "meaning": "kupu-kupu"
+    },
+    {
+      "term": "goat",
+      "meaning": "kambing"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Can fly",
+      "items": [
+        "bird",
+        "butterfly",
+        "bee",
+        "bat"
+      ]
+    },
+    {
+      "name": "Cannot fly",
+      "items": [
+        "horse",
+        "rabbit",
+        "goat",
+        "snake"
+      ]
+    }
+  ],
+  "status": "draft"
+}

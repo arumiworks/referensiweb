@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema.json",
+  "id": "procedure-text",
+  "title": "Procedure text",
+  "summary": "Urutkan langkah dan kenali kata perintah.",
+  "subject": "bahasa-inggris",
+  "grades": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIG-K5-02",
+    "SIGRAK-SMP-2026-R1-BIG-K9-03"
+  ],
+  "sequences": [
+    {
+      "title": "How to make iced tea",
+      "steps": [
+        "Boil some water",
+        "Put a tea bag in a glass",
+        "Pour the hot water",
+        "Add sugar and stir",
+        "Add ice cubes"
+      ]
+    },
+    {
+      "title": "How to wash your hands",
+      "steps": [
+        "Wet your hands",
+        "Use soap",
+        "Rub for twenty seconds",
+        "Rinse with clean water",
+        "Dry your hands"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "pour",
+      "meaning": "menuang"
+    },
+    {
+      "term": "stir",
+      "meaning": "mengaduk"
+    },
+    {
+      "term": "boil",
+      "meaning": "merebus"
+    },
+    {
+      "term": "slice",
+      "meaning": "mengiris"
+    },
+    {
+      "term": "peel",
+      "meaning": "mengupas"
+    },
+    {
+      "term": "fry",
+      "meaning": "menggoreng"
+    },
+    {
+      "term": "rinse",
+      "meaning": "membilas"
+    }
+  ],
+  "questions": [
+    {
+      "q": "A procedure text usually starts with",
+      "options": [
+        "the goal",
+        "the ending",
+        "a dialogue",
+        "an opinion"
+      ]
+    },
+    {
+      "q": "\"First, next, then, finally\" are",
+      "options": [
+        "sequence words",
+        "adjectives",
+        "nouns",
+        "prepositions"
+      ]
+    }
+  ],
+  "status": "draft"
+}

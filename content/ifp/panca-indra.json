@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema.json",
+  "id": "panca-indra",
+  "title": "Bagian tubuh dan pancaindra",
+  "summary": "Pasangkan indra dengan rangsang yang ditangkapnya.",
+  "subject": "ipas",
+  "grades": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K3-01",
+    "SIGRAK-SD-2026-R1-PJOK-K1-05"
+  ],
+  "terms": [
+    {
+      "term": "mata",
+      "meaning": "indra untuk melihat"
+    },
+    {
+      "term": "telinga",
+      "meaning": "indra untuk mendengar"
+    },
+    {
+      "term": "hidung",
+      "meaning": "indra untuk mencium bau"
+    },
+    {
+      "term": "lidah",
+      "meaning": "indra untuk mengecap rasa"
+    },
+    {
+      "term": "kulit",
+      "meaning": "indra untuk merasakan sentuhan dan suhu"
+    },
+    {
+      "term": "tangan",
+      "meaning": "anggota tubuh untuk memegang"
+    },
+    {
+      "term": "kaki",
+      "meaning": "anggota tubuh untuk berjalan"
+    },
+    {
+      "term": "gigi",
+      "meaning": "bagian mulut untuk mengunyah"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Pakai mata",
+      "items": [
+        "melihat pelangi",
+        "membaca buku",
+        "mengenali warna"
+      ]
+    },
+    {
+      "name": "Pakai telinga",
+      "items": [
+        "mendengar lagu",
+        "mendengar bel",
+        "menyimak cerita"
+      ]
+    },
+    {
+      "name": "Pakai hidung",
+      "items": [
+        "mencium masakan",
+        "mencium bunga",
+        "mencium asap"
+      ]
+    }
+  ],
+  "status": "draft"
+}

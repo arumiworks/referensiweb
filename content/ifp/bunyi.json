@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema.json",
+  "id": "bunyi",
+  "title": "Laboratorium bunyi",
+  "summary": "Ubah frekuensi dan simpangan gelombang, lalu dengarkan bunyinya.",
+  "subject": "ipas",
+  "grades": [
+    5,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K5-08",
+    "SIGRAK-SMP-2026-R1-IPA-K8-09"
+  ],
+  "lab": "sound",
+  "terms": [
+    {
+      "term": "frekuensi",
+      "meaning": "banyak getaran dalam satu sekon"
+    },
+    {
+      "term": "amplitudo",
+      "meaning": "simpangan terbesar dari titik setimbang"
+    },
+    {
+      "term": "gema",
+      "meaning": "bunyi pantul yang terdengar setelah bunyi asli selesai"
+    },
+    {
+      "term": "gaung",
+      "meaning": "bunyi pantul yang bercampur dengan bunyi asli"
+    },
+    {
+      "term": "hertz",
+      "meaning": "satuan frekuensi"
+    },
+    {
+      "term": "ultrasonik",
+      "meaning": "bunyi di atas 20.000 hertz"
+    },
+    {
+      "term": "infrasonik",
+      "meaning": "bunyi di bawah 20 hertz"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Bunyi tidak dapat merambat di",
+      "options": [
+        "ruang hampa",
+        "air",
+        "besi",
+        "udara"
+      ]
+    },
+    {
+      "q": "Bunyi merambat paling cepat di",
+      "options": [
+        "zat padat",
+        "gas",
+        "ruang hampa",
+        "zat cair"
+      ]
+    },
+    {
+      "q": "Nada makin tinggi jika",
+      "options": [
+        "frekuensi makin besar",
+        "amplitudo makin besar",
+        "gelombang makin panjang",
+        "bunyi makin pelan"
+      ]
+    }
+  ],
+  "status": "draft"
+}

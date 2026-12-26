@@ -1,0 +1,73 @@
+{
+  "$schema": "../schema.json",
+  "id": "pesawat-sederhana",
+  "title": "Pesawat sederhana",
+  "summary": "Geser titik tumpu dan rasakan bedanya mengangkat beban.",
+  "subject": "ipa",
+  "grades": [
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K8-03"
+  ],
+  "lab": "lever",
+  "terms": [
+    {
+      "term": "tuas",
+      "meaning": "batang yang berputar pada titik tumpu"
+    },
+    {
+      "term": "katrol",
+      "meaning": "roda beralur dengan tali untuk mengangkat beban"
+    },
+    {
+      "term": "bidang miring",
+      "meaning": "permukaan landai untuk memindahkan benda ke tempat tinggi"
+    },
+    {
+      "term": "poros",
+      "meaning": "batang di tengah roda"
+    },
+    {
+      "term": "kuasa",
+      "meaning": "gaya yang diberikan pada tuas"
+    },
+    {
+      "term": "beban",
+      "meaning": "gaya berat yang diangkat"
+    },
+    {
+      "term": "sekrup",
+      "meaning": "bidang miring yang melilit batang"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Tuas",
+      "items": [
+        "gunting",
+        "jungkat-jungkit",
+        "pembuka botol",
+        "pinset"
+      ]
+    },
+    {
+      "name": "Bidang miring",
+      "items": [
+        "tangga",
+        "sekrup",
+        "jalan berkelok",
+        "pisau"
+      ]
+    },
+    {
+      "name": "Katrol",
+      "items": [
+        "timba sumur",
+        "tiang bendera",
+        "derek"
+      ]
+    }
+  ],
+  "status": "draft"
+}

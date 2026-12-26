@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema.json",
+  "id": "family-words",
+  "title": "My family",
+  "summary": "Sebutkan anggota keluarga dalam bahasa Inggris.",
+  "subject": "bahasa-inggris",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIG-K1-06",
+    "SIGRAK-SD-2026-R1-BIG-K3-02",
+    "SIGRAK-SMP-2026-R1-BIG-K7-02"
+  ],
+  "terms": [
+    {
+      "term": "mother",
+      "meaning": "ibu"
+    },
+    {
+      "term": "father",
+      "meaning": "ayah"
+    },
+    {
+      "term": "sister",
+      "meaning": "saudara perempuan"
+    },
+    {
+      "term": "brother",
+      "meaning": "saudara laki-laki"
+    },
+    {
+      "term": "uncle",
+      "meaning": "paman"
+    },
+    {
+      "term": "aunt",
+      "meaning": "bibi"
+    },
+    {
+      "term": "cousin",
+      "meaning": "sepupu"
+    },
+    {
+      "term": "grandmother",
+      "meaning": "nenek"
+    },
+    {
+      "term": "grandfather",
+      "meaning": "kakek"
+    },
+    {
+      "term": "nephew",
+      "meaning": "keponakan laki-laki"
+    },
+    {
+      "term": "niece",
+      "meaning": "keponakan perempuan"
+    }
+  ],
+  "questions": [
+    {
+      "q": "My father's brother is my",
+      "options": [
+        "uncle",
+        "aunt",
+        "cousin",
+        "nephew"
+      ]
+    }
+  ],
+  "status": "draft"
+}

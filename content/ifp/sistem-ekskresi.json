@@ -1,0 +1,70 @@
+{
+  "$schema": "../schema.json",
+  "id": "sistem-ekskresi",
+  "title": "Sistem ekskresi",
+  "summary": "Cocokkan organ dengan zat sisa yang dikeluarkannya.",
+  "subject": "ipa",
+  "grades": [
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K9-01"
+  ],
+  "terms": [
+    {
+      "term": "ginjal",
+      "meaning": "organ penghasil urine"
+    },
+    {
+      "term": "nefron",
+      "meaning": "satuan penyaring terkecil di ginjal"
+    },
+    {
+      "term": "ureter",
+      "meaning": "saluran dari ginjal ke kandung kemih"
+    },
+    {
+      "term": "uretra",
+      "meaning": "saluran keluarnya urine dari tubuh"
+    },
+    {
+      "term": "filtrasi",
+      "meaning": "tahap penyaringan darah di glomerulus"
+    },
+    {
+      "term": "reabsorpsi",
+      "meaning": "tahap penyerapan kembali zat yang masih berguna"
+    },
+    {
+      "term": "keringat",
+      "meaning": "zat sisa dari kulit"
+    },
+    {
+      "term": "empedu",
+      "meaning": "cairan dari hati yang memuat sisa perombakan sel darah merah"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Pembentukan urine",
+      "steps": [
+        "filtrasi",
+        "reabsorpsi",
+        "augmentasi",
+        "urine ke kandung kemih"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Gas sisa yang dikeluarkan paru-paru",
+      "options": [
+        "karbon dioksida",
+        "oksigen",
+        "nitrogen murni",
+        "hidrogen"
+      ]
+    }
+  ],
+  "status": "draft"
+}

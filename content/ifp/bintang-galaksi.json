@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema.json",
+  "id": "bintang-galaksi",
+  "title": "Bintang dan rasi",
+  "summary": "Kenali rasi, daur hidup bintang, dan jarak di alam semesta.",
+  "subject": "ipa",
+  "grades": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K6-06"
+  ],
+  "terms": [
+    {
+      "term": "galaksi",
+      "meaning": "kumpulan miliaran bintang, gas, dan debu"
+    },
+    {
+      "term": "nebula",
+      "meaning": "awan gas dan debu tempat bintang lahir"
+    },
+    {
+      "term": "supernova",
+      "meaning": "ledakan besar pada akhir hidup bintang bermassa besar"
+    },
+    {
+      "term": "tahun cahaya",
+      "meaning": "jarak yang ditempuh cahaya dalam satu tahun"
+    },
+    {
+      "term": "orion",
+      "meaning": "rasi yang di Jawa dikenal sebagai Waluku, penanda musim tanam"
+    },
+    {
+      "term": "crux",
+      "meaning": "rasi salib selatan atau Gubug Penceng, penunjuk arah selatan"
+    },
+    {
+      "term": "meteor",
+      "meaning": "cahaya dari batuan luar angkasa yang terbakar di atmosfer"
+    },
+    {
+      "term": "satelit",
+      "meaning": "benda yang mengelilingi planet"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Hidup bintang seukuran Matahari",
+      "steps": [
+        "nebula",
+        "bintang muda",
+        "bintang deret utama",
+        "raksasa merah",
+        "katai putih"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Galaksi tempat tata surya kita",
+      "options": [
+        "Bima Sakti",
+        "Andromeda",
+        "Magellan",
+        "Sombrero"
+      ]
+    }
+  ],
+  "status": "draft"
+}

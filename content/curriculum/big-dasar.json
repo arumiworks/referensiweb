@@ -1,0 +1,757 @@
+{
+ "code": "BIG",
+ "name": "Bahasa Inggris",
+ "kind": "wajib",
+ "levels": [
+  "sd",
+  "mi"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K1-01",
+   "subject": "BIG",
+   "grade": 1,
+   "semester": 1,
+   "title": "Greetings and classroom routines",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu menggunakan salam, ungkapan perpisahan, serta respons terhadap instruksi kelas sangat sederhana."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K1-02",
+   "subject": "BIG",
+   "grade": 1,
+   "semester": 1,
+   "title": "Introducing myself",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu menyebutkan nama, usia, dan perasaan menggunakan pola kalimat sangat sederhana."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K1-03",
+   "subject": "BIG",
+   "grade": 1,
+   "semester": 1,
+   "title": "Alphabet and sounds",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu mengenali huruf alfabet dan menghubungkannya dengan bunyi awal kata familiar."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K1-04",
+   "subject": "BIG",
+   "grade": 1,
+   "semester": 1,
+   "title": "Colours and numbers",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu membaca kata warna dan bilangan sederhana dengan bantuan gambar."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K1-05",
+   "subject": "BIG",
+   "grade": 1,
+   "semester": 1,
+   "title": "My name and labels",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu menyalin nama serta label benda kelas dengan bentuk huruf yang terbaca."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K1-06",
+   "subject": "BIG",
+   "grade": 1,
+   "semester": 2,
+   "title": "My family",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu menyebutkan anggota keluarga menggunakan kosakata sederhana."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K1-07",
+   "subject": "BIG",
+   "grade": 1,
+   "semester": 2,
+   "title": "School objects",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu mencocokkan kata dengan gambar benda yang ada di kelas."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K1-08",
+   "subject": "BIG",
+   "grade": 1,
+   "semester": 2,
+   "title": "Likes and dislikes",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu menyatakan kesukaan atau ketidaksukaan menggunakan ungkapan sangat sederhana."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K1-09",
+   "subject": "BIG",
+   "grade": 1,
+   "semester": 2,
+   "title": "My favourite thing",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu membuat kartu bergambar dengan satu atau dua kata tentang benda kesukaan."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K1-10",
+   "subject": "BIG",
+   "grade": 1,
+   "semester": 2,
+   "title": "Mini show and tell",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu menunjukkan gambar atau benda dan menyampaikan satu sampai dua kalimat sederhana."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K2-01",
+   "subject": "BIG",
+   "grade": 2,
+   "semester": 1,
+   "title": "Daily greetings and feelings",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu menggunakan salam, menanyakan kabar, dan menyampaikan perasaan dalam dialog pendek."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K2-02",
+   "subject": "BIG",
+   "grade": 2,
+   "semester": 1,
+   "title": "Classroom instructions",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu memahami dan melaksanakan rangkaian instruksi kelas satu sampai dua langkah."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K2-03",
+   "subject": "BIG",
+   "grade": 2,
+   "semester": 1,
+   "title": "Words and simple sentences",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu membaca kata serta kalimat sangat pendek yang didukung gambar."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K2-04",
+   "subject": "BIG",
+   "grade": 2,
+   "semester": 1,
+   "title": "Personal information",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu menulis nama, usia, kelas, dan kesukaan menggunakan pola yang dicontohkan."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K2-05",
+   "subject": "BIG",
+   "grade": 2,
+   "semester": 1,
+   "title": "Family and friends",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu memperkenalkan keluarga atau teman menggunakan frasa sederhana."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K2-06",
+   "subject": "BIG",
+   "grade": 2,
+   "semester": 2,
+   "title": "Animals and abilities",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu memahami kosakata hewan dan kalimat sederhana tentang kemampuan."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K2-07",
+   "subject": "BIG",
+   "grade": 2,
+   "semester": 2,
+   "title": "Describing objects",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu menulis frasa atau kalimat sangat sederhana tentang warna, ukuran, dan jumlah."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K2-08",
+   "subject": "BIG",
+   "grade": 2,
+   "semester": 2,
+   "title": "Food and preferences",
+   "hours": 8,
+   "goals": [
+    "Peserta didik mampu menyatakan pilihan makanan dan minuman dengan santun."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K2-09",
+   "subject": "BIG",
+   "grade": 2,
+   "semester": 2,
+   "title": "Short illustrated story",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu mengurutkan dua sampai empat kejadian dalam cerita bergambar."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K2-10",
+   "subject": "BIG",
+   "grade": 2,
+   "semester": 2,
+   "title": "My mini book",
+   "hours": 6,
+   "goals": [
+    "Peserta didik mampu membuat buku mini berisi gambar, label, dan kalimat sangat sederhana."
+   ],
+   "outcomes": [],
+   "note": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K3-01",
+   "subject": "BIG",
+   "grade": 3,
+   "semester": 1,
+   "title": "My Self",
+   "hours": 12,
+   "goals": [
+    "Mengidentifikasi kosakata untuk memperkenalkan diri dengan dukungan gambar.",
+    "Menggunakan ungkapan untuk menyebutkan nama, umur, dan kegiatan kesukaan sepulang sekolah secara interaktif.",
+    "Menuliskan kosakata sederhana tentang diri dan mengomunikasikannya melalui gambar."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K3-02",
+   "subject": "BIG",
+   "grade": 3,
+   "semester": 1,
+   "title": "My Family",
+   "hours": 12,
+   "goals": [
+    "Mengidentifikasi kosakata tentang anggota keluarga dan asal daerah dengan dukungan gambar.",
+    "Mendeskripsikan anggota keluarga dan asal daerah secara lisan menggunakan pola kalimat sederhana.",
+    "Menuliskan kosakata sederhana tentang anggota keluarga dan asal daerah serta menyajikannya melalui gambar."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K3-03",
+   "subject": "BIG",
+   "grade": 3,
+   "semester": 1,
+   "title": "My Family's Activities at Home",
+   "hours": 12,
+   "goals": [
+    "Mengidentifikasi kosakata tentang kegiatan dan ruangan di rumah dengan dukungan gambar.",
+    "Mendeskripsikan kegiatan serta tempat berlangsungnya kegiatan di rumah secara lisan.",
+    "Menuliskan kosakata sederhana tentang kegiatan dan ruangan di rumah serta menyajikannya melalui gambar."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K3-04",
+   "subject": "BIG",
+   "grade": 3,
+   "semester": 2,
+   "title": "My School",
+   "hours": 12,
+   "goals": [
+    "Menggunakan kosakata dan ungkapan tentang ruangan serta tempat di sekolah.",
+    "Mendeskripsikan letak dan keadaan fasilitas sekolah secara lisan menggunakan preposisi dan kata sifat sederhana.",
+    "Menuliskan kosakata serta kalimat sederhana tentang tempat favorit di sekolah dan menyajikannya melalui gambar."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K3-05",
+   "subject": "BIG",
+   "grade": 3,
+   "semester": 2,
+   "title": "My Classroom",
+   "hours": 12,
+   "goals": [
+    "Mengidentifikasi kosakata tentang benda di kelas, jumlah, letak, warna, dan kepemilikan.",
+    "Menggunakan ungkapan bertanya dan merespons tentang benda kelas serta alat tulis secara interaktif.",
+    "Menuliskan kosakata sederhana tentang benda di kelas dan mengomunikasikannya melalui gambar."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K3-06",
+   "subject": "BIG",
+   "grade": 3,
+   "semester": 2,
+   "title": "My Teachers",
+   "hours": 12,
+   "goals": [
+    "Mengidentifikasi kosakata tentang profesi warga sekolah dan kata sifat kepribadian.",
+    "Menggunakan ungkapan bertanya serta merespons tentang profesi dan kepribadian warga sekolah.",
+    "Menuliskan kosakata sederhana tentang warga sekolah dan kepribadiannya serta menyajikannya melalui gambar."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K4-01",
+   "subject": "BIG",
+   "grade": 4,
+   "semester": 1,
+   "title": "My Morning Routine",
+   "hours": 9,
+   "goals": [
+    "Mengubah unsur kalimat sederhana untuk berinteraksi tentang rutinitas pagi.",
+    "Mengamati dan memahami teks komik pendek tentang rutinitas pagi.",
+    "Menanyakan dan menyebutkan waktu serta kegiatan pagi.",
+    "Mengomunikasikan rutinitas pagi dalam bentuk lisan dan tulisan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K4-02",
+   "subject": "BIG",
+   "grade": 4,
+   "semester": 1,
+   "title": "Meal Time",
+   "hours": 9,
+   "goals": [
+    "Berinteraksi dalam bahasa Inggris untuk mendeskripsikan makanan.",
+    "Membaca dan memirsa teks deskripsi pendek tentang makanan, rasa, dan tekstur.",
+    "Menyatakan kesukaan serta alasan memilih makanan.",
+    "Mengomunikasikan pengalaman tentang makanan secara lisan dan tulisan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K4-03",
+   "subject": "BIG",
+   "grade": 4,
+   "semester": 1,
+   "title": "My Toys",
+   "hours": 9,
+   "goals": [
+    "Menggunakan ungkapan untuk meminjam dan merespons permintaan meminjam mainan.",
+    "Membaca dan memirsa komik pendek tentang berbagi serta meminjam mainan.",
+    "Mendeskripsikan mainan berdasarkan bentuk, warna, dan cirinya.",
+    "Mengomunikasikan pengalaman tentang mainan secara lisan dan tulisan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K4-04",
+   "subject": "BIG",
+   "grade": 4,
+   "semester": 1,
+   "title": "My School Activities",
+   "hours": 9,
+   "goals": [
+    "Mengikuti instruksi sederhana tentang kegiatan kelas melalui petunjuk visual.",
+    "Merespons teks pendek multimodal tentang kegiatan di sekolah.",
+    "Menyebutkan kegiatan dan tempat di sekolah dengan kalimat sederhana.",
+    "Menulis dan mempresentasikan kosakata atau kalimat sederhana tentang sekolah."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K4-05",
+   "subject": "BIG",
+   "grade": 4,
+   "semester": 2,
+   "title": "My PE Class",
+   "hours": 18,
+   "goals": [
+    "Mengikuti instruksi sederhana tentang gerakan olahraga melalui petunjuk visual.",
+    "Merespons teks pendek multimodal tentang gerakan dan perasaan.",
+    "Menyatakan kemampuan melakukan gerak serta perasaan setelah beraktivitas.",
+    "Menulis dan mempresentasikan kosakata sederhana tentang olahraga dan perasaan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K4-06",
+   "subject": "BIG",
+   "grade": 4,
+   "semester": 2,
+   "title": "My School Days",
+   "hours": 18,
+   "goals": [
+    "Mengikuti instruksi sederhana tentang hari, bulan, dan mata pelajaran.",
+    "Merespons teks pendek multimodal tentang jadwal, tanggal, dan ulang tahun.",
+    "Menanyakan dan menyampaikan jadwal pelajaran serta tanggal.",
+    "Menulis dan mempresentasikan dialog sederhana tentang jadwal atau ulang tahun."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K5-01",
+   "subject": "BIG",
+   "grade": 5,
+   "semester": 1,
+   "title": "Buying Some Mangoes and Spinach",
+   "hours": 12,
+   "goals": [
+    "Berinteraksi dalam situasi jual beli menggunakan ungkapan yang sesuai.",
+    "Mengidentifikasi teks pendek tentang buah, sayur, dan bahan makanan.",
+    "Membaca atau memirsa informasi sederhana tentang bahan belanjaan.",
+    "Mengomunikasikan pengalaman membeli bahan makanan melalui gambar dan kalimat sederhana."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K5-02",
+   "subject": "BIG",
+   "grade": 5,
+   "semester": 1,
+   "title": "In the Kitchen",
+   "hours": 12,
+   "goals": [
+    "Berinteraksi untuk meminta dan memberikan bantuan dalam kegiatan di dapur.",
+    "Mengidentifikasi teks pendek terkait permintaan dan langkah memasak.",
+    "Membaca atau memirsa teks prosedur resep sederhana.",
+    "Menulis dan mempresentasikan urutan langkah memasak."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K5-03",
+   "subject": "BIG",
+   "grade": 5,
+   "semester": 1,
+   "title": "Visiting Bara's House",
+   "hours": 12,
+   "goals": [
+    "Berinteraksi untuk menanyakan dan menjelaskan arah atau lokasi.",
+    "Mengubah unsur kalimat untuk mendeskripsikan lingkungan rumah.",
+    "Menemukan informasi arah dan tempat dari teks yang dibaca atau dilihat.",
+    "Membuat dan mempresentasikan peta lingkungan sederhana."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K5-04",
+   "subject": "BIG",
+   "grade": 5,
+   "semester": 2,
+   "title": "A Market Day",
+   "hours": 12,
+   "goals": [
+    "Berinteraksi terkait nilai uang, harga, dan barang.",
+    "Mengidentifikasi teks pendek tentang nilai uang.",
+    "Membaca atau memirsa teks sederhana terkait harga barang.",
+    "Menulis dan mempresentasikan dialog jual beli serta deskripsi harga barang."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K5-05",
+   "subject": "BIG",
+   "grade": 5,
+   "semester": 2,
+   "title": "At the Library",
+   "hours": 12,
+   "goals": [
+    "Berinteraksi dalam situasi perpustakaan menggunakan pola kalimat sederhana.",
+    "Mengidentifikasi teks pendek terkait kegiatan dan aturan perpustakaan.",
+    "Membaca atau memirsa teks sederhana tentang buku.",
+    "Membuat dan mempresentasikan ulasan buku sederhana."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K5-06",
+   "subject": "BIG",
+   "grade": 5,
+   "semester": 2,
+   "title": "Reading a Lot of Stories",
+   "hours": 12,
+   "goals": [
+    "Berinteraksi terkait cerita imajinatif menggunakan pola kalimat sederhana.",
+    "Melengkapi unsur kalimat dalam cerita imajinatif.",
+    "Menemukan informasi dasar dalam cerita.",
+    "Menulis dan menceritakan kembali cerita imajinatif dengan bantuan gambar."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K6-01",
+   "subject": "BIG",
+   "grade": 6,
+   "semester": 1,
+   "title": "Healthy Vegetables",
+   "hours": 12,
+   "goals": [
+    "Mengidentifikasi kosakata nama sayuran dengan bantuan visual atau konteks.",
+    "Berinteraksi untuk mendeskripsikan beragam sayuran.",
+    "Menyusun teks sederhana menggunakan kata atau frasa tentang sayuran serta kesukaan dan ketidaksukaan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K6-02",
+   "subject": "BIG",
+   "grade": 6,
+   "semester": 1,
+   "title": "Our Hygiene Habits",
+   "hours": 12,
+   "goals": [
+    "Mengidentifikasi informasi penting dari teks lisan tentang tata cara menjaga kebersihan.",
+    "Mengikuti serangkaian instruksi sederhana terkait prosedur kebersihan.",
+    "Menjelaskan topik kebersihan dari teks yang dibaca atau dilihat.",
+    "Menulis kosakata dan tips sederhana tentang kebiasaan menjaga kebersihan diri."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K6-03",
+   "subject": "BIG",
+   "grade": 6,
+   "semester": 1,
+   "title": "A Trip to the Zoo",
+   "hours": 12,
+   "goals": [
+    "Mengidentifikasi informasi penting dari teks lisan mengenai pengalaman masa lalu.",
+    "Menjelaskan pengalaman masa lalu dalam teks yang dibaca atau dilihat.",
+    "Menulis teks sederhana mengenai pengalaman masa lalu di lingkungan kelas dan rumah."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K6-04",
+   "subject": "BIG",
+   "grade": 6,
+   "semester": 2,
+   "title": "Let's Play!",
+   "hours": 10,
+   "goals": [
+    "Mengidentifikasi kosakata baru mengenai aktivitas fisik.",
+    "Merespons teks cetak atau digital tentang aktivitas fisik.",
+    "Berinteraksi mengenai permainan menggunakan pola kalimat tertentu.",
+    "Menghasilkan teks prosedur sederhana mengenai aktivitas fisik."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K6-05",
+   "subject": "BIG",
+   "grade": 6,
+   "semester": 2,
+   "title": "Having Fun in Our After-School Club",
+   "hours": 9,
+   "goals": [
+    "Berinteraksi mengenai kegiatan ekstrakurikuler dalam konteks lampau.",
+    "Mengidentifikasi kosakata kegiatan ekstrakurikuler dengan bantuan visual atau konteks.",
+    "Merespons teks cetak atau digital mengenai pengalaman ekstrakurikuler.",
+    "Menghasilkan teks sederhana tentang pengalaman ekstrakurikuler masa lalu."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-BIG-K6-06",
+   "subject": "BIG",
+   "grade": 6,
+   "semester": 2,
+   "title": "Our School Project",
+   "hours": 9,
+   "goals": [
+    "Menjelaskan topik mengenai proses menanam sayuran dari teks yang dibaca atau dilihat.",
+    "Mengidentifikasi informasi penting dari teks lisan mengenai proses menanam.",
+    "Mengikuti serangkaian instruksi sederhana mengenai proses menanam.",
+    "Menulis kosakata dan teks sederhana mengenai proses menanam sayuran."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+   "phase": "B",
+   "element": "Menyimak - Berbicara",
+   "text": "Memahami dan merespon teks lisan atau teks multimodal sederhana tentang kehidupan sehari-hari baik secara verbal atau non-verbal sesuai konteks."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+   "phase": "B",
+   "element": "Membaca - Memirsa",
+   "text": "Memahami teks tulis pendek sederhana atau teks multimodal tentang kehidupan sehari-hari dan meresponsnya secara verbal atau non-verbal sesuai konteks."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03",
+   "phase": "B",
+   "element": "Menulis - Mempresentasikan",
+   "text": "Mengomunikasikan gagasan tentang topik sehari-hari dalam teks tulis pendek atau teks multimodal sesuai konteks."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+   "phase": "C",
+   "element": "Menyimak - Berbicara",
+   "text": "Memahami alur informasi teks secara keseluruhan dan merespon teks lisan atau teks multimodal sederhana tentang topik sehari-hari secara lisan dengan kalimat pendek dan sederhana sesuai konteks."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+   "phase": "C",
+   "element": "Membaca - Memirsa",
+   "text": "Memahami alur informasi secara keseluruhan, gagasan utama dan informasi rinci dari beragam teks pendek atau teks multimodal tentang topik sehari-hari dan meresponnya sesuai konteks."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03",
+   "phase": "C",
+   "element": "Menulis - Mempresentasikan",
+   "text": "Mengomunikasikan ide dan pengalamannya melalui berbagai jenis teks tulis sederhana atau teks multimodal tentang topik sehari-hari sesuai konteks."
+  }
+ ]
+}

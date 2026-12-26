@@ -1,0 +1,127 @@
+import { ArrowLeft01Icon, FullScreenIcon, MinimizeScreenIcon, PauseIcon, PlayIcon, Refresh01Icon } from '@hugeicons/core-free-icons'
+import type { IconSvgElement } from '@hugeicons/react'
+import { AnimatePresence, motion } from 'motion/react'
+import { Suspense, useCallback, useEffect, useRef, useState } from 'react'
+import { useNavigate } from 'react-router'
+import { MODES } from '../../shared/modes.ts'
+import type { Ifp } from '../../shared/ifp.ts'
+import type { Mode } from '../../shared/modes.ts'
+import { Icon } from '../components/icon.tsx'
+import { Button } from '../components/ui/button.tsx'
+import { cn } from '../lib/cn.ts'
+import { useMotion } from '../lib/motion.tsx'
+import { HOW } from './how.ts'
+import { ENGINES } from './registry.tsx'
+import { TEAMS, TeamShape } from './teams.tsx'
+import type { Result } from './types.ts'
+
+type Phase = 'intro' | 'play' | 'done'
+
+/**
+ * The one frame every IFP lives in: goal on top, board in the middle, controls at the bottom edge
+ * where children and seated players can reach them. Engines only draw the board.
+ */
+export function PlayShell({ ifp, mode, goal, embedded }: { ifp: Ifp; mode: Mode; goal?: string; embedded: boolean }) {
+  const m = MODES[mode]
+  const [min, max] = m.teams
+  const [phase, setPhase] = useState<Phase>('intro')
+  const [teams, setTeams] = useState<number>(min)
+  const [round, setRound] = useState(0)
+  const [status, setStatus] = useState('')
+  const [result, setResult] = useState<Result | null>(null)
+  const { still, toggle } = useMotion()
+  const go = useNavigate()
+  const root = useRef<HTMLDivElement>(null)
+  const [full, setFull] = useState(false)
+  useEffect(() => {
+    const on = () => setFull(Boolean(document.fullscreenElement))
+    document.addEventListener('fullscreenchange', on)
+    return () => document.removeEventListener('fullscreenchange', on)
+  }, [])
+  const start = () => { setResult(null); setStatus(''); setRound((r) => r + 1); setPhase('play') }
+  const finish = useCallback((r: Result) => { setResult(r); setPhase('done') }, [])
+  const Engine = ENGINES[mode]
+
+  return (
+    <div ref={root} className="play text-primary" data-embedded={embedded || undefined}>
+      <header className="flex items-center gap-[1em] border-b border-line bg-surface px-[1.2em] py-[0.6em]">
+        <h1 className="min-w-0 truncate text-[1.15em] tracking-[-0.02em]">{ifp.title} <span className="text-secondary">{m.name}</span></h1>
+        <p className="tnum ml-auto shrink-0 text-secondary" aria-live="polite">{phase === 'play' ? status : ''}</p>
+      </header>
+
+      <main className="relative min-h-0 overflow-hidden">
+        <AnimatePresence mode="wait" initial={false}>
+          {phase === 'intro' && (
+            <motion.div key="intro" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="grid h-full content-center gap-[1.6em] overflow-y-auto px-[1.4em] py-[1.2em] lg:grid-cols-[1.1fr_1fr] lg:items-center lg:px-[4em]">
+              <div>
+                <h2 className="text-[2.6em]">{ifp.title}. <span className="text-secondary">{m.about}</span></h2>
+                {goal && <p className="mt-[1em] max-w-[34em] text-[1.1em]"><span className="text-secondary">Tujuan belajar: </span>{goal}</p>}
+              </div>
+              <div className="rounded-md border border-line bg-surface p-[1.5em]">
+                <ol className="grid gap-[0.8em] text-[1.15em]">
+                  {HOW[mode].map((s, i) => <li key={s} className="flex gap-[0.8em]"><span className="grid size-[1.7em] shrink-0 place-items-center rounded-sm bg-primary text-[0.9em] font-semibold text-on-primary">{i + 1}</span><span className="pt-[0.1em]">{s}</span></li>)}
+                </ol>
+                {max > min && (
+                  <fieldset className="mt-[1.4em]">
+                    <legend className="mb-[0.5em] font-medium">Jumlah tim</legend>
+                    <div className="flex flex-wrap gap-[0.5em]">
+                      {Array.from({ length: max - min + 1 }, (_, i) => min + i).map((n) => (
+                        <button key={n} type="button" aria-pressed={teams === n} onClick={() => setTeams(n)} className={cn('flex min-h-[3.2em] min-w-[3.6em] items-center justify-center gap-[0.3em] rounded-sm border-2 px-[0.8em] font-medium', teams === n ? 'border-primary bg-muted' : 'border-line-strong')}>
+                          {n}<span className="flex gap-[0.15em]">{Array.from({ length: n }, (_, t) => <TeamShape key={t} team={t} className="size-[0.9em]" />)}</span>
+                        </button>
+                      ))}
+                    </div>
+                  </fieldset>
+                )}
+                <Button className="mt-[1.4em] h-[3.4em] w-full text-[1.2em]" onClick={start}>Mulai</Button>
+              </div>
+            </motion.div>
+          )}
+          {phase === 'play' && (
+            <motion.div key={`play-${round}`} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="h-full">
+              <Suspense fallback={<p className="grid h-full place-items-center text-secondary">Menyiapkan papan</p>}><Engine ifp={ifp} teams={teams} setStatus={setStatus} finish={finish} /></Suspense>
+            </motion.div>
+          )}
+          {phase === 'done' && result && <Done key="done" result={result} teams={teams} onAgain={start} />}
+        </AnimatePresence>
+      </main>
+
+      <footer className="flex items-center gap-[0.4em] border-t border-line bg-surface px-[0.8em] py-[0.4em]">
+        {!embedded && <Control icon={ArrowLeft01Icon} label="Keluar" onClick={() => go(`/ifp/${ifp.id}`)} />}
+        {phase !== 'intro' && <Control icon={Refresh01Icon} label="Ulangi" onClick={() => setPhase('intro')} />}
+        <span className="ml-auto" />
+        <Control icon={still ? PlayIcon : PauseIcon} label={still ? 'Jalankan animasi' : 'Jeda animasi'} onClick={toggle} />
+        <Control icon={full ? MinimizeScreenIcon : FullScreenIcon} label={full ? 'Layar biasa' : 'Layar penuh'} onClick={() => { if (full) void document.exitFullscreen(); else void root.current?.requestFullscreen?.().catch(() => {}) }} />
+      </footer>
+    </div>
+  )
+}
+
+const Control = ({ icon, label, onClick }: { icon: IconSvgElement; label: string; onClick: () => void }) => (
+  <button type="button" onClick={onClick} aria-label={label} className="flex min-h-[max(2.8em,44px)] min-w-[max(2.8em,44px)] items-center justify-center gap-[0.5em] rounded-sm px-[0.8em] font-medium hover:bg-muted">
+    <Icon icon={icon} size="1.3em" /><span className="max-sm:hidden">{label}</span>
+  </button>
+)
+
+function Done({ result, teams, onAgain }: { result: Result; teams: number; onAgain: () => void }) {
+  const w = result.winners
+  return (
+    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="grid h-full content-center gap-[1.4em] overflow-y-auto px-[1.4em] py-[1.2em] lg:px-[4em]">
+      <div className="text-center">
+        {w && teams > 1 && (
+          <motion.div initial={{ scale: 0.6 }} animate={{ scale: 1 }} transition={{ type: 'spring', stiffness: 160, damping: 14 }} className="mb-[0.6em] flex justify-center gap-[0.5em]">
+            {w.map((t) => <TeamShape key={t} team={t} className="size-[5em]" />)}
+          </motion.div>
+        )}
+        <h2 className="text-[2.8em]">{w && teams > 1 ? (w.length > 1 ? 'Hasilnya seri.' : `${TEAMS[w[0]!]!.name} menang.`) : 'Selesai.'} <span className="text-secondary">{result.summary}</span></h2>
+      </div>
+      {result.review && result.review.length > 0 && (
+        <div className="mx-auto w-full max-w-[44em] rounded-md border border-line bg-surface p-[1.3em]">
+          <h3 className="text-[1.3em]">Bahas lagi bersama kelas</h3>
+          <dl className="mt-[0.7em] divide-y divide-line">{result.review.map((r) => <div key={r.q} className="grid gap-x-[1.5em] py-[0.5em] sm:grid-cols-[1.6fr_1fr]"><dt className="text-secondary">{r.q}</dt><dd className="font-medium">{r.a}</dd></div>)}</dl>
+        </div>
+      )}
+      <Button className="mx-auto h-[3.2em] px-[2.5em] text-[1.2em]" onClick={onAgain}>Main lagi</Button>
+    </motion.div>
+  )
+}

@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema.json",
+  "id": "kecerdasan-artifisial",
+  "title": "Kecerdasan artifisial",
+  "summary": "Pahami cara KA belajar, kelirunya, dan cara memakainya dengan jujur.",
+  "subject": "kka",
+  "grades": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-KKA-K5-03",
+    "SIGRAK-SD-2026-R1-KKA-K5-04",
+    "SIGRAK-SD-2026-R1-KKA-K6-06",
+    "SIGRAK-SD-2026-R1-KKA-K6-07",
+    "SIGRAK-SMP-2026-R1-KKA-K7-03",
+    "SIGRAK-SMP-2026-R1-KKA-K8-03",
+    "SIGRAK-SMP-2026-R1-KKA-K8-06",
+    "SIGRAK-SMP-2026-R1-KKA-K9-01",
+    "SIGRAK-SMP-2026-R1-KKA-K9-02"
+  ],
+  "terms": [
+    {
+      "term": "data latih",
+      "meaning": "contoh yang dipakai KA untuk belajar"
+    },
+    {
+      "term": "model",
+      "meaning": "hasil belajar KA yang dipakai untuk menebak"
+    },
+    {
+      "term": "bias",
+      "meaning": "hasil berat sebelah karena datanya tidak seimbang"
+    },
+    {
+      "term": "halusinasi",
+      "meaning": "jawaban KA yang terdengar benar tetapi keliru"
+    },
+    {
+      "term": "deepfake",
+      "meaning": "gambar, suara, atau video tiruan buatan KA"
+    },
+    {
+      "term": "prompt",
+      "meaning": "perintah atau pertanyaan kepada KA"
+    },
+    {
+      "term": "sensor",
+      "meaning": "alat yang menangkap data dari sekitar"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Memakai KA",
+      "items": [
+        "pengenal wajah di ponsel",
+        "saran rute",
+        "penerjemah otomatis"
+      ]
+    },
+    {
+      "name": "Tidak memakai KA",
+      "items": [
+        "lampu dengan sakelar",
+        "kipas angin biasa",
+        "kalkulator sederhana"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "KA belajar mengenali kucing",
+      "steps": [
+        "kumpulkan foto",
+        "beri label",
+        "latih model",
+        "uji dengan foto baru",
+        "perbaiki data"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "KA memberi fakta yang meragukan. Kamu sebaiknya",
+      "options": [
+        "memeriksa ke sumber lain",
+        "langsung percaya",
+        "menyebarkannya",
+        "menyalahkan teman"
+      ]
+    },
+    {
+      "q": "Memakai KA untuk tugas sekolah yang jujur berarti",
+      "options": [
+        "menyebut bantuannya dan tetap berpikir sendiri",
+        "menyalin seluruhnya",
+        "merahasiakannya",
+        "meminta teman menyalin"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema.json",
+  "id": "lambang-unsur",
+  "title": "Lambang unsur",
+  "summary": "Cocokkan nama unsur dengan lambangnya di tabel periodik.",
+  "subject": "ipa",
+  "grades": [
+    7,
+    8,
+    9,
+    10
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K7-02"
+  ],
+  "terms": [
+    {
+      "term": "H",
+      "meaning": "hidrogen, nomor atom 1"
+    },
+    {
+      "term": "He",
+      "meaning": "helium, nomor atom 2"
+    },
+    {
+      "term": "C",
+      "meaning": "karbon, nomor atom 6"
+    },
+    {
+      "term": "N",
+      "meaning": "nitrogen, nomor atom 7"
+    },
+    {
+      "term": "O",
+      "meaning": "oksigen, nomor atom 8"
+    },
+    {
+      "term": "Na",
+      "meaning": "natrium, nomor atom 11"
+    },
+    {
+      "term": "Mg",
+      "meaning": "magnesium, nomor atom 12"
+    },
+    {
+      "term": "Al",
+      "meaning": "aluminium, nomor atom 13"
+    },
+    {
+      "term": "Cl",
+      "meaning": "klorin, nomor atom 17"
+    },
+    {
+      "term": "K",
+      "meaning": "kalium, nomor atom 19"
+    },
+    {
+      "term": "Ca",
+      "meaning": "kalsium, nomor atom 20"
+    },
+    {
+      "term": "Fe",
+      "meaning": "besi, nomor atom 26"
+    },
+    {
+      "term": "Cu",
+      "meaning": "tembaga, nomor atom 29"
+    },
+    {
+      "term": "Ag",
+      "meaning": "perak, nomor atom 47"
+    },
+    {
+      "term": "Au",
+      "meaning": "emas, nomor atom 79"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Logam",
+      "items": [
+        "natrium",
+        "besi",
+        "tembaga",
+        "emas",
+        "kalsium"
+      ]
+    },
+    {
+      "name": "Nonlogam",
+      "items": [
+        "oksigen",
+        "karbon",
+        "nitrogen",
+        "klorin",
+        "helium"
+      ]
+    }
+  ],
+  "status": "draft"
+}

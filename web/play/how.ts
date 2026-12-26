@@ -1,0 +1,25 @@
+import type { Mode } from '../../shared/modes.ts'
+/** Three short steps, read aloud by the teacher before the game starts. */
+export const HOW: Record<Mode, [string, string, string]> = {
+  lab: ['Tebak dulu apa yang akan terjadi.', 'Geser nilainya dan amati perubahannya.', 'Selesaikan misi, lalu jelaskan alasannya.'],
+  tool: ['Bagi giliran supaya semua mencoba.', 'Sentuh papan untuk bermain.', 'Ceritakan cara yang kamu pakai.'],
+  cards: ['Pilih satu kartu.', 'Tebak artinya sebelum kartu dibuka.', 'Beri contoh dari sekitar kita.'],
+  quiz: ['Baca soal bersama.', 'Angkat tangan, lalu satu murid menyentuh jawabannya.', 'Bahas jawaban sebelum lanjut.'],
+  tug: ['Dua tim berdiri di sisi kiri dan kanan.', 'Jawab soal timmu sendiri, tidak perlu bergantian.', 'Tim yang lebih dulu menarik lima langkah menang.'],
+  race: ['Tiap tim menempati satu kolom.', 'Jawaban tepat membuat tim melompat maju.', 'Tim pertama yang mencapai garis akhir menang.'],
+  climb: ['Tiap tim menempati satu tiang.', 'Jawaban tepat naik, jawaban keliru merosot satu langkah.', 'Tim pertama di puncak menang.'],
+  balloon: ['Baca soal di atas layar.', 'Sentuh balon dengan jawaban yang tepat.', 'Balon yang lewat akan muncul lagi.'],
+  lane: ['Baca soal di atas layar.', 'Sentuh salah satu jalur untuk pindah.', 'Pastikan pelari melewati gerbang yang tepat.'],
+  snakes: ['Tim menjawab soal pada gilirannya.', 'Jawaban tepat memberi satu lemparan dadu.', 'Tim pertama di petak 36 menang.'],
+  boxes: ['Pilih satu kotak pada giliran timmu.', 'Jawab soalnya untuk membuka hadiah.', 'Poin terbanyak menang setelah semua kotak terbuka.'],
+  ladder: ['Jawab dua belas soal berurutan.', 'Ada tiga bantuan, masing-masing sekali pakai.', 'Jawaban keliru turun ke anak tangga aman.'],
+  grid: ['Pilih satu petak pada giliran timmu.', 'Jawab tepat untuk merebut petak itu.', 'Tiga petak sebaris menang.'],
+  memory: ['Buka dua kartu tiap giliran.', 'Cari pasangan istilah dan artinya.', 'Pasangan yang cocok memberi satu poin.'],
+  match: ['Sentuh satu istilah di kiri.', 'Sentuh artinya di kanan.', 'Jelaskan alasanmu kepada teman.'],
+  unscramble: ['Baca petunjuknya.', 'Sentuh huruf sesuai urutan.', 'Sentuh huruf yang sudah terpasang untuk melepasnya.'],
+  wordsearch: ['Baca petunjuk di samping.', 'Sentuh huruf pertama, lalu huruf terakhir katanya.', 'Kata bisa mendatar, menurun, atau miring.'],
+  crossword: ['Pilih satu petunjuk.', 'Ketik jawabannya dengan papan huruf.', 'Huruf yang bersilang membantu kata lain.'],
+  secret: ['Baca petunjuk, lalu tebak katanya.', 'Kotak hitam berarti huruf dan tempatnya tepat.', 'Kotak bergaris putus berarti hurufnya ada di tempat lain.'],
+  sort: ['Sentuh satu kartu, atau seret langsung.', 'Letakkan di kelompok yang tepat.', 'Jelaskan alasan pilihanmu.'],
+  order: ['Baca semua kartu dulu.', 'Sentuh kartu dari yang paling awal.', 'Kartu yang belum tepat akan kembali.'],
+}

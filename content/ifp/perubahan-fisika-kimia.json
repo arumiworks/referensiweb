@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema.json",
+  "id": "perubahan-fisika-kimia",
+  "title": "Perubahan fisika dan kimia",
+  "summary": "Pilah peristiwa sehari-hari menurut ada tidaknya zat baru.",
+  "subject": "ipa",
+  "grades": [
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K7-03"
+  ],
+  "groups": [
+    {
+      "name": "Perubahan fisika",
+      "items": [
+        "es mencair",
+        "gula larut",
+        "kayu dipotong",
+        "kertas dilipat",
+        "air mendidih"
+      ]
+    },
+    {
+      "name": "Perubahan kimia",
+      "items": [
+        "besi berkarat",
+        "kertas terbakar",
+        "susu menjadi asam",
+        "singkong menjadi tape",
+        "lilin terbakar"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Tanda perubahan kimia",
+      "options": [
+        "terbentuk zat baru",
+        "bentuknya berubah saja",
+        "ukurannya mengecil",
+        "dapat kembali dengan didinginkan"
+      ]
+    },
+    {
+      "q": "Memisahkan garam dari air laut dengan panas disebut",
+      "options": [
+        "evaporasi",
+        "penyaringan",
+        "kromatografi",
+        "sublimasi"
+      ]
+    },
+    {
+      "q": "Memisahkan pasir dari air paling mudah dengan",
+      "options": [
+        "penyaringan",
+        "penyulingan",
+        "sublimasi",
+        "kromatografi"
+      ]
+    },
+    {
+      "q": "Garam yang larut dalam air termasuk",
+      "options": [
+        "campuran homogen",
+        "unsur",
+        "senyawa baru",
+        "campuran heterogen"
+      ]
+    }
+  ],
+  "status": "draft"
+}

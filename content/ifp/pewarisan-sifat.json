@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema.json",
+  "id": "pewarisan-sifat",
+  "title": "Pewarisan sifat",
+  "summary": "Kenali istilah genetika dan hitung peluang keturunan.",
+  "subject": "ipa",
+  "grades": [
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K9-03"
+  ],
+  "terms": [
+    {
+      "term": "gen",
+      "meaning": "pembawa sifat keturunan"
+    },
+    {
+      "term": "kromosom",
+      "meaning": "struktur di inti sel yang memuat gen"
+    },
+    {
+      "term": "dominan",
+      "meaning": "sifat yang menutupi sifat lain"
+    },
+    {
+      "term": "resesif",
+      "meaning": "sifat yang tertutup oleh sifat dominan"
+    },
+    {
+      "term": "genotipe",
+      "meaning": "susunan gen suatu makhluk hidup"
+    },
+    {
+      "term": "fenotipe",
+      "meaning": "sifat yang tampak dari luar"
+    },
+    {
+      "term": "hibrid",
+      "meaning": "keturunan dari induk yang berbeda sifat"
+    },
+    {
+      "term": "parental",
+      "meaning": "induk dalam persilangan"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Persilangan Mm × Mm. Perbandingan fenotipe pada dominansi penuh",
+      "options": [
+        "3 : 1",
+        "1 : 1",
+        "1 : 2 : 1",
+        "9 : 3"
+      ]
+    },
+    {
+      "q": "Persilangan MM × mm menghasilkan keturunan pertama",
+      "options": [
+        "semua Mm",
+        "semua mm",
+        "semua MM",
+        "setengah mm"
+      ]
+    },
+    {
+      "q": "Tokoh yang meneliti pewarisan sifat pada kacang ercis",
+      "options": [
+        "Gregor Mendel",
+        "Isaac Newton",
+        "Louis Pasteur",
+        "Charles Darwin"
+      ]
+    }
+  ],
+  "status": "draft"
+}

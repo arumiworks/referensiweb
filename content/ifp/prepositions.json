@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema.json",
+  "id": "prepositions",
+  "title": "Preposition explorer",
+  "summary": "Cari letak benda dengan in, on, under, dan kawan-kawannya.",
+  "subject": "bahasa-inggris",
+  "grades": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIG-K5-05",
+    "SIGRAK-SMP-2026-R1-BIG-K7-05"
+  ],
+  "terms": [
+    {
+      "term": "on",
+      "meaning": "di atas dan menempel"
+    },
+    {
+      "term": "under",
+      "meaning": "di bawah"
+    },
+    {
+      "term": "behind",
+      "meaning": "di belakang"
+    },
+    {
+      "term": "between",
+      "meaning": "di antara dua benda"
+    },
+    {
+      "term": "beside",
+      "meaning": "di samping"
+    },
+    {
+      "term": "in front of",
+      "meaning": "di depan"
+    },
+    {
+      "term": "inside",
+      "meaning": "di dalam"
+    },
+    {
+      "term": "above",
+      "meaning": "di atas dan tidak menempel"
+    }
+  ],
+  "questions": [
+    {
+      "q": "The lamp hangs … the table.",
+      "options": [
+        "above",
+        "in",
+        "under",
+        "between"
+      ]
+    },
+    {
+      "q": "The book is … the table. (menempel di permukaannya)",
+      "options": [
+        "on",
+        "in",
+        "between",
+        "behind"
+      ]
+    },
+    {
+      "q": "The fish is … the bowl.",
+      "options": [
+        "in",
+        "on",
+        "under",
+        "above"
+      ]
+    },
+    {
+      "q": "Budi sits … Ani and Sari.",
+      "options": [
+        "between",
+        "under",
+        "on",
+        "inside"
+      ]
+    }
+  ],
+  "status": "draft"
+}

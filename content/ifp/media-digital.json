@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema.json",
+  "id": "media-digital",
+  "title": "Suara, gambar, dan video",
+  "summary": "Rencanakan konten dari naskah sampai penerbitan.",
+  "subject": "informatika",
+  "grades": [
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-KKA-K8-04",
+    "SIGRAK-SMP-2026-R1-KKA-K8-08",
+    "SIGRAK-SMP-2026-R1-INF-K9-02",
+    "SIGRAK-SMP-2026-R1-KKA-K9-06"
+  ],
+  "sequences": [
+    {
+      "title": "Membuat video pendek",
+      "steps": [
+        "tentukan pesan",
+        "tulis naskah",
+        "rekam gambar",
+        "sunting",
+        "beri takarir",
+        "minta izin orang yang terekam",
+        "terbitkan"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "takarir",
+      "meaning": "teks yang menampilkan ucapan dalam video"
+    },
+    {
+      "term": "papan cerita",
+      "meaning": "gambar rencana adegan"
+    },
+    {
+      "term": "siniar",
+      "meaning": "rekaman suara bersambung yang bisa didengar kapan saja"
+    },
+    {
+      "term": "bingkai",
+      "meaning": "satu gambar diam dalam video"
+    },
+    {
+      "term": "sunting",
+      "meaning": "memotong dan menyusun rekaman"
+    },
+    {
+      "term": "hak cipta",
+      "meaning": "hak pencipta atas karyanya"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Merekam teman untuk konten sebaiknya",
+      "options": [
+        "meminta izin dulu",
+        "diam-diam",
+        "saat ia menangis",
+        "tanpa menyebut tujuan"
+      ]
+    },
+    {
+      "q": "Suara lebih jernih bila direkam",
+      "options": [
+        "di ruang yang tenang",
+        "di pinggir jalan",
+        "dekat kipas",
+        "sambil berlari"
+      ]
+    }
+  ],
+  "status": "draft"
+}

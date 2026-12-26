@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema.json",
+  "id": "sistem-pencernaan",
+  "title": "Sistem pencernaan",
+  "summary": "Ikuti perjalanan makanan dari mulut sampai usus besar.",
+  "subject": "ipas",
+  "grades": [
+    6,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K6-01",
+    "SIGRAK-SMP-2026-R1-IPA-K8-04"
+  ],
+  "terms": [
+    {
+      "term": "mulut",
+      "meaning": "tempat makanan dikunyah dan dicampur air liur"
+    },
+    {
+      "term": "kerongkongan",
+      "meaning": "saluran yang mendorong makanan dengan gerak peristaltik"
+    },
+    {
+      "term": "lambung",
+      "meaning": "tempat makanan dicampur asam dan pepsin"
+    },
+    {
+      "term": "empedu",
+      "meaning": "cairan yang membantu mencerna lemak"
+    },
+    {
+      "term": "amilase",
+      "meaning": "enzim yang mengubah amilum menjadi gula"
+    },
+    {
+      "term": "pepsin",
+      "meaning": "enzim lambung yang mencerna protein"
+    },
+    {
+      "term": "lipase",
+      "meaning": "enzim yang mencerna lemak"
+    },
+    {
+      "term": "vili",
+      "meaning": "tonjolan di usus halus yang memperluas penyerapan"
+    },
+    {
+      "term": "maag",
+      "meaning": "gangguan nyeri lambung karena asam"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Perjalanan makanan",
+      "steps": [
+        "mulut",
+        "kerongkongan",
+        "lambung",
+        "usus halus",
+        "usus besar",
+        "anus"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "Karbohidrat",
+      "items": [
+        "nasi",
+        "singkong",
+        "jagung",
+        "roti"
+      ]
+    },
+    {
+      "name": "Protein",
+      "items": [
+        "telur",
+        "tempe",
+        "ikan",
+        "tahu"
+      ]
+    },
+    {
+      "name": "Vitamin dan mineral",
+      "items": [
+        "bayam",
+        "jeruk",
+        "wortel",
+        "pepaya"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema.json",
+  "id": "perdagangan-dunia",
+  "title": "Perdagangan dan negara dunia",
+  "summary": "Kenali perdagangan antarnegara, benua, dan organisasi dunia.",
+  "subject": "ips",
+  "grades": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPS-K9-03",
+    "SIGRAK-SMP-2026-R1-IPS-K9-04"
+  ],
+  "terms": [
+    {
+      "term": "ekspor",
+      "meaning": "menjual barang ke luar negeri"
+    },
+    {
+      "term": "impor",
+      "meaning": "membeli barang dari luar negeri"
+    },
+    {
+      "term": "devisa",
+      "meaning": "alat pembayaran luar negeri"
+    },
+    {
+      "term": "kurs",
+      "meaning": "nilai tukar mata uang"
+    },
+    {
+      "term": "tarif",
+      "meaning": "pungutan atas barang yang masuk"
+    },
+    {
+      "term": "kuota",
+      "meaning": "batas jumlah barang yang boleh masuk"
+    },
+    {
+      "term": "ASEAN",
+      "meaning": "perhimpunan bangsa-bangsa Asia Tenggara"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Negara anggota ASEAN",
+      "items": [
+        "Thailand",
+        "Vietnam",
+        "Filipina",
+        "Malaysia"
+      ]
+    },
+    {
+      "name": "Di luar ASEAN",
+      "items": [
+        "Jepang",
+        "India",
+        "Mesir",
+        "Brasil"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Ibu kota Jepang",
+      "options": [
+        "Tokyo",
+        "Seoul",
+        "Beijing",
+        "Hanoi"
+      ]
+    },
+    {
+      "q": "Piramida Giza ada di",
+      "options": [
+        "Mesir",
+        "India",
+        "Italia",
+        "Peru"
+      ]
+    },
+    {
+      "q": "Benua terluas",
+      "options": [
+        "Asia",
+        "Afrika",
+        "Eropa",
+        "Australia"
+      ]
+    },
+    {
+      "q": "Negara maju umumnya ditandai oleh",
+      "options": [
+        "pendapatan per orang yang tinggi",
+        "angka buta huruf tinggi",
+        "penduduk selalu sedikit",
+        "tidak punya pertanian"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema.json",
+  "id": "unsur-senyawa",
+  "title": "Unsur, senyawa, dan campuran",
+  "summary": "Kenali jenis materi dan lambang unsur yang sering ditemui.",
+  "subject": "ipa",
+  "grades": [
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K7-02"
+  ],
+  "terms": [
+    {
+      "term": "unsur",
+      "meaning": "zat murni yang tidak dapat diuraikan lagi secara kimia"
+    },
+    {
+      "term": "senyawa",
+      "meaning": "zat murni dari dua unsur atau lebih yang bergabung secara kimia"
+    },
+    {
+      "term": "campuran",
+      "meaning": "gabungan zat yang sifat asalnya masih ada"
+    },
+    {
+      "term": "atom",
+      "meaning": "bagian terkecil unsur yang masih punya sifat unsur itu"
+    },
+    {
+      "term": "molekul",
+      "meaning": "gabungan dua atom atau lebih"
+    },
+    {
+      "term": "larutan",
+      "meaning": "campuran yang bercampur merata"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Unsur",
+      "items": [
+        "emas",
+        "besi",
+        "oksigen",
+        "tembaga"
+      ]
+    },
+    {
+      "name": "Senyawa",
+      "items": [
+        "air",
+        "garam dapur",
+        "karbon dioksida",
+        "gula"
+      ]
+    },
+    {
+      "name": "Campuran",
+      "items": [
+        "udara",
+        "air teh",
+        "tanah",
+        "kuningan"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Lambang unsur emas",
+      "options": [
+        "Au",
+        "Ag",
+        "Fe",
+        "Cu"
+      ]
+    },
+    {
+      "q": "Lambang unsur besi",
+      "options": [
+        "Fe",
+        "Be",
+        "F",
+        "B"
+      ]
+    },
+    {
+      "q": "Rumus kimia air",
+      "options": [
+        "H₂O",
+        "CO₂",
+        "NaCl",
+        "O₂"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema.json",
+  "id": "cahaya-cermin",
+  "title": "Cahaya, cermin, dan lensa",
+  "summary": "Arahkan sinar ke cermin sampai mengenai sasaran.",
+  "subject": "ipas",
+  "grades": [
+    5,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K5-07",
+    "SIGRAK-SMP-2026-R1-IPA-K8-09"
+  ],
+  "lab": "mirror",
+  "terms": [
+    {
+      "term": "pemantulan",
+      "meaning": "berbaliknya cahaya saat mengenai permukaan"
+    },
+    {
+      "term": "pembiasan",
+      "meaning": "pembelokan cahaya saat melewati dua zat berbeda"
+    },
+    {
+      "term": "dispersi",
+      "meaning": "penguraian cahaya putih menjadi warna pelangi"
+    },
+    {
+      "term": "bayangan",
+      "meaning": "gambar benda yang dibentuk cermin, lensa, atau daerah gelap di belakang benda"
+    },
+    {
+      "term": "cembung",
+      "meaning": "bentuk cermin spion yang membuat pandangan lebih luas"
+    },
+    {
+      "term": "cekung",
+      "meaning": "bentuk cermin yang mengumpulkan cahaya"
+    },
+    {
+      "term": "retina",
+      "meaning": "bagian mata tempat bayangan jatuh"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Tembus cahaya",
+      "items": [
+        "kaca bening",
+        "air jernih",
+        "plastik bening"
+      ]
+    },
+    {
+      "name": "Tidak tembus cahaya",
+      "items": [
+        "kayu",
+        "batu",
+        "buku",
+        "logam"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Sudut datang 40°. Sudut pantulnya",
+      "options": [
+        "40°",
+        "50°",
+        "80°",
+        "90°"
+      ]
+    },
+    {
+      "q": "Rabun jauh dibantu dengan lensa",
+      "options": [
+        "cekung",
+        "cembung",
+        "datar",
+        "silinder saja"
+      ]
+    }
+  ],
+  "status": "draft"
+}

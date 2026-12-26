@@ -1,0 +1,84 @@
+{
+  "$schema": "../schema.json",
+  "id": "perubahan-iklim",
+  "title": "Iklim dan perubahannya",
+  "summary": "Cari penyebab, akibat, dan tindakan nyata.",
+  "subject": "ipa",
+  "grades": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K4-04",
+    "SIGRAK-SMP-2026-R1-IPA-K7-08",
+    "SIGRAK-SMP-2026-R1-IPS-K9-01"
+  ],
+  "terms": [
+    {
+      "term": "cuaca",
+      "meaning": "keadaan udara di suatu tempat dalam waktu singkat"
+    },
+    {
+      "term": "iklim",
+      "meaning": "rata-rata cuaca dalam waktu yang panjang"
+    },
+    {
+      "term": "metana",
+      "meaning": "gas rumah kaca dari peternakan dan sampah"
+    },
+    {
+      "term": "emisi",
+      "meaning": "pelepasan gas ke udara"
+    },
+    {
+      "term": "reboisasi",
+      "meaning": "menanam kembali hutan yang gundul"
+    },
+    {
+      "term": "kemarau",
+      "meaning": "musim dengan curah hujan rendah"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Penyebab",
+      "items": [
+        "asap kendaraan",
+        "penebangan hutan",
+        "pembangkit batu bara"
+      ]
+    },
+    {
+      "name": "Akibat",
+      "items": [
+        "permukaan laut naik",
+        "cuaca ekstrem",
+        "es kutub mencair"
+      ]
+    },
+    {
+      "name": "Tindakan",
+      "items": [
+        "naik sepeda",
+        "hemat listrik",
+        "menanam pohon"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Sebagian besar wilayah Indonesia beriklim",
+      "options": [
+        "tropis",
+        "kutub",
+        "gurun",
+        "sedang"
+      ]
+    }
+  ],
+  "status": "draft"
+}

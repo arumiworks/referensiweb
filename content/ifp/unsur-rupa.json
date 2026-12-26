@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema.json",
+  "id": "unsur-rupa",
+  "title": "Unsur dan prinsip seni rupa",
+  "summary": "Campur warna dan kenali unsur penyusun karya.",
+  "subject": "seni",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-SB-RUPA-K7-01",
+    "SIGRAK-SMP-2026-R1-SB-RUPA-K7-03",
+    "SIGRAK-SD-2026-R1-SRP-K5-01",
+    "SIGRAK-SD-2026-R1-SR-K3-03"
+  ],
+  "lab": "color-mix",
+  "terms": [
+    {
+      "term": "garis",
+      "meaning": "unsur dari rangkaian titik"
+    },
+    {
+      "term": "bidang",
+      "meaning": "unsur yang punya panjang dan lebar"
+    },
+    {
+      "term": "tekstur",
+      "meaning": "sifat permukaan, halus atau kasar"
+    },
+    {
+      "term": "warna",
+      "meaning": "unsur yang terlihat karena pantulan cahaya"
+    },
+    {
+      "term": "komposisi",
+      "meaning": "penataan unsur dalam karya"
+    },
+    {
+      "term": "kontras",
+      "meaning": "perbedaan yang mencolok antarunsur"
+    },
+    {
+      "term": "kolase",
+      "meaning": "karya dari tempelan berbagai bahan"
+    },
+    {
+      "term": "mozaik",
+      "meaning": "karya dari kepingan kecil sejenis"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Warna primer",
+      "items": [
+        "merah",
+        "kuning",
+        "biru"
+      ]
+    },
+    {
+      "name": "Warna sekunder",
+      "items": [
+        "hijau",
+        "jingga",
+        "ungu"
+      ]
+    },
+    {
+      "set": 2,
+      "name": "Warna hangat",
+      "items": [
+        "merah",
+        "jingga",
+        "kuning"
+      ]
+    },
+    {
+      "set": 2,
+      "name": "Warna dingin",
+      "items": [
+        "biru",
+        "hijau",
+        "toska"
+      ]
+    }
+  ],
+  "status": "draft"
+}

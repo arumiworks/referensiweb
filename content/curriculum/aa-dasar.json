@@ -1,0 +1,934 @@
+{
+ "code": "AA",
+ "name": "Akidah Akhlak",
+ "kind": "wajib",
+ "levels": [
+  "mi"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K1-01",
+   "subject": "AA",
+   "grade": 1,
+   "semester": 1,
+   "title": "Dua Kalimah Syahadat",
+   "hours": 10,
+   "goals": [
+    "Murid mampu melafalkan dan menghafal dua kalimah syahadat.",
+    "Murid mampu menjelaskan arti dua kalimah syahadat.",
+    "Murid mampu menunjukkan sikap meyakini Allah dan Rasul-Nya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K1-02",
+   "subject": "AA",
+   "grade": 1,
+   "semester": 1,
+   "title": "Kalimah Thayyibah Basmalah dan Hamdalah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menghafal lafal basmalah dan hamdalah.",
+    "Murid mampu menjelaskan arti basmalah dan hamdalah.",
+    "Murid mampu membiasakan membaca basmalah dan hamdalah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K1-03",
+   "subject": "AA",
+   "grade": 1,
+   "semester": 1,
+   "title": "Adab Belajar",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengidentifikasi adab belajar.",
+    "Murid mampu menerapkan adab belajar di rumah dan madrasah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K1-04",
+   "subject": "AA",
+   "grade": 1,
+   "semester": 1,
+   "title": "Kisah Masa Kecil Nabi Muhammad saw.",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menceritakan kisah masa kecil Nabi Muhammad saw.",
+    "Murid mampu meneladani sifat Nabi Muhammad saw. sejak kecil."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K1-05",
+   "subject": "AA",
+   "grade": 1,
+   "semester": 2,
+   "title": "Rukun Iman",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menghafal enam rukun iman.",
+    "Murid mampu menjelaskan arti setiap rukun iman secara sederhana.",
+    "Murid mampu menunjukkan sikap meyakini rukun iman."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K1-06",
+   "subject": "AA",
+   "grade": 1,
+   "semester": 2,
+   "title": "Hidup Sehat dan Bersih",
+   "hours": 10,
+   "goals": [
+    "Murid mampu mengidentifikasi pola hidup sehat dan bersih.",
+    "Murid mampu menerapkan pola hidup sehat dan bersih.",
+    "Murid mampu menjelaskan alasan menjaga kebersihan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K1-07",
+   "subject": "AA",
+   "grade": 1,
+   "semester": 2,
+   "title": "Adab Mandi dan Berpakaian",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengidentifikasi adab mandi dan berpakaian.",
+    "Murid mampu menerapkan adab mandi dan berpakaian."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K1-08",
+   "subject": "AA",
+   "grade": 1,
+   "semester": 2,
+   "title": "Keteladanan Nabi Muhammad saw.",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menceritakan sifat-sifat mulia Nabi Muhammad saw.",
+    "Murid mampu meneladani sifat Nabi dalam kehidupan sehari-hari."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K2-01",
+   "subject": "AA",
+   "grade": 2,
+   "semester": 1,
+   "title": "Sifat Wajib bagi Allah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menyebutkan sifat wajib bagi Allah.",
+    "Murid mampu menjelaskan arti sifat wajib bagi Allah secara sederhana.",
+    "Murid mampu menunjukkan sikap mengagungkan Allah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K2-02",
+   "subject": "AA",
+   "grade": 2,
+   "semester": 1,
+   "title": "Taawuz, Jujur, dan Terima Kasih",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menghafal dan menjelaskan taawuz.",
+    "Murid mampu menerapkan sikap jujur.",
+    "Murid mampu menerapkan sikap berterima kasih."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K2-03",
+   "subject": "AA",
+   "grade": 2,
+   "semester": 1,
+   "title": "Adab Bersin dan Menguap",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengidentifikasi adab bersin dan menguap.",
+    "Murid mampu menerapkan adab bersin dan menguap."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K2-04",
+   "subject": "AA",
+   "grade": 2,
+   "semester": 1,
+   "title": "Kisah Nabi Nuh a.s.",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menceritakan kisah Nabi Nuh a.s.",
+    "Murid mampu meneladani kesabaran dan ketaatan Nabi Nuh a.s."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K2-05",
+   "subject": "AA",
+   "grade": 2,
+   "semester": 2,
+   "title": "Iman kepada Malaikat Allah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti iman kepada malaikat.",
+    "Murid mampu menyebutkan nama dan tugas malaikat.",
+    "Murid mampu menunjukkan perilaku beriman kepada malaikat."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K2-06",
+   "subject": "AA",
+   "grade": 2,
+   "semester": 2,
+   "title": "Asmaulhusna",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menyebutkan asmaulhusna ar-Rahman, ar-Rahim, al-Malik, al-Quddus, as-Salam, al-Mukmin, al-Muhaimin, dan al-Aziz.",
+    "Murid mampu menemukan contoh asmaulhusna dalam kehidupan.",
+    "Murid mampu meneladani sifat asmaulhusna."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K2-07",
+   "subject": "AA",
+   "grade": 2,
+   "semester": 2,
+   "title": "Rendah Hati dan Menghindari Malas, Kasar, dan Bohong",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menerapkan sikap rendah hati.",
+    "Murid mampu menjelaskan cara menghindari sikap malas, berkata kasar, dan berbohong."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K2-08",
+   "subject": "AA",
+   "grade": 2,
+   "semester": 2,
+   "title": "Adab Makan dan Minum",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengidentifikasi adab makan dan minum.",
+    "Murid mampu menerapkan adab makan dan minum."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K3-01",
+   "subject": "AA",
+   "grade": 3,
+   "semester": 1,
+   "title": "Asmaulhusna al-Halim, al-Wahhab, al-Kabir, dan al-'Adhim",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti asmaulhusna al-Halim, al-Wahhab, al-Kabir, dan al-'Adhim.",
+    "Murid mampu menemukan contoh keempat asmaulhusna dalam kehidupan.",
+    "Murid mampu meneladani sifat keempat asmaulhusna."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K3-02",
+   "subject": "AA",
+   "grade": 3,
+   "semester": 1,
+   "title": "Kalimah Thayyibah Subhanallah, Allahu Akbar, dan Masya Allah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menghafal lafal tasbih, takbir, dan masya Allah.",
+    "Murid mampu menjelaskan arti dan waktu membacanya.",
+    "Murid mampu membiasakan kalimah thayyibah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K3-03",
+   "subject": "AA",
+   "grade": 3,
+   "semester": 1,
+   "title": "Adab kepada Kedua Orang Tua",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan adab kepada kedua orang tua.",
+    "Murid mampu menerapkan adab kepada kedua orang tua."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K3-04",
+   "subject": "AA",
+   "grade": 3,
+   "semester": 1,
+   "title": "Kisah Nabi Ibrahim a.s.",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menceritakan kisah Nabi Ibrahim a.s.",
+    "Murid mampu meneladani ketaatan Nabi Ibrahim a.s."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K3-05",
+   "subject": "AA",
+   "grade": 3,
+   "semester": 2,
+   "title": "Iman kepada Kitab-kitab Allah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti iman kepada kitab-kitab Allah.",
+    "Murid mampu menyebutkan kitab-kitab Allah dan rasul penerimanya.",
+    "Murid mampu menunjukkan perilaku beriman kepada kitab Allah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K3-06",
+   "subject": "AA",
+   "grade": 3,
+   "semester": 2,
+   "title": "Bersyukur dan Pantang Menyerah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan sikap bersyukur dan pantang menyerah.",
+    "Murid mampu menerapkan sikap bersyukur.",
+    "Murid mampu menerapkan sikap pantang menyerah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K3-07",
+   "subject": "AA",
+   "grade": 3,
+   "semester": 2,
+   "title": "Adab kepada Guru",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan adab kepada guru.",
+    "Murid mampu menerapkan adab kepada guru."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K3-08",
+   "subject": "AA",
+   "grade": 3,
+   "semester": 2,
+   "title": "Kisah Nabi Ismail a.s.",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menceritakan kisah Nabi Ismail a.s.",
+    "Murid mampu meneladani ketaatan Nabi Ismail a.s."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K4-01",
+   "subject": "AA",
+   "grade": 4,
+   "semester": 1,
+   "title": "Asmaulhusna as-Sami', al-Bashir, al-Waliy, dan al-'Alim",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti asmaulhusna as-Sami', al-Bashir, al-Waliy, dan al-'Alim.",
+    "Murid mampu menemukan contoh keempat asmaulhusna dalam kehidupan.",
+    "Murid mampu meneladani sifat keempat asmaulhusna."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K4-02",
+   "subject": "AA",
+   "grade": 4,
+   "semester": 1,
+   "title": "Pemberani, Tolong-menolong, dan Amanah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan sikap pemberani, tolong-menolong, dan amanah.",
+    "Murid mampu menerapkan ketiga sikap tersebut.",
+    "Murid mampu menunjukkan contoh ketiga sikap dalam kehidupan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K4-03",
+   "subject": "AA",
+   "grade": 4,
+   "semester": 1,
+   "title": "Adab kepada Teman",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan adab kepada teman.",
+    "Murid mampu menerapkan adab kepada teman."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K4-04",
+   "subject": "AA",
+   "grade": 4,
+   "semester": 1,
+   "title": "Kisah Kurban Nabi Ibrahim a.s. dan Nabi Ismail a.s.",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menceritakan kisah kurban Nabi Ibrahim a.s. dan Nabi Ismail a.s.",
+    "Murid mampu menerapkan perilaku taat dari kisah tersebut."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K4-05",
+   "subject": "AA",
+   "grade": 4,
+   "semester": 2,
+   "title": "Iman kepada Nabi dan Rasul",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti iman kepada nabi dan rasul.",
+    "Murid mampu menyebutkan nama-nama nabi dan rasul.",
+    "Murid mampu menyebutkan sifat wajib rasul."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K4-06",
+   "subject": "AA",
+   "grade": 4,
+   "semester": 2,
+   "title": "Menghindari Serakah, Kikir, dan Kufur Nikmat",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan sikap serakah, kikir, dan kufur nikmat.",
+    "Murid mampu menjelaskan akibat sikap tersebut.",
+    "Murid mampu menerapkan cara menghindarinya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K4-07",
+   "subject": "AA",
+   "grade": 4,
+   "semester": 2,
+   "title": "Adab kepada Orang Tua, Guru, dan Teman dalam Keseharian",
+   "hours": 8,
+   "goals": [
+    "Murid mampu merefleksikan adab kepada orang tua, guru, dan teman.",
+    "Murid mampu menyusun rencana memperbaiki adab."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K4-08",
+   "subject": "AA",
+   "grade": 4,
+   "semester": 2,
+   "title": "Nabi Ibrahim a.s. dan Nabi Ismail a.s. Membangun Ka'bah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menceritakan kisah pembangunan Ka'bah.",
+    "Murid mampu meneladani kerja sama dan ketaatan kedua nabi."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K5-01",
+   "subject": "AA",
+   "grade": 5,
+   "semester": 1,
+   "title": "Asmaulhusna al-Qawiyy, al-Khabir, al-Muhyi, dan al-Wahid",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti asmaulhusna al-Qawiyy, al-Khabir, al-Muhyi, dan al-Wahid.",
+    "Murid mampu menerapkan perilaku yang mencerminkan keempat asmaulhusna.",
+    "Murid mampu merefleksikan perilakunya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K5-02",
+   "subject": "AA",
+   "grade": 5,
+   "semester": 1,
+   "title": "Istigfar dan Hauqalah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti istigfar dan hauqalah.",
+    "Murid mampu menerapkan bacaan istigfar dan hauqalah.",
+    "Murid mampu membiasakan bertobat dan berserah kepada Allah."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K5-03",
+   "subject": "AA",
+   "grade": 5,
+   "semester": 1,
+   "title": "Adab Bertamu",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengidentifikasi adab bertamu dan menerima tamu.",
+    "Murid mampu menerapkan adab bertamu."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K5-04",
+   "subject": "AA",
+   "grade": 5,
+   "semester": 1,
+   "title": "Kisah Nabi Musa a.s.",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menceritakan kisah Nabi Musa a.s.",
+    "Murid mampu menerapkan sikap berani dan teguh pendirian."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K5-05",
+   "subject": "AA",
+   "grade": 5,
+   "semester": 2,
+   "title": "Iman kepada Hari Akhir",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti iman kepada hari akhir.",
+    "Murid mampu menyebutkan peristiwa-peristiwa hari akhir.",
+    "Murid mampu menunjukkan perilaku beriman kepada hari akhir."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K5-06",
+   "subject": "AA",
+   "grade": 5,
+   "semester": 2,
+   "title": "Sabar, Disiplin, dan Mandiri",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan sikap sabar, disiplin, dan mandiri.",
+    "Murid mampu menerapkan ketiga sikap tersebut.",
+    "Murid mampu merefleksikan sikapnya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K5-07",
+   "subject": "AA",
+   "grade": 5,
+   "semester": 2,
+   "title": "Adab kepada Tetangga",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengidentifikasi adab kepada tetangga.",
+    "Murid mampu menerapkan adab kepada tetangga."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K5-08",
+   "subject": "AA",
+   "grade": 5,
+   "semester": 2,
+   "title": "Kisah Nabi Isa a.s.",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menceritakan kisah Nabi Isa a.s.",
+    "Murid mampu menerapkan sikap sabar dari kisah Nabi Isa a.s."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K6-01",
+   "subject": "AA",
+   "grade": 6,
+   "semester": 1,
+   "title": "Asmaulhusna al-Ahad, as-Samad, al-Ghaffar, dan al-Waasi'",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti asmaulhusna al-Ahad, as-Samad, al-Ghaffar, dan al-Waasi'.",
+    "Murid mampu menerapkan perilaku yang mencerminkan keempat asmaulhusna.",
+    "Murid mampu merefleksikan perilakunya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K6-02",
+   "subject": "AA",
+   "grade": 6,
+   "semester": 1,
+   "title": "Tarji', Tahlil, Pemaaf, dan Tanggung Jawab",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan arti tarji' dan tahlil.",
+    "Murid mampu menerapkan sikap pemaaf dan tanggung jawab.",
+    "Murid mampu merefleksikan sikapnya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K6-03",
+   "subject": "AA",
+   "grade": 6,
+   "semester": 1,
+   "title": "Adab terhadap Lingkungan",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengidentifikasi adab terhadap lingkungan.",
+    "Murid mampu menerapkan adab terhadap lingkungan."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K6-04",
+   "subject": "AA",
+   "grade": 6,
+   "semester": 1,
+   "title": "Qada dan Qadar",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan arti qada dan qadar.",
+    "Murid mampu menunjukkan sikap ikhtiar dan tawakal."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K6-05",
+   "subject": "AA",
+   "grade": 6,
+   "semester": 2,
+   "title": "Adil dan Bijaksana",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan sikap adil dan bijaksana.",
+    "Murid mampu menerapkan sikap adil dan bijaksana."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K6-06",
+   "subject": "AA",
+   "grade": 6,
+   "semester": 2,
+   "title": "Menghindari Akhlak Tercela",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan sikap pemarah, fasik, pilih kasih, iri hati, dan egois.",
+    "Murid mampu menerapkan cara menghindari akhlak tercela."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K6-07",
+   "subject": "AA",
+   "grade": 6,
+   "semester": 2,
+   "title": "Meneladani Nabi Musa a.s. dan Nabi Isa a.s.",
+   "hours": 6,
+   "goals": [
+    "Murid mampu membandingkan keteladanan Nabi Musa a.s. dan Nabi Isa a.s.",
+    "Murid mampu menyusun rencana meneladani keduanya."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-MI-2026-R1-AA-K6-08",
+   "subject": "AA",
+   "grade": 6,
+   "semester": 2,
+   "title": "Adab dalam Kehidupan Bermasyarakat",
+   "hours": 6,
+   "goals": [
+    "Murid mampu merefleksikan adab bertamu, bertetangga, dan menjaga lingkungan.",
+    "Murid mampu mengomunikasikan pengalaman menerapkan adab."
+   ],
+   "outcomes": [
+    "CP-PAI-BA-MADRASAH-9941-2025-AA-C-03"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-A-01",
+   "phase": "A",
+   "element": "Pemahaman Konsep",
+   "text": "Menghafal dan menjelaskan dua kalimah syahadat, enam rukun iman, sifat wajib bagi Allah, dan iman kepada malaikat Allah; menemukan contoh asmaulhusna (ar-Rahman, ar-Rahim, al-Malik, al-Quddus, as-Salam, al-Mukmin, al-Muhaimin, al-Aziz)."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-A-02",
+   "phase": "A",
+   "element": "Pemahaman Konsep",
+   "text": "Menghafal dan menjelaskan kalimah thayyibah (basmalah, hamdalah, dan taawuz); mengidentifikasi dan menerapkan pola hidup sehat dan bersih, sikap jujur, rasa terima kasih dan rendah hati, cara menghindari sikap malas, berkata kasar, dan berbohong."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-A-03",
+   "phase": "A",
+   "element": "Pemahaman Konsep",
+   "text": "Mengidentifikasi dan menerapkan adab belajar, mandi, berpakaian, bersin, menguap, makan, dan minum."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-A-04",
+   "phase": "A",
+   "element": "Pemahaman Konsep",
+   "text": "Menceritakan dan meneladan kisah Nabi Muhammad saw. dan Nabi Nuh a.s."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-A-05",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Murid dilatih mengamati fenomena kehidupan atau peristiwa sehari-hari berupa gambar, video, atau bentuk lainnya untuk mengenali nilai dan contoh sikap sehari-hari."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-A-06",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Murid diajak bertanya untuk membangkitkan rasa ingin tahu. Kemudian, murid mengumpulkan informasi terkait dengan materi dari berbagai sumber."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-A-07",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Melalui bimbingan guru, murid menyimpulkan pesan dari materi, cerita, atau informasi yang diperoleh."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-A-08",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Murid menyajikan hasil temuan dengan menceritakan kembali sesuai bahasanya sendiri, menirukan lafal, gerakan, menyanyi, atau menggambar tentang nilai-nilai yang dipelajari."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-A-09",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Murid menghafal materi dengan cara menyenangkan seperti melalui lagu, tepuk, atau permainan. Mereka juga menerapkan nilai-nilai tersebut dalam kehidupan sehari-hari."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-A-10",
+   "phase": "A",
+   "element": "Keterampilan Proses",
+   "text": "Murid mampu merefleksikan perilaku mereka sendiri, mengevaluasi sikap yang telah diterapkan dalam kehidupan sehari-hari, dan menulis hal baik yang ingin dilakukan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-B-01",
+   "phase": "B",
+   "element": "Pemahaman Konsep",
+   "text": "Menemukan contoh asmaulhusna (al-Halim, al-Wahhab, al-Kabir, al- 'Adhim, as-Sami’, al-Bashir, al-Waliy, dan al-'Alim); menghafal dan menjelaskan iman kepada kitab-kitab Allah Swt. serta nabi dan rasul-Nya."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-B-02",
+   "phase": "B",
+   "element": "Pemahaman Konsep",
+   "text": "Menghafal dan menjelaskan kalimah thayyibah (Subhanallah, Allahu Akbar, Masya Allah); menjelaskan dan menerapkan sikap bersyukur, pantang menyerah, pemberani, tolong-menolong, amanah serta cara menghindari sikap serakah, kikir, dan kufur nikmat."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-B-03",
+   "phase": "B",
+   "element": "Pemahaman Konsep",
+   "text": "Menerapkan adab kepada kedua orang tua, guru, dan teman."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-B-04",
+   "phase": "B",
+   "element": "Pemahaman Konsep",
+   "text": "Menceritakan dan menerapkan perilaku taat melalui kisah Nabi Ibrahim a.s. dan Nabi Ismail a.s."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-B-05",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Murid dilatih untuk mengamati fenomena kehidupan atau peristiwa sehari-hari berupa gambar, video, atau bentuk lainnya untuk memahami nilai-nilai yang dipelajari."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-B-06",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Melalui bimbingan guru, murid dilatih berani mengajukan pertanyaan sederhana tentang hal yang diamati dan membuat dugaan sederhana mengenai akibat atau manfaat dari suatu sikap atau perbuatan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-B-07",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Murid merencanakan kegiatan belajar (seperti hafalan, praktik sikap baik, atau bermain peran), kemudian melaksanakannya secara berkelompok maupun individu."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-B-08",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Murid menghubungkan hal yang dipelajari dengan kehidupan sehari-hari, membandingkan sikap baik dan buruk, serta mengambil pelajaran dari cerita atau pengalaman murid."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-B-09",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Murid menyampaikan hasil belajar secara lisan, tulisan, atau tindakan, baik dengan menceritakan kembali, memperagakan, maupun menunjukkan praktik nyata di lingkungan madarasah atau rumah."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-B-10",
+   "phase": "B",
+   "element": "Keterampilan Proses",
+   "text": "Murid mampu merefleksikan perilaku mereka sendiri, mengevaluasi sikap yang telah diterapkan, mengidentifikasi hal-hal yang masih perlu diperbaiki, dan menulis hal baik yang ingin dilakukan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-C-01",
+   "phase": "C",
+   "element": "Pemahaman Konsep",
+   "text": "Menerapkan perilaku yang mencerminkan sifat asmaulhusna (al-Qawiyy, al-Khabir, al-Muhyi, al-Wahid, al-Ahad, as-Samad, al-Ghaffar, dan al-Waasi’); menjelaskan hari akhir (kiamat), qada dan qadar."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-C-02",
+   "phase": "C",
+   "element": "Pemahaman Konsep",
+   "text": "Menjelaskan dan menerapkan kalimah thayyibah (istigfar, hauqalah, tarji', dan tahlil); menerapkan dan merefleksikan akhlak terpuji (sabar, disiplin, mandiri, pemaaf, tanggung jawab, adil, dan bijaksana), serta cara menghindari akhlak tercela (pemarah, fasik, pilih kasih, iri hati, dan egois)."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-C-03",
+   "phase": "C",
+   "element": "Pemahaman Konsep",
+   "text": "Mengidentifikasi dan menerapkan adab bertamu, adab kepada tetangga, dan lingkungan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-C-04",
+   "phase": "C",
+   "element": "Pemahaman Konsep",
+   "text": "Menceritakan dan menerapkan sikap keberanian dan teguh pendirian melalui kisah Nabi Musa a.s. dan sikap sabar melalui kisah Nabi Isa a.s."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-C-05",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Murid mengamati fenomena kehidupan atau kejadian nyata di lingkungan sekitar yang terkait dengan materi berupa gambar, video, atau bentuk lainnya untuk memahami nilai-nilai yang dipelajari."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-C-06",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Murid diajak bertanya untuk membangkitkan rasa ingin tahu. Kemudian, murid mengumpulkan informasi dari berbagai sumber yang relevan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-C-07",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Melalui bimbingan guru, murid berdiskusi kelompok untuk menganalisis informasi yang telah dikumpulkan. Kemudian bersama-sama menyimpulkan nilai-nilai penting dari materi yang telah dipelajari."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-C-08",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Murid menyampaikan pemahaman mereka dengan cara yang menyenangkan dan kreatif agar dapat saling belajar dan memberi masukan."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-C-09",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Murid menerapkan nilai-nilai yang telah dipelajari dalam kehidupan sehari-hari."
+  },
+  {
+   "code": "CP-PAI-BA-MADRASAH-9941-2025-AA-C-10",
+   "phase": "C",
+   "element": "Keterampilan Proses",
+   "text": "Murid merefleksikan perilaku mereka yang telah menerapkan akhlak terpuji dan menghindari akhlak tercela. Mereka mengevaluasi pengalaman harian dan menuliskan satu hal baik yang akan dilakukan."
+  }
+ ]
+}

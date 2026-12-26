@@ -1,0 +1,405 @@
+{
+ "code": "PAKT",
+ "name": "Pendidikan Agama Katolik dan Budi Pekerti",
+ "kind": "wajib",
+ "levels": [
+  "smp"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K7-01",
+   "subject": "PAKT",
+   "grade": 7,
+   "semester": 1,
+   "title": "Aku Citra Allah yang Unik",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan makna manusia sebagai citra Allah.",
+    "Murid mampu menjelaskan keunikan dirinya sebagai ciptaan Allah.",
+    "Murid mampu mensyukuri dirinya dengan menghargai diri sendiri dan orang lain."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K7-02",
+   "subject": "PAKT",
+   "grade": 7,
+   "semester": 1,
+   "title": "Laki-Laki dan Perempuan Sederajat",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan bahwa laki-laki dan perempuan diciptakan sederajat sebagai citra Allah.",
+    "Murid mampu menjelaskan bahwa laki-laki dan perempuan saling melengkapi.",
+    "Murid mampu bersikap hormat kepada teman laki-laki dan perempuan."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K7-03",
+   "subject": "PAKT",
+   "grade": 7,
+   "semester": 1,
+   "title": "Kemampuan dan Keterbatasanku",
+   "hours": 8,
+   "goals": [
+    "Murid mampu mengenali kemampuan dan keterbatasan dirinya.",
+    "Murid mampu mengembangkan kemampuan dirinya sebagai anugerah Allah.",
+    "Murid mampu menerima keterbatasan diri dan orang lain dengan iman."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K7-04",
+   "subject": "PAKT",
+   "grade": 7,
+   "semester": 1,
+   "title": "Tumbuh Bersama Keluarga, Teman, Sekolah, dan Gereja",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan peran keluarga dalam pertumbuhan dirinya.",
+    "Murid mampu menjelaskan peran teman dan sekolah dalam perkembangan dirinya.",
+    "Murid mampu menjelaskan peran gereja dalam pertumbuhan imannya.",
+    "Murid mampu mengambil peran yang baik di keluarga, sekolah, dan gereja."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K7-05",
+   "subject": "PAKT",
+   "grade": 7,
+   "semester": 2,
+   "title": "Yesus Pemenuhan Janji Allah",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan janji keselamatan Allah dalam Perjanjian Lama.",
+    "Murid mampu menjelaskan pribadi dan karya Yesus sebagai pemenuhan janji Allah.",
+    "Murid mampu mensyukuri kesetiaan Allah pada janji-Nya."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K7-06",
+   "subject": "PAKT",
+   "grade": 7,
+   "semester": 2,
+   "title": "Yesus Mewartakan Kerajaan Allah",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan makna kerajaan Allah yang diwartakan Yesus.",
+    "Murid mampu menjelaskan pewartaan kerajaan Allah melalui sabda, perbuatan, dan mukjizat Yesus.",
+    "Murid mampu mewujudkan nilai kerajaan Allah dalam hidup sehari-hari."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K7-07",
+   "subject": "PAKT",
+   "grade": 7,
+   "semester": 2,
+   "title": "Yesus Berbelas Kasih, Pengampun, dan Pendoa",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan pribadi Yesus yang berbelas kasih, pengampun, dan pendoa.",
+    "Murid mampu meneladani Yesus dengan berbelas kasih dan mengampuni sesama.",
+    "Murid mampu membiasakan doa pribadi seperti Yesus."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K7-08",
+   "subject": "PAKT",
+   "grade": 7,
+   "semester": 2,
+   "title": "Yesus Memanggil dan Mengutus Para Murid",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan kisah Yesus memanggil para murid-Nya.",
+    "Murid mampu menjelaskan tugas perutusan para murid.",
+    "Murid mampu menanggapi panggilan Yesus dalam hidupnya."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K8-01",
+   "subject": "PAKT",
+   "grade": 8,
+   "semester": 1,
+   "title": "Sengsara, Wafat, dan Kebangkitan Yesus",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan peristiwa sengsara dan wafat Yesus.",
+    "Murid mampu menjelaskan makna kebangkitan Yesus.",
+    "Murid mampu menghayati makna Paskah dalam hidupnya."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K8-02",
+   "subject": "PAKT",
+   "grade": 8,
+   "semester": 1,
+   "title": "Kenaikan Yesus dan Pengutusan Roh Kudus",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan peristiwa Yesus naik ke surga.",
+    "Murid mampu menjelaskan Yesus yang mengutus Roh Kudus untuk menguatkan para murid dan umat manusia.",
+    "Murid mampu merefleksikan karya Roh Kudus dalam hidupnya."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K8-03",
+   "subject": "PAKT",
+   "grade": 8,
+   "semester": 1,
+   "title": "Gereja sebagai Komunitas dan Sakramen",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan gereja sebagai komunitas umat Allah.",
+    "Murid mampu menjelaskan gereja sebagai sakramen keselamatan.",
+    "Murid mampu mengambil peran dalam komunitas gereja."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K8-04",
+   "subject": "PAKT",
+   "grade": 8,
+   "semester": 1,
+   "title": "Lima Karya Pelayanan Gereja",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan lima karya pelayanan gereja, yaitu Kerygma, Liturgia, Martyria, Koinonia, dan Diakonia.",
+    "Murid mampu memberi contoh karya pelayanan gereja di paroki.",
+    "Murid mampu terlibat dalam satu karya pelayanan gereja sesuai usianya."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K8-05",
+   "subject": "PAKT",
+   "grade": 8,
+   "semester": 2,
+   "title": "Sakramen Inisiasi",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan makna sakramen dalam hidup gereja.",
+    "Murid mampu menjelaskan sakramen inisiasi, yaitu baptis, ekaristi, dan krisma.",
+    "Murid mampu menghayati sakramen inisiasi dalam hidup sehari-hari."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K8-06",
+   "subject": "PAKT",
+   "grade": 8,
+   "semester": 2,
+   "title": "Sakramen Tobat dan Pengurapan Orang Sakit",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan makna sakramen tobat.",
+    "Murid mampu mempersiapkan diri untuk menerima sakramen tobat.",
+    "Murid mampu menjelaskan sakramen pengurapan orang sakit dan menunjukkan kepedulian kepada orang sakit."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K8-07",
+   "subject": "PAKT",
+   "grade": 8,
+   "semester": 2,
+   "title": "Sakramen Perkawinan dan Imamat",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan makna sakramen perkawinan.",
+    "Murid mampu menjelaskan makna sakramen imamat.",
+    "Murid mampu merefleksikan panggilan hidupnya dalam membangun masa depan."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K8-08",
+   "subject": "PAKT",
+   "grade": 8,
+   "semester": 2,
+   "title": "Kebebasan Anak-Anak Allah dan Sabda Bahagia",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan makna kebebasan sebagai anak-anak Allah.",
+    "Murid mampu menjelaskan isi sabda bahagia.",
+    "Murid mampu menerapkan sabda bahagia dalam membangun kehidupan bersama."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K9-01",
+   "subject": "PAKT",
+   "grade": 9,
+   "semester": 1,
+   "title": "Allah Sumber Keselamatan Sejati",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan Allah sebagai sumber keselamatan sejati.",
+    "Murid mampu menanggapi Allah dengan beriman dan hidup dalam kebersamaan dengan jemaat.",
+    "Murid mampu meneladani iman Bunda Maria."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K9-02",
+   "subject": "PAKT",
+   "grade": 9,
+   "semester": 1,
+   "title": "Hak dan Kewajiban sebagai Anggota Gereja dan Masyarakat",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan hak dan kewajiban sebagai anggota gereja.",
+    "Murid mampu menjelaskan hak dan kewajiban sebagai anggota masyarakat.",
+    "Murid mampu melaksanakan kewajibannya di sekolah, paroki, dan masyarakat."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K9-03",
+   "subject": "PAKT",
+   "grade": 9,
+   "semester": 1,
+   "title": "Menghargai Keluhuran Martabat Manusia",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan pentingnya menghargai keluhuran martabat manusia.",
+    "Murid mampu menjelaskan budaya kehidupan, keadilan, dan kejujuran.",
+    "Murid mampu menolak tindakan yang merendahkan martabat manusia."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K9-04",
+   "subject": "PAKT",
+   "grade": 9,
+   "semester": 1,
+   "title": "Alam Rumah Kita Bersama",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan alam sebagai rumah kita bersama menurut Ensiklik Laudato Si.",
+    "Murid mampu mengidentifikasi krisis lingkungan di sekitarnya.",
+    "Murid mampu melakukan pertobatan ekologis melalui tindakan nyata."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K9-05",
+   "subject": "PAKT",
+   "grade": 9,
+   "semester": 2,
+   "title": "Sikap Gereja terhadap Agama dan Kepercayaan Lain",
+   "hours": 10,
+   "goals": [
+    "Murid mampu menjelaskan kemajemukan agama dan kepercayaan di Indonesia.",
+    "Murid mampu menjelaskan sikap gereja Katolik terhadap agama dan kepercayaan lain menurut Nostra Aetate.",
+    "Murid mampu membangun kebersamaan dengan semua orang."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K9-06",
+   "subject": "PAKT",
+   "grade": 9,
+   "semester": 2,
+   "title": "Mengikuti Yesus dalam Hidup Sehari-hari",
+   "hours": 8,
+   "goals": [
+    "Murid mampu menjelaskan panggilan Yesus kepada setiap orang beriman.",
+    "Murid mampu meneladani belas kasih Yesus dalam tindakan nyata.",
+    "Murid mampu menyusun komitmen menjadi saksi Kristus."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SMP-2026-R1-PAKT-K9-07",
+   "subject": "PAKT",
+   "grade": 9,
+   "semester": 2,
+   "title": "Mengembangkan Diri Menuju Masa Depan",
+   "hours": 10,
+   "goals": [
+    "Murid mampu mengenali kemampuan, minat, dan cita-citanya menjelang jenjang pendidikan berikutnya.",
+    "Murid mampu menerima keterbatasan dan dukungan orang lain dalam mengembangkan diri.",
+    "Murid mampu menyusun rencana masa depan sebagai pribadi citra Allah."
+   ],
+   "outcomes": [
+    "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-01"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-01",
+   "phase": "D",
+   "element": "Pribadi murid",
+   "text": "Murid memahami manusia sebagai citra Allah yang unik, sebagai laki-laki dan perempuan; memahami kemampuan dan keterbatasan; memahami diri yang tumbuh dan berkembang karena peran keluarga, teman, sekolah dan gereja."
+  },
+  {
+   "code": "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-02",
+   "phase": "D",
+   "element": "Yesus Kristus",
+   "text": "Murid memahami pribadi Yesus yang berbelas kasih, pengampun, dan pendoa; memahami pribadi dan karya Yesus sebagai pemenuhan janji Allah, yang mewartakan kerajaan Allah melalui sabda, perbuatan, dan mukjizat-Nya; memahami Yesus yang memanggil dan mengutus para murid-Nya; memahami sengsara, wafat, dan kebangkitan Yesus, peristiwa Yesus naik ke surga; memahami Yesus yang mengutus Roh Kudus, Roh Kudus memberi kekuatan bagi para murid dan umat manusia."
+  },
+  {
+   "code": "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-03",
+   "phase": "D",
+   "element": "Gereja",
+   "text": "Murid memahami gereja sebagai komunitas, karya pelayanan (Kerygma, Liturgia, Martyria, Koinonia, dan Diakonia), gereja sebagai sakramen; memahami sakramen-sakramen inisiasi yaitu aptis, ekaristi, dan krisma; memahami sakramen tobat dan sakramen pengurapan orang sakit; memahami makna sakramen perkawinan, sakramen imamat dalam membangun masa depan."
+  },
+  {
+   "code": "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-04",
+   "phase": "D",
+   "element": "Masyarakat",
+   "text": "Murid memahami kebebasan sebagai anak-anak Allah dan sabda bahagia dalam upaya membangun kehidupan bersama; memahami Allah sebagai sumber keselamatan sejati dan menanggapinya dengan beriman, hidup dalam kebersamaan dengan jemaat serta mengikuti teladan Bunda Maria; memahami hak dan kewajiban anggota gereja dan masyarakat; memahami pentingnya menghargai keluhuran martabat manusia dengan mengembangkan budaya kehidupan, keadilan dan kejujuran; memahami alam sebagai rumah kita bersama (Ensiklik Laudato Si); memahami sikap gereja Katolik terhadap agama dan kepercayaan lain (Nostra Aetate), membangun kebersamaan dengan semua orang."
+  }
+ ]
+}

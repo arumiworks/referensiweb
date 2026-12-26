@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema.json",
+  "id": "uang-lembaga",
+  "title": "Uang dan lembaga keuangan",
+  "summary": "Dari barter sampai bank dan koperasi.",
+  "subject": "ips",
+  "grades": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K4-06",
+    "SIGRAK-SD-2026-R1-BIN-K4-05",
+    "SIGRAK-SMP-2026-R1-IPS-K8-04",
+    "SIGRAK-SD-2026-R1-BIN-K2-06"
+  ],
+  "terms": [
+    {
+      "term": "barter",
+      "meaning": "tukar-menukar barang tanpa uang"
+    },
+    {
+      "term": "bank",
+      "meaning": "lembaga yang menghimpun dan menyalurkan dana"
+    },
+    {
+      "term": "koperasi",
+      "meaning": "badan usaha milik anggota dengan asas kekeluargaan"
+    },
+    {
+      "term": "kredit",
+      "meaning": "pinjaman yang dibayar kembali"
+    },
+    {
+      "term": "tabungan",
+      "meaning": "uang yang disimpan untuk nanti"
+    },
+    {
+      "term": "anggaran",
+      "meaning": "rencana pemasukan dan pengeluaran"
+    },
+    {
+      "term": "inflasi",
+      "meaning": "kenaikan harga secara umum dan terus-menerus"
+    },
+    {
+      "term": "pajak",
+      "meaning": "iuran wajib warga kepada negara"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Lembaga yang mencetak dan mengedarkan rupiah",
+      "options": [
+        "Bank Indonesia",
+        "koperasi",
+        "pegadaian",
+        "pasar"
+      ]
+    },
+    {
+      "q": "Lembaga yang menjamin simpanan di bank",
+      "options": [
+        "LPS",
+        "BPS",
+        "BMKG",
+        "KPU"
+      ]
+    },
+    {
+      "q": "Tanda tawaran investasi yang mencurigakan",
+      "options": [
+        "janji untung besar tanpa risiko",
+        "punya izin",
+        "menjelaskan risiko",
+        "kantornya jelas"
+      ]
+    }
+  ],
+  "note": "Topik uang tidak ada di semua buku. Cocokkan dengan bab yang sedang dipakai.",
+  "status": "draft"
+}

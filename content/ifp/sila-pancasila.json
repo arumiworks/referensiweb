@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema.json",
+  "id": "sila-pancasila",
+  "title": "Pancasila dan lambangnya",
+  "summary": "Pasangkan sila dengan lambang dan contoh perbuatannya.",
+  "subject": "pancasila",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-PP-K3-04",
+    "SIGRAK-SD-2026-R1-PP-K4-04",
+    "SIGRAK-SD-2026-R1-PP-K5-01",
+    "SIGRAK-SD-2026-R1-PP-K6-01",
+    "SIGRAK-SMP-2026-R1-PP-K8-01",
+    "SIGRAK-SD-2026-R1-PP-K2-02"
+  ],
+  "terms": [
+    {
+      "term": "bintang",
+      "meaning": "lambang sila pertama"
+    },
+    {
+      "term": "rantai",
+      "meaning": "lambang sila kedua"
+    },
+    {
+      "term": "pohon beringin",
+      "meaning": "lambang sila ketiga"
+    },
+    {
+      "term": "kepala banteng",
+      "meaning": "lambang sila keempat"
+    },
+    {
+      "term": "padi dan kapas",
+      "meaning": "lambang sila kelima"
+    },
+    {
+      "term": "Garuda",
+      "meaning": "burung pada lambang negara Indonesia"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Urutan sila Pancasila",
+      "steps": [
+        "Ketuhanan Yang Maha Esa",
+        "Kemanusiaan yang adil dan beradab",
+        "Persatuan Indonesia",
+        "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+        "Keadilan sosial bagi seluruh rakyat Indonesia"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "Sila pertama",
+      "items": [
+        "berdoa sebelum belajar",
+        "menghormati ibadah teman"
+      ]
+    },
+    {
+      "name": "Sila kedua",
+      "items": [
+        "menolong teman yang jatuh",
+        "tidak mengejek"
+      ]
+    },
+    {
+      "name": "Sila ketiga",
+      "items": [
+        "bermain dengan semua teman",
+        "mencintai produk Indonesia"
+      ]
+    },
+    {
+      "name": "Sila keempat",
+      "items": [
+        "bermusyawarah memilih ketua kelas",
+        "menerima hasil keputusan"
+      ]
+    },
+    {
+      "name": "Sila kelima",
+      "items": [
+        "berbagi tugas piket dengan adil",
+        "menghargai karya orang lain"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Hari Lahir Pancasila",
+      "options": [
+        "1 Juni",
+        "17 Agustus",
+        "28 Oktober",
+        "10 November"
+      ]
+    }
+  ],
+  "status": "draft"
+}

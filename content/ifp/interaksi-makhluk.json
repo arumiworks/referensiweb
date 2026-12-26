@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema.json",
+  "id": "interaksi-makhluk",
+  "title": "Interaksi antarmakhluk hidup",
+  "summary": "Bedakan simbiosis, kompetisi, dan pemangsaan.",
+  "subject": "ipa",
+  "grades": [
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K7-07"
+  ],
+  "groups": [
+    {
+      "name": "Mutualisme",
+      "items": [
+        "lebah dan bunga",
+        "burung jalak dan kerbau",
+        "jamur dan alga pada lumut kerak"
+      ]
+    },
+    {
+      "name": "Komensalisme",
+      "items": [
+        "anggrek dan pohon",
+        "ikan remora dan hiu",
+        "paku dan pohon"
+      ]
+    },
+    {
+      "name": "Parasitisme",
+      "items": [
+        "kutu dan kucing",
+        "benalu dan mangga",
+        "cacing pita dan manusia"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "abiotik",
+      "meaning": "komponen tak hidup seperti air dan cahaya"
+    },
+    {
+      "term": "biotik",
+      "meaning": "komponen hidup dalam ekosistem"
+    },
+    {
+      "term": "predasi",
+      "meaning": "hubungan pemangsa dan mangsa"
+    },
+    {
+      "term": "kompetisi",
+      "meaning": "persaingan memperebutkan kebutuhan yang sama"
+    },
+    {
+      "term": "komunitas",
+      "meaning": "kumpulan berbagai populasi di satu tempat"
+    },
+    {
+      "term": "mutualisme",
+      "meaning": "hubungan yang menguntungkan kedua pihak"
+    }
+  ],
+  "status": "draft"
+}

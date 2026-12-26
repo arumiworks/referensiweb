@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema.json",
+  "id": "tebak-buah",
+  "title": "Buah dan sayur",
+  "summary": "Tebak nama dari ciri-cirinya, lalu pilah buah dan sayur.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIN-K2-02",
+    "SIGRAK-SD-2026-R1-PJOK-K2-04",
+    "SIGRAK-MI-2026-R1-BAR-K2-02"
+  ],
+  "terms": [
+    {
+      "term": "pisang",
+      "meaning": "buah kuning melengkung yang dikupas"
+    },
+    {
+      "term": "semangka",
+      "meaning": "buah besar berkulit hijau dengan isi merah berair"
+    },
+    {
+      "term": "nanas",
+      "meaning": "buah berkulit kasar dengan mahkota daun"
+    },
+    {
+      "term": "durian",
+      "meaning": "buah berduri dengan bau tajam"
+    },
+    {
+      "term": "rambutan",
+      "meaning": "buah merah dengan kulit seperti berambut"
+    },
+    {
+      "term": "salak",
+      "meaning": "buah berkulit seperti sisik ular"
+    },
+    {
+      "term": "wortel",
+      "meaning": "sayur akar berwarna jingga"
+    },
+    {
+      "term": "bayam",
+      "meaning": "sayur daun hijau yang sering dibuat sayur bening"
+    },
+    {
+      "term": "tomat",
+      "meaning": "bahan sambal berwarna merah dan berair"
+    },
+    {
+      "term": "kelapa",
+      "meaning": "buah dengan air dan santan"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Buah",
+      "items": [
+        "pisang",
+        "mangga",
+        "salak",
+        "pepaya",
+        "jambu"
+      ]
+    },
+    {
+      "name": "Sayur",
+      "items": [
+        "bayam",
+        "kangkung",
+        "wortel",
+        "kol",
+        "buncis"
+      ]
+    }
+  ],
+  "status": "draft"
+}

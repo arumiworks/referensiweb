@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema.json",
+  "id": "suku-kata",
+  "title": "Membaca suku kata",
+  "summary": "Gabungkan suku kata menjadi kata yang utuh.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    1
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIN-K1-02",
+    "SIGRAK-SD-2026-R1-BIN-K1-03"
+  ],
+  "questions": [
+    {
+      "q": "bo + la =",
+      "options": [
+        "bola",
+        "bula",
+        "lobo",
+        "bala"
+      ]
+    },
+    {
+      "q": "sa + pi =",
+      "options": [
+        "sapi",
+        "sepi",
+        "pisa",
+        "sopi"
+      ]
+    },
+    {
+      "q": "ku + da =",
+      "options": [
+        "kuda",
+        "duka",
+        "kudu",
+        "koda"
+      ]
+    },
+    {
+      "q": "ba + ju =",
+      "options": [
+        "baju",
+        "juba",
+        "bajo",
+        "buja"
+      ]
+    },
+    {
+      "q": "me + ja =",
+      "options": [
+        "meja",
+        "maja",
+        "jeme",
+        "mija"
+      ]
+    },
+    {
+      "q": "ro + ti =",
+      "options": [
+        "roti",
+        "tiro",
+        "rati",
+        "ruti"
+      ]
+    },
+    {
+      "q": "se + pa + tu =",
+      "options": [
+        "sepatu",
+        "sepeda",
+        "patuse",
+        "sapatu"
+      ]
+    },
+    {
+      "q": "ke + la + pa =",
+      "options": [
+        "kelapa",
+        "kepala",
+        "palake",
+        "kelepa"
+      ]
+    },
+    {
+      "q": "je + ra + pah =",
+      "options": [
+        "jerapah",
+        "jeruk",
+        "rapahje",
+        "jarapeh"
+      ]
+    },
+    {
+      "q": "ma + ta + ha + ri =",
+      "options": [
+        "matahari",
+        "harimata",
+        "mahatari",
+        "matahati"
+      ]
+    }
+  ],
+  "status": "draft"
+}

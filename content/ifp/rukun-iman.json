@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema.json",
+  "id": "rukun-iman",
+  "title": "Rukun iman",
+  "summary": "Urutkan enam rukun iman dan pahami artinya.",
+  "subject": "pai",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-PAI-K1-02",
+    "SIGRAK-SD-2026-R1-PAI-K2-07",
+    "SIGRAK-SMP-2026-R1-PAI-K9-05"
+  ],
+  "sequences": [
+    {
+      "title": "Rukun iman",
+      "steps": [
+        "iman kepada Allah",
+        "iman kepada malaikat",
+        "iman kepada kitab-kitab",
+        "iman kepada rasul-rasul",
+        "iman kepada hari akhir",
+        "iman kepada qada dan qadar"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Banyaknya rukun iman",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "7"
+      ]
+    },
+    {
+      "q": "Kitab yang diturunkan kepada Nabi Muhammad saw.",
+      "options": [
+        "Al-Qur'an",
+        "Taurat",
+        "Zabur",
+        "Injil"
+      ]
+    },
+    {
+      "q": "Kitab yang diturunkan kepada Nabi Musa a.s.",
+      "options": [
+        "Taurat",
+        "Injil",
+        "Zabur",
+        "Al-Qur'an"
+      ]
+    },
+    {
+      "q": "Kitab yang diturunkan kepada Nabi Daud a.s.",
+      "options": [
+        "Zabur",
+        "Taurat",
+        "Injil",
+        "Al-Qur'an"
+      ]
+    },
+    {
+      "q": "Kitab yang diturunkan kepada Nabi Isa a.s.",
+      "options": [
+        "Injil",
+        "Zabur",
+        "Taurat",
+        "Al-Qur'an"
+      ]
+    },
+    {
+      "q": "Malaikat diciptakan dari",
+      "options": [
+        "cahaya",
+        "tanah",
+        "api",
+        "air"
+      ]
+    }
+  ],
+  "status": "draft"
+}

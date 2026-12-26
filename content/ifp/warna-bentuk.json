@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema.json",
+  "id": "warna-bentuk",
+  "title": "Warna dan bentuk",
+  "summary": "Campurkan warna dasar dan lihat warna barunya.",
+  "subject": "umum",
+  "grades": [
+    0,
+    1
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K1-04",
+    "SIGRAK-SD-2026-R1-BIG-K1-04"
+  ],
+  "lab": "color-mix",
+  "questions": [
+    {
+      "q": "Merah dicampur kuning menjadi",
+      "options": [
+        "jingga",
+        "hijau",
+        "ungu",
+        "biru"
+      ]
+    },
+    {
+      "q": "Biru dicampur kuning menjadi",
+      "options": [
+        "hijau",
+        "jingga",
+        "ungu",
+        "merah"
+      ]
+    },
+    {
+      "q": "Merah dicampur biru menjadi",
+      "options": [
+        "ungu",
+        "hijau",
+        "jingga",
+        "cokelat"
+      ]
+    },
+    {
+      "q": "Warna daun pada umumnya",
+      "options": [
+        "hijau",
+        "biru",
+        "ungu",
+        "putih"
+      ]
+    },
+    {
+      "q": "Bentuk roda",
+      "options": [
+        "lingkaran",
+        "segitiga",
+        "persegi",
+        "bintang"
+      ]
+    },
+    {
+      "q": "Bentuk atap rumah yang runcing",
+      "options": [
+        "segitiga",
+        "lingkaran",
+        "bola",
+        "tabung"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "Benda berwarna merah",
+      "items": [
+        "tomat",
+        "cabai matang",
+        "stroberi"
+      ]
+    },
+    {
+      "name": "Benda berwarna kuning",
+      "items": [
+        "pisang matang",
+        "lemon",
+        "anak ayam"
+      ]
+    },
+    {
+      "name": "Benda berwarna hijau",
+      "items": [
+        "daun",
+        "mentimun",
+        "kangkung"
+      ]
+    }
+  ],
+  "status": "draft"
+}

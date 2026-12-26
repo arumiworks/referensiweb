@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema.json",
+  "id": "nabi-rasul",
+  "title": "Kisah 25 nabi dan rasul",
+  "summary": "Pasangkan nabi dengan kisah dan mukjizatnya.",
+  "subject": "pai",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-PAI-K1-05",
+    "SIGRAK-SD-2026-R1-PAI-K1-10",
+    "SIGRAK-SD-2026-R1-PAI-K2-05",
+    "SIGRAK-SD-2026-R1-PAI-K2-10",
+    "SIGRAK-SD-2026-R1-PAI-K4-07",
+    "SIGRAK-SMP-2026-R1-PAI-K8-07"
+  ],
+  "terms": [
+    {
+      "term": "Adam",
+      "meaning": "manusia pertama"
+    },
+    {
+      "term": "Nuh",
+      "meaning": "membuat bahtera untuk menyelamatkan pengikutnya"
+    },
+    {
+      "term": "Ibrahim",
+      "meaning": "tidak terbakar ketika dilempar ke api"
+    },
+    {
+      "term": "Ismail",
+      "meaning": "putra Nabi Ibrahim yang ikut membangun Ka'bah"
+    },
+    {
+      "term": "Yusuf",
+      "meaning": "dikenal pandai menafsirkan mimpi"
+    },
+    {
+      "term": "Musa",
+      "meaning": "tongkatnya membelah laut atas izin Allah"
+    },
+    {
+      "term": "Daud",
+      "meaning": "dapat melunakkan besi"
+    },
+    {
+      "term": "Sulaiman",
+      "meaning": "memahami bahasa binatang"
+    },
+    {
+      "term": "Yunus",
+      "meaning": "berada di dalam perut ikan"
+    },
+    {
+      "term": "Isa",
+      "meaning": "menyembuhkan orang sakit atas izin Allah"
+    },
+    {
+      "term": "Muhammad",
+      "meaning": "penutup para nabi"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Urutan sebagian nabi",
+      "steps": [
+        "Adam",
+        "Idris",
+        "Nuh",
+        "Hud",
+        "Saleh",
+        "Ibrahim"
+      ]
+    },
+    {
+      "title": "Urutan nabi berikutnya",
+      "steps": [
+        "Musa",
+        "Harun",
+        "Zulkifli",
+        "Daud",
+        "Sulaiman",
+        "Ilyas"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "Ululazmi",
+      "items": [
+        "Nuh",
+        "Ibrahim",
+        "Musa",
+        "Isa",
+        "Muhammad"
+      ]
+    },
+    {
+      "name": "Bukan ululazmi",
+      "items": [
+        "Adam",
+        "Yusuf",
+        "Yunus",
+        "Sulaiman"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Banyaknya nabi dan rasul yang wajib diketahui",
+      "options": [
+        "25",
+        "20",
+        "10",
+        "30"
+      ]
+    }
+  ],
+  "note": "Nama tokoh ditampilkan dalam teks saja, tanpa gambar.",
+  "status": "draft"
+}

@@ -1,0 +1,42 @@
+{
+ "site": "Almaira Studio",
+ "url": "https://www.almairastudio.id/ifp",
+ "checked": "2026-12-26",
+ "items": [
+  {
+   "title": "Game Mencocokan Jumlah",
+   "subject": "PAUD dan SD",
+   "fit": "same",
+   "ifp": "membilang-sampai-10",
+   "mode": "quiz"
+  },
+  {
+   "title": "Mesin Gacha Angka dan Numerasi",
+   "subject": "PAUD dan SD",
+   "fit": "same",
+   "ifp": "gacha-angka",
+   "mode": "tool"
+  },
+  {
+   "title": "Pendekar Balon Kata",
+   "subject": "PAUD dan SD",
+   "fit": "same",
+   "ifp": "susun-kata-benda",
+   "mode": "balloon"
+  },
+  {
+   "title": "Laboratorium Warna dan Bentuk",
+   "subject": "PAUD dan SD",
+   "fit": "same",
+   "ifp": "warna-bentuk",
+   "mode": "lab"
+  },
+  {
+   "title": "Wheel Spin Ice Breaking Kelas",
+   "subject": "PAUD dan SD",
+   "fit": "same",
+   "ifp": "roda-kelas",
+   "mode": "tool"
+  }
+ ]
+}

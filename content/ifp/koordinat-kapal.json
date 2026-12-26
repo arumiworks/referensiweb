@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema.json",
+  "id": "koordinat-kapal",
+  "title": "Kapal di bidang koordinat",
+  "summary": "Tebak letak kapal dengan menyebut koordinat x dan y.",
+  "subject": "matematika",
+  "grades": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-MTK-K8-03",
+    "SIGRAK-SMP-2026-R1-MTK-K9-05"
+  ],
+  "tool": "ships",
+  "status": "draft"
+}

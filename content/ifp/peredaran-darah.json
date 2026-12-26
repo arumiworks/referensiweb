@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema.json",
+  "id": "peredaran-darah",
+  "title": "Sistem peredaran darah",
+  "summary": "Ikuti darah melewati jantung, paru-paru, dan seluruh tubuh.",
+  "subject": "ipa",
+  "grades": [
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K8-07"
+  ],
+  "terms": [
+    {
+      "term": "arteri",
+      "meaning": "pembuluh yang membawa darah keluar dari jantung"
+    },
+    {
+      "term": "vena",
+      "meaning": "pembuluh yang membawa darah ke jantung"
+    },
+    {
+      "term": "kapiler",
+      "meaning": "pembuluh sangat kecil tempat pertukaran zat"
+    },
+    {
+      "term": "eritrosit",
+      "meaning": "sel darah merah pengangkut oksigen"
+    },
+    {
+      "term": "leukosit",
+      "meaning": "sel darah putih pelawan kuman"
+    },
+    {
+      "term": "trombosit",
+      "meaning": "keping darah untuk pembekuan"
+    },
+    {
+      "term": "plasma",
+      "meaning": "bagian cair darah"
+    },
+    {
+      "term": "hemoglobin",
+      "meaning": "zat pada darah merah yang mengikat oksigen"
+    },
+    {
+      "term": "anemia",
+      "meaning": "keadaan kekurangan hemoglobin atau sel darah merah"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Peredaran darah kecil",
+      "steps": [
+        "bilik kanan",
+        "arteri pulmonalis",
+        "paru-paru",
+        "vena pulmonalis",
+        "serambi kiri"
+      ]
+    },
+    {
+      "title": "Peredaran darah besar",
+      "steps": [
+        "bilik kiri",
+        "aorta",
+        "seluruh tubuh",
+        "vena kava",
+        "serambi kanan"
+      ]
+    }
+  ],
+  "status": "draft"
+}

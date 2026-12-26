@@ -1,0 +1,541 @@
+{
+ "site": "PID Edugame",
+ "url": "https://edupid.id/?page=katalog",
+ "checked": "2026-12-26",
+ "items": [
+  {
+   "title": "Hutan Kata",
+   "subject": "Bahasa",
+   "fit": "same",
+   "ifp": "susun-kata-benda",
+   "mode": "wordsearch"
+  },
+  {
+   "title": "Belajar Membaca Seru",
+   "subject": "Bahasa",
+   "fit": "same",
+   "ifp": "suku-kata",
+   "mode": "quiz"
+  },
+  {
+   "title": "Media Fonik Sintetik Interaktif Kelas 1 SD",
+   "subject": "Bahasa",
+   "fit": "same",
+   "ifp": "suku-kata",
+   "mode": "quiz"
+  },
+  {
+   "title": "Daily Dash: My Busy Day",
+   "subject": "Bahasa",
+   "fit": "same",
+   "ifp": "daily-routine",
+   "mode": "order"
+  },
+  {
+   "title": "Runner Bahasa Inggris",
+   "subject": "Bahasa",
+   "fit": "same",
+   "ifp": "kosakata-hewan",
+   "mode": "lane"
+  },
+  {
+   "title": "Susun Kata Interaktif",
+   "subject": "Bahasa",
+   "fit": "same",
+   "ifp": "susun-kata-benda",
+   "mode": "unscramble"
+  },
+  {
+   "title": "Word Rush",
+   "subject": "Bahasa",
+   "fit": "same",
+   "ifp": "school-words",
+   "mode": "balloon"
+  },
+  {
+   "title": "Mancing Kata",
+   "subject": "Bahasa",
+   "fit": "same",
+   "ifp": "tebak-buah",
+   "mode": "unscramble"
+  },
+  {
+   "title": "Monster Vocab",
+   "subject": "Bahasa",
+   "fit": "same",
+   "ifp": "kosakata-buah",
+   "mode": "race"
+  },
+  {
+   "title": "Bala Karung kelas 5 SD",
+   "subject": "Bahasa",
+   "fit": "same",
+   "ifp": "susun-kata-benda",
+   "mode": "race"
+  },
+  {
+   "title": "ayo berhitung",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "tambah-sampai-10",
+   "mode": "tug"
+  },
+  {
+   "title": "Kalibataku duel",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "perkalian-dasar",
+   "mode": "tug"
+  },
+  {
+   "title": "Clash of Math: 3D Brain Arena",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "operasi-campuran",
+   "mode": "tug"
+  },
+  {
+   "title": "Gabe-Gabe (Garis Bentuk)",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "bangun-datar",
+   "mode": "match"
+  },
+  {
+   "title": "Disuruh Emak ke Warung",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "belanja-warung",
+   "mode": "tool"
+  },
+  {
+   "title": "Jalan Pintar Kancil",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "robot-pengantar",
+   "mode": "tool"
+  },
+  {
+   "title": "Si Pemanah",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "perkalian-dasar",
+   "mode": "balloon"
+  },
+  {
+   "title": "Martabak Pecahan",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "pecahan-martabak",
+   "mode": "lab"
+  },
+  {
+   "title": "Si Taktik (Katak Bungas)",
+   "subject": "Matematika",
+   "fit": "topic",
+   "ifp": "congklak"
+  },
+  {
+   "title": "Antariksa: Duel Matematika",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "pembagian-dasar",
+   "mode": "tug"
+  },
+  {
+   "title": "Si Penembak Hati Pintar",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "tambah-kurang-100",
+   "mode": "race"
+  },
+  {
+   "title": "Game Tarik Tambang",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "tambah-kurang-20",
+   "mode": "tug"
+  },
+  {
+   "title": "Game Matematika",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "operasi-campuran",
+   "mode": "quiz"
+  },
+  {
+   "title": "Game Rakit Soal",
+   "subject": "Matematika",
+   "fit": "topic",
+   "ifp": "operasi-campuran"
+  },
+  {
+   "title": "Balap Karung Matematika",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "perkalian-dasar",
+   "mode": "race"
+  },
+  {
+   "title": "Media Ruang Interaktif",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "bangun-ruang",
+   "mode": "cards"
+  },
+  {
+   "title": "Tebak Kata Traveling World",
+   "subject": "IPA dan IPS",
+   "fit": "topic",
+   "ifp": "perdagangan-dunia"
+  },
+  {
+   "title": "Sliding Puzzle IPAS",
+   "subject": "IPA dan IPS",
+   "fit": "same",
+   "ifp": "geser-gambar",
+   "mode": "tool"
+  },
+  {
+   "title": "Nusantara Quest: Jelajah 38 Provinsi",
+   "subject": "IPA dan IPS",
+   "fit": "same",
+   "ifp": "peta-provinsi",
+   "mode": "snakes"
+  },
+  {
+   "title": "Kuis Kilat Sentuh Jawaban: Majulah Daerahku",
+   "subject": "IPA dan IPS",
+   "fit": "same",
+   "ifp": "kegiatan-ekonomi",
+   "mode": "tug"
+  },
+  {
+   "title": "Battle Balon Tekanan Zat Padat",
+   "subject": "IPA dan IPS",
+   "fit": "same",
+   "ifp": "tekanan-zat",
+   "mode": "balloon"
+  },
+  {
+   "title": "Jejak Pahlawan Nusantara",
+   "subject": "IPA dan IPS",
+   "fit": "same",
+   "ifp": "pahlawan",
+   "mode": "cards"
+  },
+  {
+   "title": "Detektif Satwa",
+   "subject": "IPA dan IPS",
+   "fit": "same",
+   "ifp": "habitat-hewan",
+   "mode": "quiz"
+  },
+  {
+   "title": "Keliling Dunia",
+   "subject": "IPA dan IPS",
+   "fit": "topic",
+   "ifp": "perdagangan-dunia"
+  },
+  {
+   "title": "Teka-Teki Nusantara",
+   "subject": "IPA dan IPS",
+   "fit": "same",
+   "ifp": "budaya-daerah",
+   "mode": "quiz"
+  },
+  {
+   "title": "Si Rimba Pedia",
+   "subject": "IPA dan IPS",
+   "fit": "same",
+   "ifp": "rantai-makanan",
+   "mode": "sort"
+  },
+  {
+   "title": "Pernapasan",
+   "subject": "IPA dan IPS",
+   "fit": "same",
+   "ifp": "sistem-pernapasan",
+   "mode": "cards"
+  },
+  {
+   "title": "Panjat Pinang Permainan Invasi Bola Besar",
+   "subject": "PJOK dan seni",
+   "fit": "same",
+   "ifp": "bola-besar",
+   "mode": "climb"
+  },
+  {
+   "title": "Quiz Tebak Kata Invasi Bola Besar",
+   "subject": "PJOK dan seni",
+   "fit": "same",
+   "ifp": "bola-besar",
+   "mode": "secret"
+  },
+  {
+   "title": "Game Perang 2",
+   "subject": "PJOK dan seni",
+   "fit": "same",
+   "ifp": "bola-besar",
+   "mode": "tug"
+  },
+  {
+   "title": "Permainan Tradisional Edukasi",
+   "subject": "PJOK dan seni",
+   "fit": "same",
+   "ifp": "sepak-takraw-tradisi",
+   "mode": "cards"
+  },
+  {
+   "title": "Jago Akor",
+   "subject": "PJOK dan seni",
+   "fit": "topic",
+   "ifp": "musik-kelas"
+  },
+  {
+   "title": "Clash of Champions Informatika: Sistem Komputer",
+   "subject": "Informatika dan koding",
+   "fit": "same",
+   "ifp": "perangkat-keras",
+   "mode": "tug"
+  },
+  {
+   "title": "Duel misteri kode",
+   "subject": "Informatika dan koding",
+   "fit": "same",
+   "ifp": "bilangan-biner",
+   "mode": "tug"
+  },
+  {
+   "title": "Labirin Coding",
+   "subject": "Informatika dan koding",
+   "fit": "same",
+   "ifp": "robot-pengantar",
+   "mode": "tool"
+  },
+  {
+   "title": "Perangkat Keras Komputer",
+   "subject": "Informatika dan koding",
+   "fit": "same",
+   "ifp": "perangkat-keras",
+   "mode": "sort"
+  },
+  {
+   "title": "Gallery: mewarnai angka",
+   "subject": "PAUD dan pemanasan",
+   "fit": "topic",
+   "ifp": "sketsa-bebas"
+  },
+  {
+   "title": "Quiz Running",
+   "subject": "PAUD dan pemanasan",
+   "fit": "same",
+   "ifp": "serba-tahu",
+   "mode": "lane"
+  },
+  {
+   "title": "Warm Up Jurassic Park",
+   "subject": "PAUD dan pemanasan",
+   "fit": "topic",
+   "ifp": "roda-kelas"
+  },
+  {
+   "title": "Dunia Hewan",
+   "subject": "PAUD dan pemanasan",
+   "fit": "same",
+   "ifp": "suara-gerak-hewan",
+   "mode": "quiz"
+  },
+  {
+   "title": "Satu Garis",
+   "subject": "PAUD dan pemanasan",
+   "fit": "same",
+   "ifp": "satu-garis",
+   "mode": "tool"
+  },
+  {
+   "title": "Ambulans Pahlawan Cilik",
+   "subject": "PAUD dan pemanasan",
+   "fit": "topic",
+   "ifp": "pertolongan-pertama"
+  },
+  {
+   "title": "Laboratorium Warna",
+   "subject": "PAUD dan pemanasan",
+   "fit": "same",
+   "ifp": "warna-bentuk",
+   "mode": "lab"
+  },
+  {
+   "title": "Detektif Cilik",
+   "subject": "PAUD dan pemanasan",
+   "fit": "same",
+   "ifp": "cari-yang-berbeda",
+   "mode": "tool"
+  },
+  {
+   "title": "Cocok Logi",
+   "subject": "PAUD dan pemanasan",
+   "fit": "same",
+   "ifp": "bangun-datar",
+   "mode": "memory"
+  },
+  {
+   "title": "Tatap Pilih Hap",
+   "subject": "PAUD dan pemanasan",
+   "fit": "same",
+   "ifp": "cari-yang-berbeda",
+   "mode": "tool"
+  },
+  {
+   "title": "Gabung Ceria",
+   "subject": "PAUD dan pemanasan",
+   "fit": "topic",
+   "ifp": "warna-bentuk"
+  },
+  {
+   "title": "Pemadam Kebakaran Cilik",
+   "subject": "PAUD dan pemanasan",
+   "fit": "topic",
+   "ifp": "profesi"
+  },
+  {
+   "title": "Mesin Gacha",
+   "subject": "PAUD dan pemanasan",
+   "fit": "same",
+   "ifp": "gacha-angka",
+   "mode": "tool"
+  },
+  {
+   "title": "Jalur Huruf",
+   "subject": "PAUD dan pemanasan",
+   "fit": "same",
+   "ifp": "jejak-huruf",
+   "mode": "tool"
+  },
+  {
+   "title": "Cocok Sayur",
+   "subject": "PAUD dan pemanasan",
+   "fit": "same",
+   "ifp": "tebak-buah",
+   "mode": "sort"
+  },
+  {
+   "title": "Pendekar Balon",
+   "subject": "PAUD dan pemanasan",
+   "fit": "same",
+   "ifp": "huruf-hilang",
+   "mode": "balloon"
+  },
+  {
+   "title": "Tarik Dino",
+   "subject": "PAUD dan pemanasan",
+   "fit": "same",
+   "ifp": "banding-bilangan",
+   "mode": "tug"
+  },
+  {
+   "title": "Puzzle Game",
+   "subject": "PAUD dan pemanasan",
+   "fit": "same",
+   "ifp": "geser-gambar",
+   "mode": "tool"
+  },
+  {
+   "title": "Scratch Jr",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Aplikasi milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Scratch",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Aplikasi milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Code Monkey",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Aplikasi milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Educaplay",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Situs milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Kahoot!",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Situs milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Baamboozle",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Situs milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Blooket",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Situs milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Sketchfab",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Situs milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Anatomi Biodigital",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Situs milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Topmarks",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Situs milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "PhET Simulasi",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Situs milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Globe Digital",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Situs milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Geogebra",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Situs milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Quiziz Wayground",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Situs milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Wordwall",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Situs milik pihak lain, bukan media di situs ini."
+  },
+  {
+   "title": "Blockly Games",
+   "subject": "Situs luar",
+   "fit": "none",
+   "why": "Situs milik pihak lain, bukan media di situs ini."
+  }
+ ]
+}

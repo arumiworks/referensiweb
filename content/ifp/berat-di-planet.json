@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema.json",
+  "id": "berat-di-planet",
+  "title": "Berat badan di planet lain",
+  "summary": "Bandingkan berat benda yang sama di Bulan, Mars, dan Jupiter.",
+  "subject": "ipa",
+  "grades": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K6-06",
+    "SIGRAK-SMP-2026-R1-IPA-K7-05",
+    "SIGRAK-SMP-2026-R1-IPA-K9-08"
+  ],
+  "lab": "weight",
+  "questions": [
+    {
+      "q": "Besaran yang tetap sama di Bumi dan di Bulan",
+      "options": [
+        "massa",
+        "berat",
+        "gaya tarik",
+        "percepatan jatuh"
+      ]
+    },
+    {
+      "q": "Satuan berat dalam SI",
+      "options": [
+        "newton",
+        "kilogram",
+        "meter",
+        "joule"
+      ]
+    },
+    {
+      "q": "Berat benda di Bulan dibanding di Bumi kira-kira",
+      "options": [
+        "seperenamnya",
+        "sama",
+        "dua kali",
+        "sepuluh kali"
+      ]
+    },
+    {
+      "q": "Alat untuk mengukur berat",
+      "options": [
+        "neraca pegas",
+        "neraca lengan",
+        "mistar",
+        "stopwatch"
+      ]
+    },
+    {
+      "q": "Berat dihitung dari",
+      "options": [
+        "massa × percepatan gravitasi",
+        "massa : volume",
+        "gaya × jarak",
+        "massa × kecepatan"
+      ]
+    },
+    {
+      "q": "Astronaut tampak melayang di stasiun luar angkasa karena",
+      "options": [
+        "terus jatuh bebas mengelilingi Bumi",
+        "tidak ada gravitasi sama sekali",
+        "massanya hilang",
+        "udaranya dingin"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema.json",
+  "id": "hukum-newton",
+  "title": "Hukum Newton",
+  "summary": "Hubungkan gaya, massa, dan percepatan dengan kejadian sehari-hari.",
+  "subject": "ipa",
+  "grades": [
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K7-05"
+  ],
+  "lab": "force",
+  "questions": [
+    {
+      "q": "Penumpang terdorong ke depan saat bus direm. Ini contoh hukum Newton",
+      "options": [
+        "pertama",
+        "kedua",
+        "ketiga",
+        "gravitasi"
+      ]
+    },
+    {
+      "q": "Roket terdorong naik karena semburan gas ke bawah. Ini hukum Newton",
+      "options": [
+        "ketiga",
+        "pertama",
+        "kedua",
+        "Archimedes"
+      ]
+    },
+    {
+      "q": "Gaya 10 N pada benda 2 kg menghasilkan percepatan",
+      "options": [
+        "5 m/s²",
+        "20 m/s²",
+        "12 m/s²",
+        "8 m/s²"
+      ]
+    },
+    {
+      "q": "Jika gaya tetap dan massa diperbesar, percepatan",
+      "options": [
+        "mengecil",
+        "membesar",
+        "tetap",
+        "menjadi nol"
+      ]
+    },
+    {
+      "q": "Kecenderungan benda mempertahankan keadaannya disebut",
+      "options": [
+        "inersia",
+        "percepatan",
+        "usaha",
+        "daya"
+      ]
+    },
+    {
+      "q": "Benda diam dengan resultan gaya nol akan",
+      "options": [
+        "tetap diam",
+        "bergerak cepat",
+        "berputar",
+        "jatuh ke atas"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema.json",
+  "id": "integral-pengayaan",
+  "title": "Luas di bawah kurva",
+  "summary": "Dekati luas di bawah kurva dengan persegi panjang yang makin tipis.",
+  "subject": "matematika",
+  "grades": [
+    11,
+    12
+  ],
+  "topics": [],
+  "lab": "riemann",
+  "status": "draft"
+}

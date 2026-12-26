@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema.json",
+  "id": "satuan-data",
+  "title": "Bit, byte, dan representasi data",
+  "summary": "Urutkan satuan data dan kenali cara komputer menyimpan.",
+  "subject": "informatika",
+  "grades": [
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K7-02",
+    "SIGRAK-SMP-2026-R1-INF-K8-03"
+  ],
+  "sequences": [
+    {
+      "title": "Satuan data dari yang terkecil",
+      "steps": [
+        "bit",
+        "byte",
+        "kilobyte",
+        "megabyte",
+        "gigabyte",
+        "terabyte"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "bit",
+      "meaning": "satuan data terkecil, bernilai 0 atau 1"
+    },
+    {
+      "term": "byte",
+      "meaning": "kumpulan delapan bit"
+    },
+    {
+      "term": "piksel",
+      "meaning": "titik terkecil penyusun gambar digital"
+    },
+    {
+      "term": "ASCII",
+      "meaning": "kode angka untuk huruf dan tanda"
+    },
+    {
+      "term": "resolusi",
+      "meaning": "banyaknya piksel dalam gambar"
+    },
+    {
+      "term": "kompresi",
+      "meaning": "cara memperkecil ukuran berkas"
+    }
+  ],
+  "questions": [
+    {
+      "q": "1 byte sama dengan",
+      "options": [
+        "8 bit",
+        "10 bit",
+        "4 bit",
+        "16 bit"
+      ]
+    },
+    {
+      "q": "Nilai yang bisa ditulis dengan 3 bit",
+      "options": [
+        "8 macam",
+        "3 macam",
+        "6 macam",
+        "9 macam"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,57 @@
+import { AnimatePresence, motion } from 'motion/react'
+import { useEffect, useRef, useState } from 'react'
+import { cn } from '../../lib/cn.ts'
+import { useMotion } from '../../lib/motion.tsx'
+import { QuestionText } from '../answer-pad.tsx'
+import { useAfter, useMaker, useMissed } from '../hooks.ts'
+import type { PlayProps } from '../types.ts'
+
+const TOTAL = 10
+const TINT = ['#1d4ed8', '#b93a08', '#15803d', '#7e22ce']
+export default function Balloon({ ifp, setStatus, finish }: PlayProps) {
+  const next = useMaker(ifp)
+  const missed = useMissed()
+  const after = useAfter()
+  const { still } = useMotion()
+  const [n, setN] = useState(0)
+  const [q, setQ] = useState(next)
+  const [popped, setPopped] = useState<string[]>([])
+  const right = useRef(0)
+  useEffect(() => setStatus(`Soal ${n + 1} dari ${TOTAL}`), [n, setStatus])
+  const solved = popped.includes(q.answer)
+  const tap = (o: string) => {
+    if (solved || popped.includes(o)) return
+    if (o !== q.answer) { missed.add(q); setPopped([...popped, o]); return }
+    if (!popped.length) right.current++
+    setPopped([...popped, o])
+    after(() => { if (n + 1 === TOTAL) finish({ summary: `${right.current} dari ${TOTAL} tepat pada sentuhan pertama.`, review: missed.list() }); else { setN(n + 1); setQ(next()); setPopped([]) } }, 1300)
+  }
+  return (
+    <div className="grid h-full grid-rows-[auto_minmax(0,1fr)]">
+      <div className="border-b border-line bg-surface px-[1.4em] py-[1em]"><QuestionText question={q} /></div>
+      <div className="relative min-h-0 overflow-hidden">
+        <div className="absolute inset-0 grid" style={{ gridTemplateColumns: `repeat(${q.options.length}, 1fr)` }}>
+          {q.options.map((o, i) => (
+            <div key={`${n}-${o}`} className="relative">
+              <AnimatePresence>
+                {!popped.includes(o) && (
+                  <motion.button type="button" onClick={() => tap(o)} aria-label={o}
+                    className="absolute inset-x-[6%] mx-auto flex h-[60%] max-w-[15em] flex-col items-center"
+                    style={{ top: still ? '15%' : undefined }}
+                    initial={still ? { opacity: 0 } : { top: '100%' }}
+                    animate={still ? { opacity: 1 } : { top: solved ? '-70%' : ['100%', '-65%'] }}
+                    exit={{ scale: 1.35, opacity: 0, transition: { duration: 0.18 } }}
+                    transition={still ? {} : solved ? { duration: 0.9 } : { duration: 13 + (i % 3) * 2, repeat: Infinity, ease: 'linear', delay: i * 0.9 }}>
+                    <span className="t-answer grid w-full flex-1 place-items-center rounded-[50%_50%_48%_48%] px-[0.8em] text-center font-semibold text-white wrap-anywhere" style={{ background: TINT[i] }}>{o}</span>
+                    <svg viewBox="0 0 20 40" className="h-[22%]" aria-hidden="true"><path d="M10 0 5 8h10zM10 8q-6 8 0 16t0 16" fill={TINT[i]} stroke={TINT[i]} strokeWidth="1.5" /></svg>
+                  </motion.button>
+                )}
+              </AnimatePresence>
+            </div>
+          ))}
+        </div>
+        {popped.length > 0 && <p role="status" className={cn('t-answer absolute bottom-[1em] left-1/2 max-w-[90%] -translate-x-1/2 rounded-sm px-[1em] py-[0.6em] text-center', solved ? 'bg-primary text-on-primary' : 'border-2 border-error bg-surface text-error')}>{solved ? `Tepat: ${q.answer}` : `${popped.at(-1)} belum tepat. Coba balon lain.`}</p>}
+      </div>
+    </div>
+  )
+}

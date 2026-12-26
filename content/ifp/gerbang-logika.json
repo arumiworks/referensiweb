@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema.json",
+  "id": "gerbang-logika",
+  "title": "Gerbang logika",
+  "summary": "Nyalakan masukan dan lihat keluaran gerbang.",
+  "subject": "informatika",
+  "grades": [
+    8,
+    9,
+    10
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K9-01"
+  ],
+  "lab": "logic",
+  "terms": [
+    {
+      "term": "AND",
+      "meaning": "keluarannya 1 jika semua masukan 1"
+    },
+    {
+      "term": "OR",
+      "meaning": "keluarannya 1 jika salah satu masukan 1"
+    },
+    {
+      "term": "NOT",
+      "meaning": "keluarannya kebalikan masukan"
+    },
+    {
+      "term": "XOR",
+      "meaning": "keluarannya 1 jika kedua masukan berbeda"
+    },
+    {
+      "term": "NAND",
+      "meaning": "kebalikan dari AND"
+    },
+    {
+      "term": "NOR",
+      "meaning": "kebalikan dari OR"
+    }
+  ],
+  "questions": [
+    {
+      "q": "1 AND 0",
+      "options": [
+        "0",
+        "1",
+        "10",
+        "2"
+      ]
+    },
+    {
+      "q": "0 OR 1",
+      "options": [
+        "1",
+        "0",
+        "01",
+        "2"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema.json",
+  "id": "rukun-islam",
+  "title": "Rukun Islam",
+  "summary": "Urutkan lima rukun Islam dan pahami artinya.",
+  "subject": "pai",
+  "grades": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-PAI-K1-04",
+    "SIGRAK-MI-2026-R1-FIK-K1-01"
+  ],
+  "terms": [
+    {
+      "term": "syahadat",
+      "meaning": "pengakuan tiada tuhan selain Allah dan Nabi Muhammad utusan Allah"
+    },
+    {
+      "term": "salat",
+      "meaning": "ibadah lima waktu sehari semalam"
+    },
+    {
+      "term": "zakat",
+      "meaning": "harta tertentu yang wajib dikeluarkan bagi yang mampu"
+    },
+    {
+      "term": "puasa",
+      "meaning": "menahan diri dari fajar sampai magrib di bulan Ramadan"
+    },
+    {
+      "term": "haji",
+      "meaning": "ibadah ke Baitullah bagi yang mampu"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Rukun Islam",
+      "steps": [
+        "syahadat",
+        "salat",
+        "zakat",
+        "puasa Ramadan",
+        "haji"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Banyaknya rukun Islam",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "7"
+      ]
+    },
+    {
+      "q": "Rukun Islam yang dikerjakan sekali seumur hidup bagi yang mampu",
+      "options": [
+        "haji",
+        "salat",
+        "puasa",
+        "zakat fitrah"
+      ]
+    }
+  ],
+  "status": "draft"
+}

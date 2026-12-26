@@ -1,0 +1,1 @@
+{ "extends": "./tsconfig.json", "compilerOptions": { "lib": ["ES2024", "DOM", "DOM.Iterable"], "jsx": "react-jsx", "types": ["vite/client", "node"] }, "files": [], "references": [], "include": ["web", "shared", "tests/web.test.tsx", "tests/games.test.ts"] }

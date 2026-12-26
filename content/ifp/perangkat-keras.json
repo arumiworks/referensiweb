@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema.json",
+  "id": "perangkat-keras",
+  "title": "Perangkat keras komputer",
+  "summary": "Pilah perangkat masukan, keluaran, dan penyimpanan.",
+  "subject": "informatika",
+  "grades": [
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K7-02",
+    "SIGRAK-SD-2026-R1-KKA-K5-02"
+  ],
+  "terms": [
+    {
+      "term": "CPU",
+      "meaning": "pemroses utama yang menjalankan instruksi"
+    },
+    {
+      "term": "RAM",
+      "meaning": "penyimpanan sementara saat komputer menyala"
+    },
+    {
+      "term": "monitor",
+      "meaning": "perangkat untuk menampilkan gambar"
+    },
+    {
+      "term": "keyboard",
+      "meaning": "perangkat untuk mengetik"
+    },
+    {
+      "term": "printer",
+      "meaning": "perangkat untuk mencetak"
+    },
+    {
+      "term": "mouse",
+      "meaning": "perangkat untuk menggerakkan penunjuk"
+    },
+    {
+      "term": "motherboard",
+      "meaning": "papan tempat semua komponen terhubung"
+    },
+    {
+      "term": "speaker",
+      "meaning": "perangkat untuk mengeluarkan suara"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Masukan",
+      "items": [
+        "keyboard",
+        "mouse",
+        "mikrofon",
+        "pemindai",
+        "kamera"
+      ]
+    },
+    {
+      "name": "Keluaran",
+      "items": [
+        "monitor",
+        "printer",
+        "speaker",
+        "proyektor"
+      ]
+    },
+    {
+      "name": "Penyimpanan",
+      "items": [
+        "SSD",
+        "hard disk",
+        "flashdisk",
+        "kartu memori"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Data di RAM akan … saat komputer dimatikan",
+      "options": [
+        "hilang",
+        "tersimpan selamanya",
+        "tercetak",
+        "terkirim"
+      ]
+    }
+  ],
+  "status": "draft"
+}

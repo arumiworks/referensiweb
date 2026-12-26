@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema.json",
+  "id": "lingkaran",
+  "title": "Lingkaran",
+  "summary": "Hitung keliling dan luas lingkaran, kenali unsur-unsurnya.",
+  "subject": "matematika",
+  "grades": [
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-MTK-K8-07"
+  ],
+  "generator": "circle",
+  "terms": [
+    {
+      "term": "jari-jari",
+      "meaning": "ruas garis dari pusat ke tepi lingkaran"
+    },
+    {
+      "term": "diameter",
+      "meaning": "tali busur yang melalui pusat lingkaran"
+    },
+    {
+      "term": "busur",
+      "meaning": "bagian lengkung dari keliling lingkaran"
+    },
+    {
+      "term": "juring",
+      "meaning": "daerah yang dibatasi dua jari-jari dan satu busur"
+    },
+    {
+      "term": "tembereng",
+      "meaning": "daerah yang dibatasi tali busur dan busurnya"
+    },
+    {
+      "term": "apotema",
+      "meaning": "jarak terpendek dari pusat ke tali busur"
+    },
+    {
+      "term": "keliling",
+      "meaning": "panjang seluruh tepi lingkaran"
+    }
+  ],
+  "status": "draft"
+}

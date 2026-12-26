@@ -1,0 +1,1503 @@
+{
+ "site": "Cakrawala IFP",
+ "url": "https://cakrawalaifp.com/id",
+ "checked": "2026-12-26",
+ "items": [
+  {
+   "title": "Hijaiyah Puzzle",
+   "subject": "PAI",
+   "fit": "same",
+   "ifp": "hijaiyah",
+   "mode": "order"
+  },
+  {
+   "title": "Kisah Nabi",
+   "subject": "PAI",
+   "fit": "same",
+   "ifp": "nabi-rasul",
+   "mode": "order"
+  },
+  {
+   "title": "Wudhu Master",
+   "subject": "PAI",
+   "fit": "same",
+   "ifp": "wudu",
+   "mode": "order"
+  },
+  {
+   "title": "Zakat Calc",
+   "subject": "PAI",
+   "fit": "same",
+   "ifp": "zakat",
+   "mode": "lab"
+  },
+  {
+   "title": "Shalat Lab",
+   "subject": "PAI",
+   "fit": "same",
+   "ifp": "salat",
+   "mode": "order"
+  },
+  {
+   "title": "Jejak Haji",
+   "subject": "PAI",
+   "fit": "same",
+   "ifp": "haji-umrah",
+   "mode": "order"
+  },
+  {
+   "title": "Doa Harian Hero",
+   "subject": "PAI",
+   "fit": "same",
+   "ifp": "doa-harian",
+   "mode": "match"
+  },
+  {
+   "title": "Adab Kilat",
+   "subject": "PAI",
+   "fit": "same",
+   "ifp": "doa-harian",
+   "mode": "quiz"
+  },
+  {
+   "title": "Asmaul Memory",
+   "subject": "PAI",
+   "fit": "same",
+   "ifp": "asmaul-husna",
+   "mode": "memory"
+  },
+  {
+   "title": "Lokomotor Race",
+   "subject": "PJOK",
+   "fit": "same",
+   "ifp": "gerak-dasar",
+   "mode": "race"
+  },
+  {
+   "title": "Healthy Plate",
+   "subject": "PJOK",
+   "fit": "same",
+   "ifp": "makanan-sehat",
+   "mode": "sort"
+  },
+  {
+   "title": "Basket Tactics",
+   "subject": "PJOK",
+   "fit": "same",
+   "ifp": "bola-besar",
+   "mode": "quiz"
+  },
+  {
+   "title": "Anatomy Run",
+   "subject": "PJOK",
+   "fit": "same",
+   "ifp": "sistem-gerak",
+   "mode": "lane"
+  },
+  {
+   "title": "First Aid",
+   "subject": "PJOK",
+   "fit": "same",
+   "ifp": "pertolongan-pertama",
+   "mode": "order"
+  },
+  {
+   "title": "Gizi Kilat",
+   "subject": "PJOK",
+   "fit": "same",
+   "ifp": "makanan-sehat",
+   "mode": "quiz"
+  },
+  {
+   "title": "Squat Rush",
+   "subject": "PJOK",
+   "fit": "same",
+   "ifp": "kebugaran",
+   "mode": "sort"
+  },
+  {
+   "title": "Jump Rope",
+   "subject": "PJOK",
+   "fit": "topic",
+   "ifp": "kebugaran"
+  },
+  {
+   "title": "Yoga Match",
+   "subject": "PJOK",
+   "fit": "topic",
+   "ifp": "kebugaran"
+  },
+  {
+   "title": "Goalkeeper Legend",
+   "subject": "PJOK",
+   "fit": "same",
+   "ifp": "bola-besar",
+   "mode": "quiz"
+  },
+  {
+   "title": "Healthy Food Catch",
+   "subject": "PJOK",
+   "fit": "same",
+   "ifp": "makanan-sehat",
+   "mode": "balloon"
+  },
+  {
+   "title": "Ninja Kata",
+   "subject": "PJOK",
+   "fit": "topic",
+   "ifp": "gerak-dasar"
+  },
+  {
+   "title": "Dodgeball AI",
+   "subject": "PJOK",
+   "fit": "none",
+   "why": "Membaca gerak murid lewat kamera atau reaksi cepat. Sengaja dilewati demi privasi murid."
+  },
+  {
+   "title": "Engklek Digital",
+   "subject": "PJOK",
+   "fit": "topic",
+   "ifp": "sepak-takraw-tradisi"
+  },
+  {
+   "title": "Math Boxing",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "tambah-kurang-100",
+   "mode": "tug"
+  },
+  {
+   "title": "Mage Scribe",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "operasi-campuran",
+   "mode": "quiz"
+  },
+  {
+   "title": "Math Ninja",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "perkalian-dasar",
+   "mode": "balloon"
+  },
+  {
+   "title": "Tug of War",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "tambah-kurang-20",
+   "mode": "tug"
+  },
+  {
+   "title": "Magic Scale",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "timbangan-aljabar",
+   "mode": "tool"
+  },
+  {
+   "title": "Variable Box",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "sederhanakan-aljabar",
+   "mode": "cards"
+  },
+  {
+   "title": "Pasar Pintar",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "belanja-warung",
+   "mode": "tool"
+  },
+  {
+   "title": "Equation Archer",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "pertidaksamaan",
+   "mode": "balloon"
+  },
+  {
+   "title": "Math Potion Lab",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "rasio-perbandingan",
+   "mode": "quiz"
+  },
+  {
+   "title": "Math Fast Tap",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "tambah-kurang-20",
+   "mode": "quiz"
+  },
+  {
+   "title": "Quantum Architect",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "bangun-ruang",
+   "mode": "sort"
+  },
+  {
+   "title": "Jam Ajaib",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "membaca-jam",
+   "mode": "tool"
+  },
+  {
+   "title": "Pecahan Pizza",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "pecahan-martabak",
+   "mode": "lab"
+  },
+  {
+   "title": "Garis Bilangan Lari",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "garis-bilangan",
+   "mode": "lab"
+  },
+  {
+   "title": "Peluang Adil",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "peluang",
+   "mode": "lab"
+  },
+  {
+   "title": "Operasi Kilat",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "operasi-campuran",
+   "mode": "quiz"
+  },
+  {
+   "title": "Pola Rahasia",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "pola-bilangan",
+   "mode": "quiz"
+  },
+  {
+   "title": "Cell Defense",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "sel-organisasi",
+   "mode": "quiz"
+  },
+  {
+   "title": "Molecule Builder",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "molekul-pengayaan",
+   "mode": "match"
+  },
+  {
+   "title": "pH Balance",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "asam-basa",
+   "mode": "lab"
+  },
+  {
+   "title": "Element Hunter",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "lambang-unsur",
+   "mode": "balloon"
+  },
+  {
+   "title": "Body Defender",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "peredaran-darah",
+   "mode": "quiz"
+  },
+  {
+   "title": "Trash Sort",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "pilah-sampah",
+   "mode": "sort"
+  },
+  {
+   "title": "Quiz IPA",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "unsur-senyawa",
+   "mode": "quiz"
+  },
+  {
+   "title": "Detektif Habitat",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "habitat-hewan",
+   "mode": "sort"
+  },
+  {
+   "title": "Particle Reactor",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "wujud-zat",
+   "mode": "lab"
+  },
+  {
+   "title": "Forensic Crime Scene",
+   "subject": "IPA",
+   "fit": "topic",
+   "ifp": "unsur-senyawa"
+  },
+  {
+   "title": "Eco Grid",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "rantai-makanan",
+   "mode": "lab"
+  },
+  {
+   "title": "Metamorfosis Mini",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "metamorfosis",
+   "mode": "order"
+  },
+  {
+   "title": "Sampah Sortir",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "pilah-sampah",
+   "mode": "sort"
+  },
+  {
+   "title": "Kartu Unsur",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "lambang-unsur",
+   "mode": "cards"
+  },
+  {
+   "title": "DNA Split",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "pewarisan-sifat",
+   "mode": "cards"
+  },
+  {
+   "title": "Rantai Makanan",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "rantai-makanan",
+   "mode": "order"
+  },
+  {
+   "title": "Cuaca Detektif",
+   "subject": "IPA",
+   "fit": "same",
+   "ifp": "cuaca-barang",
+   "mode": "sort"
+  },
+  {
+   "title": "Island Hopper",
+   "subject": "IPS",
+   "fit": "same",
+   "ifp": "peta-provinsi",
+   "mode": "lane"
+  },
+  {
+   "title": "Virtual Curator",
+   "subject": "IPS",
+   "fit": "same",
+   "ifp": "kerajaan-nusantara",
+   "mode": "cards"
+  },
+  {
+   "title": "Quiz IPS",
+   "subject": "IPS",
+   "fit": "same",
+   "ifp": "letak-indonesia",
+   "mode": "quiz"
+  },
+  {
+   "title": "Puzzle Peta",
+   "subject": "IPS",
+   "fit": "same",
+   "ifp": "peta-provinsi",
+   "mode": "match"
+  },
+  {
+   "title": "Culture Map",
+   "subject": "IPS",
+   "fit": "same",
+   "ifp": "budaya-daerah",
+   "mode": "sort"
+  },
+  {
+   "title": "Wall Street Crisis",
+   "subject": "IPS",
+   "fit": "none",
+   "why": "Bermain jual beli saham. Tidak cocok untuk SD/MI dan SMP/MTs."
+  },
+  {
+   "title": "Time Trace",
+   "subject": "IPS",
+   "fit": "same",
+   "ifp": "proklamasi",
+   "mode": "order"
+  },
+  {
+   "title": "Timeline Tussle",
+   "subject": "IPS",
+   "fit": "same",
+   "ifp": "jalur-rempah",
+   "mode": "order"
+  },
+  {
+   "title": "Peta Nusantara",
+   "subject": "IPS",
+   "fit": "same",
+   "ifp": "peta-provinsi",
+   "mode": "sort"
+  },
+  {
+   "title": "Tokoh 1945",
+   "subject": "IPS",
+   "fit": "same",
+   "ifp": "proklamasi",
+   "mode": "match"
+  },
+  {
+   "title": "Benua Memory",
+   "subject": "IPS",
+   "fit": "topic",
+   "ifp": "perdagangan-dunia"
+  },
+  {
+   "title": "Sign Language Quiz",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "bahasa-isyarat",
+   "mode": "quiz"
+  },
+  {
+   "title": "Tebak Kata",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "susun-kata-benda",
+   "mode": "unscramble"
+  },
+  {
+   "title": "Labirin Kata",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "susun-kata-benda",
+   "mode": "wordsearch"
+  },
+  {
+   "title": "Word Train",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "susun-kalimat",
+   "mode": "order"
+  },
+  {
+   "title": "Aksara Nusantara",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "aksara-nusantara",
+   "mode": "match"
+  },
+  {
+   "title": "Ejaan Cepat",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "kata-baku",
+   "mode": "quiz"
+  },
+  {
+   "title": "Kalimat Tukar",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "susun-kalimat",
+   "mode": "order"
+  },
+  {
+   "title": "Sinonim Duel",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "sinonim",
+   "mode": "tug"
+  },
+  {
+   "title": "Word Scramble",
+   "subject": "Bahasa Inggris",
+   "fit": "same",
+   "ifp": "school-words",
+   "mode": "unscramble"
+  },
+  {
+   "title": "Sentence Architect",
+   "subject": "Bahasa Inggris",
+   "fit": "same",
+   "ifp": "sentence-builder",
+   "mode": "order"
+  },
+  {
+   "title": "Sentence Scramble",
+   "subject": "Bahasa Inggris",
+   "fit": "same",
+   "ifp": "sentence-builder",
+   "mode": "order"
+  },
+  {
+   "title": "Tense Terminal",
+   "subject": "Bahasa Inggris",
+   "fit": "same",
+   "ifp": "tenses",
+   "mode": "sort"
+  },
+  {
+   "title": "PUEBI Protocol",
+   "subject": "Bahasa Inggris",
+   "fit": "same",
+   "ifp": "huruf-kapital",
+   "mode": "quiz"
+  },
+  {
+   "title": "Quantum Trajectory",
+   "subject": "Bahasa Inggris",
+   "fit": "topic",
+   "ifp": "prepositions"
+  },
+  {
+   "title": "Timeline Recovery",
+   "subject": "Bahasa Inggris",
+   "fit": "same",
+   "ifp": "daily-routine",
+   "mode": "order"
+  },
+  {
+   "title": "Warna Inggris",
+   "subject": "Bahasa Inggris",
+   "fit": "same",
+   "ifp": "colours-numbers",
+   "mode": "match"
+  },
+  {
+   "title": "Robot Maze",
+   "subject": "Koding dan informatika",
+   "fit": "same",
+   "ifp": "robot-pengantar",
+   "mode": "tool"
+  },
+  {
+   "title": "Bug Hunter",
+   "subject": "Koding dan informatika",
+   "fit": "same",
+   "ifp": "mesin-algoritma",
+   "mode": "quiz"
+  },
+  {
+   "title": "Dance Party",
+   "subject": "Koding dan informatika",
+   "fit": "same",
+   "ifp": "musik-kelas",
+   "mode": "tool"
+  },
+  {
+   "title": "Logic Jump",
+   "subject": "Koding dan informatika",
+   "fit": "same",
+   "ifp": "gerbang-logika",
+   "mode": "lane"
+  },
+  {
+   "title": "Logic Bridge",
+   "subject": "Koding dan informatika",
+   "fit": "same",
+   "ifp": "gerbang-logika",
+   "mode": "lab"
+  },
+  {
+   "title": "Algoritma Sarapan",
+   "subject": "Koding dan informatika",
+   "fit": "same",
+   "ifp": "berpikir-komputasional",
+   "mode": "order"
+  },
+  {
+   "title": "Logic Nexus",
+   "subject": "Koding dan informatika",
+   "fit": "same",
+   "ifp": "gerbang-logika",
+   "mode": "lab"
+  },
+  {
+   "title": "Digital Escape Room",
+   "subject": "Umum dan kelas bersama",
+   "fit": "topic",
+   "ifp": "sandi-geser"
+  },
+  {
+   "title": "Mars Pioneer",
+   "subject": "Umum dan kelas bersama",
+   "fit": "same",
+   "ifp": "tata-surya",
+   "mode": "race"
+  },
+  {
+   "title": "Vector Vortex",
+   "subject": "Umum dan kelas bersama",
+   "fit": "same",
+   "ifp": "gaya",
+   "mode": "lab"
+  },
+  {
+   "title": "Molecular Architect",
+   "subject": "Umum dan kelas bersama",
+   "fit": "same",
+   "ifp": "molekul-pengayaan",
+   "mode": "match"
+  },
+  {
+   "title": "Vector Flux",
+   "subject": "Umum dan kelas bersama",
+   "fit": "same",
+   "ifp": "gaya",
+   "mode": "lab"
+  },
+  {
+   "title": "Classroom Raid",
+   "subject": "Umum dan kelas bersama",
+   "fit": "same",
+   "ifp": "serba-tahu",
+   "mode": "climb"
+  },
+  {
+   "title": "Auction Tycoon",
+   "subject": "Umum dan kelas bersama",
+   "fit": "topic",
+   "ifp": "inflasi-pengayaan"
+  },
+  {
+   "title": "Neural Battle",
+   "subject": "Umum dan kelas bersama",
+   "fit": "same",
+   "ifp": "kecerdasan-artifisial",
+   "mode": "tug"
+  },
+  {
+   "title": "Linguistic Crypto",
+   "subject": "Umum dan kelas bersama",
+   "fit": "same",
+   "ifp": "sandi-geser",
+   "mode": "lab"
+  },
+  {
+   "title": "Galactic Climb",
+   "subject": "Umum dan kelas bersama",
+   "fit": "same",
+   "ifp": "bintang-galaksi",
+   "mode": "climb"
+  },
+  {
+   "title": "The Core",
+   "subject": "Umum dan kelas bersama",
+   "fit": "topic",
+   "ifp": "bumi-gunung-api"
+  },
+  {
+   "title": "Susun Garuda",
+   "subject": "Pendidikan Pancasila",
+   "fit": "same",
+   "ifp": "sila-pancasila",
+   "mode": "order"
+  },
+  {
+   "title": "Pancasila Match",
+   "subject": "Pendidikan Pancasila",
+   "fit": "same",
+   "ifp": "sila-pancasila",
+   "mode": "match"
+  },
+  {
+   "title": "Constitutional Court",
+   "subject": "Pendidikan Pancasila",
+   "fit": "same",
+   "ifp": "uud-1945",
+   "mode": "match"
+  },
+  {
+   "title": "Diplomacy Foreign Policy",
+   "subject": "Pendidikan Pancasila",
+   "fit": "topic",
+   "ifp": "nkri"
+  },
+  {
+   "title": "Lambang Negara",
+   "subject": "Pendidikan Pancasila",
+   "fit": "same",
+   "ifp": "sila-pancasila",
+   "mode": "cards"
+  },
+  {
+   "title": "Sustainable Architect",
+   "subject": "Seni",
+   "fit": "topic",
+   "ifp": "unsur-rupa"
+  },
+  {
+   "title": "Harmoni Nusantara",
+   "subject": "Seni",
+   "fit": "same",
+   "ifp": "alat-musik",
+   "mode": "match"
+  },
+  {
+   "title": "Batik Lab",
+   "subject": "Seni",
+   "fit": "same",
+   "ifp": "batik",
+   "mode": "cards"
+  },
+  {
+   "title": "Nada Warna",
+   "subject": "Seni",
+   "fit": "same",
+   "ifp": "musik-kelas",
+   "mode": "tool"
+  },
+  {
+   "title": "Constellation Map",
+   "subject": "Lab astronomi",
+   "fit": "same",
+   "ifp": "bintang-galaksi",
+   "mode": "cards"
+  },
+  {
+   "title": "Eclipse Simulator",
+   "subject": "Lab astronomi",
+   "fit": "same",
+   "ifp": "gerhana",
+   "mode": "lab"
+  },
+  {
+   "title": "Fusion Reactor",
+   "subject": "Lab astronomi",
+   "fit": "topic",
+   "ifp": "fisika-pengayaan"
+  },
+  {
+   "title": "Gravity Chamber",
+   "subject": "Lab astronomi",
+   "fit": "same",
+   "ifp": "berat-di-planet",
+   "mode": "lab"
+  },
+  {
+   "title": "Light Year Scale",
+   "subject": "Lab astronomi",
+   "fit": "topic",
+   "ifp": "bintang-galaksi"
+  },
+  {
+   "title": "Moon Phases",
+   "subject": "Lab astronomi",
+   "fit": "same",
+   "ifp": "fase-bulan",
+   "mode": "lab"
+  },
+  {
+   "title": "Orbital Mechanics",
+   "subject": "Lab astronomi",
+   "fit": "same",
+   "ifp": "tata-surya",
+   "mode": "lab"
+  },
+  {
+   "title": "Planet Weight",
+   "subject": "Lab astronomi",
+   "fit": "same",
+   "ifp": "berat-di-planet",
+   "mode": "lab"
+  },
+  {
+   "title": "Rocket Physics",
+   "subject": "Lab astronomi",
+   "fit": "topic",
+   "ifp": "hukum-newton"
+  },
+  {
+   "title": "Solar System",
+   "subject": "Lab astronomi",
+   "fit": "same",
+   "ifp": "tata-surya",
+   "mode": "lab"
+  },
+  {
+   "title": "Spectroscopy",
+   "subject": "Lab astronomi",
+   "fit": "topic",
+   "ifp": "bintang-galaksi"
+  },
+  {
+   "title": "Star Lifecycle",
+   "subject": "Lab astronomi",
+   "fit": "same",
+   "ifp": "bintang-galaksi",
+   "mode": "order"
+  },
+  {
+   "title": "Blood Circulation",
+   "subject": "Lab biologi",
+   "fit": "same",
+   "ifp": "peredaran-darah",
+   "mode": "order"
+  },
+  {
+   "title": "Cell Division",
+   "subject": "Lab biologi",
+   "fit": "topic",
+   "ifp": "pewarisan-sifat"
+  },
+  {
+   "title": "Digestive System",
+   "subject": "Lab biologi",
+   "fit": "same",
+   "ifp": "sistem-pencernaan",
+   "mode": "order"
+  },
+  {
+   "title": "DNA",
+   "subject": "Lab biologi",
+   "fit": "topic",
+   "ifp": "pewarisan-sifat"
+  },
+  {
+   "title": "Ecosystem",
+   "subject": "Lab biologi",
+   "fit": "same",
+   "ifp": "rantai-makanan",
+   "mode": "lab"
+  },
+  {
+   "title": "Evolution",
+   "subject": "Lab biologi",
+   "fit": "topic",
+   "ifp": "adaptasi-evolusi"
+  },
+  {
+   "title": "Genetics",
+   "subject": "Lab biologi",
+   "fit": "same",
+   "ifp": "pewarisan-sifat",
+   "mode": "quiz"
+  },
+  {
+   "title": "Holo Cardio",
+   "subject": "Lab biologi",
+   "fit": "same",
+   "ifp": "peredaran-darah",
+   "mode": "order"
+  },
+  {
+   "title": "Human Anatomy",
+   "subject": "Lab biologi",
+   "fit": "same",
+   "ifp": "organ-tubuh",
+   "mode": "cards"
+  },
+  {
+   "title": "Microscope",
+   "subject": "Lab biologi",
+   "fit": "same",
+   "ifp": "sel-organisasi",
+   "mode": "cards"
+  },
+  {
+   "title": "Nervous System",
+   "subject": "Lab biologi",
+   "fit": "topic",
+   "ifp": "organ-tubuh"
+  },
+  {
+   "title": "Photosynthesis",
+   "subject": "Lab biologi",
+   "fit": "same",
+   "ifp": "bagian-tumbuhan",
+   "mode": "sort"
+  },
+  {
+   "title": "Respiratory System",
+   "subject": "Lab biologi",
+   "fit": "same",
+   "ifp": "sistem-pernapasan",
+   "mode": "order"
+  },
+  {
+   "title": "Molecular Fusion",
+   "subject": "Lab kimia",
+   "fit": "topic",
+   "ifp": "molekul-pengayaan"
+  },
+  {
+   "title": "Periodic Table",
+   "subject": "Lab kimia",
+   "fit": "same",
+   "ifp": "lambang-unsur",
+   "mode": "cards"
+  },
+  {
+   "title": "pH Lab",
+   "subject": "Lab kimia",
+   "fit": "same",
+   "ifp": "asam-basa",
+   "mode": "lab"
+  },
+  {
+   "title": "Quantum Atom",
+   "subject": "Lab kimia",
+   "fit": "topic",
+   "ifp": "molekul-pengayaan"
+  },
+  {
+   "title": "Earth Layers",
+   "subject": "Lab geologi",
+   "fit": "same",
+   "ifp": "bumi-gunung-api",
+   "mode": "order"
+  },
+  {
+   "title": "Earthquake Waves",
+   "subject": "Lab geologi",
+   "fit": "topic",
+   "ifp": "bumi-gunung-api"
+  },
+  {
+   "title": "Erosion Lab",
+   "subject": "Lab geologi",
+   "fit": "topic",
+   "ifp": "bumi-gunung-api"
+  },
+  {
+   "title": "Fossil Dating",
+   "subject": "Lab geologi",
+   "fit": "topic",
+   "ifp": "fosil-dinosaurus"
+  },
+  {
+   "title": "Geothermal",
+   "subject": "Lab geologi",
+   "fit": "topic",
+   "ifp": "energi"
+  },
+  {
+   "title": "Mineral Identifier",
+   "subject": "Lab geologi",
+   "fit": "topic",
+   "ifp": "bumi-gunung-api"
+  },
+  {
+   "title": "Pangaea Explorer",
+   "subject": "Lab geologi",
+   "fit": "topic",
+   "ifp": "bumi-gunung-api"
+  },
+  {
+   "title": "Rock Cycle",
+   "subject": "Lab geologi",
+   "fit": "same",
+   "ifp": "bumi-gunung-api",
+   "mode": "sort"
+  },
+  {
+   "title": "Soil Profile",
+   "subject": "Lab geologi",
+   "fit": "topic",
+   "ifp": "bumi-gunung-api"
+  },
+  {
+   "title": "Tectonic Plates",
+   "subject": "Lab geologi",
+   "fit": "topic",
+   "ifp": "bumi-gunung-api"
+  },
+  {
+   "title": "Volcano Simulator",
+   "subject": "Lab geologi",
+   "fit": "topic",
+   "ifp": "bumi-gunung-api"
+  },
+  {
+   "title": "Weathering Lab",
+   "subject": "Lab geologi",
+   "fit": "topic",
+   "ifp": "bumi-gunung-api"
+  },
+  {
+   "title": "Binary Converter",
+   "subject": "Lab informatika",
+   "fit": "same",
+   "ifp": "bilangan-biner",
+   "mode": "lab"
+  },
+  {
+   "title": "Circuit Builder",
+   "subject": "Lab informatika",
+   "fit": "same",
+   "ifp": "listrik-dinamis",
+   "mode": "lab"
+  },
+  {
+   "title": "Database Explorer",
+   "subject": "Lab informatika",
+   "fit": "same",
+   "ifp": "basis-data",
+   "mode": "cards"
+  },
+  {
+   "title": "Encryption Lab",
+   "subject": "Lab informatika",
+   "fit": "same",
+   "ifp": "sandi-geser",
+   "mode": "lab"
+  },
+  {
+   "title": "IP Subnet",
+   "subject": "Lab informatika",
+   "fit": "topic",
+   "ifp": "jaringan-internet"
+  },
+  {
+   "title": "LED Matrix",
+   "subject": "Lab informatika",
+   "fit": "topic",
+   "ifp": "internet-benda"
+  },
+  {
+   "title": "Logic Gates",
+   "subject": "Lab informatika",
+   "fit": "same",
+   "ifp": "gerbang-logika",
+   "mode": "lab"
+  },
+  {
+   "title": "Microcontroller",
+   "subject": "Lab informatika",
+   "fit": "same",
+   "ifp": "internet-benda",
+   "mode": "cards"
+  },
+  {
+   "title": "Network Topology",
+   "subject": "Lab informatika",
+   "fit": "topic",
+   "ifp": "jaringan-internet"
+  },
+  {
+   "title": "Neural Microchip",
+   "subject": "Lab informatika",
+   "fit": "topic",
+   "ifp": "kecerdasan-artifisial"
+  },
+  {
+   "title": "Sensor Dashboard",
+   "subject": "Lab informatika",
+   "fit": "same",
+   "ifp": "internet-benda",
+   "mode": "sort"
+  },
+  {
+   "title": "Sorting Visualizer",
+   "subject": "Lab informatika",
+   "fit": "same",
+   "ifp": "pengurutan-data",
+   "mode": "lab"
+  },
+  {
+   "title": "Anatomy",
+   "subject": "Lab IPA",
+   "fit": "same",
+   "ifp": "organ-tubuh",
+   "mode": "cards"
+  },
+  {
+   "title": "Density Lab",
+   "subject": "Lab IPA",
+   "fit": "same",
+   "ifp": "massa-jenis",
+   "mode": "lab"
+  },
+  {
+   "title": "Food Chain",
+   "subject": "Lab IPA",
+   "fit": "same",
+   "ifp": "rantai-makanan",
+   "mode": "order"
+  },
+  {
+   "title": "Heat Transfer",
+   "subject": "Lab IPA",
+   "fit": "same",
+   "ifp": "kalor",
+   "mode": "sort"
+  },
+  {
+   "title": "Light Optics",
+   "subject": "Lab IPA",
+   "fit": "same",
+   "ifp": "cahaya-cermin",
+   "mode": "lab"
+  },
+  {
+   "title": "Magnet Field",
+   "subject": "Lab IPA",
+   "fit": "topic",
+   "ifp": "kemagnetan"
+  },
+  {
+   "title": "Organs",
+   "subject": "Lab IPA",
+   "fit": "same",
+   "ifp": "organ-tubuh",
+   "mode": "cards"
+  },
+  {
+   "title": "Simple Machines",
+   "subject": "Lab IPA",
+   "fit": "same",
+   "ifp": "pesawat-sederhana",
+   "mode": "lab"
+  },
+  {
+   "title": "Solar System IPA",
+   "subject": "Lab IPA",
+   "fit": "same",
+   "ifp": "tata-surya",
+   "mode": "lab"
+  },
+  {
+   "title": "Sound Waves",
+   "subject": "Lab IPA",
+   "fit": "same",
+   "ifp": "bunyi",
+   "mode": "lab"
+  },
+  {
+   "title": "Thermometer",
+   "subject": "Lab IPA",
+   "fit": "same",
+   "ifp": "suhu-termometer",
+   "mode": "lab"
+  },
+  {
+   "title": "Water Cycle",
+   "subject": "Lab IPA",
+   "fit": "same",
+   "ifp": "siklus-air",
+   "mode": "order"
+  },
+  {
+   "title": "Weather Station",
+   "subject": "Lab IPA",
+   "fit": "topic",
+   "ifp": "cuaca-barang"
+  },
+  {
+   "title": "Calculus Intro",
+   "subject": "Lab matematika",
+   "fit": "same",
+   "ifp": "integral-pengayaan",
+   "mode": "lab"
+  },
+  {
+   "title": "Fractal Explorer",
+   "subject": "Lab matematika",
+   "fit": "same",
+   "ifp": "pola-fraktal",
+   "mode": "lab"
+  },
+  {
+   "title": "Geometry Explorer",
+   "subject": "Lab matematika",
+   "fit": "same",
+   "ifp": "bangun-ruang",
+   "mode": "cards"
+  },
+  {
+   "title": "Golden Ratio",
+   "subject": "Lab matematika",
+   "fit": "topic",
+   "ifp": "rasio-perbandingan"
+  },
+  {
+   "title": "Graph Plotter",
+   "subject": "Lab matematika",
+   "fit": "same",
+   "ifp": "grafik-garis",
+   "mode": "lab"
+  },
+  {
+   "title": "Matrix Visualizer",
+   "subject": "Lab matematika",
+   "fit": "topic",
+   "ifp": "transformasi-geometri"
+  },
+  {
+   "title": "Number Systems",
+   "subject": "Lab matematika",
+   "fit": "topic",
+   "ifp": "bilangan-biner"
+  },
+  {
+   "title": "Probability Lab",
+   "subject": "Lab matematika",
+   "fit": "same",
+   "ifp": "peluang",
+   "mode": "lab"
+  },
+  {
+   "title": "Pythagoras Lab",
+   "subject": "Lab matematika",
+   "fit": "same",
+   "ifp": "pythagoras",
+   "mode": "lab"
+  },
+  {
+   "title": "Sorting Visualizer Matematika",
+   "subject": "Lab matematika",
+   "fit": "same",
+   "ifp": "pengurutan-data",
+   "mode": "lab"
+  },
+  {
+   "title": "Statistics Lab",
+   "subject": "Lab matematika",
+   "fit": "same",
+   "ifp": "rata-rata-median",
+   "mode": "lab"
+  },
+  {
+   "title": "Trig Circle",
+   "subject": "Lab matematika",
+   "fit": "same",
+   "ifp": "trigonometri-pengayaan",
+   "mode": "lab"
+  },
+  {
+   "title": "Amber Preservation",
+   "subject": "Lab paleontologi",
+   "fit": "topic",
+   "ifp": "fosil-dinosaurus"
+  },
+  {
+   "title": "Dino Classifier",
+   "subject": "Lab paleontologi",
+   "fit": "same",
+   "ifp": "fosil-dinosaurus",
+   "mode": "cards"
+  },
+  {
+   "title": "Dinosaur Timeline",
+   "subject": "Lab paleontologi",
+   "fit": "same",
+   "ifp": "fosil-dinosaurus",
+   "mode": "order"
+  },
+  {
+   "title": "Evolution Tree",
+   "subject": "Lab paleontologi",
+   "fit": "topic",
+   "ifp": "adaptasi-evolusi"
+  },
+  {
+   "title": "Extinction Event",
+   "subject": "Lab paleontologi",
+   "fit": "topic",
+   "ifp": "fosil-dinosaurus"
+  },
+  {
+   "title": "Flying Reptiles",
+   "subject": "Lab paleontologi",
+   "fit": "topic",
+   "ifp": "fosil-dinosaurus"
+  },
+  {
+   "title": "Fossil Excavation",
+   "subject": "Lab paleontologi",
+   "fit": "topic",
+   "ifp": "fosil-dinosaurus"
+  },
+  {
+   "title": "Fossilization",
+   "subject": "Lab paleontologi",
+   "fit": "same",
+   "ifp": "fosil-dinosaurus",
+   "mode": "order"
+  },
+  {
+   "title": "Ice Age Lab",
+   "subject": "Lab paleontologi",
+   "fit": "topic",
+   "ifp": "fosil-dinosaurus"
+  },
+  {
+   "title": "Marine Reptiles",
+   "subject": "Lab paleontologi",
+   "fit": "topic",
+   "ifp": "fosil-dinosaurus"
+  },
+  {
+   "title": "Paleo Map",
+   "subject": "Lab paleontologi",
+   "fit": "topic",
+   "ifp": "fosil-dinosaurus"
+  },
+  {
+   "title": "Stratigraphy Lab",
+   "subject": "Lab paleontologi",
+   "fit": "topic",
+   "ifp": "fosil-dinosaurus"
+  },
+  {
+   "title": "Atomic Model",
+   "subject": "Lab fisika",
+   "fit": "topic",
+   "ifp": "molekul-pengayaan"
+  },
+  {
+   "title": "Capacitor Lab",
+   "subject": "Lab fisika",
+   "fit": "topic",
+   "ifp": "fisika-pengayaan"
+  },
+  {
+   "title": "Electric Field",
+   "subject": "Lab fisika",
+   "fit": "topic",
+   "ifp": "fisika-pengayaan"
+  },
+  {
+   "title": "Fluid Dynamics",
+   "subject": "Lab fisika",
+   "fit": "topic",
+   "ifp": "tekanan-zat"
+  },
+  {
+   "title": "Fusion Reactor Fisika",
+   "subject": "Lab fisika",
+   "fit": "topic",
+   "ifp": "fisika-pengayaan"
+  },
+  {
+   "title": "Gravity",
+   "subject": "Lab fisika",
+   "fit": "same",
+   "ifp": "berat-di-planet",
+   "mode": "lab"
+  },
+  {
+   "title": "Momentum Collision",
+   "subject": "Lab fisika",
+   "fit": "topic",
+   "ifp": "fisika-pengayaan"
+  },
+  {
+   "title": "Newtons Laws",
+   "subject": "Lab fisika",
+   "fit": "same",
+   "ifp": "hukum-newton",
+   "mode": "lab"
+  },
+  {
+   "title": "Pendulum",
+   "subject": "Lab fisika",
+   "fit": "same",
+   "ifp": "ayunan",
+   "mode": "lab"
+  },
+  {
+   "title": "Projectile",
+   "subject": "Lab fisika",
+   "fit": "same",
+   "ifp": "meriam-parabola",
+   "mode": "lab"
+  },
+  {
+   "title": "Relativity",
+   "subject": "Lab fisika",
+   "fit": "topic",
+   "ifp": "fisika-pengayaan"
+  },
+  {
+   "title": "Spring Oscillation",
+   "subject": "Lab fisika",
+   "fit": "same",
+   "ifp": "pegas-hooke",
+   "mode": "lab"
+  },
+  {
+   "title": "Thermodynamics",
+   "subject": "Lab fisika",
+   "fit": "topic",
+   "ifp": "fisika-pengayaan"
+  },
+  {
+   "title": "Wave Interference",
+   "subject": "Lab fisika",
+   "fit": "topic",
+   "ifp": "fisika-pengayaan"
+  },
+  {
+   "title": "Circuit Builder Robotika",
+   "subject": "Lab robotika",
+   "fit": "same",
+   "ifp": "listrik-dinamis",
+   "mode": "lab"
+  },
+  {
+   "title": "Drone Sim",
+   "subject": "Lab robotika",
+   "fit": "topic",
+   "ifp": "robot-pengantar"
+  },
+  {
+   "title": "LED Matrix Robotika",
+   "subject": "Lab robotika",
+   "fit": "topic",
+   "ifp": "internet-benda"
+  },
+  {
+   "title": "Logic Gates Robotika",
+   "subject": "Lab robotika",
+   "fit": "same",
+   "ifp": "gerbang-logika",
+   "mode": "lab"
+  },
+  {
+   "title": "Microcontroller Robotika",
+   "subject": "Lab robotika",
+   "fit": "same",
+   "ifp": "internet-benda",
+   "mode": "cards"
+  },
+  {
+   "title": "Robotic Arm",
+   "subject": "Lab robotika",
+   "fit": "topic",
+   "ifp": "internet-benda"
+  },
+  {
+   "title": "Sensor Dashboard Robotika",
+   "subject": "Lab robotika",
+   "fit": "same",
+   "ifp": "internet-benda",
+   "mode": "sort"
+  },
+  {
+   "title": "Servo Motor",
+   "subject": "Lab robotika",
+   "fit": "topic",
+   "ifp": "internet-benda"
+  }
+ ]
+}

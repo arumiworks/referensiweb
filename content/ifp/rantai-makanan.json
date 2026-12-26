@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema.json",
+  "id": "rantai-makanan",
+  "title": "Rantai makanan dan ekosistem",
+  "summary": "Ubah jumlah satu makhluk dan amati pengaruhnya pada yang lain.",
+  "subject": "ipas",
+  "grades": [
+    5,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K5-03",
+    "SIGRAK-SMP-2026-R1-IPA-K7-07"
+  ],
+  "lab": "food-web",
+  "terms": [
+    {
+      "term": "produsen",
+      "meaning": "makhluk hidup yang membuat makanan sendiri"
+    },
+    {
+      "term": "konsumen",
+      "meaning": "makhluk hidup yang memakan makhluk lain"
+    },
+    {
+      "term": "pengurai",
+      "meaning": "makhluk yang menguraikan sisa makhluk hidup"
+    },
+    {
+      "term": "herbivor",
+      "meaning": "hewan pemakan tumbuhan"
+    },
+    {
+      "term": "karnivor",
+      "meaning": "hewan pemakan daging"
+    },
+    {
+      "term": "omnivor",
+      "meaning": "hewan pemakan tumbuhan dan daging"
+    },
+    {
+      "term": "habitat",
+      "meaning": "tempat hidup makhluk hidup"
+    },
+    {
+      "term": "populasi",
+      "meaning": "kumpulan makhluk sejenis di satu tempat"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Herbivor",
+      "items": [
+        "sapi",
+        "kambing",
+        "belalang",
+        "kelinci"
+      ]
+    },
+    {
+      "name": "Karnivor",
+      "items": [
+        "elang",
+        "ular",
+        "harimau",
+        "buaya"
+      ]
+    },
+    {
+      "name": "Omnivor",
+      "items": [
+        "ayam",
+        "tikus",
+        "manusia",
+        "beruang madu"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Rantai makanan di sawah",
+      "steps": [
+        "padi",
+        "belalang",
+        "katak",
+        "ular",
+        "elang"
+      ]
+    },
+    {
+      "title": "Rantai makanan di laut",
+      "steps": [
+        "fitoplankton",
+        "zooplankton",
+        "ikan kecil",
+        "ikan besar",
+        "hiu"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema.json",
+  "id": "fase-bulan",
+  "title": "Fase Bulan",
+  "summary": "Putar Bulan mengelilingi Bumi dan lihat bentuk terangnya berubah.",
+  "subject": "ipas",
+  "grades": [
+    6,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K6-06",
+    "SIGRAK-SMP-2026-R1-IPA-K9-08"
+  ],
+  "lab": "moon",
+  "sequences": [
+    {
+      "title": "Fase Bulan mulai dari Bulan baru",
+      "steps": [
+        "Bulan baru",
+        "sabit awal",
+        "kuartal pertama",
+        "cembung awal",
+        "purnama",
+        "cembung akhir",
+        "kuartal akhir",
+        "sabit akhir"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Bulan tampak bercahaya karena",
+      "options": [
+        "memantulkan cahaya Matahari",
+        "memancarkan cahaya sendiri",
+        "terbakar",
+        "dekat dengan Bumi"
+      ]
+    },
+    {
+      "q": "Lama satu putaran fase Bulan kira-kira",
+      "options": [
+        "29,5 hari",
+        "7 hari",
+        "24 jam",
+        "365 hari"
+      ]
+    },
+    {
+      "q": "Saat purnama, posisi Bumi berada",
+      "options": [
+        "di antara Matahari dan Bulan",
+        "di belakang Bulan",
+        "di samping Matahari",
+        "paling jauh dari Matahari"
+      ]
+    },
+    {
+      "q": "Fase Bulan digunakan untuk menyusun kalender",
+      "options": [
+        "Hijriah",
+        "Masehi",
+        "Julian",
+        "surya"
+      ]
+    },
+    {
+      "q": "Bagian Bulan yang disinari Matahari setiap saat",
+      "options": [
+        "setengahnya",
+        "seluruhnya",
+        "seperempatnya",
+        "tidak ada"
+      ]
+    },
+    {
+      "q": "Bulan baru terjadi ketika sisi yang terang",
+      "options": [
+        "membelakangi Bumi",
+        "menghadap Bumi",
+        "setengah terlihat",
+        "berwarna merah"
+      ]
+    }
+  ],
+  "status": "draft"
+}

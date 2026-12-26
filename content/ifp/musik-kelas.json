@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema.json",
+  "id": "musik-kelas",
+  "title": "Studio musik kelas",
+  "summary": "Susun pola ketukan dan mainkan nada bersama.",
+  "subject": "seni",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MUS-K1-03",
+    "SIGRAK-SD-2026-R1-SM-K4-02",
+    "SIGRAK-SD-2026-R1-SM-K4-03",
+    "SIGRAK-SD-2026-R1-SMU-K5-02",
+    "SIGRAK-SMP-2026-R1-SB-MUS-K8-05"
+  ],
+  "tool": "music",
+  "terms": [
+    {
+      "term": "tempo",
+      "meaning": "cepat lambatnya lagu"
+    },
+    {
+      "term": "melodi",
+      "meaning": "rangkaian nada"
+    },
+    {
+      "term": "ritme",
+      "meaning": "pola panjang pendek bunyi"
+    },
+    {
+      "term": "dinamika",
+      "meaning": "keras lembutnya bunyi"
+    },
+    {
+      "term": "harmoni",
+      "meaning": "paduan beberapa nada bersamaan"
+    },
+    {
+      "term": "akor",
+      "meaning": "tiga nada atau lebih yang dibunyikan bersama"
+    },
+    {
+      "term": "birama",
+      "meaning": "kelompok ketukan yang berulang"
+    },
+    {
+      "term": "forte",
+      "meaning": "dimainkan keras"
+    },
+    {
+      "term": "piano",
+      "meaning": "dimainkan lembut"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Tempo lambat",
+      "items": [
+        "largo",
+        "adagio",
+        "lento"
+      ]
+    },
+    {
+      "name": "Tempo cepat",
+      "items": [
+        "allegro",
+        "presto",
+        "vivace"
+      ]
+    }
+  ],
+  "status": "draft"
+}

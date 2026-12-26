@@ -1,0 +1,315 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 180
+    },
+    "subject": {
+      "type": "string",
+      "enum": [
+        "matematika",
+        "bahasa-indonesia",
+        "ipas",
+        "ipa",
+        "ips",
+        "bahasa-inggris",
+        "pancasila",
+        "pai",
+        "bahasa-arab",
+        "informatika",
+        "kka",
+        "pjok",
+        "seni",
+        "umum"
+      ]
+    },
+    "grades": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 12
+      }
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "terms": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "term": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 48
+          },
+          "meaning": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 150
+          }
+        },
+        "required": [
+          "term",
+          "meaning"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "questions": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 220
+          },
+          "options": {
+            "minItems": 2,
+            "maxItems": 4,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 90
+            }
+          }
+        },
+        "required": [
+          "q",
+          "options"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "groups": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "set": {
+            "default": 1,
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9007199254740991
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          },
+          "items": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 48
+            }
+          }
+        },
+        "required": [
+          "name",
+          "items"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "sequences": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 90
+          },
+          "steps": {
+            "minItems": 3,
+            "maxItems": 9,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 130
+            }
+          }
+        },
+        "required": [
+          "title",
+          "steps"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "generator": {
+      "type": "string",
+      "enum": [
+        "count-10",
+        "compare-20",
+        "add-10",
+        "sub-10",
+        "addsub-20",
+        "addsub-100",
+        "addsub-10000",
+        "place-value",
+        "multiply",
+        "divide",
+        "mixed",
+        "pattern",
+        "nth-term",
+        "money",
+        "time",
+        "fraction-equal",
+        "fraction-add",
+        "decimal",
+        "percent",
+        "discount",
+        "interest",
+        "integers",
+        "integer-multiply",
+        "gcd-lcm",
+        "perimeter-area",
+        "triangle-area",
+        "volume",
+        "solids",
+        "circle",
+        "angle",
+        "triangle-angle",
+        "ratio",
+        "scale",
+        "speed",
+        "algebra-simplify",
+        "linear",
+        "inequality",
+        "system",
+        "function",
+        "slope",
+        "powers",
+        "scientific",
+        "triples",
+        "average",
+        "probability",
+        "binary",
+        "temperature",
+        "density",
+        "ohm"
+      ]
+    },
+    "lab": {
+      "type": "string",
+      "enum": [
+        "circuit",
+        "projectile",
+        "ph",
+        "density",
+        "moon",
+        "planets",
+        "pendulum",
+        "sound",
+        "mirror",
+        "pressure",
+        "thermometer",
+        "dice",
+        "stats",
+        "pythagoras",
+        "line-graph",
+        "transform",
+        "area",
+        "cuboid",
+        "angle",
+        "number-line",
+        "fraction",
+        "binary",
+        "logic",
+        "sorting",
+        "lever",
+        "spring",
+        "force",
+        "color-mix",
+        "matter",
+        "food-web",
+        "weight",
+        "map-scale",
+        "cipher",
+        "percent",
+        "riemann",
+        "trig",
+        "recipe",
+        "zakat",
+        "fractal",
+        "eclipse"
+      ]
+    },
+    "tool": {
+      "type": "string",
+      "enum": [
+        "clock",
+        "balance",
+        "robot",
+        "shop",
+        "slide",
+        "one-stroke",
+        "pipes",
+        "congklak",
+        "ships",
+        "trace",
+        "music",
+        "wheel",
+        "odd-one",
+        "doodle"
+      ]
+    },
+    "note": {
+      "type": "string",
+      "maxLength": 240
+    },
+    "status": {
+      "default": "draft",
+      "type": "string",
+      "enum": [
+        "draft",
+        "reviewed"
+      ]
+    },
+    "reviewer": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "summary",
+    "subject",
+    "grades",
+    "topics"
+  ],
+  "additionalProperties": false
+}

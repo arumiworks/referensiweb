@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema.json",
+  "id": "kalor",
+  "title": "Kalor dan perpindahannya",
+  "summary": "Bedakan konduksi, konveksi, dan radiasi dari contoh di dapur.",
+  "subject": "ipa",
+  "grades": [
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K7-04"
+  ],
+  "terms": [
+    {
+      "term": "konduksi",
+      "meaning": "perpindahan kalor melalui zat tanpa disertai perpindahan partikelnya"
+    },
+    {
+      "term": "konveksi",
+      "meaning": "perpindahan kalor bersama aliran zat cair atau gas"
+    },
+    {
+      "term": "radiasi",
+      "meaning": "perpindahan kalor tanpa zat perantara"
+    },
+    {
+      "term": "konduktor",
+      "meaning": "bahan yang mudah menghantarkan panas"
+    },
+    {
+      "term": "isolator",
+      "meaning": "bahan yang sulit menghantarkan panas"
+    },
+    {
+      "term": "kalor",
+      "meaning": "energi panas yang berpindah dari suhu tinggi ke suhu rendah"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Konduksi",
+      "items": [
+        "sendok panas di teh",
+        "setrika menyentuh baju",
+        "wajan di atas kompor"
+      ]
+    },
+    {
+      "name": "Konveksi",
+      "items": [
+        "air mendidih",
+        "angin laut",
+        "asap naik di cerobong"
+      ]
+    },
+    {
+      "name": "Radiasi",
+      "items": [
+        "hangat di dekat api unggun",
+        "panas Matahari ke Bumi",
+        "lampu menetaskan telur"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "../schema.json",
+  "id": "tekanan-zat",
+  "title": "Tekanan zat",
+  "summary": "Ubah gaya dan luas alas, lihat seberapa dalam balok menekan pasir.",
+  "subject": "ipa",
+  "grades": [
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K8-06"
+  ],
+  "lab": "pressure",
+  "questions": [
+    {
+      "q": "Rumus tekanan",
+      "options": [
+        "gaya : luas",
+        "gaya × luas",
+        "massa × volume",
+        "luas : gaya"
+      ]
+    },
+    {
+      "q": "Pisau diasah supaya",
+      "options": [
+        "luas sentuh kecil dan tekanan besar",
+        "berat bertambah",
+        "tekanan kecil",
+        "gaya hilang"
+      ]
+    },
+    {
+      "q": "Gaya 100 N pada luas 2 m². Tekanannya",
+      "options": [
+        "50 Pa",
+        "200 Pa",
+        "102 Pa",
+        "98 Pa"
+      ]
+    },
+    {
+      "q": "Tekanan air makin dalam makin",
+      "options": [
+        "besar",
+        "kecil",
+        "tetap",
+        "hilang"
+      ]
+    },
+    {
+      "q": "Dongkrak hidrolik memakai hukum",
+      "options": [
+        "Pascal",
+        "Newton",
+        "Ohm",
+        "Kepler"
+      ]
+    },
+    {
+      "q": "Kapal baja terapung karena",
+      "options": [
+        "gaya apung menyeimbangkan beratnya",
+        "airnya asin",
+        "catnya licin",
+        "mesinnya kuat"
+      ]
+    },
+    {
+      "q": "Kaki bebek lebar supaya",
+      "options": [
+        "tidak mudah amblas di lumpur",
+        "berjalan cepat",
+        "mudah terbang",
+        "tahan dingin"
+      ]
+    }
+  ],
+  "status": "draft"
+}

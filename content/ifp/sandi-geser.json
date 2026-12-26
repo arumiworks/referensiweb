@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema.json",
+  "id": "sandi-geser",
+  "title": "Sandi geser",
+  "summary": "Geser alfabet untuk menyandikan dan memecahkan pesan.",
+  "subject": "informatika",
+  "grades": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K9-05",
+    "SIGRAK-SD-2026-R1-KKA-K6-01"
+  ],
+  "lab": "cipher",
+  "questions": [
+    {
+      "q": "\"BUKU\" digeser 1 huruf menjadi",
+      "options": [
+        "CVLV",
+        "ATJT",
+        "KUBU",
+        "DWMW"
+      ]
+    },
+    {
+      "q": "Kunci geser 3. Huruf A menjadi",
+      "options": [
+        "D",
+        "C",
+        "X",
+        "B"
+      ]
+    },
+    {
+      "q": "Mengembalikan pesan sandi ke pesan asli disebut",
+      "options": [
+        "dekripsi",
+        "enkripsi",
+        "kompresi",
+        "instalasi"
+      ]
+    },
+    {
+      "q": "Sandi geser mudah dipecahkan karena",
+      "options": [
+        "hanya ada 25 kemungkinan kunci",
+        "tidak punya kunci",
+        "memakai angka",
+        "hurufnya hilang"
+      ]
+    },
+    {
+      "q": "Mengubah pesan menjadi sandi disebut",
+      "options": [
+        "enkripsi",
+        "dekripsi",
+        "duplikasi",
+        "presentasi"
+      ]
+    },
+    {
+      "q": "\"DQDN\" dengan kunci 3 adalah",
+      "options": [
+        "ANAK",
+        "AKAN",
+        "BABA",
+        "IKAN"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema.json",
+  "id": "daily-routine",
+  "title": "My busy day",
+  "summary": "Ceritakan kegiatan harian dari pagi sampai malam.",
+  "subject": "bahasa-inggris",
+  "grades": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIG-K4-01",
+    "SIGRAK-SD-2026-R1-BIG-K4-06",
+    "SIGRAK-SD-2026-R1-BIG-K3-03"
+  ],
+  "sequences": [
+    {
+      "title": "A school day",
+      "steps": [
+        "wake up",
+        "take a bath",
+        "have breakfast",
+        "go to school",
+        "do homework",
+        "go to bed"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "I … breakfast at six o'clock.",
+      "options": [
+        "have",
+        "has",
+        "having",
+        "had been"
+      ]
+    },
+    {
+      "q": "She … to school by bicycle.",
+      "options": [
+        "goes",
+        "go",
+        "going",
+        "gone"
+      ]
+    },
+    {
+      "q": "What time do you get up?",
+      "options": [
+        "At five thirty.",
+        "In the kitchen.",
+        "With my mother.",
+        "By bus."
+      ]
+    },
+    {
+      "q": "My father … coffee every morning.",
+      "options": [
+        "drinks",
+        "drink",
+        "drinking",
+        "drank tomorrow"
+      ]
+    },
+    {
+      "q": "07.15 in English",
+      "options": [
+        "a quarter past seven",
+        "half past seven",
+        "a quarter to seven",
+        "seven o'clock"
+      ]
+    },
+    {
+      "q": "I brush my … before bed.",
+      "options": [
+        "teeth",
+        "hair band",
+        "shoes",
+        "bag"
+      ]
+    }
+  ],
+  "status": "draft"
+}

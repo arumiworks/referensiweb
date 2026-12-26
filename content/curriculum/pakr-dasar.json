@@ -1,0 +1,1113 @@
+{
+ "code": "PAKR",
+ "name": "Pendidikan Agama Kristen dan Budi Pekerti",
+ "kind": "wajib",
+ "levels": [
+  "sd"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K1-01",
+   "subject": "PAKR",
+   "grade": 1,
+   "semester": 1,
+   "title": "Aku Ciptaan Allah yang Istimewa",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menyebutkan bahwa dirinya diciptakan oleh Allah.",
+    "Murid mampu menceritakan keistimewaan dirinya sebagai ciptaan Allah.",
+    "Murid mampu mengungkapkan syukur atas dirinya melalui doa dan nyanyian."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K1-02",
+   "subject": "PAKR",
+   "grade": 1,
+   "semester": 1,
+   "title": "Allah Memelihara Aku melalui Keluarga",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menyebutkan anggota keluarga sebagai pemberian Allah.",
+    "Murid mampu menceritakan cara keluarga merawat dirinya.",
+    "Murid mampu menunjukkan sikap berterima kasih kepada keluarga."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K1-03",
+   "subject": "PAKR",
+   "grade": 1,
+   "semester": 1,
+   "title": "Aku Bertumbuh dan Berkembang",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menceritakan pertumbuhan dirinya sejak bayi.",
+    "Murid mampu menyebutkan kemampuan yang bertambah seiring pertumbuhannya.",
+    "Murid mampu menunjukkan cara merawat diri agar bertumbuh sehat."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K1-04",
+   "subject": "PAKR",
+   "grade": 1,
+   "semester": 1,
+   "title": "Berbuat Baik di Rumah",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menjelaskan arti kebaikan dengan bahasanya sendiri.",
+    "Murid mampu menunjukkan sikap ramah dan sopan kepada anggota keluarga."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K1-05",
+   "subject": "PAKR",
+   "grade": 1,
+   "semester": 1,
+   "title": "Alam Ciptaan Allah di Sekitarku",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menyebutkan contoh ciptaan Allah di sekitarnya.",
+    "Murid mampu mengungkapkan syukur atas alam ciptaan Allah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-07"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K1-06",
+   "subject": "PAKR",
+   "grade": 1,
+   "semester": 2,
+   "title": "Ramah dan Sopan di Sekolah",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menyebutkan contoh sikap ramah dan sopan di sekolah.",
+    "Murid mampu menunjukkan sikap ramah dan sopan kepada guru dan teman.",
+    "Murid mampu menjelaskan alasan orang Kristen berbuat baik kepada sesama."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K1-07",
+   "subject": "PAKR",
+   "grade": 1,
+   "semester": 2,
+   "title": "Gereja Tempat Berkumpul dan Beribadah",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan gereja sebagai tempat umat berkumpul dan beribadah.",
+    "Murid mampu menyebutkan kegiatan di gereja.",
+    "Murid mampu menunjukkan sikap tertib saat beribadah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K1-08",
+   "subject": "PAKR",
+   "grade": 1,
+   "semester": 2,
+   "title": "Berdoa dan Memuji Tuhan",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan bahwa berdoa dan memuji Tuhan adalah kewajiban orang percaya.",
+    "Murid mampu mengucapkan doa sederhana.",
+    "Murid mampu menyanyikan pujian dengan sikap yang baik."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K1-09",
+   "subject": "PAKR",
+   "grade": 1,
+   "semester": 2,
+   "title": "Teman-temanku Beragam Suku",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menyebutkan keragaman suku teman-temannya.",
+    "Murid mampu menjelaskan bahwa keragaman suku adalah anugerah Allah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-06"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K1-10",
+   "subject": "PAKR",
+   "grade": 1,
+   "semester": 2,
+   "title": "Merawat Alam di Rumah dan di Sekolah",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menyebutkan cara memelihara lingkungan di rumah dan di sekolah.",
+    "Murid mampu melakukan kegiatan sederhana merawat lingkungan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-08"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K2-01",
+   "subject": "PAKR",
+   "grade": 2,
+   "semester": 1,
+   "title": "Allah Menciptakan Aku dan Lingkungan Terdekatku",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan bahwa Allah menciptakan dirinya dan orang-orang di sekitarnya.",
+    "Murid mampu menceritakan interaksinya dengan lingkungan terdekat.",
+    "Murid mampu menunjukkan sikap menghargai orang di sekitarnya sebagai ciptaan Allah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K2-02",
+   "subject": "PAKR",
+   "grade": 2,
+   "semester": 1,
+   "title": "Allah Memelihara Aku Setiap Hari",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menyebutkan bentuk pemeliharaan Allah dalam hidupnya setiap hari.",
+    "Murid mampu menceritakan pemeliharaan Allah melalui keluarga.",
+    "Murid mampu menunjukkan rasa syukur atas pemeliharaan Allah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K2-03",
+   "subject": "PAKR",
+   "grade": 2,
+   "semester": 1,
+   "title": "Aku Bertumbuh bersama Orang Lain",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan bahwa ia bertumbuh dengan bantuan orang lain.",
+    "Murid mampu menyebutkan peran orang lain dalam pertumbuhannya.",
+    "Murid mampu menunjukkan sikap menghargai orang yang membantunya."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K2-04",
+   "subject": "PAKR",
+   "grade": 2,
+   "semester": 1,
+   "title": "Berbuat Baik kepada Sesama",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menyebutkan contoh perbuatan baik kepada sesama.",
+    "Murid mampu mempraktikkan perbuatan baik di rumah dan di sekolah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K2-05",
+   "subject": "PAKR",
+   "grade": 2,
+   "semester": 1,
+   "title": "Indonesia Kaya Suku Bangsa",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menyebutkan beberapa suku bangsa di Indonesia.",
+    "Murid mampu menjelaskan bahwa keragaman suku bangsa adalah anugerah Allah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-06"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K2-06",
+   "subject": "PAKR",
+   "grade": 2,
+   "semester": 2,
+   "title": "Mengenal Gerejaku",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menceritakan bagaimana gereja ada sebagai persekutuan orang percaya.",
+    "Murid mampu menyebutkan orang-orang yang melayani di gereja.",
+    "Murid mampu menunjukkan sikap menghormati gereja."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K2-07",
+   "subject": "PAKR",
+   "grade": 2,
+   "semester": 2,
+   "title": "Doa dan Pujian dalam Hidupku",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan arti doa dan pujian.",
+    "Murid mampu menyusun doa sederhana dengan kata-katanya sendiri.",
+    "Murid mampu membiasakan diri berdoa setiap hari."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K2-08",
+   "subject": "PAKR",
+   "grade": 2,
+   "semester": 2,
+   "title": "Sopan Santun dalam Pergaulan",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menyebutkan contoh sopan santun dalam pergaulan.",
+    "Murid mampu mempraktikkan kata tolong, maaf, dan terima kasih.",
+    "Murid mampu menunjukkan sikap ramah kepada orang yang lebih tua."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K2-09",
+   "subject": "PAKR",
+   "grade": 2,
+   "semester": 2,
+   "title": "Allah Menciptakan Alam dengan Baik",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menceritakan kisah penciptaan alam secara sederhana.",
+    "Murid mampu menyebutkan bahwa semua ciptaan Allah baik adanya."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-07"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K2-10",
+   "subject": "PAKR",
+   "grade": 2,
+   "semester": 2,
+   "title": "Alam Rusak jika Tidak Dirawat",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menyebutkan akibat lingkungan yang tidak dirawat.",
+    "Murid mampu melakukan tindakan sederhana untuk merawat alam."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-A-08"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K3-01",
+   "subject": "PAKR",
+   "grade": 3,
+   "semester": 1,
+   "title": "Allah Menciptakan Flora dan Fauna",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan bahwa Allah menciptakan tumbuhan dan hewan.",
+    "Murid mampu menyebutkan manfaat flora dan fauna bagi manusia.",
+    "Murid mampu menunjukkan sikap menyayangi tumbuhan dan hewan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K3-02",
+   "subject": "PAKR",
+   "grade": 3,
+   "semester": 1,
+   "title": "Allah Menciptakan Laki-laki dan Perempuan",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan bahwa Allah menciptakan laki-laki dan perempuan.",
+    "Murid mampu menyebutkan bahwa laki-laki dan perempuan sama berharga di mata Allah.",
+    "Murid mampu menunjukkan sikap saling menghargai antara anak laki-laki dan perempuan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K3-03",
+   "subject": "PAKR",
+   "grade": 3,
+   "semester": 1,
+   "title": "Allah Memelihara melalui Orang-orang di Sekitarku",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menyebutkan orang-orang yang dipakai Allah untuk memelihara dirinya.",
+    "Murid mampu menceritakan pengalaman ditolong orang lain.",
+    "Murid mampu menunjukkan rasa terima kasih kepada orang-orang di sekitarnya."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K3-04",
+   "subject": "PAKR",
+   "grade": 3,
+   "semester": 1,
+   "title": "Aku Makhluk Individu dan Sosial",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menjelaskan dirinya sebagai makhluk individu dan makhluk sosial.",
+    "Murid mampu menunjukkan sikap bergaul dan bekerja sama dengan orang lain."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K3-05",
+   "subject": "PAKR",
+   "grade": 3,
+   "semester": 1,
+   "title": "Disiplin di Rumah",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menjelaskan arti disiplin.",
+    "Murid mampu menerapkan sikap disiplin di rumah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-06"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K3-06",
+   "subject": "PAKR",
+   "grade": 3,
+   "semester": 2,
+   "title": "Allah Penyelamat Umat-Nya",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menceritakan kisah Allah menyelamatkan umat-Nya dalam Alkitab.",
+    "Murid mampu menjelaskan bahwa Allah adalah penyelamat.",
+    "Murid mampu mengungkapkan syukur atas penyelamatan Allah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K3-07",
+   "subject": "PAKR",
+   "grade": 3,
+   "semester": 2,
+   "title": "Gereja Bersekutu",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan tugas gereja untuk bersekutu.",
+    "Murid mampu menyebutkan bentuk persekutuan di gereja.",
+    "Murid mampu ikut serta dalam persekutuan dengan sikap yang baik."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-07"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K3-08",
+   "subject": "PAKR",
+   "grade": 3,
+   "semester": 2,
+   "title": "Keragaman Budaya Anugerah Allah",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menyebutkan keragaman budaya di sekitarnya.",
+    "Murid mampu menjelaskan bahwa keragaman budaya adalah anugerah Allah.",
+    "Murid mampu menunjukkan sikap menghargai budaya orang lain."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-08"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K3-09",
+   "subject": "PAKR",
+   "grade": 3,
+   "semester": 2,
+   "title": "Allah Hadir dalam Fenomena Alam",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menyebutkan contoh fenomena alam.",
+    "Murid mampu menjelaskan kehadiran Allah melalui fenomena alam."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-09"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K3-10",
+   "subject": "PAKR",
+   "grade": 3,
+   "semester": 2,
+   "title": "Memelihara Lingkungan Sekitarku",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menyebutkan upaya memelihara lingkungan sekitar.",
+    "Murid mampu melakukan upaya sederhana memelihara lingkungan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-10"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K4-01",
+   "subject": "PAKR",
+   "grade": 4,
+   "semester": 1,
+   "title": "Mengenal Allah Pembaru",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan arti Allah pembaru.",
+    "Murid mampu menceritakan kisah tokoh Alkitab yang hidupnya diperbarui Allah.",
+    "Murid mampu menyebutkan perubahan baik yang dapat ia lakukan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K4-02",
+   "subject": "PAKR",
+   "grade": 4,
+   "semester": 1,
+   "title": "Bekerja Sama dengan Teman, Saudara, dan Orang Tua",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan pentingnya bekerja sama.",
+    "Murid mampu menyebutkan contoh kerja sama di rumah dan di sekolah.",
+    "Murid mampu mempraktikkan kerja sama dengan orang lain."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K4-03",
+   "subject": "PAKR",
+   "grade": 4,
+   "semester": 1,
+   "title": "Disiplin di Sekolah",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menyebutkan contoh sikap disiplin di sekolah.",
+    "Murid mampu menjelaskan manfaat disiplin bagi diri dan orang lain.",
+    "Murid mampu menerapkan sikap disiplin di sekolah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-06"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K4-04",
+   "subject": "PAKR",
+   "grade": 4,
+   "semester": 1,
+   "title": "Yesus Sang Penyelamat",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menceritakan kelahiran Yesus sebagai penyelamat.",
+    "Murid mampu menjelaskan arti Natal bagi orang percaya."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K4-05",
+   "subject": "PAKR",
+   "grade": 4,
+   "semester": 1,
+   "title": "Bersyukur atas Pemeliharaan Allah",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menyebutkan bentuk pemeliharaan Allah dalam hidupnya.",
+    "Murid mampu mengungkapkan syukur atas pemeliharaan Allah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K4-06",
+   "subject": "PAKR",
+   "grade": 4,
+   "semester": 2,
+   "title": "Gereja Bersaksi dan Melayani",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan tugas gereja untuk bersaksi dan melayani.",
+    "Murid mampu menyebutkan contoh pelayanan gereja.",
+    "Murid mampu memberi contoh bersaksi melalui perbuatan baik."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-07"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K4-07",
+   "subject": "PAKR",
+   "grade": 4,
+   "semester": 2,
+   "title": "Keragaman Agama Anugerah Allah",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menyebutkan agama-agama yang ada di Indonesia.",
+    "Murid mampu menjelaskan bahwa keragaman agama adalah bagian dari anugerah Allah yang patut disyukuri.",
+    "Murid mampu menunjukkan sikap menghormati teman yang berbeda agama."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-08"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K4-08",
+   "subject": "PAKR",
+   "grade": 4,
+   "semester": 2,
+   "title": "Belajar dari Fenomena Alam",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan beberapa fenomena alam dan manfaatnya.",
+    "Murid mampu menceritakan kehadiran Allah melalui fenomena alam.",
+    "Murid mampu mengungkapkan kekaguman kepada Allah melalui doa atau karya."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-09"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K4-09",
+   "subject": "PAKR",
+   "grade": 4,
+   "semester": 2,
+   "title": "Upaya Memelihara Alam",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menyebutkan upaya memelihara alam dan lingkungan.",
+    "Murid mampu merencanakan kegiatan sederhana memelihara lingkungan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-10"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K4-10",
+   "subject": "PAKR",
+   "grade": 4,
+   "semester": 2,
+   "title": "Aku Ikut Melayani",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menyebutkan bentuk pelayanan yang dapat dilakukan anak.",
+    "Murid mampu menunjukkan kesediaan melayani di rumah, sekolah, dan gereja."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-B-07"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K5-01",
+   "subject": "PAKR",
+   "grade": 5,
+   "semester": 1,
+   "title": "Allah Berkarya melalui Keluarga",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan keluarga sebagai karya Allah.",
+    "Murid mampu menyebutkan peran anggota keluarga.",
+    "Murid mampu menunjukkan sikap menghargai keluarga."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K5-02",
+   "subject": "PAKR",
+   "grade": 5,
+   "semester": 1,
+   "title": "Allah Berkarya melalui Sekolah dan Masyarakat",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan sekolah dan masyarakat sebagai tempat Allah berkarya.",
+    "Murid mampu menyebutkan peran sekolah dan masyarakat bagi dirinya.",
+    "Murid mampu menunjukkan keterlibatan dalam kegiatan sekolah dan masyarakat."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K5-03",
+   "subject": "PAKR",
+   "grade": 5,
+   "semester": 1,
+   "title": "Allah Memelihara Semua Orang",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan bahwa Allah memelihara seluruh umat manusia.",
+    "Murid mampu menyebutkan bentuk pemeliharaan Allah bagi mereka yang berkebutuhan khusus.",
+    "Murid mampu menunjukkan sikap peduli kepada teman berkebutuhan khusus."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K5-04",
+   "subject": "PAKR",
+   "grade": 5,
+   "semester": 1,
+   "title": "Manusia Makhluk Terbatas",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menjelaskan keterbatasan manusia.",
+    "Murid mampu menjelaskan bahwa manusia memerlukan pertolongan Allah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K5-05",
+   "subject": "PAKR",
+   "grade": 5,
+   "semester": 1,
+   "title": "Buah Roh dalam Hidupku",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menyebutkan buah Roh.",
+    "Murid mampu memberi contoh buah Roh dalam kehidupan sehari-hari."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-06"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K5-06",
+   "subject": "PAKR",
+   "grade": 5,
+   "semester": 2,
+   "title": "Manusia Jatuh dalam Dosa",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menceritakan kisah manusia jatuh dalam dosa.",
+    "Murid mampu menjelaskan akibat dosa bagi manusia.",
+    "Murid mampu menjelaskan bahwa manusia memerlukan keselamatan dari Allah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K5-07",
+   "subject": "PAKR",
+   "grade": 5,
+   "semester": 2,
+   "title": "Keselamatan melalui Yesus Kristus",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan bahwa Allah menyelamatkan manusia melalui Yesus Kristus.",
+    "Murid mampu menceritakan kisah kematian dan kebangkitan Yesus.",
+    "Murid mampu mengungkapkan syukur atas keselamatan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K5-08",
+   "subject": "PAKR",
+   "grade": 5,
+   "semester": 2,
+   "title": "Melayani Sesama sebagai Tanggung Jawab Orang Beriman",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan pelayanan kepada sesama sebagai tanggung jawab orang beriman.",
+    "Murid mampu menyebutkan contoh pelayanan dalam kehidupan.",
+    "Murid mampu merencanakan tindakan pelayanan sederhana."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-07"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K5-09",
+   "subject": "PAKR",
+   "grade": 5,
+   "semester": 2,
+   "title": "Hidup Rukun dalam Masyarakat Majemuk",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menjelaskan arti hidup rukun dan toleransi.",
+    "Murid mampu menunjukkan sikap toleran dalam masyarakat majemuk."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-08"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K5-10",
+   "subject": "PAKR",
+   "grade": 5,
+   "semester": 2,
+   "title": "Allah Hadir melalui Alam Ciptaan",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menjelaskan kehadiran Allah melalui alam ciptaan.",
+    "Murid mampu mengungkapkan pujian kepada Allah atas alam ciptaan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-09"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K6-01",
+   "subject": "PAKR",
+   "grade": 6,
+   "semester": 1,
+   "title": "Allah Membarui Hidup Manusia",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan bahwa Allah membarui hidup manusia.",
+    "Murid mampu menceritakan kisah tokoh Alkitab yang hidupnya diperbarui.",
+    "Murid mampu menyebutkan sikap hidup baru yang dapat ia lakukan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K6-02",
+   "subject": "PAKR",
+   "grade": 6,
+   "semester": 1,
+   "title": "Buah Roh dalam Interaksi dengan Sesama",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan wujud buah Roh dalam pergaulan.",
+    "Murid mampu menunjukkan buah Roh dalam interaksi antarsesama.",
+    "Murid mampu mengevaluasi sikapnya berdasarkan buah Roh."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-06"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K6-03",
+   "subject": "PAKR",
+   "grade": 6,
+   "semester": 1,
+   "title": "Toleransi tanpa Membeda-bedakan",
+   "hours": 12,
+   "goals": [
+    "Murid mampu menjelaskan sikap tolong-menolong tanpa membeda-bedakan suku, agama, ras, dan golongan.",
+    "Murid mampu menyebutkan contoh toleransi dalam masyarakat.",
+    "Murid mampu menunjukkan sikap toleran kepada sesama."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-08"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K6-04",
+   "subject": "PAKR",
+   "grade": 6,
+   "semester": 1,
+   "title": "Tanggung Jawab Orang Beriman Memelihara Alam",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menjelaskan tanggung jawab orang beriman dalam memelihara alam.",
+    "Murid mampu menyebutkan tindakan nyata memelihara lingkungan hidup."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-10"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K6-05",
+   "subject": "PAKR",
+   "grade": 6,
+   "semester": 1,
+   "title": "Membutuhkan Pertolongan Allah",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menjelaskan bahwa manusia terbatas dan membutuhkan pertolongan Allah.",
+    "Murid mampu menunjukkan sikap berserah kepada Allah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-05"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K6-06",
+   "subject": "PAKR",
+   "grade": 6,
+   "semester": 2,
+   "title": "Berbela Rasa dan Tolong-menolong",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menjelaskan arti berbela rasa.",
+    "Murid mampu menunjukkan sikap tolong-menolong sebagai pelayanan kepada sesama."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-07"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K6-07",
+   "subject": "PAKR",
+   "grade": 6,
+   "semester": 2,
+   "title": "Bersahabat dengan Semua Orang",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menjelaskan pentingnya bersahabat dengan semua orang.",
+    "Murid mampu menunjukkan sikap bersahabat dalam masyarakat majemuk."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-08"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K6-08",
+   "subject": "PAKR",
+   "grade": 6,
+   "semester": 2,
+   "title": "Hidup Ugahari dan Menjaga Lingkungan",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menjelaskan arti hidup ugahari.",
+    "Murid mampu menerapkan sikap hidup ugahari untuk menjaga lingkungan."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-10"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K6-09",
+   "subject": "PAKR",
+   "grade": 6,
+   "semester": 2,
+   "title": "Pemeliharaan Allah dalam Hidupku",
+   "hours": 9,
+   "goals": [
+    "Murid mampu menceritakan pengalaman pemeliharaan Allah dalam hidupnya.",
+    "Murid mampu mengungkapkan syukur atas pemeliharaan Allah."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PAKR-K6-10",
+   "subject": "PAKR",
+   "grade": 6,
+   "semester": 2,
+   "title": "Hidup Baru yang Berbuah",
+   "hours": 6,
+   "goals": [
+    "Murid mampu menjelaskan bahwa hidup yang diperbarui menghasilkan buah Roh.",
+    "Murid mampu menyusun komitmen hidup baru."
+   ],
+   "outcomes": [
+    "CP-PABP-BKPDM-020-2026-PAKR-C-04"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-A-01",
+   "phase": "A",
+   "element": "Allah Berkarya",
+   "text": "Murid memahami Allah menciptakan dirinya sebagai pribadi yang istimewa dan membangun interaksi dengan lingkungan terdekat."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-A-02",
+   "phase": "A",
+   "element": "Allah Berkarya",
+   "text": "Murid memahami pemeliharaan Allah pada dirinya melalui kehadiran keluarga."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-A-03",
+   "phase": "A",
+   "element": "Manusia dan Nilai-nilai Kristiani",
+   "text": "Murid memahami diri sebagai pribadi yang bertumbuh dan berkembang."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-A-04",
+   "phase": "A",
+   "element": "Manusia dan Nilai-nilai Kristiani",
+   "text": "Murid memahami makna kebaikan, ramah dan sopan di rumah dan di sekolah."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-A-05",
+   "phase": "A",
+   "element": "Gereja dan Masyarakat Majemuk",
+   "text": "Murid memahami keberadaan gereja sebagai wadah berkumpul dan beribadah serta kewajiban berdoa dan memuji Tuhan."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-A-06",
+   "phase": "A",
+   "element": "Gereja dan Masyarakat Majemuk",
+   "text": "Murid memahami keragaman suku bangsa sebagai anugerah Allah."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-A-07",
+   "phase": "A",
+   "element": "Alam dan Lingkungan Hidup",
+   "text": "Murid memahami alam dan lingkungan hidup sebagai ciptaan Allah."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-A-08",
+   "phase": "A",
+   "element": "Alam dan Lingkungan Hidup",
+   "text": "Murid memahami tugas memelihara alam dan lingkungan hidup di rumah dan di sekolah."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-B-01",
+   "phase": "B",
+   "element": "Allah Berkarya",
+   "text": "Murid memahami Allah menciptakan flora dan fauna, serta manusia (perempuan dan laki-laki)."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-B-02",
+   "phase": "B",
+   "element": "Allah Berkarya",
+   "text": "Murid memahami pemeliharaan Allah pada dirinya dan melalui kehadiran orang-orang di sekitarnya."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-B-03",
+   "phase": "B",
+   "element": "Allah Berkarya",
+   "text": "Murid memahami Allah sebagai penyelamat."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-B-04",
+   "phase": "B",
+   "element": "Allah Berkarya",
+   "text": "Murid mengenal Allah pembaru."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-B-05",
+   "phase": "B",
+   "element": "Manusia dan Nilai-nilai Kristiani",
+   "text": "Murid memahami diri sebagai makhluk individu dan sosial yang dapat bergaul dan bekerja sama dengan teman, saudara, dan orang tua."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-B-06",
+   "phase": "B",
+   "element": "Manusia dan Nilai-nilai Kristiani",
+   "text": "Murid memahami sikap disiplin di rumah dan di sekolah."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-B-07",
+   "phase": "B",
+   "element": "Gereja dan Masyarakat Majemuk",
+   "text": "Murid memahami tugas panggilan gereja untuk bersekutu, bersaksi, dan melayani."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-B-08",
+   "phase": "B",
+   "element": "Gereja dan Masyarakat Majemuk",
+   "text": "Murid memahami keragaman budaya dan agama sebagai anugerah Allah."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-B-09",
+   "phase": "B",
+   "element": "Alam dan Lingkungan Hidup",
+   "text": "Murid memahami Allah hadir dalam berbagai fenomena alam."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-B-10",
+   "phase": "B",
+   "element": "Alam dan Lingkungan Hidup",
+   "text": "Murid memahami upaya memelihara alam dan lingkungan sekitarnya."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-C-01",
+   "phase": "C",
+   "element": "Allah Berkarya",
+   "text": "Murid memahami Allah Pencipta berkarya melalui keluarga, sekolah, dan masyarakat."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-C-02",
+   "phase": "C",
+   "element": "Allah Berkarya",
+   "text": "Murid memahami Allah memelihara seluruh umat manusia termasuk mereka yang berkebutuhan khusus."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-C-03",
+   "phase": "C",
+   "element": "Allah Berkarya",
+   "text": "Murid memahami Allah menyelamatkan manusia melalui Yesus Kristus."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-C-04",
+   "phase": "C",
+   "element": "Allah Berkarya",
+   "text": "Murid memahami Allah membarui hidup Manusia."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-C-05",
+   "phase": "C",
+   "element": "Manusia dan Nilai-nilai Kristiani",
+   "text": "Murid memahami bahwa manusia adalah makhluk terbatas."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-C-06",
+   "phase": "C",
+   "element": "Manusia dan Nilai-nilai Kristiani",
+   "text": "Murid memahami buah Roh dalam interaksi antar sesama."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-C-07",
+   "phase": "C",
+   "element": "Gereja dan Masyarakat Majemuk",
+   "text": "Murid memahami pelayanan terhadap sesama sebagai tanggung jawab orang beriman dalam kehidupan."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-C-08",
+   "phase": "C",
+   "element": "Gereja dan Masyarakat Majemuk",
+   "text": "Murid memahami hidup rukun dan toleransi dalam masyarakat majemuk."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-C-09",
+   "phase": "C",
+   "element": "Alam dan Lingkungan Hidup",
+   "text": "Murid memahami Allah hadir melalui alam ciptaan."
+  },
+  {
+   "code": "CP-PABP-BKPDM-020-2026-PAKR-C-10",
+   "phase": "C",
+   "element": "Alam dan Lingkungan Hidup",
+   "text": "Murid memahami tanggung jawab orang beriman dalam memelihara alam dan lingkungan hidup."
+  }
+ ]
+}

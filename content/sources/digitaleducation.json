@@ -1,0 +1,600 @@
+{
+ "site": "Digital Education",
+ "url": "https://game.digitaleducation.id/",
+ "checked": "2026-12-26",
+ "items": [
+  {
+   "title": "Hitung Gambar",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "membilang-sampai-10",
+   "mode": "quiz"
+  },
+  {
+   "title": "Menghubungkan Titik",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "satu-garis",
+   "mode": "tool"
+  },
+  {
+   "title": "Lari Jalur Matematika",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "tambah-kurang-100",
+   "mode": "lane"
+  },
+  {
+   "title": "Burung Pintar Matematika",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "perkalian-dasar",
+   "mode": "balloon"
+  },
+  {
+   "title": "Labirin Pintar Matematika",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "pembagian-dasar",
+   "mode": "lane"
+  },
+  {
+   "title": "Tarik Tambang Matematika",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "tambah-kurang-20",
+   "mode": "tug"
+  },
+  {
+   "title": "Panjat Pinang Matematika",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "perkalian-dasar",
+   "mode": "climb"
+  },
+  {
+   "title": "Balap Sepeda Matematika",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "operasi-campuran",
+   "mode": "race"
+  },
+  {
+   "title": "Balon Jatuh Matematika",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "tambah-sampai-10",
+   "mode": "balloon"
+  },
+  {
+   "title": "Tembak Meteor Matematika",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "tambah-kurang-ribuan",
+   "mode": "balloon"
+  },
+  {
+   "title": "Timbangan Aljabar",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "timbangan-aljabar",
+   "mode": "tool"
+  },
+  {
+   "title": "Lab Maya Integral Tentu",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "integral-pengayaan",
+   "mode": "lab"
+  },
+  {
+   "title": "TTS Matematika: Kotak Angka",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "operasi-campuran",
+   "mode": "grid"
+  },
+  {
+   "title": "Blok Geometri",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "keliling-luas",
+   "mode": "lab"
+  },
+  {
+   "title": "Ikan Makan Ikan",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "banding-bilangan",
+   "mode": "lane"
+  },
+  {
+   "title": "Game Kebun",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "perkalian-dasar",
+   "mode": "climb"
+  },
+  {
+   "title": "Ojek Online Pintar",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "kecepatan-ojek",
+   "mode": "race"
+  },
+  {
+   "title": "Memori Matematika",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "lingkaran",
+   "mode": "memory"
+  },
+  {
+   "title": "Juragan Kota",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "perkalian-dasar",
+   "mode": "snakes"
+  },
+  {
+   "title": "Koki Cilik: Restoran Takaran dan Gizi",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "resep-dapur",
+   "mode": "lab"
+  },
+  {
+   "title": "Pasar Pintar",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "belanja-warung",
+   "mode": "tool"
+  },
+  {
+   "title": "Jam Analog",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "membaca-jam",
+   "mode": "tool"
+  },
+  {
+   "title": "Lab Transformasi Geometri dan Fungsi",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "transformasi-geometri",
+   "mode": "lab"
+  },
+  {
+   "title": "Game Kapal Koordinat",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "koordinat-kapal",
+   "mode": "tool"
+  },
+  {
+   "title": "Puzzle Gambar Geser",
+   "subject": "Matematika",
+   "fit": "same",
+   "ifp": "geser-gambar",
+   "mode": "tool"
+  },
+  {
+   "title": "Susun Kata (PAUD/TK)",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "susun-kata-benda",
+   "mode": "unscramble"
+  },
+  {
+   "title": "Huruf Hilang",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "huruf-hilang",
+   "mode": "quiz"
+  },
+  {
+   "title": "Tebak Huruf Awal",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "huruf-vokal",
+   "mode": "sort"
+  },
+  {
+   "title": "Tebak Gambar",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "tebak-buah",
+   "mode": "quiz"
+  },
+  {
+   "title": "Cocok Gambar",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "susun-kata-benda",
+   "mode": "memory"
+  },
+  {
+   "title": "Lari Jalur Bahasa Indonesia",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "sinonim",
+   "mode": "lane"
+  },
+  {
+   "title": "Burung Pintar Bahasa Indonesia",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "antonim",
+   "mode": "balloon"
+  },
+  {
+   "title": "Labirin Pintar Bahasa Indonesia",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "huruf-kapital",
+   "mode": "lane"
+  },
+  {
+   "title": "Tarik Tambang Bahasa Indonesia",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "kata-baku",
+   "mode": "tug"
+  },
+  {
+   "title": "Tebak Kata",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "susun-kata-benda",
+   "mode": "unscramble"
+  },
+  {
+   "title": "Mancing Kata",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "tebak-buah",
+   "mode": "unscramble"
+  },
+  {
+   "title": "Kata Rahasia Bahasa Indonesia",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "sinonim",
+   "mode": "secret"
+  },
+  {
+   "title": "Word Connect Bahasa Indonesia",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "antonim",
+   "mode": "crossword"
+  },
+  {
+   "title": "Rantai Kata",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "kata-majemuk",
+   "mode": "match"
+  },
+  {
+   "title": "Puzzle Online",
+   "subject": "Bahasa Indonesia",
+   "fit": "same",
+   "ifp": "geser-gambar",
+   "mode": "tool"
+  },
+  {
+   "title": "Lari Jalur Bahasa Inggris",
+   "subject": "Bahasa Inggris",
+   "fit": "same",
+   "ifp": "kosakata-hewan",
+   "mode": "lane"
+  },
+  {
+   "title": "Burung Pintar Bahasa Inggris",
+   "subject": "Bahasa Inggris",
+   "fit": "same",
+   "ifp": "school-words",
+   "mode": "balloon"
+  },
+  {
+   "title": "Labirin Pintar Bahasa Inggris",
+   "subject": "Bahasa Inggris",
+   "fit": "same",
+   "ifp": "kosakata-buah",
+   "mode": "lane"
+  },
+  {
+   "title": "Tarik Tambang Bahasa Inggris",
+   "subject": "Bahasa Inggris",
+   "fit": "same",
+   "ifp": "everyday-english",
+   "mode": "tug"
+  },
+  {
+   "title": "Kata Rahasia Bahasa Inggris",
+   "subject": "Bahasa Inggris",
+   "fit": "same",
+   "ifp": "school-words",
+   "mode": "secret"
+  },
+  {
+   "title": "Word Connect Bahasa Inggris",
+   "subject": "Bahasa Inggris",
+   "fit": "same",
+   "ifp": "kosakata-buah",
+   "mode": "crossword"
+  },
+  {
+   "title": "TTS IPAS",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "organ-tubuh",
+   "mode": "crossword"
+  },
+  {
+   "title": "Cari Kata IPAS",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "tata-surya",
+   "mode": "wordsearch"
+  },
+  {
+   "title": "Lari Jalur IPAS",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "energi",
+   "mode": "lane"
+  },
+  {
+   "title": "Burung Pintar IPAS",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "gaya",
+   "mode": "balloon"
+  },
+  {
+   "title": "Labirin Pintar IPAS",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "wujud-zat",
+   "mode": "lane"
+  },
+  {
+   "title": "Tata Surya 3D",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "tata-surya",
+   "mode": "lab"
+  },
+  {
+   "title": "Tebak Gambar Kotak",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "organ-tubuh",
+   "mode": "secret"
+  },
+  {
+   "title": "Terjun ke Habitat",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "habitat-hewan",
+   "mode": "sort"
+  },
+  {
+   "title": "Organ Tubuh Manusia",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "organ-tubuh",
+   "mode": "sort"
+  },
+  {
+   "title": "Lab Asam Basa",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "asam-basa",
+   "mode": "lab"
+  },
+  {
+   "title": "Klasifikasi Makhluk Hidup",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "klasifikasi-makhluk",
+   "mode": "sort"
+  },
+  {
+   "title": "Tabel Periodik Interaktif",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "lambang-unsur",
+   "mode": "cards"
+  },
+  {
+   "title": "Rangkaian Listrik",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "listrik-dinamis",
+   "mode": "lab"
+  },
+  {
+   "title": "Meriam Parabola",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "meriam-parabola",
+   "mode": "lab"
+  },
+  {
+   "title": "Game Basmi Nyamuk Pintar",
+   "subject": "IPAS dan IPA",
+   "fit": "same",
+   "ifp": "hidup-bersih",
+   "mode": "sort"
+  },
+  {
+   "title": "Peta Indonesia",
+   "subject": "IPS",
+   "fit": "same",
+   "ifp": "peta-provinsi",
+   "mode": "cards"
+  },
+  {
+   "title": "Petualangan Peta: Skala dan Jarak",
+   "subject": "IPS",
+   "fit": "same",
+   "ifp": "skala-peta",
+   "mode": "lab"
+  },
+  {
+   "title": "Akuntansi Seru",
+   "subject": "IPS",
+   "fit": "same",
+   "ifp": "akuntansi-pengayaan",
+   "mode": "sort"
+  },
+  {
+   "title": "Simulasi Waris Islam",
+   "subject": "PAI",
+   "fit": "same",
+   "ifp": "waris-pengayaan",
+   "mode": "quiz"
+  },
+  {
+   "title": "Ular Tangga Asmaul Husna",
+   "subject": "PAI",
+   "fit": "same",
+   "ifp": "asmaul-husna",
+   "mode": "snakes"
+  },
+  {
+   "title": "Asmaul Husna",
+   "subject": "PAI",
+   "fit": "same",
+   "ifp": "asmaul-husna",
+   "mode": "memory"
+  },
+  {
+   "title": "Hijaiyah",
+   "subject": "PAI",
+   "fit": "same",
+   "ifp": "hijaiyah",
+   "mode": "cards"
+  },
+  {
+   "title": "Penalti Pintar",
+   "subject": "PJOK",
+   "fit": "same",
+   "ifp": "bola-besar",
+   "mode": "quiz"
+  },
+  {
+   "title": "Tenis Meja",
+   "subject": "PJOK",
+   "fit": "same",
+   "ifp": "olahraga-raket",
+   "mode": "sort"
+  },
+  {
+   "title": "Tenis Pintar",
+   "subject": "PJOK",
+   "fit": "same",
+   "ifp": "olahraga-raket",
+   "mode": "tug"
+  },
+  {
+   "title": "Bulutangkis Pintar",
+   "subject": "PJOK",
+   "fit": "same",
+   "ifp": "olahraga-raket",
+   "mode": "race"
+  },
+  {
+   "title": "Ansambel Mini",
+   "subject": "Seni",
+   "fit": "same",
+   "ifp": "musik-kelas",
+   "mode": "tool"
+  },
+  {
+   "title": "Piano Berjalan",
+   "subject": "Seni",
+   "fit": "same",
+   "ifp": "musik-kelas",
+   "mode": "tool"
+  },
+  {
+   "title": "Robot Kurir",
+   "subject": "Koding dan KA",
+   "fit": "same",
+   "ifp": "robot-pengantar",
+   "mode": "tool"
+  },
+  {
+   "title": "Mesin Algoritma",
+   "subject": "Koding dan KA",
+   "fit": "same",
+   "ifp": "mesin-algoritma",
+   "mode": "quiz"
+  },
+  {
+   "title": "Arena Tank Pintar",
+   "subject": "Umum",
+   "fit": "same",
+   "ifp": "serba-tahu",
+   "mode": "grid"
+  },
+  {
+   "title": "Game Congklak (Dakon)",
+   "subject": "Umum",
+   "fit": "same",
+   "ifp": "congklak",
+   "mode": "tool"
+  },
+  {
+   "title": "Game Katak Loncat Pintar",
+   "subject": "Umum",
+   "fit": "same",
+   "ifp": "serba-tahu",
+   "mode": "lane"
+  },
+  {
+   "title": "Game Bus Simulator: Supir Pintar",
+   "subject": "Umum",
+   "fit": "same",
+   "ifp": "belanja-warung",
+   "mode": "tool"
+  },
+  {
+   "title": "Kuis Kelas: Soal Sendiri",
+   "subject": "Umum",
+   "fit": "none",
+   "why": "Belum ada cara guru memasukkan soal sendiri di layar. Agent bisa menambah soal lewat repo."
+  },
+  {
+   "title": "Tebak Warna",
+   "subject": "Umum",
+   "fit": "same",
+   "ifp": "warna-bentuk",
+   "mode": "quiz"
+  },
+  {
+   "title": "Gambar Berbeda",
+   "subject": "Umum",
+   "fit": "same",
+   "ifp": "cari-yang-berbeda",
+   "mode": "tool"
+  },
+  {
+   "title": "Tangga Juara",
+   "subject": "Umum",
+   "fit": "same",
+   "ifp": "serba-tahu",
+   "mode": "ladder"
+  },
+  {
+   "title": "Survei 100",
+   "subject": "Umum",
+   "fit": "topic",
+   "ifp": "serba-tahu"
+  }
+ ]
+}

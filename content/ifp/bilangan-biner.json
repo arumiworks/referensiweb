@@ -1,0 +1,20 @@
+{
+  "$schema": "../schema.json",
+  "id": "bilangan-biner",
+  "title": "Bilangan biner",
+  "summary": "Nyalakan lampu bit dan lihat nilainya.",
+  "subject": "informatika",
+  "grades": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K8-03",
+    "SIGRAK-SMP-2026-R1-INF-K9-01"
+  ],
+  "lab": "binary",
+  "generator": "binary",
+  "status": "draft"
+}

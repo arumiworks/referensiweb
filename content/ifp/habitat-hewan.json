@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema.json",
+  "id": "habitat-hewan",
+  "title": "Hewan dan habitatnya",
+  "summary": "Antar tiap hewan ke tempat hidupnya.",
+  "subject": "ipas",
+  "grades": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K5-03",
+    "SIGRAK-SD-2026-R1-BIG-K2-06"
+  ],
+  "groups": [
+    {
+      "name": "Laut",
+      "items": [
+        "hiu",
+        "gurita",
+        "penyu hijau",
+        "ubur-ubur"
+      ]
+    },
+    {
+      "name": "Hutan",
+      "items": [
+        "orang utan",
+        "harimau",
+        "rangkong",
+        "trenggiling"
+      ]
+    },
+    {
+      "name": "Sungai dan rawa",
+      "items": [
+        "buaya",
+        "ikan gabus",
+        "katak",
+        "bangau"
+      ]
+    },
+    {
+      "name": "Padang rumput",
+      "items": [
+        "zebra",
+        "jerapah",
+        "singa",
+        "banteng"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Komodo hidup asli di",
+      "options": [
+        "Nusa Tenggara Timur",
+        "Papua",
+        "Jawa Tengah",
+        "Aceh"
+      ]
+    },
+    {
+      "q": "Unta tahan di gurun karena",
+      "options": [
+        "menyimpan lemak di punuk",
+        "menyimpan es",
+        "tidak butuh air",
+        "bersayap"
+      ]
+    },
+    {
+      "q": "Burung cenderawasih berasal dari",
+      "options": [
+        "Papua",
+        "Bali",
+        "Sumatra",
+        "Jawa"
+      ]
+    },
+    {
+      "q": "Bulu tebal beruang kutub berguna untuk",
+      "options": [
+        "menahan dingin",
+        "berenang mundur",
+        "berubah warna hijau",
+        "mencari madu"
+      ]
+    },
+    {
+      "q": "Hewan yang aktif pada malam hari disebut",
+      "options": [
+        "nokturnal",
+        "diurnal",
+        "omnivor",
+        "amfibi"
+      ]
+    },
+    {
+      "q": "Cumi-cumi melindungi diri dengan",
+      "options": [
+        "menyemprotkan tinta",
+        "mengeluarkan bau",
+        "memutus ekor",
+        "menggulung badan"
+      ]
+    }
+  ],
+  "status": "draft"
+}

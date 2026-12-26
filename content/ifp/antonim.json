@@ -1,0 +1,70 @@
+{
+  "$schema": "../schema.json",
+  "id": "antonim",
+  "title": "Antonim",
+  "summary": "Cocokkan kata dengan lawan katanya.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIN-K3-01",
+    "SIGRAK-SD-2026-R1-BIN-K5-02"
+  ],
+  "terms": [
+    {
+      "term": "tinggi",
+      "meaning": "lawan kata rendah"
+    },
+    {
+      "term": "terang",
+      "meaning": "lawan kata gelap"
+    },
+    {
+      "term": "panjang",
+      "meaning": "lawan kata pendek"
+    },
+    {
+      "term": "berat",
+      "meaning": "lawan kata ringan"
+    },
+    {
+      "term": "hemat",
+      "meaning": "lawan kata boros"
+    },
+    {
+      "term": "rajin",
+      "meaning": "lawan kata malas"
+    },
+    {
+      "term": "ramai",
+      "meaning": "lawan kata sepi"
+    },
+    {
+      "term": "keras",
+      "meaning": "lawan kata lunak"
+    },
+    {
+      "term": "basah",
+      "meaning": "lawan kata kering"
+    },
+    {
+      "term": "penuh",
+      "meaning": "lawan kata kosong"
+    },
+    {
+      "term": "maju",
+      "meaning": "lawan kata mundur"
+    },
+    {
+      "term": "tajam",
+      "meaning": "lawan kata tumpul"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema.json",
+  "id": "python-dasar",
+  "title": "Dasar Python",
+  "summary": "Baca potongan kode pendek dan tebak hasilnya.",
+  "subject": "kka",
+  "grades": [
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K8-06",
+    "SIGRAK-SMP-2026-R1-KKA-K8-01",
+    "SIGRAK-SMP-2026-R1-INF-K9-04"
+  ],
+  "terms": [
+    {
+      "term": "print",
+      "meaning": "menampilkan hasil"
+    },
+    {
+      "term": "input",
+      "meaning": "meminta masukan"
+    },
+    {
+      "term": "int",
+      "meaning": "tipe bilangan bulat"
+    },
+    {
+      "term": "str",
+      "meaning": "tipe teks"
+    },
+    {
+      "term": "float",
+      "meaning": "tipe bilangan desimal"
+    },
+    {
+      "term": "list",
+      "meaning": "kumpulan data berurutan dalam kurung siku"
+    },
+    {
+      "term": "def",
+      "meaning": "kata kunci untuk membuat fungsi"
+    },
+    {
+      "term": "for",
+      "meaning": "kata kunci untuk perulangan"
+    }
+  ],
+  "questions": [
+    {
+      "q": "print(3 + 4 * 2)",
+      "options": [
+        "11",
+        "14",
+        "9",
+        "342"
+      ]
+    },
+    {
+      "q": "print(\"5\" + \"2\")",
+      "options": [
+        "52",
+        "7",
+        "5 2",
+        "galat"
+      ]
+    },
+    {
+      "q": "buah = [\"apel\", \"salak\"]. print(buah[0])",
+      "options": [
+        "apel",
+        "salak",
+        "0",
+        "buah"
+      ]
+    },
+    {
+      "q": "print(10 % 3)",
+      "options": [
+        "1",
+        "3",
+        "3,33",
+        "0"
+      ]
+    },
+    {
+      "q": "len(\"sawah\")",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "sawah"
+      ]
+    },
+    {
+      "q": "range(3) menghasilkan",
+      "options": [
+        "0, 1, 2",
+        "1, 2, 3",
+        "0, 1, 2, 3",
+        "3, 3, 3"
+      ]
+    }
+  ],
+  "status": "draft"
+}

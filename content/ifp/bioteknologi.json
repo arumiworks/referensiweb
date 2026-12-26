@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema.json",
+  "id": "bioteknologi",
+  "title": "Bioteknologi",
+  "summary": "Pasangkan makanan dengan mikroorganisme pembuatnya.",
+  "subject": "ipa",
+  "grades": [
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K9-04"
+  ],
+  "terms": [
+    {
+      "term": "tempe",
+      "meaning": "makanan dari kedelai dengan jamur Rhizopus"
+    },
+    {
+      "term": "yoghurt",
+      "meaning": "susu yang diasamkan bakteri asam laktat"
+    },
+    {
+      "term": "tape",
+      "meaning": "singkong atau ketan yang difermentasi khamir"
+    },
+    {
+      "term": "kecap",
+      "meaning": "bumbu cair dari fermentasi kedelai"
+    },
+    {
+      "term": "nata de coco",
+      "meaning": "lembaran dari air kelapa oleh bakteri Acetobacter xylinum"
+    },
+    {
+      "term": "fermentasi",
+      "meaning": "perubahan zat oleh mikroorganisme tanpa banyak oksigen"
+    },
+    {
+      "term": "roti",
+      "meaning": "adonan yang mengembang karena khamir menghasilkan gas"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Konvensional",
+      "items": [
+        "tempe",
+        "tape",
+        "yoghurt",
+        "roti"
+      ]
+    },
+    {
+      "name": "Modern",
+      "items": [
+        "tanaman transgenik",
+        "insulin rekayasa",
+        "kultur jaringan",
+        "kloning"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Membuat tempe",
+      "steps": [
+        "rendam dan kupas kedelai",
+        "kukus kedelai",
+        "dinginkan",
+        "taburi ragi tempe",
+        "bungkus",
+        "simpan satu sampai dua hari"
+      ]
+    }
+  ],
+  "status": "draft"
+}

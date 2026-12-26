@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema.json",
+  "id": "uud-1945",
+  "title": "UUD 1945 dan peraturan",
+  "summary": "Kenali lembaga negara, pasal penting, dan tata urutan peraturan.",
+  "subject": "pancasila",
+  "grades": [
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-PP-K7-03",
+    "SIGRAK-SMP-2026-R1-PP-K8-03",
+    "SIGRAK-SMP-2026-R1-PP-K8-04",
+    "SIGRAK-SMP-2026-R1-PP-K9-02"
+  ],
+  "terms": [
+    {
+      "term": "MPR",
+      "meaning": "lembaga yang berwenang mengubah UUD"
+    },
+    {
+      "term": "DPR",
+      "meaning": "lembaga yang membentuk undang-undang bersama Presiden"
+    },
+    {
+      "term": "DPD",
+      "meaning": "lembaga perwakilan daerah"
+    },
+    {
+      "term": "Mahkamah Konstitusi",
+      "meaning": "lembaga yang menguji undang-undang terhadap UUD"
+    },
+    {
+      "term": "Mahkamah Agung",
+      "meaning": "lembaga pengadilan kasasi"
+    },
+    {
+      "term": "BPK",
+      "meaning": "lembaga pemeriksa keuangan negara"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Tata urutan peraturan dari yang tertinggi",
+      "steps": [
+        "UUD NRI Tahun 1945",
+        "Ketetapan MPR",
+        "Undang-undang atau Perppu",
+        "Peraturan pemerintah",
+        "Peraturan presiden",
+        "Peraturan daerah provinsi",
+        "Peraturan daerah kabupaten/kota"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Pembukaan UUD 1945 terdiri atas",
+      "options": [
+        "4 alinea",
+        "3 alinea",
+        "5 alinea",
+        "2 alinea"
+      ]
+    },
+    {
+      "q": "Pasal tentang hak mendapat pendidikan",
+      "options": [
+        "Pasal 31",
+        "Pasal 1",
+        "Pasal 10",
+        "Pasal 37"
+      ]
+    },
+    {
+      "q": "Pasal tentang bentuk negara kesatuan",
+      "options": [
+        "Pasal 1 ayat (1)",
+        "Pasal 27",
+        "Pasal 33",
+        "Pasal 29"
+      ]
+    },
+    {
+      "q": "UUD 1945 disahkan pada tanggal",
+      "options": [
+        "18 Agustus 1945",
+        "17 Agustus 1945",
+        "1 Juni 1945",
+        "22 Juni 1945"
+      ]
+    }
+  ],
+  "note": "Urutan mengikuti UU Nomor 12 Tahun 2011. Periksa perubahan terbarunya sebelum dipakai.",
+  "status": "draft"
+}

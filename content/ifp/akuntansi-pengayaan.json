@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema.json",
+  "id": "akuntansi-pengayaan",
+  "title": "Buku kas usaha kecil",
+  "summary": "Pengayaan: pilah akun dan urutkan siklus pencatatan.",
+  "subject": "ips",
+  "grades": [
+    10,
+    11,
+    12
+  ],
+  "topics": [],
+  "groups": [
+    {
+      "name": "Harta",
+      "items": [
+        "kas",
+        "peralatan",
+        "piutang"
+      ]
+    },
+    {
+      "name": "Utang",
+      "items": [
+        "utang usaha",
+        "utang bank"
+      ]
+    },
+    {
+      "name": "Pendapatan",
+      "items": [
+        "penjualan",
+        "jasa yang diterima"
+      ]
+    },
+    {
+      "name": "Beban",
+      "items": [
+        "beban listrik",
+        "beban sewa",
+        "beban gaji"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Siklus akuntansi",
+      "steps": [
+        "bukti transaksi",
+        "jurnal umum",
+        "buku besar",
+        "neraca saldo",
+        "penyesuaian",
+        "laporan keuangan"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Persamaan dasar akuntansi",
+      "options": [
+        "harta = utang + modal",
+        "harta = utang − modal",
+        "modal = harta + utang",
+        "utang = harta + modal"
+      ]
+    },
+    {
+      "q": "Membeli meja tunai membuat",
+      "options": [
+        "peralatan bertambah, kas berkurang",
+        "utang bertambah",
+        "modal berkurang",
+        "pendapatan bertambah"
+      ]
+    }
+  ],
+  "status": "draft"
+}

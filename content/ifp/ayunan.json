@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema.json",
+  "id": "ayunan",
+  "title": "Ayunan dan getaran",
+  "summary": "Ubah panjang tali dan massa, cari yang memengaruhi waktu ayun.",
+  "subject": "ipa",
+  "grades": [
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K8-09"
+  ],
+  "lab": "pendulum",
+  "questions": [
+    {
+      "q": "Yang memengaruhi periode ayunan sederhana",
+      "options": [
+        "panjang tali",
+        "massa beban",
+        "warna tali",
+        "bahan beban"
+      ]
+    },
+    {
+      "q": "20 getaran dalam 10 sekon. Frekuensinya",
+      "options": [
+        "2 Hz",
+        "0,5 Hz",
+        "200 Hz",
+        "10 Hz"
+      ]
+    },
+    {
+      "q": "Periode adalah",
+      "options": [
+        "waktu untuk satu getaran",
+        "jumlah getaran",
+        "simpangan terjauh",
+        "jarak dua puncak"
+      ]
+    },
+    {
+      "q": "Satu getaran penuh A-B-C-B-… berakhir di",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "luar lintasan"
+      ]
+    },
+    {
+      "q": "Panjang gelombang 2 m, frekuensi 5 Hz. Cepat rambatnya",
+      "options": [
+        "10 m/s",
+        "2,5 m/s",
+        "7 m/s",
+        "3 m/s"
+      ]
+    },
+    {
+      "q": "Tali dipanjangkan, waktu ayunnya menjadi",
+      "options": [
+        "lebih lama",
+        "lebih singkat",
+        "tetap",
+        "nol"
+      ]
+    }
+  ],
+  "status": "draft"
+}

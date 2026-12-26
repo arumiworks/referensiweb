@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema.json",
+  "id": "bumi-gunung-api",
+  "title": "Bumi, gempa, dan gunung api",
+  "summary": "Kenali lapisan Bumi, lempeng, dan batuan.",
+  "subject": "ipa",
+  "grades": [
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPS-K9-02"
+  ],
+  "terms": [
+    {
+      "term": "kerak",
+      "meaning": "lapisan Bumi paling luar"
+    },
+    {
+      "term": "mantel",
+      "meaning": "lapisan tebal di bawah kerak"
+    },
+    {
+      "term": "inti dalam",
+      "meaning": "lapisan padat dan paling panas di pusat Bumi"
+    },
+    {
+      "term": "magma",
+      "meaning": "batuan cair di dalam Bumi"
+    },
+    {
+      "term": "lava",
+      "meaning": "batuan cair yang sudah keluar ke permukaan"
+    },
+    {
+      "term": "lahar",
+      "meaning": "campuran material gunung api dengan air"
+    },
+    {
+      "term": "episentrum",
+      "meaning": "titik di permukaan tepat di atas pusat gempa"
+    },
+    {
+      "term": "hiposentrum",
+      "meaning": "pusat gempa di dalam Bumi"
+    },
+    {
+      "term": "seismograf",
+      "meaning": "alat pencatat getaran gempa"
+    },
+    {
+      "term": "tsunami",
+      "meaning": "gelombang laut besar, umumnya akibat gempa di dasar laut"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Lapisan Bumi dari luar",
+      "steps": [
+        "kerak",
+        "mantel",
+        "inti luar",
+        "inti dalam"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "Batuan beku",
+      "items": [
+        "granit",
+        "basal",
+        "batu apung"
+      ]
+    },
+    {
+      "name": "Batuan sedimen",
+      "items": [
+        "batu pasir",
+        "batu gamping",
+        "batu lempung"
+      ]
+    },
+    {
+      "name": "Batuan malihan",
+      "items": [
+        "marmer",
+        "batu sabak",
+        "genes"
+      ]
+    }
+  ],
+  "status": "draft"
+}

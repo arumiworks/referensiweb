@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema.json",
+  "id": "jejak-huruf",
+  "title": "Menulis huruf",
+  "summary": "Ikuti garis putus-putus dengan jari untuk menulis huruf.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    0,
+    1
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIN-K1-01"
+  ],
+  "tool": "trace",
+  "status": "draft"
+}

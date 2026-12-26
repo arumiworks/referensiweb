@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema.json",
+  "id": "sistem-persamaan",
+  "title": "Dua persamaan dua variabel",
+  "summary": "Cari pasangan x dan y yang memenuhi dua persamaan sekaligus.",
+  "subject": "matematika",
+  "grades": [
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-MTK-K8-05"
+  ],
+  "generator": "system",
+  "status": "draft"
+}

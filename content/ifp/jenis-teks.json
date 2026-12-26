@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema.json",
+  "id": "jenis-teks",
+  "title": "Jenis dan struktur teks",
+  "summary": "Pasangkan teks dengan tujuannya dan susun bagiannya.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-BIN-K7-01",
+    "SIGRAK-SMP-2026-R1-BIN-K7-03",
+    "SIGRAK-SMP-2026-R1-BIN-K7-04",
+    "SIGRAK-SMP-2026-R1-BIN-K8-01",
+    "SIGRAK-SMP-2026-R1-BIN-K8-03",
+    "SIGRAK-SMP-2026-R1-BIN-K8-04"
+  ],
+  "terms": [
+    {
+      "term": "deskripsi",
+      "meaning": "teks yang menggambarkan objek sampai pembaca seolah melihatnya"
+    },
+    {
+      "term": "prosedur",
+      "meaning": "teks yang menjelaskan langkah melakukan sesuatu"
+    },
+    {
+      "term": "eksposisi",
+      "meaning": "teks yang menyampaikan pendapat dengan alasan"
+    },
+    {
+      "term": "eksplanasi",
+      "meaning": "teks yang menjelaskan bagaimana suatu peristiwa terjadi"
+    },
+    {
+      "term": "berita",
+      "meaning": "teks yang melaporkan peristiwa nyata dan terbaru"
+    },
+    {
+      "term": "ulasan",
+      "meaning": "teks yang menilai karya"
+    },
+    {
+      "term": "narasi",
+      "meaning": "teks yang menceritakan rangkaian peristiwa"
+    },
+    {
+      "term": "pidato",
+      "meaning": "teks yang disampaikan lisan di depan banyak orang"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Struktur teks deskripsi",
+      "steps": [
+        "identifikasi",
+        "deskripsi bagian",
+        "simpulan atau kesan"
+      ]
+    },
+    {
+      "title": "Struktur teks prosedur",
+      "steps": [
+        "tujuan",
+        "alat dan bahan",
+        "langkah-langkah",
+        "penutup"
+      ]
+    },
+    {
+      "title": "Struktur teks eksplanasi",
+      "steps": [
+        "pernyataan umum",
+        "urutan sebab akibat",
+        "simpulan"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Unsur berita yang menjawab \"di mana\"",
+      "options": [
+        "tempat",
+        "waktu",
+        "alasan",
+        "pelaku"
+      ]
+    }
+  ],
+  "status": "draft"
+}

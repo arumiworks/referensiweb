@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema.json",
+  "id": "nilai-fungsi",
+  "title": "Nilai fungsi",
+  "summary": "Masukkan nilai x dan temukan hasil fungsinya.",
+  "subject": "matematika",
+  "grades": [
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-MTK-K8-03",
+    "SIGRAK-SMP-2026-R1-MTK-K8-04"
+  ],
+  "generator": "function",
+  "status": "draft"
+}

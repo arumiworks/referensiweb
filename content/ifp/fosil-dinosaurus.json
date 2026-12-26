@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema.json",
+  "id": "fosil-dinosaurus",
+  "title": "Fosil dan kehidupan purba",
+  "summary": "Susun terbentuknya fosil dan kenali hewan purba.",
+  "subject": "ipa",
+  "grades": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPS-K7-06"
+  ],
+  "terms": [
+    {
+      "term": "fosil",
+      "meaning": "sisa atau jejak makhluk hidup purba yang membatu"
+    },
+    {
+      "term": "paleontologi",
+      "meaning": "ilmu tentang kehidupan purba"
+    },
+    {
+      "term": "tyrannosaurus",
+      "meaning": "dinosaurus pemakan daging berlengan pendek"
+    },
+    {
+      "term": "triceratops",
+      "meaning": "dinosaurus pemakan tumbuhan bertanduk tiga"
+    },
+    {
+      "term": "stegodon",
+      "meaning": "hewan mirip gajah purba yang fosilnya ditemukan di Indonesia"
+    },
+    {
+      "term": "pteranodon",
+      "meaning": "reptil terbang purba"
+    },
+    {
+      "term": "ammonit",
+      "meaning": "hewan laut purba bercangkang melingkar"
+    },
+    {
+      "term": "punah",
+      "meaning": "keadaan ketika suatu jenis tidak ada lagi"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Terbentuknya fosil",
+      "steps": [
+        "hewan mati",
+        "tertimbun lumpur",
+        "lapisan tanah menebal",
+        "tulang tergantikan mineral",
+        "tanah terkikis",
+        "fosil ditemukan"
+      ]
+    },
+    {
+      "title": "Zaman dinosaurus",
+      "steps": [
+        "Trias",
+        "Jura",
+        "Kapur"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Situs di Jawa Tengah yang terkenal dengan fosil manusia purba",
+      "options": [
+        "Sangiran",
+        "Borobudur",
+        "Dieng",
+        "Prambanan"
+      ]
+    },
+    {
+      "q": "Dugaan kuat penyebab punahnya dinosaurus besar",
+      "options": [
+        "tumbukan asteroid",
+        "diburu manusia",
+        "kehabisan ikan",
+        "terlalu kecil"
+      ]
+    }
+  ],
+  "status": "draft"
+}

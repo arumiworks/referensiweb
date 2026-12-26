@@ -1,0 +1,84 @@
+{
+  "$schema": "../schema.json",
+  "id": "perangkat-lunak",
+  "title": "Perangkat lunak dan sistem operasi",
+  "summary": "Bedakan sistem operasi, aplikasi, dan utilitas.",
+  "subject": "informatika",
+  "grades": [
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K7-02"
+  ],
+  "groups": [
+    {
+      "name": "Sistem operasi",
+      "items": [
+        "Windows",
+        "Linux",
+        "Android",
+        "macOS"
+      ]
+    },
+    {
+      "name": "Aplikasi",
+      "items": [
+        "pengolah kata",
+        "peramban",
+        "pemutar video",
+        "lembar kerja"
+      ]
+    },
+    {
+      "name": "Utilitas",
+      "items": [
+        "antivirus",
+        "pengompres berkas",
+        "pencadang data"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "kernel",
+      "meaning": "inti sistem operasi yang mengatur perangkat keras"
+    },
+    {
+      "term": "antarmuka",
+      "meaning": "tampilan tempat pengguna berinteraksi"
+    },
+    {
+      "term": "driver",
+      "meaning": "perangkat lunak penghubung perangkat keras dengan sistem"
+    },
+    {
+      "term": "booting",
+      "meaning": "proses menyalakan sampai sistem siap dipakai"
+    },
+    {
+      "term": "pembaruan",
+      "meaning": "perbaikan perangkat lunak ke versi baru"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Tugas sistem operasi",
+      "options": [
+        "mengatur sumber daya komputer",
+        "mencetak uang",
+        "membuat listrik",
+        "menggambar sendiri"
+      ]
+    },
+    {
+      "q": "Android paling banyak dipakai di",
+      "options": [
+        "ponsel",
+        "mesin cuci manual",
+        "kalkulator lama",
+        "jam pasir"
+      ]
+    }
+  ],
+  "status": "draft"
+}

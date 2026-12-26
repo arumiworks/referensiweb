@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema.json",
+  "id": "listrik-dinamis",
+  "title": "Rangkaian listrik",
+  "summary": "Atur tegangan dan hambatan supaya lampu menyala dengan aman.",
+  "subject": "ipa",
+  "grades": [
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K9-06"
+  ],
+  "lab": "circuit",
+  "generator": "ohm",
+  "terms": [
+    {
+      "term": "ampere",
+      "meaning": "satuan kuat arus"
+    },
+    {
+      "term": "volt",
+      "meaning": "satuan tegangan"
+    },
+    {
+      "term": "ohm",
+      "meaning": "satuan hambatan"
+    },
+    {
+      "term": "seri",
+      "meaning": "susunan lampu dalam satu jalur"
+    },
+    {
+      "term": "paralel",
+      "meaning": "susunan lampu dengan jalur bercabang"
+    },
+    {
+      "term": "sakelar",
+      "meaning": "alat untuk menyambung dan memutus arus"
+    },
+    {
+      "term": "sekring",
+      "meaning": "pengaman yang putus saat arus terlalu besar"
+    }
+  ],
+  "status": "draft"
+}

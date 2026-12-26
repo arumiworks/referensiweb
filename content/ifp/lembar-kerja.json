@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema.json",
+  "id": "lembar-kerja",
+  "title": "Lembar kerja",
+  "summary": "Pasangkan rumus dengan hasilnya.",
+  "subject": "informatika",
+  "grades": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K7-06",
+    "SIGRAK-SMP-2026-R1-INF-K8-04",
+    "SIGRAK-SMP-2026-R1-INF-K8-08",
+    "SIGRAK-SMP-2026-R1-KKA-K7-05",
+    "SIGRAK-SD-2026-R1-KKA-K6-04",
+    "SIGRAK-SMP-2026-R1-INF-K7-05"
+  ],
+  "terms": [
+    {
+      "term": "SUM",
+      "meaning": "menjumlahkan sekumpulan angka"
+    },
+    {
+      "term": "AVERAGE",
+      "meaning": "menghitung rata-rata"
+    },
+    {
+      "term": "MAX",
+      "meaning": "mencari nilai terbesar"
+    },
+    {
+      "term": "MIN",
+      "meaning": "mencari nilai terkecil"
+    },
+    {
+      "term": "COUNT",
+      "meaning": "menghitung banyaknya sel berisi angka"
+    },
+    {
+      "term": "IF",
+      "meaning": "memilih hasil menurut syarat"
+    },
+    {
+      "term": "sel",
+      "meaning": "kotak pertemuan baris dan kolom"
+    },
+    {
+      "term": "kolom",
+      "meaning": "susunan sel ke bawah yang bernama huruf"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Rumus di lembar kerja selalu diawali",
+      "options": [
+        "=",
+        "#",
+        "@",
+        "&"
+      ]
+    },
+    {
+      "q": "Isi A1 = 4, A2 = 6. Hasil =SUM(A1:A2)",
+      "options": [
+        "10",
+        "24",
+        "2",
+        "46"
+      ]
+    },
+    {
+      "q": "Isi A1 = 80. Hasil =IF(A1>=75;\"Tuntas\";\"Belum\")",
+      "options": [
+        "Tuntas",
+        "Belum",
+        "80",
+        "75"
+      ]
+    },
+    {
+      "q": "Alamat sel di kolom C baris 5",
+      "options": [
+        "C5",
+        "5C",
+        "CC5",
+        "C-5-C"
+      ]
+    }
+  ],
+  "status": "draft"
+}

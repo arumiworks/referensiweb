@@ -1,0 +1,521 @@
+{
+ "code": "PP",
+ "name": "Pendidikan Pancasila",
+ "kind": "wajib",
+ "levels": [
+  "sd",
+  "mi"
+ ],
+ "topics": [
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K1-01",
+   "subject": "PP",
+   "grade": 1,
+   "semester": 1,
+   "title": "Aku dan Teman-Temanku",
+   "hours": 33,
+   "goals": [
+    "Mengenal dan menerima identitas diri.",
+    "Mengidentifikasi perbedaan identitas diri sesuai jenis kelamin.",
+    "Mengenal dan menerapkan aturan di lingkungan bermain."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K1-02",
+   "subject": "PP",
+   "grade": 1,
+   "semester": 1,
+   "title": "Aku Patuh pada Aturan",
+   "hours": 39,
+   "goals": [
+    "Mengenal aturan di lingkungan keluarga.",
+    "Menceritakan pengalaman serta menunjukkan sikap mematuhi aturan di lingkungan keluarga.",
+    "Menunjukkan sikap peduli terhadap lingkungan tempat tinggal."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K1-03",
+   "subject": "PP",
+   "grade": 1,
+   "semester": 2,
+   "title": "Aku Mengenal Indonesia",
+   "hours": 41,
+   "goals": [
+    "Mengenali bendera negara Indonesia.",
+    "Mengenali lagu kebangsaan Indonesia Raya.",
+    "Menyebutkan simbol-simbol dalam lambang negara Garuda Pancasila."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K1-04",
+   "subject": "PP",
+   "grade": 1,
+   "semester": 2,
+   "title": "Aku dan Lingkunganku",
+   "hours": 31,
+   "goals": [
+    "Mengenali lingkungan tempat tinggal.",
+    "Menerapkan nilai gotong royong di lingkungan keluarga.",
+    "Mengenali lingkungan sekolah.",
+    "Menunjukkan hidup bersih, sehat, dan bertanggung jawab terhadap kebersihan sekolah."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K2-01",
+   "subject": "PP",
+   "grade": 2,
+   "semester": 1,
+   "title": "Aku Patuh Aturan",
+   "hours": 36,
+   "goals": [
+    "Menunjukkan perilaku mematuhi aturan di lingkungan keluarga.",
+    "Mengidentifikasi berbagai aturan di lingkungan keluarga.",
+    "Menceritakan contoh sikap mematuhi aturan di lingkungan keluarga."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K2-02",
+   "subject": "PP",
+   "grade": 2,
+   "semester": 1,
+   "title": "Aku Berperilaku Pancasila",
+   "hours": 36,
+   "goals": [
+    "Mengidentifikasi simbol dan sila-sila Pancasila dalam lambang negara Garuda Pancasila.",
+    "Mengurutkan simbol dan bunyi sila Pancasila sesuai urutannya.",
+    "Mengenal para perumus Pancasila dan meneladani sikap baiknya.",
+    "Menunjukkan perilaku yang sesuai dengan nilai-nilai Pancasila di rumah dan sekolah."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K2-03",
+   "subject": "PP",
+   "grade": 2,
+   "semester": 2,
+   "title": "Aku dan Teman-Temanku",
+   "hours": 36,
+   "goals": [
+    "Menyebutkan identitas diri berdasarkan hobi di lingkungan rumah dan sekolah.",
+    "Menerima perbedaan diri dan orang lain berdasarkan ciri fisik, hobi, agama, dan kepercayaan.",
+    "Mengenal simbol keberagaman agama dan kepercayaan.",
+    "Menghargai perbedaan dalam pertemanan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K2-04",
+   "subject": "PP",
+   "grade": 2,
+   "semester": 2,
+   "title": "Aku Peduli Lingkungan",
+   "hours": 36,
+   "goals": [
+    "Menunjukkan sikap peduli terhadap lingkungan sekolah dan tempat tinggal.",
+    "Mengidentifikasi serta mempraktikkan perilaku menjaga lingkungan sekitar.",
+    "Mengidentifikasi bentuk kerja sama di lingkungan tempat tinggal dan sekolah."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K3-01",
+   "subject": "PP",
+   "grade": 3,
+   "semester": 1,
+   "title": "Aku Anak Indonesia",
+   "hours": 36,
+   "goals": [
+    "Mengidentifikasi dan menghargai identitas diri, teman, dan keluarga berdasarkan budaya, suku bangsa, bahasa, agama, dan kepercayaan.",
+    "Mengidentifikasi alamat serta lingkungan tempat tinggal sebagai bagian yang tidak terpisahkan dari wilayah Negara Kesatuan Republik Indonesia."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K3-02",
+   "subject": "PP",
+   "grade": 3,
+   "semester": 1,
+   "title": "Aku Patuh Aturan",
+   "hours": 36,
+   "goals": [
+    "Mengidentifikasi dan melaksanakan aturan di sekolah serta lingkungan tempat tinggal.",
+    "Mengidentifikasi dan melaksanakan hak dan kewajiban sebagai anggota keluarga dan warga sekolah."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K3-03",
+   "subject": "PP",
+   "grade": 3,
+   "semester": 2,
+   "title": "Berbeda Itu Indah",
+   "hours": 36,
+   "goals": [
+    "Mengidentifikasi dan membedakan identitas diri, keluarga, dan teman berdasarkan budaya, suku bangsa, serta bahasa.",
+    "Menunjukkan sikap menghargai keberagaman dan menggunakan bahasa Indonesia sebagai bahasa persatuan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K3-04",
+   "subject": "PP",
+   "grade": 3,
+   "semester": 2,
+   "title": "Ayo Mengenal Pancasila",
+   "hours": 36,
+   "goals": [
+    "Mempraktikkan makna sila-sila Pancasila dalam kehidupan sehari-hari di lingkungan keluarga dan sekolah.",
+    "Mengidentifikasi dan meneladani karakter para perumus Pancasila."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-01"
+   ],
+   "note": "Meneladani perumus Pancasila ada di CP Fase C. CP Fase B meminta murid mengenal karakternya."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K4-01",
+   "subject": "PP",
+   "grade": 4,
+   "semester": 1,
+   "title": "Mengenal Lingkungan Sekitar",
+   "hours": 38,
+   "goals": [
+    "Mengidentifikasi dan membedakan identitas masyarakat berdasarkan budaya, suku bangsa, bahasa, agama, dan kepercayaan.",
+    "Menunjukkan serta mempraktikkan sikap menghargai perbedaan identitas masyarakat.",
+    "Mengidentifikasi perangkat desa dan kelurahan beserta fungsi dasarnya.",
+    "Mengenali dan menceritakan lingkungan desa/kelurahan serta kecamatan sebagai bagian wilayah NKRI."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K4-02",
+   "subject": "PP",
+   "grade": 4,
+   "semester": 1,
+   "title": "Aku Anak yang Disiplin",
+   "hours": 34,
+   "goals": [
+    "Menjelaskan perbedaan aturan pada berbagai lingkungan kehidupan.",
+    "Mengidentifikasi penerapan aturan dan merancang aturan sederhana yang disepakati bersama.",
+    "Mengidentifikasi hak dan kewajiban sebagai warga sekolah dan masyarakat.",
+    "Melaksanakan hak, kewajiban, dan aturan secara disiplin dalam kehidupan sehari-hari."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K4-03",
+   "subject": "PP",
+   "grade": 4,
+   "semester": 2,
+   "title": "Kerja Sama di Lingkunganku",
+   "hours": 34,
+   "goals": [
+    "Mengidentifikasi keberagaman sosial dan budaya Indonesia yang berkaitan dengan persatuan dan kesatuan.",
+    "Menunjukkan tugas dan peran yang mencerminkan sikap gotong royong.",
+    "Mempraktikkan sikap kompak, saling membantu, dan bersatu dalam keberagaman.",
+    "Menunjukkan kebanggaan menggunakan bahasa Indonesia sebagai bahasa persatuan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K4-04",
+   "subject": "PP",
+   "grade": 4,
+   "semester": 2,
+   "title": "Pancasila dalam Diriku",
+   "hours": 38,
+   "goals": [
+    "Mengidentifikasi makna sila-sila Pancasila dalam kehidupan masyarakat.",
+    "Menunjukkan dan mempraktikkan perilaku yang sesuai dengan nilai-nilai Pancasila.",
+    "Menjelaskan sejarah perumusan Pancasila dan peran para tokohnya.",
+    "Mengidentifikasi serta meneladani karakter para perumus Pancasila."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-01"
+   ],
+   "note": "Meneladani perumus Pancasila ada di CP Fase C. CP Fase B meminta murid mengenal karakternya."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K5-01",
+   "subject": "PP",
+   "grade": 5,
+   "semester": 1,
+   "title": "Pancasila dalam Kehidupanku",
+   "hours": 36,
+   "goals": [
+    "Memahami kronologi sejarah kelahiran Pancasila.",
+    "Meneladani sikap para perumus Pancasila.",
+    "Menerapkan nilai-nilai Pancasila di lingkungan masyarakat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K5-02",
+   "subject": "PP",
+   "grade": 5,
+   "semester": 1,
+   "title": "Norma dalam Kehidupanku",
+   "hours": 36,
+   "goals": [
+    "Mengidentifikasi bentuk norma, hak, dan kewajiban serta contoh penerapannya sebagai anggota keluarga dan warga sekolah.",
+    "Menyajikan hasil identifikasi norma, hak, dan kewajiban.",
+    "Mempraktikkan norma, hak, dan kewajiban sebagai anggota keluarga dan warga sekolah.",
+    "Mempraktikkan musyawarah dalam kehidupan keluarga dan sekolah."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K5-03",
+   "subject": "PP",
+   "grade": 5,
+   "semester": 2,
+   "title": "Keragaman Budaya Indonesiaku",
+   "hours": 36,
+   "goals": [
+    "Menunjukkan keragaman budaya daerah Indonesia.",
+    "Mengidentifikasi sikap menghormati dan menjaga perbedaan budaya dan agama.",
+    "Menyajikan kegiatan pelestarian budaya daerah.",
+    "Mempraktikkan perilaku toleransi dalam kehidupan sehari-hari."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K5-04",
+   "subject": "PP",
+   "grade": 5,
+   "semester": 2,
+   "title": "Aku dan Lingkungan Sekitarku",
+   "hours": 36,
+   "goals": [
+    "Mengidentifikasi kabupaten/kota dan provinsi sebagai bagian wilayah Negara Kesatuan Republik Indonesia.",
+    "Menyajikan contoh praktik gotong royong di lingkungan sekitar.",
+    "Mempraktikkan gotong royong sebagai wujud bela negara di sekolah dan lingkungan sekitar."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K6-01",
+   "subject": "PP",
+   "grade": 6,
+   "semester": 1,
+   "title": "Belajar Pancasila dengan Menyenangkan",
+   "hours": 16,
+   "goals": [
+    "Menjelaskan makna yang terkandung dalam sila-sila Pancasila serta keterhubungan antarsila sebagai satu kesatuan."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-01"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K6-02",
+   "subject": "PP",
+   "grade": 6,
+   "semester": 1,
+   "title": "Mengamalkan Pancasila untuk Kebahagiaan Bersama",
+   "hours": 21,
+   "goals": [
+    "Menguraikan makna Pancasila sebagai dasar negara, pandangan hidup, dan ideologi bangsa dan negara."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-01"
+   ],
+   "note": "Pancasila sebagai ideologi ada di CP Fase D. CP Fase C menyebut dasar negara dan pandangan hidup bangsa."
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K6-03",
+   "subject": "PP",
+   "grade": 6,
+   "semester": 1,
+   "title": "Mengenal Norma, Hak, dan Kewajiban dalam Kehidupan Berbangsa dan Bernegara",
+   "hours": 19,
+   "goals": [
+    "Mengidentifikasi bentuk norma, hak, dan kewajiban warga negara beserta contoh penerapannya.",
+    "Menyajikan hasil identifikasi norma, hak, dan kewajiban dalam kedudukan sebagai warga negara."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K6-04",
+   "subject": "PP",
+   "grade": 6,
+   "semester": 1,
+   "title": "Belajar Bermusyawarah",
+   "hours": 16,
+   "goals": [
+    "Mensimulasikan kegiatan musyawarah yang ada di lingkungan masyarakat untuk mencapai mufakat."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-02"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K6-05",
+   "subject": "PP",
+   "grade": 6,
+   "semester": 2,
+   "title": "Menghormati Perbedaan Budaya dan Agama dalam Kehidupan Sehari-hari",
+   "hours": 21,
+   "goals": [
+    "Mengidentifikasi sikap menghormati dan menjaga perbedaan budaya dan agama di keluarga, sekolah, dan masyarakat.",
+    "Mempraktikkan perilaku toleransi budaya dan agama dalam kehidupan sehari-hari."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-03"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K6-06",
+   "subject": "PP",
+   "grade": 6,
+   "semester": 2,
+   "title": "Provinsiku Bagian dari Wilayah Negara Kesatuan Republik Indonesia",
+   "hours": 18,
+   "goals": [
+    "Mengidentifikasi karakteristik wilayah provinsi tempat tinggal sebagai bagian dari Negara Kesatuan Republik Indonesia."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-04"
+   ]
+  },
+  {
+   "code": "SIGRAK-SD-2026-R1-PP-K6-07",
+   "subject": "PP",
+   "grade": 6,
+   "semester": 2,
+   "title": "Menjaga Persatuan dan Kesatuan dengan Gotong Royong",
+   "hours": 17,
+   "goals": [
+    "Memahami makna gotong royong untuk menjaga persatuan dan kesatuan.",
+    "Menyajikan contoh praktik gotong royong di lingkungan sekitar.",
+    "Mempraktikkan gotong royong sebagai wujud bela negara di lingkungan sekitar."
+   ],
+   "outcomes": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-04"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PP-A-01",
+   "phase": "A",
+   "element": "Pancasila",
+   "text": "Mengenal bendera negara, lagu kebangsaan, simbol dan sila-sila Pancasila dalam lambang negara Garuda Pancasila dan simbol Pancasila beserta sila-sila Pancasila; menerapkan nilai-nilai Pancasila di lingkungan keluarga."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PP-A-02",
+   "phase": "A",
+   "element": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+   "text": "Mengenal aturan di lingkungan keluarga; menunjukkan dan menceritakan sikap mematuhi aturan di lingkungan keluarga."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PP-A-03",
+   "phase": "A",
+   "element": "Bhinneka Tunggal Ika",
+   "text": "Mengenal semboyan Bhinneka Tunggal Ika; mengidentifikasi dan menghargai identitas dirinya sesuai dengan jenis kelamin, hobi, bahasa, serta agama dan kepercayaan di lingkungan sekitar."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PP-A-04",
+   "phase": "A",
+   "element": "Negara Kesatuan Republik Indonesia",
+   "text": "Mengenal karakteristik lingkungan tempat tinggal dan sekolah, sebagai bagian dari wilayah Negara Kesatuan Republik Indonesia; menceritakan dan mempraktikkan bekerja sama menjaga lingkungan sekitar dalam keberagaman."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PP-B-01",
+   "phase": "B",
+   "element": "Pancasila",
+   "text": "Mengidentifikasi makna sila-sila Pancasila, dan penerapannya dalam kehidupan sehari-hari; mengenal karakter para perumus Pancasila; menunjukkan sikap bangga menjadi anak Indonesia yang memiliki bahasa Indonesia sebagai bahasa persatuan di lingkungan sekitar."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PP-B-02",
+   "phase": "B",
+   "element": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+   "text": "Mengidentifikasi dan melaksanakan aturan di sekolah dan lingkungan tempat tinggal; mengidentifikasi dan menerapkan hak yang didapat dan kewajiban sebagai anggota keluarga dan sebagai warga sekolah."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PP-B-03",
+   "phase": "B",
+   "element": "Bhinneka Tunggal Ika",
+   "text": "Membedakan dan menghargai identitas, keluarga, dan teman-temannya sesuai budaya, suku bangsa, bahasa, agama dan kepercayaannya di lingkungan sekitar."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PP-B-04",
+   "phase": "B",
+   "element": "Negara Kesatuan Republik Indonesia",
+   "text": "Mengidentifikasi lingkungan tempat tinggal (RT, RW, desa atau kelurahan, dan kecamatan) sebagai bagian dari wilayah Negara Kesatuan Republik Indonesia; menunjukkan perilaku bekerja sama dalam berbagai bentuk keberagaman suku bangsa, sosial, dan budaya di Indonesia yang terikat persatuan dan kesatuan di lingkungan sekitar."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PP-C-01",
+   "phase": "C",
+   "element": "Pancasila",
+   "text": "Memahami kronologi sejarah kelahiran Pancasila; meneladani sikap para perumus Pancasila dan menerapkan di lingkungan masyarakat; menghubungkan sila-sila dalam Pancasila sebagai suatu kesatuan yang utuh; menguraikan makna nilai-nilai Pancasila sebagai dasar negara, dan pandangan hidup bangsa."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PP-C-02",
+   "phase": "C",
+   "element": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+   "text": "Mengimplementasikan bentuk-bentuk norma, hak, dan kewajiban dalam kedudukannya sebagai warga negara; mengenal Pembukaan Undang-Undang Dasar Negara Republik Indonesia tahun 1945; mempraktikkan musyawarah untuk membuat kesepakatan dan aturan bersama, serta menerapkannya dalam lingkungan keluarga dan sekolah."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PP-C-03",
+   "phase": "C",
+   "element": "Bhinneka Tunggal Ika",
+   "text": "Menyajikan hasil identifikasi sikap menghormati, menjaga, dan melestarikan keberagaman budaya sesuai semboyan dalam bingkai Bhinneka Tunggal Ika di lingkungan sekitar."
+  },
+  {
+   "code": "CP-UMUM-SD-BSKAP-046-2025-PP-C-04",
+   "phase": "C",
+   "element": "Negara Kesatuan Republik Indonesia",
+   "text": "Mengenal wilayahnya dalam konteks kabupaten/kota, dan provinsi sebagai bagian dari wilayah Negara Kesatuan Republik Indonesia; menunjukkan perilaku gotong royong untuk menjaga persatuan di lingkungan sekolah dan sekitar sebagai wujud bela negara."
+  }
+ ]
+}

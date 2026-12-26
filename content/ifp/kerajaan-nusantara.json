@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema.json",
+  "id": "kerajaan-nusantara",
+  "title": "Kerajaan Hindu, Buddha, dan Islam",
+  "summary": "Cocokkan kerajaan dengan peninggalan dan tokohnya.",
+  "subject": "ips",
+  "grades": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K5-05",
+    "SIGRAK-SMP-2026-R1-IPS-K8-06",
+    "SIGRAK-SMP-2026-R1-PAI-K9-04",
+    "SIGRAK-SMP-2026-R1-IPS-K7-05"
+  ],
+  "terms": [
+    {
+      "term": "Kutai",
+      "meaning": "kerajaan Hindu tua di Kalimantan Timur dengan prasasti Yupa"
+    },
+    {
+      "term": "Tarumanegara",
+      "meaning": "kerajaan di Jawa Barat dengan raja Purnawarman"
+    },
+    {
+      "term": "Sriwijaya",
+      "meaning": "kerajaan maritim Buddha di Sumatra"
+    },
+    {
+      "term": "Majapahit",
+      "meaning": "kerajaan dengan Mahapatih Gajah Mada"
+    },
+    {
+      "term": "Mataram Kuno",
+      "meaning": "kerajaan di Jawa Tengah pada masa Borobudur dan Prambanan"
+    },
+    {
+      "term": "Samudra Pasai",
+      "meaning": "kerajaan Islam awal di Aceh"
+    },
+    {
+      "term": "Demak",
+      "meaning": "kerajaan Islam awal di Jawa"
+    },
+    {
+      "term": "Gowa",
+      "meaning": "kerajaan di Sulawesi yang dipimpin Sultan Hasanuddin"
+    },
+    {
+      "term": "Ternate",
+      "meaning": "kerajaan rempah di Maluku"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Bercorak Hindu atau Buddha",
+      "items": [
+        "Kutai",
+        "Sriwijaya",
+        "Majapahit",
+        "Tarumanegara"
+      ]
+    },
+    {
+      "name": "Bercorak Islam",
+      "items": [
+        "Demak",
+        "Samudra Pasai",
+        "Banten",
+        "Ternate"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Candi Borobudur adalah candi",
+      "options": [
+        "Buddha",
+        "Hindu",
+        "Jain",
+        "Khonghucu"
+      ]
+    }
+  ],
+  "status": "draft"
+}

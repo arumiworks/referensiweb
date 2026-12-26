@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema.json",
+  "id": "kosakata-buah",
+  "title": "Fruits and vegetables",
+  "summary": "Belajar nama buah dan sayur untuk berbelanja.",
+  "subject": "bahasa-inggris",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-BIG-K5-01",
+    "SIGRAK-SD-2026-R1-BIG-K6-01",
+    "SIGRAK-SD-2026-R1-BIG-K2-08"
+  ],
+  "terms": [
+    {
+      "term": "mango",
+      "meaning": "mangga"
+    },
+    {
+      "term": "banana",
+      "meaning": "pisang"
+    },
+    {
+      "term": "watermelon",
+      "meaning": "semangka"
+    },
+    {
+      "term": "pineapple",
+      "meaning": "nanas"
+    },
+    {
+      "term": "papaya",
+      "meaning": "pepaya"
+    },
+    {
+      "term": "orange",
+      "meaning": "jeruk manis"
+    },
+    {
+      "term": "spinach",
+      "meaning": "bayam"
+    },
+    {
+      "term": "carrot",
+      "meaning": "wortel"
+    },
+    {
+      "term": "cabbage",
+      "meaning": "kol"
+    },
+    {
+      "term": "cucumber",
+      "meaning": "mentimun"
+    },
+    {
+      "term": "potato",
+      "meaning": "kentang"
+    },
+    {
+      "term": "onion",
+      "meaning": "bawang bombai"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Fruits",
+      "items": [
+        "mango",
+        "papaya",
+        "pineapple",
+        "banana"
+      ]
+    },
+    {
+      "name": "Vegetables",
+      "items": [
+        "spinach",
+        "carrot",
+        "cabbage",
+        "potato"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "\"… is this papaya?\" \"It is ten thousand rupiahs.\"",
+      "options": [
+        "How much",
+        "How many",
+        "How old",
+        "How far"
+      ]
+    }
+  ],
+  "status": "draft"
+}

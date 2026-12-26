@@ -1,0 +1,84 @@
+{
+  "$schema": "../schema.json",
+  "id": "organ-tubuh",
+  "title": "Organ tubuh dan fungsinya",
+  "summary": "Cocokkan organ dengan tugasnya, lalu kelompokkan ke sistemnya.",
+  "subject": "ipas",
+  "grades": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K6-01",
+    "SIGRAK-SD-2026-R1-IPAS-K6-02",
+    "SIGRAK-SMP-2026-R1-IPA-K8-01"
+  ],
+  "terms": [
+    {
+      "term": "jantung",
+      "meaning": "organ yang memompa darah"
+    },
+    {
+      "term": "paru-paru",
+      "meaning": "organ pertukaran oksigen dan karbon dioksida"
+    },
+    {
+      "term": "lambung",
+      "meaning": "organ yang mengaduk makanan dengan asam"
+    },
+    {
+      "term": "hati",
+      "meaning": "organ yang menawarkan racun dan menghasilkan empedu"
+    },
+    {
+      "term": "ginjal",
+      "meaning": "organ yang menyaring darah menjadi urine"
+    },
+    {
+      "term": "otak",
+      "meaning": "organ pengendali seluruh tubuh"
+    },
+    {
+      "term": "kulit",
+      "meaning": "organ pelindung tubuh dari luar"
+    },
+    {
+      "term": "usus halus",
+      "meaning": "organ tempat penyerapan sari makanan"
+    },
+    {
+      "term": "usus besar",
+      "meaning": "organ tempat penyerapan air dari sisa makanan"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Pencernaan",
+      "items": [
+        "lambung",
+        "usus halus",
+        "kerongkongan"
+      ]
+    },
+    {
+      "name": "Pernapasan",
+      "items": [
+        "hidung",
+        "trakea",
+        "paru-paru"
+      ]
+    },
+    {
+      "name": "Peredaran darah",
+      "items": [
+        "jantung",
+        "arteri",
+        "vena"
+      ]
+    }
+  ],
+  "status": "draft"
+}

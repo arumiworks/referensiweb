@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema.json",
+  "id": "sel-organisasi",
+  "title": "Sel sampai organisme",
+  "summary": "Susun tingkatan kehidupan dan kenali bagian sel.",
+  "subject": "ipa",
+  "grades": [
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-IPA-K8-01"
+  ],
+  "terms": [
+    {
+      "term": "sel",
+      "meaning": "satuan terkecil kehidupan"
+    },
+    {
+      "term": "jaringan",
+      "meaning": "kumpulan sel sejenis dengan tugas sama"
+    },
+    {
+      "term": "organ",
+      "meaning": "kumpulan jaringan yang bekerja sama"
+    },
+    {
+      "term": "nukleus",
+      "meaning": "pusat pengatur kegiatan sel"
+    },
+    {
+      "term": "mitokondria",
+      "meaning": "tempat menghasilkan energi sel"
+    },
+    {
+      "term": "kloroplas",
+      "meaning": "tempat fotosintesis pada sel tumbuhan"
+    },
+    {
+      "term": "sitoplasma",
+      "meaning": "cairan tempat organel berada"
+    },
+    {
+      "term": "ribosom",
+      "meaning": "tempat pembuatan protein"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Tingkatan organisasi kehidupan",
+      "steps": [
+        "sel",
+        "jaringan",
+        "organ",
+        "sistem organ",
+        "organisme"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "Ada pada sel tumbuhan saja",
+      "items": [
+        "dinding sel",
+        "kloroplas",
+        "vakuola pusat besar"
+      ]
+    },
+    {
+      "name": "Ada pada sel hewan dan tumbuhan",
+      "items": [
+        "nukleus",
+        "mitokondria",
+        "ribosom",
+        "membran sel"
+      ]
+    }
+  ],
+  "status": "draft"
+}

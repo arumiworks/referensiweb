@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema.json",
+  "id": "kata-kerja-lampau",
+  "title": "Past tense",
+  "summary": "Pasangkan kata kerja dengan bentuk lampaunya.",
+  "subject": "bahasa-inggris",
+  "grades": [
+    8
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-BIG-K8-02"
+  ],
+  "terms": [
+    {
+      "term": "went",
+      "meaning": "bentuk lampau dari go"
+    },
+    {
+      "term": "ate",
+      "meaning": "bentuk lampau dari eat"
+    },
+    {
+      "term": "saw",
+      "meaning": "bentuk lampau dari see"
+    },
+    {
+      "term": "bought",
+      "meaning": "bentuk lampau dari buy"
+    },
+    {
+      "term": "wrote",
+      "meaning": "bentuk lampau dari write"
+    },
+    {
+      "term": "took",
+      "meaning": "bentuk lampau dari take"
+    },
+    {
+      "term": "came",
+      "meaning": "bentuk lampau dari come"
+    },
+    {
+      "term": "drank",
+      "meaning": "bentuk lampau dari drink"
+    },
+    {
+      "term": "studied",
+      "meaning": "bentuk lampau dari study"
+    },
+    {
+      "term": "visited",
+      "meaning": "bentuk lampau dari visit"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Regular verbs",
+      "items": [
+        "visited",
+        "played",
+        "watched",
+        "studied"
+      ]
+    },
+    {
+      "name": "Irregular verbs",
+      "items": [
+        "went",
+        "ate",
+        "bought",
+        "wrote"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Did you … the museum yesterday?",
+      "options": [
+        "visit",
+        "visited",
+        "visiting",
+        "visits"
+      ]
+    },
+    {
+      "q": "We … at home last night.",
+      "options": [
+        "were",
+        "are",
+        "was",
+        "is"
+      ]
+    }
+  ],
+  "status": "draft"
+}

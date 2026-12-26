@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema.json",
+  "id": "bangun-datar",
+  "title": "Mengenal bangun datar",
+  "summary": "Kenali bangun datar dari sisi, sudut, dan simetrinya.",
+  "subject": "matematika",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K1-04",
+    "SIGRAK-SD-2026-R1-MTK-K3-04",
+    "SIGRAK-SD-2026-R1-MTK-K4-05",
+    "SIGRAK-SD-2026-R1-MTK-K5-07"
+  ],
+  "terms": [
+    {
+      "term": "persegi",
+      "meaning": "segi empat dengan empat sisi sama panjang dan empat sudut siku-siku"
+    },
+    {
+      "term": "segitiga",
+      "meaning": "bangun datar yang memiliki tiga sisi dan tiga sudut"
+    },
+    {
+      "term": "lingkaran",
+      "meaning": "bangun datar tanpa sudut, semua tepinya berjarak sama dari pusat"
+    },
+    {
+      "term": "trapesium",
+      "meaning": "segi empat yang punya tepat sepasang sisi sejajar"
+    },
+    {
+      "term": "belah ketupat",
+      "meaning": "segi empat dengan empat sisi sama panjang dan sudut berhadapan sama besar"
+    },
+    {
+      "term": "layang-layang",
+      "meaning": "segi empat dengan dua pasang sisi berdekatan yang sama panjang"
+    },
+    {
+      "term": "jajar genjang",
+      "meaning": "segi empat dengan dua pasang sisi sejajar dan sudut yang tidak harus siku-siku"
+    },
+    {
+      "term": "segi lima",
+      "meaning": "bangun datar yang memiliki lima sisi"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Punya empat sisi",
+      "items": [
+        "persegi",
+        "trapesium",
+        "belah ketupat",
+        "layang-layang",
+        "jajar genjang"
+      ]
+    },
+    {
+      "name": "Bukan segi empat",
+      "items": [
+        "segitiga",
+        "lingkaran",
+        "segi lima",
+        "segi enam"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Banyak simetri lipat pada persegi",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "8"
+      ]
+    },
+    {
+      "q": "Banyak sumbu simetri segitiga sama sisi",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "6"
+      ]
+    }
+  ],
+  "note": "Sebagian buku memakai definisi trapesium \"paling sedikit sepasang sisi sejajar\". Samakan dengan buku di kelasmu.",
+  "status": "draft"
+}

@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "id": "siklus-air",
+  "title": "Siklus air",
+  "summary": "Ikuti perjalanan air dari laut sampai kembali ke laut.",
+  "subject": "ipas",
+  "grades": [
+    5
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K5-04"
+  ],
+  "terms": [
+    {
+      "term": "evaporasi",
+      "meaning": "air menguap karena panas Matahari"
+    },
+    {
+      "term": "kondensasi",
+      "meaning": "uap air berubah menjadi titik air di awan"
+    },
+    {
+      "term": "presipitasi",
+      "meaning": "air turun sebagai hujan, salju, atau hujan es"
+    },
+    {
+      "term": "infiltrasi",
+      "meaning": "air meresap ke dalam tanah"
+    },
+    {
+      "term": "transpirasi",
+      "meaning": "penguapan air dari tumbuhan"
+    },
+    {
+      "term": "limpasan",
+      "meaning": "air hujan yang mengalir di permukaan tanah"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Urutan siklus air dari laut",
+      "steps": [
+        "Air laut menguap",
+        "Uap air naik",
+        "Uap mengembun jadi awan",
+        "Hujan turun",
+        "Air mengalir ke sungai",
+        "Air kembali ke laut"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Kegiatan yang membantu air meresap",
+      "options": [
+        "membuat lubang biopori",
+        "menutup tanah dengan semen",
+        "menebang pohon",
+        "membuang sampah ke sungai"
+      ]
+    }
+  ],
+  "status": "draft"
+}

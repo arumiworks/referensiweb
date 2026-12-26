@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema.json",
+  "id": "salat",
+  "title": "Gerakan dan bacaan salat",
+  "summary": "Urutkan gerakan salat dan cocokkan rakaatnya.",
+  "subject": "pai",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-PAI-K2-04",
+    "SIGRAK-MI-2026-R1-FIK-K1-06",
+    "SIGRAK-MI-2026-R1-FIK-K1-07",
+    "SIGRAK-MI-2026-R1-FIK-K2-01"
+  ],
+  "sequences": [
+    {
+      "title": "Gerakan satu rakaat",
+      "steps": [
+        "berdiri dan niat",
+        "takbiratulihram",
+        "membaca Al-Fatihah",
+        "rukuk",
+        "iktidal",
+        "sujud pertama",
+        "duduk di antara dua sujud",
+        "sujud kedua"
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Subuh",
+      "meaning": "salat fardu 2 rakaat"
+    },
+    {
+      "term": "Zuhur",
+      "meaning": "salat fardu 4 rakaat di siang hari"
+    },
+    {
+      "term": "Asar",
+      "meaning": "salat fardu 4 rakaat di sore hari"
+    },
+    {
+      "term": "Magrib",
+      "meaning": "salat fardu 3 rakaat"
+    },
+    {
+      "term": "Isya",
+      "meaning": "salat fardu 4 rakaat di malam hari"
+    },
+    {
+      "term": "Duha",
+      "meaning": "salat sunah di pagi hari"
+    },
+    {
+      "term": "Tahajud",
+      "meaning": "salat sunah malam setelah tidur"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Jumlah rakaat salat fardu sehari semalam",
+      "options": [
+        "17",
+        "15",
+        "20",
+        "12"
+      ]
+    },
+    {
+      "q": "Gerakan membungkuk dengan tangan memegang lutut",
+      "options": [
+        "rukuk",
+        "sujud",
+        "iktidal",
+        "salam"
+      ]
+    },
+    {
+      "q": "Salat diakhiri dengan",
+      "options": [
+        "salam",
+        "takbir",
+        "rukuk",
+        "azan"
+      ]
+    }
+  ],
+  "status": "draft"
+}

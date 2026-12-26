@@ -1,0 +1,81 @@
+{
+  "$schema": "../schema.json",
+  "id": "puisi-pantun",
+  "title": "Puisi dan pantun",
+  "summary": "Lengkapi pantun dan kenali unsur puisi.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-BIN-K7-05"
+  ],
+  "terms": [
+    {
+      "term": "rima",
+      "meaning": "persamaan bunyi, sering di akhir baris"
+    },
+    {
+      "term": "bait",
+      "meaning": "kumpulan beberapa baris"
+    },
+    {
+      "term": "sampiran",
+      "meaning": "dua baris pertama pantun"
+    },
+    {
+      "term": "isi",
+      "meaning": "dua baris terakhir pantun"
+    },
+    {
+      "term": "diksi",
+      "meaning": "pilihan kata"
+    },
+    {
+      "term": "amanat",
+      "meaning": "pesan yang ingin disampaikan"
+    },
+    {
+      "term": "gurindam",
+      "meaning": "puisi lama dua baris yang berisi nasihat"
+    },
+    {
+      "term": "syair",
+      "meaning": "puisi lama empat baris berima a-a-a-a"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Rima akhir pantun berpola",
+      "options": [
+        "a-b-a-b",
+        "a-a-b-b",
+        "a-a-a-a",
+        "a-b-c-d"
+      ]
+    },
+    {
+      "q": "Banyak baris dalam satu bait pantun",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ]
+    },
+    {
+      "q": "Musikalisasi puisi berarti menyajikan puisi dengan",
+      "options": [
+        "musik",
+        "gambar",
+        "angka",
+        "bahasa asing"
+      ]
+    }
+  ],
+  "status": "draft"
+}

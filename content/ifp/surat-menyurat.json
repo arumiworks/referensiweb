@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema.json",
+  "id": "surat-menyurat",
+  "title": "Surat pribadi dan surat dinas",
+  "summary": "Bedakan bahasa dan bagian kedua jenis surat.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-BIN-K7-06"
+  ],
+  "groups": [
+    {
+      "name": "Surat pribadi",
+      "items": [
+        "bahasa akrab",
+        "menanyakan kabar",
+        "untuk teman atau keluarga"
+      ]
+    },
+    {
+      "name": "Surat dinas",
+      "items": [
+        "ada kop surat",
+        "bernomor surat",
+        "bahasa resmi",
+        "ada stempel"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Bagian surat dinas",
+      "steps": [
+        "kop surat",
+        "nomor dan perihal",
+        "alamat tujuan",
+        "salam pembuka",
+        "isi",
+        "salam penutup",
+        "nama dan tanda tangan"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Salam pembuka surat dinas",
+      "options": [
+        "Dengan hormat,",
+        "Halo sobat!",
+        "Hai, apa kabar?",
+        "Dadah,"
+      ]
+    },
+    {
+      "q": "Bagian yang menyebut pokok isi surat",
+      "options": [
+        "perihal",
+        "lampiran",
+        "tembusan",
+        "stempel"
+      ]
+    }
+  ],
+  "status": "draft"
+}

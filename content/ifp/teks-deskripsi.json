@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema.json",
+  "id": "teks-deskripsi",
+  "title": "Teks deskripsi",
+  "summary": "Latih kepekaan memilih kata yang membuat pembaca seolah melihat.",
+  "subject": "bahasa-indonesia",
+  "grades": [
+    7
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-BIN-K7-01"
+  ],
+  "groups": [
+    {
+      "name": "Kesan mata",
+      "items": [
+        "ombak biru kehijauan",
+        "dinding bercat putih",
+        "awan menggumpal"
+      ]
+    },
+    {
+      "name": "Kesan telinga",
+      "items": [
+        "debur ombak",
+        "derit pintu",
+        "gemerisik daun"
+      ]
+    },
+    {
+      "name": "Kesan hidung",
+      "items": [
+        "aroma kopi",
+        "bau tanah basah",
+        "harum melati"
+      ]
+    },
+    {
+      "name": "Kesan kulit",
+      "items": [
+        "pasir yang lembut",
+        "angin dingin",
+        "batu yang kasar"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Kalimat yang paling menggambarkan",
+      "options": [
+        "Pasir putihnya halus seperti tepung.",
+        "Pantai itu bagus.",
+        "Kami ke pantai hari Minggu.",
+        "Pantai ada di selatan."
+      ]
+    },
+    {
+      "q": "Kata \"seolah-olah\" sering muncul karena teks ini memakai",
+      "options": [
+        "perbandingan",
+        "perintah",
+        "angka",
+        "dialog"
+      ]
+    },
+    {
+      "q": "Bagian awal teks deskripsi berisi",
+      "options": [
+        "pengenalan objek",
+        "langkah kerja",
+        "pendapat penulis",
+        "ajakan"
+      ]
+    },
+    {
+      "q": "Judul yang cocok untuk teks deskripsi",
+      "options": [
+        "Senja di Pelabuhan Sunda Kelapa",
+        "Cara Membuat Perahu",
+        "Mengapa Laut Asin",
+        "Ayo Hemat Air"
+      ]
+    }
+  ],
+  "status": "draft"
+}

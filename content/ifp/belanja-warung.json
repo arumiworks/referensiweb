@@ -1,0 +1,20 @@
+{
+  "$schema": "../schema.json",
+  "id": "belanja-warung",
+  "title": "Belanja di warung",
+  "summary": "Ambil barang sesuai daftar, bayar, dan hitung kembaliannya.",
+  "subject": "matematika",
+  "grades": [
+    2,
+    3,
+    4
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K3-05",
+    "SIGRAK-SD-2026-R1-BIN-K2-06",
+    "SIGRAK-SD-2026-R1-BIN-K4-05"
+  ],
+  "tool": "shop",
+  "generator": "money",
+  "status": "draft"
+}

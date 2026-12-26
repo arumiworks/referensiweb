@@ -1,0 +1,84 @@
+{
+  "$schema": "../schema.json",
+  "id": "sistem-pernapasan",
+  "title": "Sistem pernapasan",
+  "summary": "Ikuti udara dari hidung sampai alveolus.",
+  "subject": "ipas",
+  "grades": [
+    6,
+    8
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-IPAS-K6-02",
+    "SIGRAK-SMP-2026-R1-IPA-K8-08"
+  ],
+  "terms": [
+    {
+      "term": "hidung",
+      "meaning": "tempat udara disaring, dihangatkan, dan dilembapkan"
+    },
+    {
+      "term": "laring",
+      "meaning": "tempat pita suara berada"
+    },
+    {
+      "term": "trakea",
+      "meaning": "nama lain batang tenggorokan"
+    },
+    {
+      "term": "bronkus",
+      "meaning": "cabang batang tenggorokan"
+    },
+    {
+      "term": "alveolus",
+      "meaning": "gelembung kecil tempat pertukaran gas"
+    },
+    {
+      "term": "diafragma",
+      "meaning": "otot pemisah rongga dada dan perut"
+    },
+    {
+      "term": "asma",
+      "meaning": "gangguan karena saluran napas menyempit"
+    },
+    {
+      "term": "bronkitis",
+      "meaning": "peradangan pada bronkus"
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Jalan udara saat menarik napas",
+      "steps": [
+        "hidung",
+        "faring",
+        "laring",
+        "trakea",
+        "bronkus",
+        "bronkiolus",
+        "alveolus"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Saat menarik napas, diafragma",
+      "options": [
+        "mendatar",
+        "melengkung ke atas",
+        "berhenti",
+        "membesar seperti balon"
+      ]
+    },
+    {
+      "q": "Gas yang lebih banyak saat diembuskan daripada saat dihirup",
+      "options": [
+        "karbon dioksida",
+        "oksigen",
+        "nitrogen",
+        "helium"
+      ]
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema.json",
+  "id": "keamanan-digital",
+  "title": "Aman di internet",
+  "summary": "Pilih langkah yang menjaga data dan perasaan orang lain.",
+  "subject": "informatika",
+  "grades": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "topics": [
+    "SIGRAK-SMP-2026-R1-INF-K7-07",
+    "SIGRAK-SMP-2026-R1-INF-K9-05",
+    "SIGRAK-SMP-2026-R1-INF-K9-06",
+    "SIGRAK-SMP-2026-R1-INF-K8-07",
+    "SIGRAK-SD-2026-R1-KKA-K6-05"
+  ],
+  "terms": [
+    {
+      "term": "phishing",
+      "meaning": "penipuan yang memancing data pribadi"
+    },
+    {
+      "term": "malware",
+      "meaning": "perangkat lunak yang merugikan"
+    },
+    {
+      "term": "jejak digital",
+      "meaning": "catatan kegiatan kita di internet"
+    },
+    {
+      "term": "hoaks",
+      "meaning": "berita bohong"
+    },
+    {
+      "term": "perundungan siber",
+      "meaning": "menyakiti orang lain lewat internet"
+    },
+    {
+      "term": "OTP",
+      "meaning": "kode sekali pakai yang tidak boleh dibagikan"
+    },
+    {
+      "term": "enkripsi",
+      "meaning": "penyandian data supaya tidak mudah dibaca"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Boleh dibagikan",
+      "items": [
+        "hobi",
+        "buku kesukaan",
+        "karya gambar"
+      ]
+    },
+    {
+      "name": "Jangan dibagikan",
+      "items": [
+        "kata sandi",
+        "alamat rumah",
+        "kode OTP",
+        "nomor identitas"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Kata sandi yang paling kuat",
+      "options": [
+        "Kopi-7Gunung!biru",
+        "123456",
+        "nama sendiri",
+        "tanggal lahir"
+      ]
+    },
+    {
+      "q": "Orang asing di gim meminta foto dan alamat. Kamu",
+      "options": [
+        "menolak, memblokir, dan bercerita kepada orang dewasa",
+        "mengirimnya",
+        "menemuinya sendiri",
+        "merahasiakannya"
+      ]
+    },
+    {
+      "q": "Melihat teman diejek di grup, sebaiknya",
+      "options": [
+        "menyimpan bukti, mendukungnya, dan melapor",
+        "ikut mengejek",
+        "diam dan tertawa",
+        "menyebarkannya"
+      ]
+    },
+    {
+      "q": "Sebelum membagikan berita, periksa",
+      "options": [
+        "sumber dan tanggalnya",
+        "jumlah emotikon",
+        "panjang tulisannya",
+        "warna gambarnya"
+      ]
+    }
+  ],
+  "status": "draft"
+}

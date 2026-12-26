@@ -5,7 +5,7 @@ import { cn } from '../lib/cn.ts'
 /** Big touch slider. Every lab uses it, so all labs feel the same. */
 export function Slider({ label, value, min, max, step = 1, unit = '', onChange, format }: { label: string; value: number; min: number; max: number; step?: number; unit?: string; onChange: (v: number) => void; format?: (v: number) => string }) {
   const id = useId()
-  const text = format ? format(value) : `${value.toLocaleString('id-ID', { maximumFractionDigits: 2 })}${unit && ` ${unit}`}`
+  const text = format ? format(value) : `${value.toLocaleString('id-ID', { maximumFractionDigits: 2 })}${unit === '°' ? unit : unit && ` ${unit}`}`
   const nudge = (d: number) => onChange(Math.min(max, Math.max(min, Math.round((value + d * step) * 1000) / 1000)))
   return (
     <div>

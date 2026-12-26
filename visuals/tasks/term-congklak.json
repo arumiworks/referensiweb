@@ -1,0 +1,21 @@
+{
+  "id": "term-congklak",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "sepak-takraw-tradisi",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "One wooden congklak board seen from above at an angle: two rows of seven small round holes and one larger hole at each end, small cowrie shells in every small hole.",
+  "show": [
+    "Exactly seven small holes in each row",
+    "One store at each end, empty"
+  ],
+  "avoid": [
+    "Carved animal heads"
+  ],
+  "alt": "Papan kayu berlubang dengan biji kerang",
+  "term": "congklak"
+}

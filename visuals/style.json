@@ -1,0 +1,29 @@
+{
+  "common": "Handmade look: matte clay and thick cut paper photographed on a small table set. Soft fingerprints, slightly uneven edges, visible paper grain. One idea per picture. One clear subject that fills about 70 percent of the frame, a bold silhouette that reads from the back of a classroom, and a quiet backdrop. One large soft key light from the upper left, gentle contact shadows, no hard glare. Warm and optimistic. Correct shapes, counts and proportions matter more than decoration.",
+  "bands": {
+    "early": "For ages 4 to 8. Chunky rounded clay toys, very few objects, large simple shapes, one flat warm backdrop colour (#FFF3D6, #FFE3EA or #D7F0E3). Bright, friendly, calm. Faces only on people and animals, small smile, never on fruit or tools.",
+    "middle": "For ages 9 to 12. A small diorama of clay and layered cut paper with a foreground, a middle and a background, seen from slightly above. Richer detail that can be explored, backdrop in soft sky blue #CFE8FF, mint #D7F0E3 or lilac #E4E0FF. Curious and adventurous, not babyish.",
+    "teen": "For ages 12 to 15. Editorial studio still life: precise matte models, clean cutaways and exploded views, deep backdrop (#1B2A49, #12403C or #1F1D47) with one bright accent. Cinematic side light, mature and elegant. No smiling objects, no toy faces, no cartoon mascots."
+  },
+  "palette": "Coral #FF7A59, sunflower #FFC233, teal #2BB3A3, sky #4AA8FF, violet #8B6CF0, pink #FF8FB1, leaf #7AC74F, cream #FFF7EA, ink #2B1D1A. Use three or four of them in one picture. Real things keep their real colour.",
+  "cast": {
+    "bima": "Bima, boy, 9, medium brown skin, short dark curls, violet #6929C4 T-shirt with a white circle on the chest, dark grey trousers, white sneakers.",
+    "zahra": "Zahra, girl, 9, light brown skin, light blue #A9D5FF hijab that covers hair, neck and shoulders, orange #BA4E00 long-sleeved tunic with a white square on the chest, dark grey trousers, white sneakers.",
+    "togar": "Togar, boy, 10, tan skin, straight black hair with a jagged fringe, round thin glasses, teal #007D79 T-shirt with a white triangle on the chest, dark grey trousers, white sneakers.",
+    "nona": "Nona, girl, 10, deep brown skin, black hair in two round curly puffs, magenta #D02670 T-shirt with a white diamond on the chest, dark grey trousers, white sneakers.",
+    "ning": "Ning, girl, 13, seventh grade. Medium brown skin, round face, dark brown eyes, plain white school hijab, white long-sleeved school shirt, navy blue long skirt, canvas school bag. Curious, slightly clumsy, expressive eyebrows. About 150 cm tall.",
+    "bu-sri": "Bu Sri, weaver from Jepara, about 50. Medium brown skin with soft smile lines, dark hair with a few grey strands in a low bun, plain terracotta long-sleeved kebaya-style blouse, long dark indigo woven skirt. Patient and amused. About 155 cm tall."
+  },
+  "never": [
+    "Letters, numbers, labels, captions, logos or watermarks. The app adds real text",
+    "Glossy plastic, chrome, neon glow, lens flare, purple-blue gradient backgrounds, sparkles",
+    "Known characters, brands, or the look of a named studio, game or artist",
+    "Real people as a likeness source",
+    "Extra fingers, limbs or duplicated parts"
+  ],
+  "kinds": {
+    "image": "Deliver one still image. Keep 6 percent of empty space at every edge, because cards crop it.",
+    "video": "Deliver one silent clip, 24 or 30 frames per second, H.264 MP4, that starts and ends on a calm frame. Slow, readable moves with ease in and out. The camera moves at most once. No flashing, no shaking, no more than three brightness changes in a second. Also deliver the best frame as poster.webp.",
+    "model": "Deliver one GLB file, at most 60 000 triangles and 4 MB, textures at most 1024 pixels, y up, no lights, no cameras, no animation, no draco or meshopt compression. Matte materials (roughness 0.7 or more). Name each part's mesh or group with the part id. In notes.json give the marker position of each part in the file's own coordinates."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "term-bayam",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "tebak-buah",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "One tied bunch of Indonesian green spinach (amaranth) with pinkish stems and oval leaves.",
+  "show": [
+    "Roots cut off, tied with a bamboo strip",
+    "Only the described food, centred, nothing else in the frame"
+  ],
+  "avoid": [
+    "A face on the food",
+    "Baskets, plates, hands"
+  ],
+  "alt": "Seikat sayur daun hijau",
+  "term": "bayam"
+}

@@ -64,6 +64,9 @@
     height: 100dvh; display: grid; grid-template: auto minmax(0, 1fr) auto / minmax(0, 1fr);
     user-select: none; -webkit-user-select: none; overscroll-behavior: none; background: var(--color-muted);
   }
+  /* Warmer and larger for the youngest, calm for teenagers. See visuals/MASTER.md. */
+  .play[data-band='early'] { background: #fff3d6; font-size: clamp(16px, min(1.35vw, 2.35vh), 43px); }
+  .play[data-band='middle'] { background: #eaf4ff; }
   .play :focus-visible { outline: 2px solid var(--cds-focus); outline-offset: 2px; }
   .play .t-question { font-size: 2em; line-height: 1.25; text-wrap: balance; }
   .play .t-question.long { font-size: 1.55em; }
@@ -87,3 +90,7 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: 1ms !important; }
 }
+
+/* Sky and grass behind the races, not for teenagers. Outside the layers, so it wins over the plain colours. */
+.play:not([data-band='teen']) .scenery { background: #cfe8ff; }
+.play:not([data-band='teen']) .ground { background: #a9d98a; }

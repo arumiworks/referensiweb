@@ -1,0 +1,22 @@
+{
+  "id": "term-rambutan",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "tebak-buah",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "Three rambutans on one twig, one peeled halfway to show the white flesh.",
+  "show": [
+    "Soft long red hairs",
+    "Only the described food, centred, nothing else in the frame"
+  ],
+  "avoid": [
+    "A face on the food",
+    "Baskets, plates, hands"
+  ],
+  "alt": "Tiga buah merah berambut, satu terkupas",
+  "term": "rambutan"
+}

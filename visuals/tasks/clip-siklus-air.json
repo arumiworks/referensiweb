@@ -1,0 +1,23 @@
+{
+  "id": "clip-siklus-air",
+  "kind": "video",
+  "slot": "clip",
+  "ifp": "siklus-air",
+  "priority": 1,
+  "size": [
+    1920,
+    1080
+  ],
+  "seconds": 15,
+  "scene": "One small island diorama. The sun warms the sea, tiny white dots rise, gather into a cloud, the cloud drifts to the mountain and turns grey, rain falls, part runs down a river to the sea, part sinks into the cut-open soil.",
+  "show": [
+    "One continuous journey of water",
+    "Both the river and the groundwater reach the sea side"
+  ],
+  "avoid": [
+    "Arrows",
+    "Lightning"
+  ],
+  "alt": "Perjalanan air dari laut ke awan, hujan, lalu kembali ke laut",
+  "ask": "Lewat mana saja air hujan kembali ke laut?"
+}

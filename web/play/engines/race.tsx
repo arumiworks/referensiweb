@@ -10,7 +10,7 @@ export default function Race(p: PlayProps) {
       winner={(pos) => { const i = pos.findIndex((x) => x >= GOAL); return i < 0 ? null : i }}
       summary={() => `${GOAL} lompatan sampai garis akhir.`}
       scene={(pos, last) => (
-        <div className="absolute inset-0 grid" style={{ gridTemplateRows: `repeat(${pos.length}, 1fr)` }}>
+        <div className="ground absolute inset-0 grid" style={{ gridTemplateRows: `repeat(${pos.length}, 1fr)` }}>
           <div className="absolute inset-y-0 right-[7%] w-[1.2em]" style={{ background: 'repeating-conic-gradient(#161616 0 25%, #fff 0 50%) 0 0 / 1.2em 1.2em' }} />
           {pos.map((x, t) => (
             <div key={t} className="relative min-h-0 border-b border-dashed border-line-strong last:border-0">

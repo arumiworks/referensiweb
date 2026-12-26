@@ -1,0 +1,22 @@
+{
+  "id": "term-gadang",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "budaya-daerah",
+  "priority": 2,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "A rumah gadang of the Minangkabau: a long wooden house on posts, a long saddle roof whose ridge sweeps up into pointed gables like buffalo horns, front stairs with a small roof in the middle, two small rice barns in front.",
+  "show": [
+    "At least four pointed roof ends",
+    "The house stands on posts"
+  ],
+  "avoid": [
+    "Tiled hip roof",
+    "Toraja carvings"
+  ],
+  "alt": "Rumah panggung dengan atap melengkung runcing",
+  "term": "Gadang"
+}

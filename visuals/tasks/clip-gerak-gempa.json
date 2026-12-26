@@ -1,0 +1,22 @@
+{
+  "id": "clip-gerak-gempa",
+  "kind": "video",
+  "slot": "clip",
+  "ifp": "siaga-bencana",
+  "priority": 2,
+  "size": [
+    1920,
+    1080
+  ],
+  "seconds": 12,
+  "scene": "Bima, Zahra and Nona in a classroom during a drill: they drop to their knees, cover their heads under desks, hold the desk legs while the lamps swing gently, then walk out in a line with bags over their heads to an open field.",
+  "show": [
+    "The order is drop, cover, hold, then leave",
+    "They walk, they do not run"
+  ],
+  "avoid": [
+    "Panic, debris, injuries"
+  ],
+  "alt": "Anak-anak berlindung di bawah meja lalu keluar dengan tertib",
+  "ask": "Apa yang dilakukan sebelum keluar ruangan? Mengapa?"
+}

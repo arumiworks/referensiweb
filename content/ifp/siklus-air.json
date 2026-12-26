@@ -60,5 +60,8 @@
       ]
     }
   ],
+  "models": [
+    "water-cycle"
+  ],
   "status": "draft"
 }

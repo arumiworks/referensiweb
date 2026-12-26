@@ -1,0 +1,22 @@
+{
+  "id": "term-kolintang",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "alat-musik",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "A single kolintang from Minahasa: a low wooden trestle box carrying one row of flat wooden bars that get shorter from left to right, with two mallets with round wrapped heads resting on the bars.",
+  "show": [
+    "Bars are plain light wood, laid across two cords",
+    "Two mallets"
+  ],
+  "avoid": [
+    "Metal bars or resonator pipes",
+    "Black and white keys"
+  ],
+  "alt": "Alat musik bilah kayu dengan dua pemukul",
+  "term": "kolintang"
+}

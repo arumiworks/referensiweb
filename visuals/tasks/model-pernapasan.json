@@ -1,0 +1,48 @@
+{
+  "id": "model-pernapasan",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "sistem-pernapasan",
+  "priority": 1,
+  "scene": "Nose cavity in section, larynx, trachea with cartilage rings, two bronchi, two lungs, diaphragm. The viewer's-left lung is solid with three lobes, the viewer's-right lung is cut open to show branching bronchi and has two lobes, with one cluster of alveoli enlarged beside it.",
+  "show": [
+    "The body's right lung has three lobes and the left lung two",
+    "The diaphragm is a dome under both lungs"
+  ],
+  "avoid": [
+    "Skin, ribs hiding the lungs"
+  ],
+  "alt": "Saluran pernapasan dan paru-paru",
+  "parts": [
+    {
+      "id": "nose",
+      "name": "hidung",
+      "note": "Udara disaring, dihangatkan, dan dilembapkan."
+    },
+    {
+      "id": "larynx",
+      "name": "laring",
+      "note": "Tempat pita suara berada."
+    },
+    {
+      "id": "trachea",
+      "name": "trakea",
+      "note": "Saluran udara dengan cincin tulang rawan."
+    },
+    {
+      "id": "bronchus",
+      "name": "bronkus",
+      "note": "Cabang trakea menuju paru-paru."
+    },
+    {
+      "id": "alveolus",
+      "name": "alveolus",
+      "note": "Gelembung kecil tempat pertukaran gas."
+    },
+    {
+      "id": "diaphragm",
+      "name": "diafragma",
+      "note": "Otot yang turun saat kita menarik napas."
+    }
+  ]
+}

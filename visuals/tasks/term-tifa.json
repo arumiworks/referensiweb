@@ -1,0 +1,22 @@
+{
+  "id": "term-tifa",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "alat-musik",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "A single tifa from Maluku or Papua: a slim hourglass-shaped wooden drum, taller than wide, one end covered with skin held by a rattan ring, a carved handle on the side.",
+  "show": [
+    "Single drum head",
+    "Simple geometric carving, no faces"
+  ],
+  "avoid": [
+    "Two drum heads",
+    "Any sacred figure"
+  ],
+  "alt": "Gendang kayu ramping dengan pegangan",
+  "term": "tifa"
+}

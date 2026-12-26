@@ -42,6 +42,8 @@ export default function Home() {
   useEffect(() => { if (!mounted.current) { mounted.current = true; return } const t = setTimeout(() => set('q', q.trim()), 250); return () => clearTimeout(t) }, [q])
   const query = new URLSearchParams([...params].filter(([k]) => ['q', 'subject', 'grade', 'mode', 'page', 'topic'].includes(k))).toString()
   const { data, error, loading, retry } = useApi<List>(`/ifp${query ? `?${query}` : ''}`)
+  const { data: totals } = useApi<{ modes: { id: string; ifps: number }[] }>('/meta')
+  const empty = new Set(totals?.modes.filter((m) => m.ifps === 0).map((m) => m.id))
   const active = [...params.keys()].some((k) => k !== 'page')
   const filter = (k: string, label: string, options: [string, string][]) => (
     <Column sm={4} md={2} lg={3}><Select id={`saring-${k}`} labelText={label} size="lg" value={params.get(k) ?? ''} onChange={(e) => set(k, e.target.value)}><SelectItem value="" text="Semua" />{options.map(([v, t]) => <SelectItem key={v} value={v} text={t} />)}</Select></Column>
@@ -64,7 +66,7 @@ export default function Home() {
           <Column sm={4} md={8} lg={7}><Search size="lg" labelText="Cari media" placeholder="Cari media, misalnya pecahan" closeButtonLabelText="Kosongkan pencarian" value={q} onChange={(e) => setQ(e.target.value)} /></Column>
           {filter('subject', 'Mata pelajaran', Object.entries(SUBJECTS).map(([k, s]) => [k, s.name]))}
           {filter('grade', 'Kelas', [['0', 'PAUD'], ...[1, 2, 3, 4, 5, 6, 7, 8, 9].map((g): [string, string] => [`${g}`, `Kelas ${g}`])])}
-          {filter('mode', 'Cara bermain', Object.entries(MODES).map(([k, m]) => [k, m.name]))}
+          {filter('mode', 'Cara bermain', Object.entries(MODES).filter(([k]) => !empty.has(k)).map(([k, m]) => [k, m.name]))}
         </Grid>
         <Grid><Column sm={4} md={8} lg={16}>
           <div className="mt-4 mb-4 flex min-h-12 items-center justify-between gap-4"><p role="status" className="type-body text-secondary">{error ? '' : data ? `${data.total} media` : 'Memuat katalog'}</p>{active && <Button kind="ghost" onClick={() => { setQ(''); setParams({}, { replace: true, preventScrollReset: true }) }}>Hapus saringan</Button>}</div>

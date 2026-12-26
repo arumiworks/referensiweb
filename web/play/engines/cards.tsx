@@ -12,6 +12,7 @@ export default function Cards({ ifp, setStatus, finish }: PlayProps) {
   useEffect(() => setStatus(`${seen.length} dari ${ifp.terms.length} kartu dibuka`), [seen, ifp, setStatus])
   const show = (i: number) => { setOpen(i); if (!seen.includes(i)) setSeen([...seen, i]) }
   const items = ifp.terms.map((t, i) => ({ ...t, i })).slice(page * PER, page * PER + PER)
+  const picture = open === null ? undefined : ifp.media?.find((m) => m.slot === 'term' && m.term === ifp.terms[open]!.term)
   return (
     <div className="relative flex h-full min-h-0 flex-col gap-[0.8em] p-[1.2em]">
       <div className="grid min-h-0 flex-1 auto-rows-fr grid-cols-2 gap-[0.7em] lg:grid-cols-4" role="group" aria-label="Kartu">
@@ -25,6 +26,7 @@ export default function Cards({ ifp, setStatus, finish }: PlayProps) {
         {open !== null && (
           <motion.div className="absolute inset-0 grid place-items-center bg-ink/40 p-[6%]" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
             <motion.div layoutId={`card-${open}`} role="dialog" aria-modal="true" aria-label={ifp.terms[open]!.term} className="flex h-full w-full max-w-[52em] flex-col justify-center gap-[1em] border border-line bg-surface p-[2em] text-center shadow-float">
+              {picture && <img src={picture.url} alt={picture.alt} className="mx-auto min-h-0 max-w-full flex-1 object-contain" />}
               <h2 className="text-[3.2em] wrap-anywhere">{ifp.terms[open]!.term}</h2>
               <p className="mx-auto max-w-[26em] text-[1.7em] text-secondary">{ifp.terms[open]!.meaning}</p>
               <div className="mt-[1em] flex flex-wrap justify-center gap-[0.6em]">

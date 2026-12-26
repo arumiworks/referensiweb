@@ -1,0 +1,20 @@
+{
+  "id": "term-kelereng",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "sepak-takraw-tradisi",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "Six glass marbles with a twist of colour inside a ring drawn in sand, one marble rolling towards them.",
+  "show": [
+    "Six marbles in the ring and one outside"
+  ],
+  "avoid": [
+    "Hands"
+  ],
+  "alt": "Bola kaca kecil di dalam lingkaran pasir",
+  "term": "kelereng"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "term-wortel",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "tebak-buah",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "Two carrots with fresh green tops, crossed.",
+  "show": [
+    "Tapering roots with fine rings",
+    "Only the described food, centred, nothing else in the frame"
+  ],
+  "avoid": [
+    "A face on the food",
+    "Baskets, plates, hands"
+  ],
+  "alt": "Dua sayur akar berwarna jingga",
+  "term": "wortel"
+}

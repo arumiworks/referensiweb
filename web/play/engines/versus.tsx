@@ -37,7 +37,7 @@ export function Versus({ ifp, teams, setStatus, finish, goal, step, scene, summa
   }
   return (
     <div className="grid h-full grid-rows-[minmax(0,0.8fr)_minmax(0,1fr)] max-sm:grid-rows-[minmax(0,0.4fr)_minmax(0,1fr)]">
-      <div className="relative min-h-0 overflow-hidden border-b border-line bg-surface">{scene(shown, last)}</div>
+      <div className="relative min-h-0 scenery overflow-hidden border-b border-line bg-surface">{scene(shown, last)}</div>
       <div className={cn('grid min-h-0', teams === 2 ? 'grid-cols-2' : teams === 3 ? 'grid-cols-3' : 'grid-cols-4')}>
         {qs.map((q, t) => (
           <section key={t} aria-label={TEAMS[t]!.name} className={cn('flex min-h-0 min-w-0 flex-col gap-[0.6em] border-t-[0.35em] p-[0.8em]', TEAMS[t]!.border, t > 0 && 'border-l border-l-line', teams > 2 && 'text-[0.78em]')}>

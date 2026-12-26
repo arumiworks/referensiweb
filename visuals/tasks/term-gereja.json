@@ -1,0 +1,21 @@
+{
+  "id": "term-gereja",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "hari-besar-toleransi",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "A small town church in Indonesia: white walls, steep red tiled roof, one square bell tower with a simple cross on top, an arched door.",
+  "show": [
+    "One plain cross on the tower"
+  ],
+  "avoid": [
+    "Statues",
+    "Stained glass with figures"
+  ],
+  "alt": "Bangunan dengan menara lonceng dan salib",
+  "term": "gereja"
+}

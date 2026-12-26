@@ -11,4 +11,5 @@ addEventListener('vite:preloadError', (e) => {
   const last = Number(sessionStorage.getItem('reloaded') ?? 0)
   if (Date.now() - last > 30_000) { e.preventDefault(); sessionStorage.setItem('reloaded', String(Date.now())); location.reload() }
 })
+
 createRoot(document.getElementById('root')!).render(<StrictMode><MotionProvider><BrowserRouter><App /></BrowserRouter></MotionProvider></StrictMode>)

@@ -91,5 +91,9 @@
       ]
     }
   ],
+  "models": [
+    "earth",
+    "volcano"
+  ],
   "status": "draft"
 }

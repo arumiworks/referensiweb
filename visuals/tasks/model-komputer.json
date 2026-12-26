@@ -1,0 +1,44 @@
+{
+  "id": "model-komputer",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "perangkat-keras",
+  "priority": 2,
+  "scene": "The inside of an open desktop computer lying flat, parts lifted a little above the case like an exploded view.",
+  "show": [
+    "The processor has a cooler beside it, not hiding it",
+    "Two memory sticks in their slots"
+  ],
+  "avoid": [
+    "Brand names",
+    "RGB lights"
+  ],
+  "alt": "Bagian dalam komputer yang terbuka",
+  "parts": [
+    {
+      "id": "motherboard",
+      "name": "motherboard",
+      "note": "Papan utama yang menghubungkan semua bagian."
+    },
+    {
+      "id": "cpu",
+      "name": "CPU",
+      "note": "Memproses perintah."
+    },
+    {
+      "id": "ram",
+      "name": "RAM",
+      "note": "Menyimpan data yang sedang dipakai."
+    },
+    {
+      "id": "storage",
+      "name": "penyimpanan",
+      "note": "Menyimpan berkas walau komputer dimatikan."
+    },
+    {
+      "id": "psu",
+      "name": "catu daya",
+      "note": "Mengubah dan membagi listrik."
+    }
+  ]
+}

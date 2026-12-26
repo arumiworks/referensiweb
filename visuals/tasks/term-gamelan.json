@@ -1,0 +1,22 @@
+{
+  "id": "term-gamelan",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "alat-musik",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "A small group of three bronze gamelan instruments: a bonang with two rows of small knobbed kettles on a wooden frame in front, a saron with thick bronze bars at the left, and one large hanging gong in a wooden frame behind.",
+  "show": [
+    "Knob in the centre of each kettle and of the gong",
+    "Carved wooden frames"
+  ],
+  "avoid": [
+    "Players",
+    "More than three instruments"
+  ],
+  "alt": "Tiga alat musik perunggu: bonang, saron, dan gong",
+  "term": "gamelan"
+}

@@ -10,6 +10,12 @@
 
 - Every page rebuilt with `@carbon/react`, and the play board recoloured with Carbon tokens. No change to content, API or game rules.
 
+## 26 Dec 2026: visuals
+
+- `visuals/`: master design, tasks with complete prompts, a checker, and automatic placement of deliveries.
+- Two new ways to play: Jelajah 3D (ten three.js scenes, or a delivered GLB) and Tayangan (a delivered clip).
+- Age bands on the board, and a fixed cast for the four teams.
+
 ## Known limits
 
 - No teacher has reviewed the content.

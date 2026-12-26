@@ -17,7 +17,7 @@
       for (const [k, v] of [['w', w], ['h', h], ['cols', cols]]) document.body.style.setProperty(`--${k}`, v)
       const list = async (m) => { const out = []; for (let page = 1; ; page++) { const r = await (await fetch(`/api/v1/ifp?mode=${m}&page=${page}`)).json(); out.push(...r.items); if (page >= r.pages) return out } }
       let shows
-      if (mode === 'all') { const { modes } = await (await fetch('/api/v1/meta')).json(); shows = await Promise.all(modes.filter((m) => m.id !== 'lab' && m.id !== 'tool').map(async (m) => { const r = await (await fetch(`/api/v1/ifp?mode=${m.id}`)).json(); return [r.items[num('pick', 0)].id, m.id] })) }
+      if (mode === 'all') { const { modes } = await (await fetch('/api/v1/meta')).json(); shows = await Promise.all(modes.filter((m) => m.id !== 'lab' && m.id !== 'tool' && m.ifps !== 0).map(async (m) => { const r = await (await fetch(`/api/v1/ifp?mode=${m.id}`)).json(); return [r.items[num("pick", 0)]?.id, m.id] })).then((x) => x.filter(([id]) => id)) }
       else shows = (p.has('ids') ? p.get('ids').split(',') : (await list(mode)).map((i) => i.id)).map((id) => [id, mode])
       for (const [id, m] of shows.slice(num('from', 0), num('from', 0) + num('n', 9))) {
         const f = document.createElement('figure'), i = document.createElement('iframe'), c = document.createElement('figcaption')

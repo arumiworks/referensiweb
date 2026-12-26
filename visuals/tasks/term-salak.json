@@ -1,0 +1,22 @@
+{
+  "id": "term-salak",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "tebak-buah",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "Two snake fruits, one peeled to show three cream-white segments.",
+  "show": [
+    "Scaly brown skin, teardrop shape",
+    "Only the described food, centred, nothing else in the frame"
+  ],
+  "avoid": [
+    "A face on the food",
+    "Baskets, plates, hands"
+  ],
+  "alt": "Dua buah bersisik cokelat, satu terkupas",
+  "term": "salak"
+}

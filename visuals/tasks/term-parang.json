@@ -1,0 +1,21 @@
+{
+  "id": "term-parang",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "batik",
+  "priority": 2,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "A flat square piece of cotton with the parang motif: diagonal bands of linked S-shaped curves, separated by thin rows of small diamonds, dark brown and cream.",
+  "show": [
+    "Bands run diagonally, all in one direction"
+  ],
+  "avoid": [
+    "Zigzag chevrons",
+    "A person wearing the cloth"
+  ],
+  "alt": "Kain dengan motif lengkung berderet miring",
+  "term": "parang"
+}

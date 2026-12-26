@@ -105,5 +105,8 @@
       ]
     }
   ],
+  "models": [
+    "solar"
+  ],
   "status": "draft"
 }

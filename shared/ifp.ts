@@ -1,5 +1,7 @@
 import { z } from 'zod'
 import { GENERATORS } from './generators.ts'
+import type { Media } from './media.ts'
+import { MODEL_NAMES } from './models.ts'
 import { LABS, TOOLS } from './modes.ts'
 import { SUBJECT_KEYS } from './subjects.ts'
 
@@ -27,13 +29,16 @@ export const IfpSchema = z.strictObject({
   generator: z.enum(Object.keys(GENERATORS) as [string, ...string[]]).optional(),
   lab: z.enum(LABS).optional(),
   tool: z.enum(TOOLS).optional(),
+  /** 3D scenes made in code, see shared/models.ts. */
+  models: z.array(z.enum(MODEL_NAMES)).min(1).optional(),
   /** Shown to the teacher when a fact, rule or value can differ or change. */
   note: z.string().max(240).optional(),
   /** `draft` until a named teacher has reviewed it. Agents never set `reviewed`. */
   status: z.enum(['draft', 'reviewed']).default('draft'),
   reviewer: z.string().optional(),
 })
-export type Ifp = z.infer<typeof IfpSchema>
+/** `media` is added while building, from visuals/. It is never in the JSON file. */
+export type Ifp = z.infer<typeof IfpSchema> & { media?: Media[] }
 
 /** One listing on a site the owner pointed at, and which of our IFPs covers the same need. */
 export const SourceSchema = z.strictObject({

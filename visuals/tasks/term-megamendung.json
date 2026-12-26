@@ -1,0 +1,21 @@
+{
+  "id": "term-megamendung",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "batik",
+  "priority": 2,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "A flat square piece of cotton with the megamendung motif from Cirebon: large layered cloud shapes with pointed curls, seven steps of blue from light to dark.",
+  "show": [
+    "Clouds are nested outlines, each one step darker"
+  ],
+  "avoid": [
+    "Rain, realistic clouds",
+    "A person wearing the cloth"
+  ],
+  "alt": "Kain dengan motif awan biru berlapis",
+  "term": "megamendung"
+}

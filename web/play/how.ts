@@ -5,7 +5,7 @@ export const HOW: Record<Mode, [string, string, string]> = {
   tool: ['Bagi giliran supaya semua mencoba.', 'Sentuh papan untuk bermain.', 'Ceritakan cara yang kamu pakai.'],
   cards: ['Pilih satu kartu.', 'Tebak artinya sebelum kartu dibuka.', 'Beri contoh dari sekitar kita.'],
   quiz: ['Baca soal bersama.', 'Angkat tangan, lalu satu murid menyentuh jawabannya.', 'Bahas jawaban sebelum lanjut.'],
-  tug: ['Dua tim berdiri di sisi kiri dan kanan.', 'Jawab soal timmu sendiri, tidak perlu bergantian.', 'Tim yang lebih dulu menarik lima langkah menang.'],
+  tug: ['Dua tim berdiri di sisi kiri dan kanan.', 'Jawab soal timmu sendiri, tidak perlu bergantian.', 'Tim yang unggul lima tarikan menang.'],
   race: ['Tiap tim menempati satu kolom.', 'Jawaban tepat membuat tim melompat maju.', 'Tim pertama yang mencapai garis akhir menang.'],
   climb: ['Tiap tim menempati satu tiang.', 'Jawaban tepat naik, jawaban keliru merosot satu langkah.', 'Tim pertama di puncak menang.'],
   balloon: ['Baca soal di atas layar.', 'Sentuh balon dengan jawaban yang tepat.', 'Balon yang lewat akan muncul lagi.'],

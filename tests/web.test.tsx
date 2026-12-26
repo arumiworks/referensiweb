@@ -4,6 +4,7 @@ import type { ReactNode } from 'react'
 import { MemoryRouter } from 'react-router'
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { readContent } from '../scripts/content.ts'
+import { fixedQuestions } from '../shared/questions.ts'
 import { MODES, modesOf } from '../shared/modes.ts'
 import type { Mode } from '../shared/modes.ts'
 import { LAB_ART } from '../web/components/lab-art.tsx'
@@ -51,4 +52,53 @@ describe('play frame', () => {
     expect(await screen.findByText(/^Jawaban (yang )?tepat/)).toBeTruthy()
   })
   it('hides the exit when embedded', () => { render(<MemoryRouter><MotionProvider><PlayShell ifp={ifps[0]!} mode={modesOf(ifps[0]!)[0]!} embedded /></MotionProvider></MemoryRouter>); expect(screen.queryByRole('button', { name: 'Keluar' })).toBeNull() })
+})
+
+const modules = import.meta.glob('../web/play/engines/*.tsx')
+/** Plays whole games by pressing the buttons a class would press. */
+describe('games reach the end', () => {
+  beforeAll(async () => { await Promise.all(Object.values(modules).map((f) => f())) })
+  const ifp = ifps.find((i) => !i.generator && i.sequences.length && i.groups.length && ['memory', 'unscramble', 'sort', 'quiz'].every((m) => modesOf(i).includes(m as Mode)))!
+  const answers = new Set(fixedQuestions(ifp, Math.random).map((q) => `${q.q}|${q.answer}`))
+  const play = async (mode: Mode, teams: number, move: (root: HTMLElement) => void) => {
+    const done = vi.fn(), Engine = ENGINES[mode]
+    vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] })
+    try {
+      let r!: ReturnType<typeof render>
+      await act(async () => { r = render(<MemoryRouter><MotionProvider><Suspense fallback="tunggu"><Engine ifp={ifp} teams={teams} setStatus={() => {}} finish={done} /></Suspense></MotionProvider></MemoryRouter>) })
+      for (let k = 0; k < 20 && r.container.textContent === 'tunggu'; k++) await act(async () => { await vi.advanceTimersByTimeAsync(20) })
+      for (let k = 0; k < 400 && !done.mock.calls.length; k++) { act(() => move(r.container)); await act(async () => { await vi.advanceTimersByTimeAsync(3000) }) }
+      expect(done, mode).toHaveBeenCalledOnce()
+      return done.mock.calls[0]![0] as { winners?: number[]; summary: string }
+    } finally { vi.useRealTimers() }
+  }
+  const btn = (root: Element) => [...root.querySelectorAll('button')].filter((b) => !b.disabled)
+  const answer = (root: HTMLElement, only?: number) => { [...root.querySelectorAll('[aria-label="Pilihan jawaban"]')].forEach((g, i) => { if (only !== undefined && i !== only) return; const q = g.previousElementSibling!.querySelector('.t-question')!.textContent; btn(g).find((b) => answers.has(`${q}|${b.querySelector('span.min-w-0')!.textContent}`))?.click() }) }
+  it('quiz counts every right answer', async () => { expect((await play('quiz', 1, answer)).summary).toBe('10 dari 10 jawaban tepat.') })
+  it.each([['tug', 0], ['race', 1], ['climb', 1]] as const)('%s is won by the team that answers', async (m, t) => { expect((await play(m, 2, (r) => answer(r, t))).winners).toEqual([t]) })
+  it('ladder reaches the top', async () => { expect((await play('ladder', 1, answer)).summary).toContain('teratas') })
+  it('snakes, boxes and the grid end with a winner', async () => {
+    const turn = (label: string) => (r: HTMLElement) => { if (r.querySelector('[aria-label="Pilihan jawaban"]')) return answer(r); const roll = btn(r).find((b) => b.textContent === 'Lempar dadu'); if (roll) return roll.click(); btn(r.querySelector(`[aria-label="${label}"]`) ?? r)[0]?.click() }
+    expect((await play('snakes', 2, turn('-'))).winners).toHaveLength(1)
+    expect((await play('boxes', 3, turn('Kotak'))).winners!.length).toBeGreaterThan(0)
+    expect((await play('grid', 2, turn('Papan tiga kali tiga'))).winners!.length).toBeGreaterThan(0)
+  })
+  it('balloon pops the right answer', async () => { expect((await play('balloon', 1, (r) => { const q = r.querySelector('.t-question')!.textContent; btn(r).find((b) => answers.has(`${q}|${b.getAttribute('aria-label')}`))?.click() })).summary).toContain('10 dari 10') })
+  it('matching, sorting and ordering finish without a slip', async () => {
+    expect((await play('match', 1, (r) => { const left = btn(r.querySelector('[aria-label="Istilah"]')!)[0]!; left.click(); const m = ifp.terms.find((t) => t.term === left.textContent)!.meaning; act(() => {}); setTimeout(() => btn(r.querySelector('[aria-label="Arti"]')!).find((b) => b.textContent === m)?.click(), 100) })).summary).toMatch(/^(\d+) dari \1 /)
+    expect((await play('order', 1, (r) => { const title = r.querySelector('h2')!.textContent, s = ifp.sequences.find((x) => x.title === title)!; const placed = r.querySelectorAll('ol li.bg-primary').length; btn(r).find((b) => b.textContent === s.steps[placed])?.click() })).summary).toContain('tanpa perbaikan')
+  })
+  it('letters fall into place with hints', async () => { expect((await play('unscramble', 1, (r) => btn(r).find((b) => b.textContent === 'Beri satu huruf')?.click())).summary).toContain('0 dari') })
+  it('memory finds every pair', async () => {
+    const of = new Map(ifp.terms.flatMap((t) => [[t.term, t.term], [t.meaning, t.term]])), seen = new Map<number, string>()
+    const r = await play('memory', 2, (root) => {
+      const all = [...root.querySelectorAll('[aria-label="Kartu ingatan"] button')] as HTMLButtonElement[]
+      all.forEach((b, i) => { if (b.disabled) seen.set(i, of.get(b.getAttribute('aria-label')!)!) })
+      const free = all.map((_, i) => i).filter((i) => !all[i]!.disabled), mate = (i: number) => free.find((j) => j !== i && seen.get(j) === seen.get(i))
+      const open = all.findIndex((b, i) => b.disabled && !all.some((c, j) => j !== i && c.disabled && seen.get(j) === seen.get(i)))
+      const next = open >= 0 ? mate(open) : free.find((i) => seen.has(i) && mate(i) !== undefined)
+      all[next ?? free.find((i) => !seen.has(i)) ?? free[0]!]?.click()
+    })
+    expect(r.winners!.length).toBeGreaterThan(0)
+  })
 })

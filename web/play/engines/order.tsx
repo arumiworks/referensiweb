@@ -16,6 +16,7 @@ export default function Order({ ifp, setStatus, finish }: PlayProps) {
   const slips = useRef(0)
   useEffect(() => setStatus(`Urutan ${n + 1} dari ${seqs.length}`), [n, seqs, setStatus])
   const tap = (i: number) => {
+    if (i < done) return // still fading out
     if (i !== done) { slips.current++; setBad(i); return after(() => setBad(null), 700) }
     setDone(done + 1)
     if (done + 1 < s.steps.length) return

@@ -4,7 +4,7 @@
 
 - 238 IFPs, 399 curriculum topics linked, 21 ways to play (19 games plus labs and tools), 40 labs, 14 board tools.
 - Catalogue, detail page, play board, curriculum pages, source coverage, public API, `llms.txt`, MCP endpoint, embed view.
-- Tests: content rules, generators, game logic (every puzzle type can be solved), lab formulas, API, and one render of every game, lab and tool.
+- Tests: content rules, generators, game logic (every puzzle type can be solved), lab formulas, API, one render of every game, lab and tool, and full play-throughs of thirteen games by a test player.
 
 ## Known limits
 

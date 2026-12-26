@@ -60,7 +60,7 @@ export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; 
       <main className="relative min-h-0 overflow-hidden">
         <AnimatePresence mode="wait" initial={false}>
           {phase === 'intro' && (
-            <motion.div key="intro" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="grid h-full content-center gap-[1.6em] overflow-y-auto px-[1.4em] py-[1.2em] lg:grid-cols-[1.1fr_1fr] lg:items-center lg:px-[4em]">
+            <motion.div key="intro" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="grid h-full content-center-safe gap-[1.6em] overflow-y-auto px-[1.4em] py-[1.2em] lg:grid-cols-[1.1fr_1fr] lg:items-center lg:px-[4em]">
               <div>
                 {cover ? <img src={cover.url} alt={cover.alt} className="mb-[1em] aspect-[4/3] max-h-[42vh] max-w-full object-cover" /> : band !== 'teen' && <Cast />}
                 <h2 className="text-[2.8em] leading-tight font-light">{ifp.title}</h2>
@@ -119,7 +119,7 @@ const CONFETTI = Array.from({ length: 28 }, (_, i) => ({ x: (i * 37) % 100, d: (
 function Done({ result, teams, onAgain, cheer }: { result: Result; teams: number; onAgain: () => void; cheer: boolean }) {
   const w = result.winners
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="relative grid h-full content-center gap-[1.4em] overflow-x-hidden overflow-y-auto px-[1.4em] py-[1.2em] lg:px-[4em]">
+    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="relative grid h-full content-center-safe gap-[1.4em] overflow-x-hidden overflow-y-auto px-[1.4em] py-[1.2em] lg:px-[4em]">
       {cheer && CONFETTI.map((c, i) => <motion.span key={i} aria-hidden="true" className="pointer-events-none absolute top-0" style={{ left: `${c.x}%` }} initial={{ y: '-3em', rotate: 0, opacity: 1 }} animate={{ y: '60vh', rotate: 260, opacity: 0 }} transition={{ duration: 2.2, delay: c.d, ease: 'easeIn' }}><TeamShape team={c.t} className="size-[1.1em]" /></motion.span>)}
       <div className="text-center">
         {w && teams > 1 && (

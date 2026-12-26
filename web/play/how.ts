@@ -3,7 +3,7 @@ import type { Mode } from '../../shared/modes.ts'
 export const HOW: Record<Mode, [string, string, string]> = {
   lab: ['Tebak dulu apa yang akan terjadi.', 'Geser nilainya dan amati perubahannya.', 'Selesaikan misi, lalu jelaskan alasannya.'],
   tool: ['Bagi giliran supaya semua mencoba.', 'Sentuh papan untuk bermain.', 'Ceritakan cara yang kamu pakai.'],
-  model: ['Putar benda dengan jari.', 'Sentuh setiap nama dan baca tugasnya.', 'Tekan Tebak bagian, lalu cari tanpa melihat nama.'],
+  model: ['Putar benda dengan jari.', 'Sentuh setiap nama dan baca keterangannya.', 'Tekan Tebak bagian, lalu cari tanpa melihat nama.'],
   clip: ['Tonton video sampai selesai.', 'Jawab pertanyaan di bawah video.', 'Putar lagi untuk mencari bukti.'],
   cards: ['Pilih satu kartu.', 'Tebak artinya sebelum kartu dibuka.', 'Beri contoh dari sekitar kita.'],
   quiz: ['Baca soal bersama.', 'Angkat tangan, lalu satu murid menyentuh jawabannya.', 'Bahas jawaban sebelum lanjut.'],

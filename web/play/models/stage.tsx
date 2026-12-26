@@ -33,11 +33,12 @@ async function load(s: Source): Promise<Built> {
 const clean = (o: Object3D) => o.traverse((x) => { const m = x as Mesh; m.geometry?.dispose(); for (const q of [m.material].flat() as (Material & { map?: { dispose(): void } | null })[]) { q?.map?.dispose(); q?.dispose() } })
 
 /** Turns, zooms and shows markers on the parts. Without WebGL the list of parts still works. */
-export function Stage({ source, still, marks, picked, wrong, onPick, bare }: { source: Source; still: boolean; marks: 'names' | 'numbers'; picked?: string | null; wrong?: string | null; onPick?: (part: string) => void; bare?: boolean }) {
+export function Stage({ source, still, marks, picked, wrong, onPick, onState, bare }: { source: Source; still: boolean; marks: 'names' | 'numbers'; picked?: string | null; wrong?: string | null; onPick?: (part: string) => void; onState?: (s: 'wait' | 'ready' | 'none') => void; bare?: boolean }) {
   const host = useRef<HTMLDivElement>(null), dots = useRef<Record<string, HTMLButtonElement | null>>({})
   const [state, setState] = useState<'wait' | 'ready' | 'none'>('wait')
   const live = useRef({ still, onPick }); live.current = { still, onPick }
   const info = sourceInfo(source), key = 'name' in source ? source.name : source.media.id
+  useEffect(() => { onState?.(state) }, [state, onState])
   useEffect(() => {
     const el = host.current!
     let gone = false, stop = () => {}

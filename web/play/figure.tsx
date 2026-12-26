@@ -12,6 +12,7 @@ export function ClockFace({ h, m, className }: { h: number; m: number; className
   )
 }
 export function QuestionFigure({ figure }: { figure: Figure }) {
+  if (figure.kind === 'image') return <img src={figure.url} alt="Gambar soal" className="h-[13em] max-h-[34vh] min-h-0 object-contain" />
   if (figure.kind === 'clock') return <ClockFace h={figure.h} m={figure.m} className="h-[11em] max-h-[32vh]" />
   return <div className="grid grid-cols-5 gap-[0.2em] text-[3em] leading-none" role="img" aria-label="Kumpulan gambar untuk dihitung">{Array.from({ length: figure.n }, (_, i) => <span key={i}>{figure.emoji}</span>)}</div>
 }

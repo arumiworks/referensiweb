@@ -1,6 +1,6 @@
 /** Endless question makers. Every maker returns the right answer plus believable wrong ones. */
 export interface Made { q: string; a: string; wrong: string[]; figure?: Figure }
-export type Figure = { kind: 'count'; emoji: string; n: number } | { kind: 'clock'; h: number; m: number }
+export type Figure = { kind: 'count'; emoji: string; n: number } | { kind: 'clock'; h: number; m: number } | { kind: 'image'; url: string }
 export type Rng = () => number
 type Maker = (r: Rng) => Made
 

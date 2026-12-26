@@ -1,0 +1,23 @@
+{
+  "id": "term-semangka",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "tebak-buah",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "One whole striped watermelon and one triangular slice with red flesh and black seeds in front of it.",
+  "show": [
+    "Dark green stripes",
+    "White rim under the skin",
+    "Only the described food, centred, nothing else in the frame"
+  ],
+  "avoid": [
+    "A face on the food",
+    "Baskets, plates, hands"
+  ],
+  "alt": "Buah besar bergaris hijau dan satu potong berwarna merah",
+  "term": "semangka"
+}

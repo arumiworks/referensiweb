@@ -10,6 +10,8 @@ Pusat IFP uses the [Carbon Design System](https://github.com/carbon-design-syste
 | `web/styles.css` | IBM Plex Sans, the Tailwind colour names that point at Carbon tokens, and the play board |
 | `web/components/` | Header, footer, media card, loading and notice screens |
 
+Pictures, animation, characters and 3D follow [visuals/MASTER.md](visuals/MASTER.md).
+
 ## Rules
 
 - **Components.** Take them from `@carbon/react`. Add the component's line in `web/carbon.scss` when you use a new one. Give every built-in English label an Indonesian one.

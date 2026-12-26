@@ -26,6 +26,8 @@ Exit, restart, pause motion and full screen are always at the bottom, in the sam
 
 ## Rules for the board
 
+The background and type size follow the age band, and every illustration follows [visuals/MASTER.md](../visuals/MASTER.md).
+
 - **Size.** Everything inside `.play` is in `em`. One rule on `.play` scales it from a phone to a large panel. Never use fixed pixels for text on the board.
 - **Touch.** Answers use `.key`, at least 3.6em high. Nothing depends on hovering, a long press or a double tap. Dragging always has a tap alternative.
 - **Teams.** Two teams can touch at once, each on its own part. A team is a colour, a shape and a name together.

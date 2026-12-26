@@ -1,0 +1,26 @@
+{
+  "id": "cover-panca-indra",
+  "kind": "image",
+  "slot": "cover",
+  "ifp": "panca-indra",
+  "priority": 1,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "Bima smells a frangipani flower, Zahra listens to a small bell, Togar looks through a magnifying glass, Nona tastes a slice of papaya. They stand in a loose half circle.",
+  "show": [
+    "Each child uses a different sense",
+    "The object is close to the matching sense organ"
+  ],
+  "avoid": [
+    "Floating body parts"
+  ],
+  "alt": "Empat anak mencium, mendengar, melihat, dan mengecap",
+  "cast": [
+    "bima",
+    "zahra",
+    "togar",
+    "nona"
+  ]
+}

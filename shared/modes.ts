@@ -1,5 +1,6 @@
 /** Kept free of zod, so the pages can import it without the validator. */
 import type { Ifp } from './ifp.ts'
+import type { Media } from './media.ts'
 import { countQuestions } from './questions.ts'
 
 export const LABS = ['circuit', 'projectile', 'ph', 'density', 'moon', 'planets', 'pendulum', 'sound', 'mirror', 'pressure', 'thermometer', 'dice', 'stats', 'pythagoras', 'line-graph', 'transform', 'area', 'cuboid', 'angle', 'number-line', 'fraction', 'binary', 'logic', 'sorting', 'lever', 'spring', 'force', 'color-mix', 'matter', 'food-web', 'weight', 'map-scale', 'cipher', 'percent', 'riemann', 'trig', 'recipe', 'zakat', 'fractal', 'eclipse'] as const
@@ -9,6 +10,8 @@ export type Mode = keyof typeof MODES
 export const MODES = {
   lab: { name: 'Laboratorium', about: 'Ubah nilainya, amati, lalu selesaikan misinya.', kind: 'jelajah', teams: [1, 1], minutes: 15 },
   tool: { name: 'Papan alat', about: 'Dimainkan langsung di papan dengan sentuhan.', kind: 'jelajah', teams: [1, 1], minutes: 15 },
+  model: { name: 'Jelajah 3D', about: 'Putar benda tiga dimensi, kenali bagiannya, lalu tebak.', kind: 'jelajah', teams: [1, 1], minutes: 10 },
+  clip: { name: 'Tayangan', about: 'Tonton video pendek, lalu bahas bersama.', kind: 'jelajah', teams: [1, 1], minutes: 5 },
   cards: { name: 'Kartu jelajah', about: 'Buka kartu satu per satu dan bahas isinya.', kind: 'jelajah', teams: [1, 1], minutes: 10 },
   quiz: { name: 'Kuis kilat', about: 'Sepuluh soal pilihan ganda untuk seluruh kelas.', kind: 'soal', teams: [1, 1], minutes: 8 },
   tug: { name: 'Tarik tambang', about: 'Dua tim menjawab serentak untuk menarik tali.', kind: 'soal', teams: [2, 2], minutes: 8 },
@@ -37,10 +40,12 @@ export const wordOf = (term: string) => {
 }
 
 /** Ways to play are derived from the content, never listed by hand. */
-export function modesOf(i: Pick<Ifp, 'terms' | 'questions' | 'groups' | 'sequences'> & { generator?: string | undefined; lab?: string | undefined; tool?: string | undefined }): Mode[] {
+export function modesOf(i: Pick<Ifp, 'terms' | 'questions' | 'groups' | 'sequences'> & { generator?: string | undefined; lab?: string | undefined; tool?: string | undefined; models?: readonly string[] | undefined; media?: Media[] | undefined }): Mode[] {
   const out: Mode[] = []
   if (i.lab) out.push('lab')
   if (i.tool) out.push('tool')
+  if (i.models?.length || i.media?.some((m) => m.slot === 'model')) out.push('model')
+  if (i.media?.some((m) => m.slot === 'clip')) out.push('clip')
   if (i.terms.length >= 4) out.push('cards')
   if (i.groups.length >= 2) out.push('sort')
   if (i.sequences.length) out.push('order')

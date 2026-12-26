@@ -123,5 +123,8 @@
       ]
     }
   ],
+  "models": [
+    "butterfly"
+  ],
   "status": "draft"
 }

@@ -1,0 +1,22 @@
+{
+  "id": "term-layangan",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "sepak-takraw-tradisi",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "One Indonesian diamond-shaped paper kite, coral and cream, two crossed bamboo spars, a short tail, high in a soft blue sky with one small paper cloud. The line runs down out of the frame.",
+  "show": [
+    "A diamond taller than wide",
+    "Two crossed spars"
+  ],
+  "avoid": [
+    "Delta kites",
+    "Flags"
+  ],
+  "alt": "Kertas berbentuk wajik terbang di langit",
+  "term": "layangan"
+}

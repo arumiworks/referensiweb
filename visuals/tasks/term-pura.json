@@ -1,0 +1,22 @@
+{
+  "id": "term-pura",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "hari-besar-toleransi",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "A Balinese Hindu temple gate court: a split gate (candi bentar) of red brick and grey stone, two mirrored halves with a gap in the middle, and one meru shrine with a tiered black thatched roof behind it.",
+  "show": [
+    "The two gate halves mirror each other",
+    "The number of roof tiers is odd"
+  ],
+  "avoid": [
+    "Deity statues",
+    "People praying"
+  ],
+  "alt": "Gerbang terbelah dan bangunan beratap tumpang",
+  "term": "pura"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "term-sape",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "alat-musik",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "A single sape of the Dayak people: a boat-shaped lute carved from one piece of wood, long flat body, short neck, four strings, with simple black and white hook-like curls painted on the body.",
+  "show": [
+    "The body is long, narrow and flat",
+    "Four strings"
+  ],
+  "avoid": [
+    "A round guitar body",
+    "A sound hole"
+  ],
+  "alt": "Alat musik petik kayu berbentuk perahu",
+  "term": "sape"
+}

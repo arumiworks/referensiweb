@@ -1,0 +1,38 @@
+{
+  "id": "model-rumah-gadang",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "budaya-daerah",
+  "priority": 2,
+  "scene": "A rumah gadang of the Minangkabau in West Sumatra with the parts below as separate meshes. Carved wall panels as simple repeated leaf curls in low relief.",
+  "show": [
+    "Long saddle roof with pointed gables",
+    "The house stands on posts and has one front stair"
+  ],
+  "avoid": [
+    "Text, flags, people"
+  ],
+  "alt": "Rumah gadang Minangkabau",
+  "parts": [
+    {
+      "id": "gonjong",
+      "name": "gonjong",
+      "note": "Ujung atap yang runcing seperti tanduk."
+    },
+    {
+      "id": "wall",
+      "name": "dinding berukir",
+      "note": "Dinding kayu dengan ukiran sulur."
+    },
+    {
+      "id": "posts",
+      "name": "tiang",
+      "note": "Mengangkat rumah dari tanah."
+    },
+    {
+      "id": "stairs",
+      "name": "tangga",
+      "note": "Jalan masuk di bagian depan."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "term-tomat",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "tebak-buah",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "Two ripe tomatoes, one cut in half to show the seed chambers.",
+  "show": [
+    "Green star-shaped stem on the whole one",
+    "Only the described food, centred, nothing else in the frame"
+  ],
+  "avoid": [
+    "A face on the food",
+    "Baskets, plates, hands"
+  ],
+  "alt": "Dua buah merah, satu terbelah",
+  "term": "tomat"
+}

@@ -9,6 +9,8 @@ const race = load(() => import('./engines/race.tsx'))
 export const ENGINES: Record<Mode, ComponentType<PlayProps>> = {
   lab: load(() => import('./labs/index.tsx')),
   tool: load(() => import('./tools/index.tsx')),
+  model: load(() => import('./engines/model.tsx')),
+  clip: load(() => import('./engines/clip.tsx')),
   cards: load(() => import('./engines/cards.tsx')),
   quiz: load(() => import('./engines/quiz.tsx')),
   tug: load(() => import('./engines/tug.tsx')),

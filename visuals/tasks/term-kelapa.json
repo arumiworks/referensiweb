@@ -1,0 +1,22 @@
+{
+  "id": "term-kelapa",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "tebak-buah",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "One brown husked coconut and one half with thick white flesh.",
+  "show": [
+    "Three small eyes on the whole one",
+    "Only the described food, centred, nothing else in the frame"
+  ],
+  "avoid": [
+    "A face on the food",
+    "Baskets, plates, hands"
+  ],
+  "alt": "Buah bertempurung cokelat dan belahannya yang putih",
+  "term": "kelapa"
+}

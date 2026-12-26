@@ -1,0 +1,27 @@
+{
+  "id": "term-gobak-sodor",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "sepak-takraw-tradisi",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "A field drawn with lines like a two by three grid. Zahra and Bima guard the lines with arms wide, Togar and Nona run between them.",
+  "show": [
+    "Guards stand on the lines",
+    "Runners are inside the boxes"
+  ],
+  "avoid": [
+    "A ball"
+  ],
+  "alt": "Empat anak bermain menjaga garis di lapangan",
+  "term": "gobak sodor",
+  "cast": [
+    "bima",
+    "zahra",
+    "togar",
+    "nona"
+  ]
+}

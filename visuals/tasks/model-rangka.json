@@ -1,0 +1,44 @@
+{
+  "id": "model-rangka",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "sistem-gerak",
+  "priority": 2,
+  "scene": "A simplified full human skeleton standing upright, arms slightly away from the body, matte cream. Group the bones into the parts below.",
+  "show": [
+    "Twelve pairs of ribs",
+    "Correct number of long bones: one upper arm, two lower arm, one thigh, two lower leg on each side"
+  ],
+  "avoid": [
+    "Horror look",
+    "Weapons, clothes"
+  ],
+  "alt": "Rangka manusia berdiri",
+  "parts": [
+    {
+      "id": "skull",
+      "name": "tengkorak",
+      "note": "Melindungi otak."
+    },
+    {
+      "id": "ribs",
+      "name": "tulang rusuk",
+      "note": "Melindungi jantung dan paru-paru."
+    },
+    {
+      "id": "spine",
+      "name": "tulang belakang",
+      "note": "Menopang tubuh."
+    },
+    {
+      "id": "pelvis",
+      "name": "tulang panggul",
+      "note": "Menghubungkan tulang belakang dan kaki."
+    },
+    {
+      "id": "femur",
+      "name": "tulang paha",
+      "note": "Tulang terpanjang pada tubuh manusia."
+    }
+  ]
+}

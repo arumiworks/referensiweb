@@ -1,0 +1,21 @@
+{
+  "id": "cover-sel-organisasi",
+  "kind": "image",
+  "slot": "cover",
+  "ifp": "sel-organisasi",
+  "priority": 1,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "One plant cell opened like a box: stiff green wall, thin membrane, one large pale blue vacuole, one violet nucleus, five green chloroplasts, three orange mitochondria.",
+  "show": [
+    "One nucleus, one large vacuole",
+    "The wall is thicker than the membrane"
+  ],
+  "avoid": [
+    "Centrioles",
+    "Blood cells"
+  ],
+  "alt": "Sel tumbuhan terbuka dengan organel di dalamnya"
+}

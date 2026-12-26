@@ -75,5 +75,8 @@
       ]
     }
   ],
+  "models": [
+    "cell"
+  ],
   "status": "draft"
 }

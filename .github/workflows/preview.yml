@@ -1,7 +1,7 @@
 name: Preview
 on:
   pull_request:
-    paths: ['api/**', 'content/**', 'migrations/**', 'scripts/**', 'shared/**', 'web/**', 'index.html', 'pnpm-lock.yaml', 'vite.config.ts', 'wrangler.jsonc', '.github/workflows/preview.yml']
+    paths: ['api/**', 'content/**', 'migrations/**', 'scripts/**', 'shared/**', 'visuals/**', 'web/**', 'index.html', 'pnpm-lock.yaml', 'vite.config.ts', 'wrangler.jsonc', '.github/workflows/preview.yml']
 permissions:
   contents: read
 concurrency:

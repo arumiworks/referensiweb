@@ -1,0 +1,19 @@
+{
+  "id": "cover-siklus-air",
+  "kind": "image",
+  "slot": "cover",
+  "ifp": "siklus-air",
+  "priority": 1,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "An island cut open like a slice of cake: sea at the left, mountain with a river at the right, clouds above, rain on the mountain, water soaking into brown soil layers.",
+  "show": [
+    "Sea, vapour, cloud, rain, river and groundwater are all visible"
+  ],
+  "avoid": [
+    "Arrows"
+  ],
+  "alt": "Pulau kecil dengan laut, awan, hujan, dan sungai"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "term-durian",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "tebak-buah",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "One whole durian and one opened segment with two pale yellow pods.",
+  "show": [
+    "Thick pyramid-shaped spikes",
+    "Only the described food, centred, nothing else in the frame"
+  ],
+  "avoid": [
+    "A face on the food",
+    "Baskets, plates, hands"
+  ],
+  "alt": "Buah berduri besar yang terbuka sebagian",
+  "term": "durian"
+}

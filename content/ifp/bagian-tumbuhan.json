@@ -79,5 +79,8 @@
       ]
     }
   ],
+  "models": [
+    "plant"
+  ],
   "status": "draft"
 }

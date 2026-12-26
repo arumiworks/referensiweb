@@ -9,7 +9,7 @@ export const shuffle = <T,>(xs: readonly T[], r: Rng): T[] => {
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j]!, a[i]!] }
   return a
 }
-type Content = Pick<Ifp, 'terms' | 'questions' | 'groups'> & { generator?: string | undefined }
+type Content = Pick<Ifp, 'terms' | 'questions' | 'groups' | 'media'> & { generator?: string | undefined }
 
 /** Questions that exist in the content, written or derived from terms and groups. */
 export function fixedQuestions(i: Content, r: Rng): Question[] {
@@ -18,6 +18,13 @@ export function fixedQuestions(i: Content, r: Rng): Question[] {
     for (const t of i.terms) {
       const others = shuffle(i.terms.filter((x) => x !== t), r).slice(0, 3)
       out.push({ q: t.meaning, hint: 'Pilih istilah yang cocok', answer: t.term, options: shuffle([t, ...others].map((x) => x.term), r) })
+    }
+  // A delivered picture of a word becomes a picture question by itself.
+  if (i.terms.length >= 4)
+    for (const m of i.media ?? []) {
+      if (m.slot !== 'term') continue
+      const others = shuffle(i.terms.filter((x) => x.term !== m.term), r).slice(0, 3).map((x) => x.term)
+      out.push({ q: 'Gambar apa ini?', answer: m.term!, options: shuffle([m.term!, ...others], r), figure: { kind: 'image', url: m.url } })
     }
   for (const g of i.groups) {
     const names = i.groups.filter((x) => x.set === g.set).map((x) => x.name)
@@ -34,7 +41,7 @@ export function questionMaker(i: Content, r: Rng = Math.random): () => Question 
   let pool: Question[] = []
   let last = ''
   const refill = () => {
-    const written = shuffle(fixedQuestions({ ...i, terms: [], groups: [] }, r), r)
+    const written = shuffle(fixedQuestions({ ...i, terms: [], groups: [], media: [] }, r), r)
     const derived = shuffle(fixedQuestions({ ...i, questions: [] }, r), r)
     pool = []
     // Written questions ask for more thinking, so they alternate with the derived ones from the start.

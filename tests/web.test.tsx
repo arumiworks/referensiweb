@@ -5,6 +5,9 @@ import { MemoryRouter } from 'react-router'
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { readContent } from '../scripts/content.ts'
 import { fixedQuestions } from '../shared/questions.ts'
+import { Vector3 } from 'three'
+import { MODELS, MODEL_NAMES } from '../shared/models.ts'
+import { BUILD } from '../web/play/models/index.ts'
 import { MODES, modesOf } from '../shared/modes.ts'
 import type { Mode } from '../shared/modes.ts'
 import { LAB_ART } from '../web/components/lab-art.tsx'
@@ -32,11 +35,32 @@ async function board(mode: Mode, id: string, teams: number) {
   if (broken) throw broken
   return r
 }
-const cases = (Object.keys(MODES) as Mode[]).filter((m) => m !== 'lab' && m !== 'tool').flatMap((m) => [MODES[m].teams[0], MODES[m].teams[1]].filter((t, i, a) => a.indexOf(t) === i).map((t) => [m, ifps.find((i) => modesOf(i).includes(m))!.id, t] as const))
+const cases = (Object.keys(MODES) as Mode[]).filter((m) => m !== 'lab' && m !== 'tool' && ifps.some((i) => modesOf(i).includes(m))).flatMap((m) => [MODES[m].teams[0], MODES[m].teams[1]].filter((t, i, a) => a.indexOf(t) === i).map((t) => [m, ifps.find((i) => modesOf(i).includes(m))!.id, t] as const))
 describe('ways to play', () => {
   it.each(cases)('%s opens with %s for %i teams', async (m, id, t) => { const r = await board(m, id, t); expect(r.container.querySelectorAll('button').length).toBeGreaterThan(0) })
   it('explains every way to play in three steps', () => { for (const m of Object.keys(MODES) as Mode[]) expect(HOW[m]).toHaveLength(3) })
 })
+describe('visuals', () => {
+  it('opens a delivered clip and asks its question', async () => {
+    const ifp = { ...ifps[0]!, media: [{ id: 'x', slot: 'clip' as const, url: '/x.mp4', poster: '/x.webp', alt: 'Biji tumbuh', ask: 'Mana yang tumbuh dulu?' }] }, Engine = ENGINES.clip, done = vi.fn()
+    expect(modesOf(ifp)).toContain('clip')
+    await act(async () => { render(<MotionProvider><Suspense fallback="tunggu"><Engine ifp={ifp} teams={1} setStatus={() => {}} finish={done} /></Suspense></MotionProvider>) })
+    fireEvent.ended(await waitForVideo())
+    expect(screen.getByText('Mana yang tumbuh dulu?')).toBeTruthy()
+    fireEvent.click(screen.getByRole('button', { name: 'Selesai membahas' })); expect(done).toHaveBeenCalled()
+  })
+  it('lets a class guess the parts of a model without WebGL', async () => {
+    const ifp = ifps.find((i) => i.models)!, done = vi.fn(), Engine = ENGINES.model
+    await act(async () => { render(<MotionProvider><Suspense fallback="tunggu"><Engine ifp={ifp} teams={1} setStatus={() => {}} finish={done} /></Suspense></MotionProvider>) })
+    expect((await screen.findByRole('group', { name: 'Bagian' }, { timeout: 5000 })).querySelectorAll('button').length).toBeGreaterThan(1)
+  })
+  it.each(MODEL_NAMES)('scene %s has a marker for every part and moves without errors', async (name) => {
+    const b = BUILD[name](), v = new Vector3()
+    b.update?.(1.7); b.group.updateMatrixWorld(true)
+    for (const p of MODELS[name].parts) { expect(b.at[p.id], p.id).toBeTruthy(); b.at[p.id]!.getWorldPosition(v); expect(v.toArray().every(Number.isFinite)).toBe(true) }
+  })
+})
+const waitForVideo = () => vi.waitFor(() => { const v = document.querySelector('video'); if (!v) throw new Error('no video yet'); return v })
 describe('labs and tools', () => {
   it.each(ifps.filter((i) => i.lab).map((i) => [i.lab!, i.id] as const))('lab %s opens', async (name, id) => { await board('lab', id, 1); expect(LAB_ART[name]).toBeTruthy(); fireEvent.click(screen.getByRole('button', { name: 'Periksa' })) })
   it.each(ifps.filter((i) => i.tool).map((i) => [i.tool!, i.id] as const))('tool %s opens', async (name, id) => { await board('tool', id, 1); expect(LAB_ART[name]).toBeTruthy() })

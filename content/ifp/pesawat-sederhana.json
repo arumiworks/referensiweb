@@ -69,5 +69,8 @@
       ]
     }
   ],
+  "models": [
+    "machines"
+  ],
   "status": "draft"
 }

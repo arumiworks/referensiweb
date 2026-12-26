@@ -9,11 +9,13 @@ import Restart from '@carbon/icons-react/es/Restart'
 import { AnimatePresence, motion } from 'motion/react'
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router'
+import { bandOf } from '../../shared/age.ts'
 import { MODES } from '../../shared/modes.ts'
 import type { Ifp } from '../../shared/ifp.ts'
 import type { Mode } from '../../shared/modes.ts'
 import { cn } from '../lib/cn.ts'
 import { useMotion } from '../lib/motion.tsx'
+import { Player } from './engines/figures.tsx'
 import { HOW } from './how.ts'
 import { ENGINES } from './registry.tsx'
 import { TEAMS, TeamShape } from './teams.tsx'
@@ -45,10 +47,10 @@ export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; 
   }, [])
   const start = () => { setResult(null); setStatus(''); setRound((r) => r + 1); setPhase('play') }
   const finish = useCallback((r: Result) => { setResult(r); setPhase('done') }, [])
-  const Engine = ENGINES[mode]
+  const Engine = ENGINES[mode], cover = ifp.media?.find((x) => x.slot === 'cover'), band = bandOf(ifp.grades)
 
   return (
-    <div ref={root} className="play text-ink" data-embedded={embedded || undefined}>
+    <div ref={root} className="play text-ink" data-band={bandOf(ifp.grades)} data-embedded={embedded || undefined}>
       <header className="flex items-center gap-[1em] border-b border-line bg-surface px-[1.2em] py-[0.6em]">
         <h1 className="min-w-0 truncate text-[1.15em]">{ifp.title} <span className="text-secondary">{m.name}</span></h1>
         <p className="tnum ml-auto shrink-0 text-secondary" aria-live="polite">{phase === 'play' ? status : ''}</p>
@@ -59,6 +61,7 @@ export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; 
           {phase === 'intro' && (
             <motion.div key="intro" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="grid h-full content-center gap-[1.6em] overflow-y-auto px-[1.4em] py-[1.2em] lg:grid-cols-[1.1fr_1fr] lg:items-center lg:px-[4em]">
               <div>
+                {cover ? <img src={cover.url} alt={cover.alt} className="mb-[1em] aspect-[4/3] max-h-[42vh] max-w-full object-cover" /> : band !== 'teen' && <Cast />}
                 <h2 className="text-[2.8em] leading-tight font-light">{ifp.title}</h2>
                 <p className="mt-[0.5em] text-[1.4em] text-secondary">{m.about}</p>
                 {goal && <p className="mt-[1em] max-w-[34em] text-[1.1em]"><b className="block font-semibold">Tujuan belajar</b>{goal}</p>}
@@ -88,7 +91,7 @@ export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; 
               <Suspense fallback={<p className="grid h-full place-items-center text-secondary">Menyiapkan papan</p>}><Engine ifp={ifp} teams={teams} setStatus={setStatus} finish={finish} /></Suspense>
             </motion.div>
           )}
-          {phase === 'done' && result && <Done key="done" result={result} teams={teams} onAgain={start} />}
+          {phase === 'done' && result && <Done key="done" cheer={band !== 'teen' && !still} result={result} teams={teams} onAgain={start} />}
         </AnimatePresence>
       </main>
 
@@ -109,14 +112,18 @@ const Control = ({ icon: Icon, label, onClick }: { icon: CarbonIconType; label: 
   </button>
 )
 
-function Done({ result, teams, onAgain }: { result: Result; teams: number; onAgain: () => void }) {
+/** The four team characters, waving from the start screen of the younger classes. */
+const Cast = () => <div className="mb-[0.8em] flex h-[8em] items-end gap-[0.4em] max-lg:h-[6em]" aria-hidden="true">{[0, 1, 2, 3].map((t) => <motion.div key={t} className="h-full" initial={{ y: 24, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 0.08 * t, type: 'spring', stiffness: 220, damping: 16 }}><Player team={t} className="h-full" /></motion.div>)}</div>
+const CONFETTI = Array.from({ length: 28 }, (_, i) => ({ x: (i * 37) % 100, d: ((i * 13) % 10) / 14, t: i % 4 }))
+function Done({ result, teams, onAgain, cheer }: { result: Result; teams: number; onAgain: () => void; cheer: boolean }) {
   const w = result.winners
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="grid h-full content-center gap-[1.4em] overflow-y-auto px-[1.4em] py-[1.2em] lg:px-[4em]">
+    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="relative grid h-full content-center gap-[1.4em] overflow-x-hidden overflow-y-auto px-[1.4em] py-[1.2em] lg:px-[4em]">
+      {cheer && CONFETTI.map((c, i) => <motion.span key={i} aria-hidden="true" className="pointer-events-none absolute top-0" style={{ left: `${c.x}%` }} initial={{ y: '-3em', rotate: 0, opacity: 1 }} animate={{ y: '60vh', rotate: 260, opacity: 0 }} transition={{ duration: 2.2, delay: c.d, ease: 'easeIn' }}><TeamShape team={c.t} className="size-[1.1em]" /></motion.span>)}
       <div className="text-center">
         {w && teams > 1 && (
           <motion.div initial={{ scale: 0.6 }} animate={{ scale: 1 }} transition={{ type: 'spring', stiffness: 160, damping: 14 }} className="mb-[0.6em] flex justify-center gap-[0.5em]">
-            {w.map((t) => <TeamShape key={t} team={t} className="size-[5em]" />)}
+            {w.map((t) => <Player key={t} team={t} arms="climb" className="h-[9em]" />)}
           </motion.div>
         )}
         <h2 className="text-[2.8em] leading-tight font-light">{w && teams > 1 ? (w.length > 1 ? 'Hasilnya seri' : `${TEAMS[w[0]!]!.name} menang`) : 'Selesai'}</h2>

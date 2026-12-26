@@ -1,0 +1,48 @@
+{
+  "id": "model-pencernaan",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "sistem-pencernaan",
+  "priority": 1,
+  "scene": "The human digestive tract as separate matte parts: mouth and tongue, oesophagus, stomach, liver, gall bladder, pancreas, small intestine, large intestine.",
+  "show": [
+    "Liver on the viewer's left, stomach on the viewer's right",
+    "The large intestine goes up on the viewer's left, across, and down on the right"
+  ],
+  "avoid": [
+    "Skin, face, skeleton"
+  ],
+  "alt": "Saluran pencernaan manusia",
+  "parts": [
+    {
+      "id": "mouth",
+      "name": "mulut",
+      "note": "Makanan dikunyah dan dicampur air liur."
+    },
+    {
+      "id": "oesophagus",
+      "name": "kerongkongan",
+      "note": "Mendorong makanan dengan gerak peristaltik."
+    },
+    {
+      "id": "stomach",
+      "name": "lambung",
+      "note": "Makanan dicampur asam dan enzim."
+    },
+    {
+      "id": "liver",
+      "name": "hati",
+      "note": "Menghasilkan empedu."
+    },
+    {
+      "id": "small-intestine",
+      "name": "usus halus",
+      "note": "Sari makanan diserap di sini."
+    },
+    {
+      "id": "large-intestine",
+      "name": "usus besar",
+      "note": "Air diserap dari sisa makanan."
+    }
+  ]
+}

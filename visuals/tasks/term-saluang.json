@@ -1,0 +1,22 @@
+{
+  "id": "term-saluang",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "alat-musik",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "A single saluang from Minangkabau: a straight open bamboo flute, both ends open, with four finger holes near the lower end, lying diagonally on a plain cloth.",
+  "show": [
+    "Four round finger holes",
+    "No mouthpiece"
+  ],
+  "avoid": [
+    "A recorder beak",
+    "Metal keys"
+  ],
+  "alt": "Suling bambu panjang dengan empat lubang",
+  "term": "saluang"
+}

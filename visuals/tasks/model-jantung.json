@@ -1,0 +1,44 @@
+{
+  "id": "model-jantung",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "peredaran-darah",
+  "priority": 1,
+  "scene": "A human heart, front view, with a window cut in the front wall so that the four chambers are visible. Muscle in warm red-brown. The aorta is bright red, the pulmonary artery blue, the vena cava blue, the pulmonary veins red.",
+  "show": [
+    "The left ventricle wall is clearly the thickest",
+    "Left and right are the heart's own, so the left side is on the viewer's right"
+  ],
+  "avoid": [
+    "Wet, bloody surfaces",
+    "A Valentine heart"
+  ],
+  "alt": "Jantung dengan jendela pada dinding depannya",
+  "parts": [
+    {
+      "id": "right-atrium",
+      "name": "serambi kanan",
+      "note": "Menerima darah miskin oksigen dari seluruh tubuh."
+    },
+    {
+      "id": "right-ventricle",
+      "name": "bilik kanan",
+      "note": "Memompa darah ke paru-paru."
+    },
+    {
+      "id": "left-atrium",
+      "name": "serambi kiri",
+      "note": "Menerima darah kaya oksigen dari paru-paru."
+    },
+    {
+      "id": "left-ventricle",
+      "name": "bilik kiri",
+      "note": "Memompa darah ke seluruh tubuh. Dindingnya paling tebal."
+    },
+    {
+      "id": "aorta",
+      "name": "aorta",
+      "note": "Pembuluh terbesar yang membawa darah kaya oksigen."
+    }
+  ]
+}

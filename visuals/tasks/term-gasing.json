@@ -1,0 +1,21 @@
+{
+  "id": "term-gasing",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "sepak-takraw-tradisi",
+  "priority": 1,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "One spinning wooden top (gasing) with a rounded body and a small peg, tilted a little, on packed earth, with a thick cotton cord lying in a loop beside it.",
+  "show": [
+    "The cord is separate from the top"
+  ],
+  "avoid": [
+    "Plastic toy tops",
+    "Hands"
+  ],
+  "alt": "Mainan kayu bulat yang berputar di tanah",
+  "term": "gasing"
+}

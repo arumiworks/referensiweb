@@ -1,0 +1,22 @@
+{
+  "id": "term-joglo",
+  "kind": "image",
+  "slot": "term",
+  "ifp": "budaya-daerah",
+  "priority": 2,
+  "size": [
+    1200,
+    1200
+  ],
+  "scene": "A Javanese joglo pavilion: a wide low roof in two slopes with a steep trapezoid peak in the middle, four tall main columns in the centre and shorter columns around, open sides, terracotta tiles.",
+  "show": [
+    "The steep central roof part rises from the wide lower roof",
+    "Four main columns visible"
+  ],
+  "avoid": [
+    "Curved roof ends",
+    "Walls that hide the columns"
+  ],
+  "alt": "Rumah dengan atap tinggi di bagian tengah",
+  "term": "Joglo"
+}

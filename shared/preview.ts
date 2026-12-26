@@ -8,9 +8,12 @@ export type Preview =
   | { kind: 'groups'; groups: { name: string; items: string[] }[] }
   | { kind: 'terms'; terms: { term: string; meaning: string }[] }
   | { kind: 'steps'; steps: string[] }
+  | { kind: 'image'; url: string; alt: string }
   | { kind: 'lab' | 'tool'; name: string }
 
 export function previewOf(i: Ifp): Preview {
+  const cover = i.media?.find((m) => m.slot === 'cover')
+  if (cover) return { kind: 'image', url: cover.url, alt: cover.alt }
   if (i.lab) return { kind: 'lab', name: i.lab }
   if (i.tool) return { kind: 'tool', name: i.tool }
   const q = i.questions[0]

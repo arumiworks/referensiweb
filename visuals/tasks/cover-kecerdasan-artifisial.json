@@ -1,0 +1,20 @@
+{
+  "id": "cover-kecerdasan-artifisial",
+  "kind": "image",
+  "slot": "cover",
+  "ifp": "kecerdasan-artifisial",
+  "priority": 2,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "A desk with many small picture cards of cats and dogs sorted into two trays by a simple wooden sorting machine with levers, one dog card in the wrong tray.",
+  "show": [
+    "One card is clearly in the wrong tray"
+  ],
+  "avoid": [
+    "Humanoid robots",
+    "Glowing brains, circuit heads"
+  ],
+  "alt": "Mesin kayu memilah kartu kucing dan anjing"
+}

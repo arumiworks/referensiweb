@@ -7,6 +7,7 @@ import { MODES, modesOf } from '../shared/modes.ts'
 import type { Ifp } from '../shared/ifp.ts'
 import { SUBJECTS } from '../shared/subjects.ts'
 import type { z } from 'zod'
+import { attachMedia } from './visuals.ts'
 
 const json = (p: string) => JSON.parse(readFileSync(p, 'utf8'))
 const files = (dir: string) => readdirSync(dir).filter((f) => f.endsWith('.json')).sort()
@@ -47,6 +48,7 @@ export function readContent(root = 'content') {
   }
   if (new Set(ifps.map((i) => i.id)).size !== ifps.length) errors.push('duplicate IFP id')
 
+  errors.push(...attachMedia(ifps))
   const byId = new Map(ifps.map((i) => [i.id, i]))
   const sources: z.infer<typeof SourceFileSchema>[] = []
   for (const f of files(join(root, 'sources'))) {

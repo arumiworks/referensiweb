@@ -12,5 +12,8 @@
     "SIGRAK-SMP-2026-R1-MTK-K9-02"
   ],
   "generator": "solids",
+  "models": [
+    "solids"
+  ],
   "status": "draft"
 }

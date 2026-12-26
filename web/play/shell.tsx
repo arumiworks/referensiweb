@@ -10,6 +10,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router'
 import { bandOf } from '../../shared/age.ts'
+import { coverOf } from '../../shared/media.ts'
 import { MODES } from '../../shared/modes.ts'
 import type { Ifp } from '../../shared/ifp.ts'
 import type { Mode } from '../../shared/modes.ts'
@@ -47,7 +48,7 @@ export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; 
   }, [])
   const start = () => { setResult(null); setStatus(''); setRound((r) => r + 1); setPhase('play') }
   const finish = useCallback((r: Result) => { setResult(r); setPhase('done') }, [])
-  const Engine = ENGINES[mode], cover = ifp.media?.find((x) => x.slot === 'cover'), band = bandOf(ifp.grades)
+  const Engine = ENGINES[mode], cover = coverOf(ifp), band = bandOf(ifp.grades)
 
   return (
     <div ref={root} className="play text-ink" data-band={bandOf(ifp.grades)} data-embedded={embedded || undefined}>

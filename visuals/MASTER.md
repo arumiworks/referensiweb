@@ -109,7 +109,7 @@ In code, drive a scene from one clock (`update(t)` in `web/play/models/`), never
 
 ## 6. 3D
 
-- Scenes in code: `web/play/models/`, three.js, helpers in `kit.ts`. Names, facts and backdrop in `shared/models.ts`.
+- Scenes in code: `web/play/models/`, three.js, helpers in `kit.ts`. Names, facts and backdrop in `shared/models.ts`, the one light in `light.ts`. The camera frames the whole scene by itself, so choose only its direction.
 - Delivered models: GLB, 4 MB, 60 000 triangles, textures up to 1024 pixels, y up, nothing outside the file.
 - Any 3D library may be used in code when it earns its size. It must be MIT, BSD, Apache or zlib, load only when a model opens, and work on a panel with an old Android chip.
 - Not to scale is allowed when true scale would hide the lesson (planets, cells, atoms). Then the IFP says so on the screen.

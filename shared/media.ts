@@ -1,3 +1,6 @@
+import { MODELS } from './models.ts'
+import type { ModelName } from './models.ts'
+
 /** A picture, clip or 3D model that another agent delivered in visuals/out. Built by scripts/visuals.ts, never written by hand. */
 export interface Media {
   id: string
@@ -13,4 +16,10 @@ export interface Media {
   ask?: string
   parts?: Part[]
 }
+/** The picture that stands for an IFP: a delivered cover, or a still of its first 3D scene. */
+export const coverOf = (i: { media?: Media[]; models?: readonly ModelName[] | undefined }): { url: string; alt: string } | undefined => {
+  const m = i.media?.find((x) => x.slot === 'cover'), name = i.models?.[0]
+  return m ?? (name ? { url: stillOf(name), alt: MODELS[name].alt } : undefined)
+}
+export const stillOf = (name: ModelName) => `/stills/${name}.webp`
 export interface Part { id: string; name: string; note: string; at?: [number, number, number] }

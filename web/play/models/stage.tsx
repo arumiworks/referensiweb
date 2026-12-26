@@ -1,15 +1,16 @@
 import { useEffect, useRef, useState } from 'react'
-import { ACESFilmicToneMapping, AmbientLight, Box3, Color, DirectionalLight, Group, Mesh, PCFShadowMap, PMREMGenerator, PerspectiveCamera, Raycaster, Scene, Vector2, Vector3, WebGLRenderer } from 'three'
+import { Box3, Group, Mesh, PerspectiveCamera, Raycaster, Vector2, Vector3, WebGLRenderer } from 'three'
 import type { Material, Object3D } from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
-import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js'
 import { MODELS } from '../../../shared/models.ts'
 import type { ModelName } from '../../../shared/models.ts'
+import { stillOf } from '../../../shared/media.ts'
 import type { Media, Part } from '../../../shared/media.ts'
 import { cn } from '../../lib/cn.ts'
 import { BUILD } from './index.ts'
 import type { Built } from './kit.ts'
 import { spot } from './kit.ts'
+import { framer, light } from './light.ts'
 
 /** A scene made in code, or a GLB file another agent delivered. */
 export type Source = { name: ModelName } | { media: Media }
@@ -47,17 +48,13 @@ export function Stage({ source, still, marks, picked, wrong, onPick, bare }: { s
       let built: Built
       try { built = await load(source) } catch { gl.dispose(); if (!gone) setState('none'); return }
       if (gone) { gl.dispose(); clean(built.group); return }
-      const scene = new Scene(); scene.background = new Color(info.backdrop)
-      gl.setPixelRatio(Math.min(devicePixelRatio, 2)); gl.toneMapping = ACESFilmicToneMapping; gl.toneMappingExposure = 1.05; gl.shadowMap.enabled = true; gl.shadowMap.type = PCFShadowMap
-      const pm = new PMREMGenerator(gl), room = new RoomEnvironment(), env = pm.fromScene(room, 0.04); scene.environment = env.texture; scene.environmentIntensity = 0.55
-      const sun = new DirectionalLight('#fff4e2', 2.6); sun.position.set(-4, 9, 7); sun.castShadow = true; sun.shadow.mapSize.set(1536, 1536); sun.shadow.radius = 5; sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.03
-      Object.assign(sun.shadow.camera, { left: -8, right: 8, top: 8, bottom: -8, far: 30 })
-      const rim = new DirectionalLight('#bcd4ff', 0.9); rim.position.set(6, 3, -6)
-      scene.add(sun, rim, new AmbientLight('#ffffff', 0.35), built.group)
-      const cam = new PerspectiveCamera(36, 1, 0.1, 120), target = new Vector3(...(built.target ?? [0, 0, 0])), dir = new Vector3(...built.camera).sub(target)
-      const c = new OrbitControls(cam, gl.domElement); c.target.copy(target); c.enableDamping = true; c.enablePan = false; c.autoRotateSpeed = 0.7; c.minPolarAngle = 0.25; c.maxPolarAngle = 1.75
+      const { scene, dispose } = light(gl, built, info.backdrop)
+      gl.setPixelRatio(Math.min(devicePixelRatio, 2))
+      const cam = new PerspectiveCamera(36, 1, 0.1, 160), frame = framer(built, 36)
+      const c = new OrbitControls(cam, gl.domElement); c.enableDamping = true; c.enablePan = false; c.minPolarAngle = 0.25; c.maxPolarAngle = 1.75
+      const home = new Vector3(), top = new Vector3(0, 1, 0)
       let touched = false; c.addEventListener('start', () => { touched = true })
-      const fit = () => { const w = el.clientWidth, h = el.clientHeight; if (!w || !h) return; gl.setSize(w, h); cam.aspect = w / h; const far = dir.length() * Math.max(1, 1.42 / cam.aspect); c.minDistance = far * 0.45; c.maxDistance = far * 1.5; if (!touched) cam.position.copy(target).addScaledVector(dir.clone().normalize(), far); cam.updateProjectionMatrix() }
+      const fit = () => { const w = el.clientWidth, h = el.clientHeight; if (!w || !h) return; gl.setSize(w, h); cam.aspect = w / h; const f = frame(cam.aspect); c.minDistance = f.far * 0.4; c.maxDistance = f.far * 1.5; if (!touched) { home.copy(f.position).sub(f.target); c.target.copy(f.target); cam.position.copy(f.position) } cam.updateProjectionMatrix() }
       gl.domElement.style.touchAction = 'none'; el.prepend(gl.domElement); fit()
       const ro = new ResizeObserver(fit); ro.observe(el)
       // A tap on the object itself works too. A drag does not count as a tap.
@@ -68,21 +65,23 @@ export function Stage({ source, still, marks, picked, wrong, onPick, bare }: { s
       gl.setAnimationLoop((now) => {
         const dt = Math.min(0.1, (now - last) / 1000); last = now
         if (!live.current.still) { clock += dt; built.update?.(clock) }
-        c.autoRotate = !touched && !live.current.still && !bare; c.update(); gl.render(scene, cam)
+        // Sways instead of spinning, so a cutaway always shows its open side.
+        if (!touched && !live.current.still && !bare) cam.position.copy(home).applyAxisAngle(top, 0.32 * Math.sin(clock * 0.4)).add(c.target)
+        c.update(); gl.render(scene, cam)
         const w = el.clientWidth, h = el.clientHeight
-        for (const [id, o] of Object.entries(built.at)) { const d = dots.current[id]; if (!d) continue; o.getWorldPosition(v).project(cam); d.style.transform = `translate(-50%, -50%) translate(${((v.x + 1) / 2) * w}px, ${((1 - v.y) / 2) * h}px)` }
+        for (const [id, o] of Object.entries(built.at)) { const d = dots.current[id]; if (!d) continue; o.getWorldPosition(v).project(cam); const half = d.offsetWidth / 2 + 4, x = ((v.x + 1) / 2) * w; d.style.transform = `translate(${Math.min(w - half, Math.max(half, x)) - half + 4}px, ${Math.max(4, ((1 - v.y) / 2) * h - d.offsetHeight - 14)}px)` }
       })
       setState('ready')
-      stop = () => { gl.setAnimationLoop(null); ro.disconnect(); c.dispose(); env.dispose(); pm.dispose(); room.dispose(); clean(built.group); gl.dispose(); gl.domElement.remove() }
+      stop = () => { gl.setAnimationLoop(null); ro.disconnect(); c.dispose(); dispose(); clean(built.group); gl.dispose(); gl.domElement.remove() }
     })()
     return () => { gone = true; stop() }
   }, [key, bare])
   return (
     <div ref={host} className="absolute inset-0 overflow-hidden" role="group" aria-label={info.alt} style={{ background: info.backdrop }} data-state={state}>
-      {state === 'none' && <p className="absolute inset-0 grid place-items-center bg-surface p-[2em] text-center text-secondary">Perangkat ini tidak bisa menampilkan gambar 3D. Pakai daftar bagian untuk belajar.</p>}
+      {state === 'none' && <>{'name' in source && <img src={stillOf(source.name)} alt={info.alt} className="absolute inset-0 size-full object-cover" />}<p className="absolute inset-x-0 bottom-0 bg-surface p-[0.8em] text-center text-secondary">Perangkat ini tidak bisa memutar gambar 3D. Belajar dari gambar dan daftar bagian.</p></>}
       {state === 'ready' && !bare && info.parts.map((p, i) => (
         <button key={p.id} ref={(e) => { dots.current[p.id] = e }} type="button" onClick={() => onPick?.(p.id)} aria-label={marks === 'names' ? p.name : `Titik ${i + 1}`} aria-pressed={picked === p.id}
-          className={cn('absolute top-0 left-0 grid min-h-[max(2.3em,36px)] min-w-[max(2.3em,36px)] place-items-center rounded-full border-2 border-white px-[0.7em] text-[0.95em] font-semibold whitespace-nowrap shadow-[0_2px_10px_rgb(0_0_0/.35)] transition-colors duration-150', wrong === p.id ? 'bg-error text-white' : picked === p.id ? (marks === 'names' ? 'z-10 bg-action text-white' : 'z-10 bg-correct text-white') : 'bg-white/95 text-ink')}>{marks === 'names' ? p.name : i + 1}</button>
+          className={cn('absolute top-0 left-0 grid after:absolute after:top-full after:left-1/2 after:h-[14px] after:w-[2px] after:-translate-x-1/2 after:bg-white after:shadow-[0_0_3px_rgb(0_0_0/.5)] after:content-[\'\'] min-h-[max(2.3em,36px)] min-w-[max(2.3em,36px)] place-items-center rounded-full border-2 border-white px-[0.7em] text-[0.95em] font-semibold whitespace-nowrap shadow-[0_2px_10px_rgb(0_0_0/.35)] transition-colors duration-150', wrong === p.id ? 'bg-error text-white' : picked === p.id ? (marks === 'names' ? 'z-10 bg-action text-white' : 'z-10 bg-correct text-white') : 'bg-white/95 text-ink')}>{marks === 'names' ? p.name : i + 1}</button>
       ))}
     </div>
   )

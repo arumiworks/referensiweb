@@ -4,7 +4,7 @@ import { arrow, ball, box, cone, cyl, edges, glow, mat, paint, pill, put, rnd, s
 
 export function solids(): Built {
   const group = new Group(); group.position.y = -0.55
-  put(group, cyl(4.1, 4.1, 0.22, 96), '#fff7ea', [0, -0.13, 0])
+  put(group, cyl(3.7, 3.7, 0.22, 96), '#fff7ea', [0, -0.13, 0])
   const at: Built['at'] = {}, turning: Group[] = []
   const place = (id: string, x: number, z: number, h: number, make: (g: Group) => void) => { const g = new Group(); g.position.set(x, 0, z); make(g); group.add(g); turning.push(g); at[id] = spot(group, x, h + 0.28, z) }
   place('cube', -2.5, -0.9, 1.2, (g) => { edges(put(g, box(1.2, 1.2, 1.2, 0.015), '#ff7a59', [0, 0.6, 0], 'cube'), 60) })
@@ -13,10 +13,10 @@ export function solids(): Built {
   place('sphere', 2.5, -0.9, 1.3, (g) => { put(g, ball(0.65, 64), '#4aa8ff', [0, 0.65, 0], 'sphere') })
   place('box', -1.75, 1.1, 0.75, (g) => { edges(put(g, box(1.7, 0.75, 0.95, 0.015), '#8b6cf0', [0, 0.375, 0], 'box'), 60) })
   place('pyramid', 0.15, 1.5, 1.25, (g) => { const m = put(g, cone(0.92, 1.25, 4), mat('#ff8fb1', { flatShading: true }), [0, 0.625, 0], 'pyramid'); m.rotation.y = Math.PI / 4; edges(m) })
-  place('prism', 1.95, 1.1, 0.98, (g) => { const m = put(g, cyl(0.65, 0.65, 1.5, 3), mat('#7ac74f', { flatShading: true }), [0, 0.325, 0], 'prism'); m.rotation.set(0, 0, Math.PI / 2); m.rotation.order = 'YXZ'; m.rotation.x = 0; edges(m) })
+  place('prism', 1.95, 1.1, 0.98, (g) => { const m = put(g, cyl(0.65, 0.65, 1.5, 3).rotateY(Math.PI / 2), mat('#7ac74f', { flatShading: true }), [0, 0.325, 0], 'prism'); m.rotation.z = Math.PI / 2; edges(m) })
   const update = (t: number) => turning.forEach((g, i) => { g.rotation.y = Math.sin(t * 0.45 + i) * 0.45 })
   update(0)
-  return { group, update, at, camera: [0, 4, 8], target: [0, 0.3, 0] }
+  return { group, update, at, camera: [0, 5.6, 7.4], target: [0, 0.3, 0] }
 }
 
 const round = (w: number, h: number, r: number, S: typeof Shape | typeof Path = Shape) => { const s = new S(), x = -w / 2, y = -h / 2; s.moveTo(x + r, y); s.lineTo(x + w - r, y); s.quadraticCurveTo(x + w, y, x + w, y + r); s.lineTo(x + w, y + h - r); s.quadraticCurveTo(x + w, y + h, x + w - r, y + h); s.lineTo(x + r, y + h); s.quadraticCurveTo(x, y + h, x, y + h - r); s.lineTo(x, y + r); s.quadraticCurveTo(x, y, x + r, y); return s }

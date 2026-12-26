@@ -30,7 +30,7 @@ export function volcano(): Built {
   for (const [x, z, k] of [[-2.7, -0.9, 0.5], [-2.9, -1.8, 0.62], [2.9, -1.1, 0.55], [2.5, -2.3, 0.6], [-2.2, -2.5, 0.5]] as V3[]) { put(group, cone(0.24 * k * 2, 0.9 * k * 1.6, 9), mat('#3f8f5b', { flatShading: true }), [x, 0.4 * k * 2, z]) }
   const update = (t: number) => { for (const p of puffs) { const u = (p.k + t * 0.07) % 1; p.o.position.set(Math.cos(p.a) * u * (0.35 + p.d * 0.8) + u * u * 0.6, 2.9 + u * 2.1, -0.2 + Math.sin(p.a) * u * 0.6); p.o.scale.setScalar(0.12 + u * 0.42); (p.o.material as MeshStandardMaterial).opacity = 1 - u ** 3 } magma.emissiveIntensity = 1.1 + Math.sin(t * 2) * 0.2 }
   update(0)
-  return { group, update, at: { chamber: spot(group, 0.6, -1.25, 0.42), vent: spot(group, 0, 0.7, 0.24), crater: spot(group, -0.4, 2.85, 0.05), lava: spot(group, 1.62, 1.2, 0.16), ash: spot(group, 0.35, 4.1, 0.2), layers: spot(group, -1.35, 0.7, 0.08) }, camera: [1.2, 2.4, 9.6], target: [0, 0.8, 0] }
+  return { group, update, at: { chamber: spot(group, 0.6, -1.25, 0.42), vent: spot(group, 0, 0.7, 0.24), crater: spot(group, -0.4, 2.85, 0.05), lava: spot(group, 1.62, 1.2, 0.16), ash: spot(group, 0.35, 4.1, 0.2), layers: spot(group, -1.75, 0.1, 0.08) }, camera: [1.2, 2.4, 9.6], target: [0, 0.8, 0] }
 }
 
 export function plant(): Built {
@@ -57,8 +57,8 @@ export function waterCycle(): Built {
   const group = new Group(); group.position.y = -0.6
   put(group, box(3.4, 0.9, 4.2, 0.1), mat('#2f8fe0', { roughness: 0.25 }), [-2.1, -0.15, 0]); put(group, box(7.6, 0.6, 4.2, 0.1), '#b98a5e', [0, -0.85, 0])
   put(group, box(4.3, 1.2, 4.2, 0.12), '#c89a6b', [1.65, -0.1, 0]); put(group, box(4.34, 0.26, 4.24, 0.1), '#7cc56a', [1.65, 0.5, 0])
-  const rock = mat('#8b8fa3', { flatShading: true }), snow = mat('#ffffff', { flatShading: true })
-  for (const [x, z, h, w] of [[2.3, -0.9, 2.3, 1.25], [3, 0.1, 1.6, 0.9], [1.4, -1.35, 1.5, 0.95]] as const) { put(group, cone(w, h, 8), rock, [x, 0.6 + h / 2, z]); put(group, cone(w * 0.36, h * 0.36, 8), snow, [x, 0.6 + h * 0.825, z]) }
+  const rock = mat('#5fa866', { flatShading: true }), peak = mat('#a9a18f', { flatShading: true })
+  for (const [x, z, h, w] of [[2.3, -0.9, 2.3, 1.25], [3, 0.1, 1.6, 0.9], [1.4, -1.35, 1.5, 0.95]] as const) { put(group, cone(w, h, 8), rock, [x, 0.6 + h / 2, z]); put(group, cone(w * 0.36, h * 0.36, 8), peak, [x, 0.6 + h * 0.825, z]) }
   const tree = (x: number, z: number, k: number) => { put(group, cyl(0.05 * k, 0.07 * k, 0.4 * k, 10), '#8a5a3c', [x, 0.8, z]); for (const [y, r] of [[1.15, 0.34], [1.42, 0.26]] as const) put(group, ball(r * k, 18), '#3f9d5a', [x, 0.62 + (y - 0.6) * k, z], 'transpiration') }
   tree(0.35, 1.2, 1.15); tree(0.85, 1.55, 0.9); tree(0.2, 0.45, 0.85)
   put(group, tube([[2.1, 1.35, 0.05], [1.9, 0.72, 0.6], [1.2, 0.66, 0.75], [0.7, 0.66, 0.1], [0.1, 0.66, -0.2], [-0.42, 0.45, -0.1]], 0.11), mat('#4db1f5', { roughness: 0.2 }), [0, 0, 0], 'runoff')

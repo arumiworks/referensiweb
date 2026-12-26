@@ -3,6 +3,7 @@ import ArrowRight from '@carbon/icons-react/es/ArrowRight'
 import { useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { PUSAT_MODUL } from '../../shared/curriculum.ts'
+import { coverOf } from '../../shared/media.ts'
 import { MODES } from '../../shared/modes.ts'
 import type { Mode } from '../../shared/modes.ts'
 import { SUBJECTS, gradeLabel } from '../../shared/subjects.ts'
@@ -25,7 +26,7 @@ export default function Detail() {
   if (error) return error.status === 404 ? <Notice title="IFP ini tidak ada" body="Mungkin namanya sudah berubah." action={{ label: 'Buka katalog', to: '/' }} /> : <Notice title="IFP belum bisa dimuat" body={error.message} action={{ label: 'Coba lagi', run: retry }} />
   if (!ready || loading) return <Loading />
   const { ifp, modes, topics, outcomes, related } = ready
-  const mode = pick && modes.includes(pick) ? pick : modes[0]!, m = MODES[mode], cover = ifp.media?.find((x) => x.slot === 'cover')
+  const mode = pick && modes.includes(pick) ? pick : modes[0]!, m = MODES[mode], cover = coverOf(ifp)
   const choose = (x: Mode) => { setPick(x); if (matchMedia('(max-width: 65.98rem)').matches) panel.current?.scrollIntoView({ behavior: 'smooth' }) }
   return (
     <>

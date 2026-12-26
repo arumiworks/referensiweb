@@ -65,4 +65,4 @@ Add a file to `tasks/`. Use an existing one of the same kind as the pattern, wri
 
 Making scenes in code instead of an image model is welcome. These habits work well, and `artemnovitckii/claude-animation-skills` (MIT) shows them in practice: build the scene from small reusable parts, render a contact sheet of frames before the full clip, keep one light direction, give each shot one idea, and check the facts before you animate. Take the method, not the look: those skills imitate known games and channels, and we do not.
 
-Our own scenes can be opened full screen at `/studio/<name>` (`earth`, `volcano`, `plant`, `cell`, `water-cycle`, `solar`, `molecules`, `butterfly`, `machines`, `solids`, `cast`).
+`scripts/render-scenes.mjs` renders our scenes without a browser. Our own scenes can be opened full screen at `/studio/<name>` (`earth`, `volcano`, `plant`, `cell`, `water-cycle`, `solar`, `molecules`, `butterfly`, `machines`, `solids`, `cast`).

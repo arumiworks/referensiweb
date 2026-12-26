@@ -6,6 +6,8 @@ import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { readContent } from '../scripts/content.ts'
 import { fixedQuestions } from '../shared/questions.ts'
 import { Vector3 } from 'three'
+import { existsSync } from 'node:fs'
+import { stillOf } from '../shared/media.ts'
 import { MODELS, MODEL_NAMES } from '../shared/models.ts'
 import { BUILD } from '../web/play/models/index.ts'
 import { MODES, modesOf } from '../shared/modes.ts'
@@ -54,6 +56,7 @@ describe('visuals', () => {
     await act(async () => { render(<MotionProvider><Suspense fallback="tunggu"><Engine ifp={ifp} teams={1} setStatus={() => {}} finish={done} /></Suspense></MotionProvider>) })
     expect((await screen.findByRole('group', { name: 'Bagian' }, { timeout: 5000 })).querySelectorAll('button').length).toBeGreaterThan(1)
   })
+  it('has a still of every scene', () => { for (const n of MODEL_NAMES) expect(existsSync(`web/public${stillOf(n)}`), n).toBe(true) })
   it.each(MODEL_NAMES)('scene %s has a marker for every part and moves without errors', async (name) => {
     const b = BUILD[name](), v = new Vector3()
     b.update?.(1.7); b.group.updateMatrixWorld(true)

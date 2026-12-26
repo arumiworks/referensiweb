@@ -20,5 +20,5 @@ export function MotionProvider({ children }: { children: ReactNode }) {
     try { localStorage.setItem('motion', paused ? 'off' : 'on') } catch { /* private mode */ }
   }, [paused])
   const value = useMemo(() => ({ still: paused || system, toggle: () => setPaused((p) => !p) }), [paused, system])
-  return <Ctx value={value}><MotionConfig reducedMotion={value.still ? 'always' : 'never'} transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}>{children}</MotionConfig></Ctx>
+  return <Ctx value={value}><MotionConfig reducedMotion={value.still ? 'always' : 'never'} transition={{ duration: 0.24, ease: [0, 0, 0.38, 0.9] }}>{children}</MotionConfig></Ctx>
 }

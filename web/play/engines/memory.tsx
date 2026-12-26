@@ -34,8 +34,8 @@ export default function Memory({ ifp, teams, setStatus, finish }: PlayProps) {
         {deck.map((c, i) => {
           const done = owner[c.pair], up = open.includes(i) || done !== undefined
           return (
-            <motion.button key={i} type="button" onClick={() => tap(i)} disabled={up} aria-label={up ? c.text : `Kartu ${i + 1} tertutup`} animate={{ rotateY: up ? 0 : 180 }} transition={{ duration: 0.32 }} className={cn('relative grid min-h-0 place-items-center overflow-hidden rounded-md border-2 p-[0.6em] text-center', up ? 'bg-surface' : 'bg-primary', done !== undefined ? 'border-line' : 'border-primary')}>
-              {up ? <span className={cn('wrap-anywhere', c.big ? 't-answer text-[1.5em]' : 'text-[1.1em] leading-snug')}>{c.text}</span> : <span className="text-[2em] font-semibold text-on-primary" style={{ transform: 'scaleX(-1)' }}>{i + 1}</span>}
+            <motion.button key={i} type="button" onClick={() => tap(i)} disabled={up} aria-label={up ? c.text : `Kartu ${i + 1} tertutup`} animate={{ rotateY: up ? 0 : 180 }} transition={{ duration: 0.32 }} className={cn('relative grid min-h-0 place-items-center overflow-hidden border-2 p-[0.6em] text-center', up ? 'bg-surface' : 'bg-ink', done !== undefined ? 'border-line' : 'border-ink')}>
+              {up ? <span className={cn('wrap-anywhere', c.big ? 't-answer text-[1.5em]' : 'text-[1.1em] leading-snug')}>{c.text}</span> : <span className="text-[2em] font-semibold text-on-ink" style={{ transform: 'scaleX(-1)' }}>{i + 1}</span>}
               {done !== undefined && teams > 1 && <TeamShape team={done} className="absolute top-[0.4em] right-[0.4em] size-[1.1em]" />}
             </motion.button>
           )

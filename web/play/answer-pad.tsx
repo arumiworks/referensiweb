@@ -1,8 +1,8 @@
-import { Cancel01Icon, Tick02Icon } from '@hugeicons/core-free-icons'
+import Checkmark from '@carbon/icons-react/es/Checkmark'
+import Close from '@carbon/icons-react/es/Close'
 import { motion } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
 import type { Question } from '../../shared/questions.ts'
-import { Icon } from '../components/icon.tsx'
 import { cn } from '../lib/cn.ts'
 import { QuestionFigure } from './figure.tsx'
 
@@ -28,13 +28,13 @@ export function AnswerButton({ label, mark, look = 'idle', onClick, disabled, cl
       type="button" onClick={onClick} disabled={disabled} whileTap={{ scale: 0.97 }}
       animate={look === 'wrong' ? { x: [0, -8, 8, -5, 5, 0] } : { x: 0 }}
       className={cn(
-        'key t-answer flex w-full items-center gap-[0.7em] rounded-sm border-2 border-line-strong bg-surface px-[0.9em] py-[0.5em] text-left transition-colors duration-150',
-        look === 'right' && 'border-primary bg-primary text-on-primary',
-        look === 'wrong' && 'border-error text-error line-through decoration-2',
+        'key t-answer flex w-full items-center gap-[0.7em] border-2 border-line-strong bg-surface px-[0.9em] py-[0.5em] text-left transition-colors duration-150',
+        look === 'right' && 'border-right bg-right text-white',
+        look === 'wrong' && 'border-error bg-error-soft text-error line-through decoration-2',
         look === 'dim' && 'border-line text-tertiary', className,
       )}
     >
-      {look === 'right' ? <Icon icon={Tick02Icon} size="1.3em" /> : look === 'wrong' ? <Icon icon={Cancel01Icon} size="1.3em" /> : mark && <span className="t-small w-[1.4em] shrink-0 text-center text-tertiary">{mark}</span>}
+      {look === 'right' ? <Checkmark size="1.4em" className="shrink-0" /> : look === 'wrong' ? <Close size="1.4em" className="shrink-0" /> : mark && <span className="t-small w-[1.4em] shrink-0 text-center text-tertiary">{mark}</span>}
       <span className="min-w-0 wrap-anywhere">{label}</span>
     </motion.button>
   )

@@ -37,8 +37,8 @@ export default function OneStroke({ setStatus, finish }: PlayProps) {
   return (
     <Bench board={
       <svg ref={svg} viewBox="0 0 100 100" className="size-full touch-none" role="group" aria-label="Gambar satu garis" onPointerDown={(e) => { down.current = true; move(e) }} onPointerMove={move} onPointerUp={() => { down.current = false }} onPointerLeave={() => { down.current = false }}>
-        {g.e.map(([a, b], i) => <line key={i} x1={g.p[a]![0]} y1={g.p[a]![1]} x2={g.p[b]![0]} y2={g.p[b]![1]} stroke={used.includes(i) ? '#0a0a0a' : '#d4d4d4'} strokeWidth={used.includes(i) ? 3 : 2} strokeLinecap="round" />)}
-        {g.p.map(([x, y], i) => <g key={i} role="button" tabIndex={0} aria-label={`Titik ${i + 1}`} onKeyDown={(e) => e.key === 'Enter' && visit(i)}><circle cx={x} cy={y} r="5" fill={path.at(-1) === i ? '#0a0a0a' : '#fff'} stroke="#0a0a0a" strokeWidth="1.2" />{tip && <text x={x} y={y + 2} textAnchor="middle" fontSize="5.5" fontWeight="600" fill={path.at(-1) === i ? '#fff' : '#0a0a0a'}>{g.e.filter((e) => e.includes(i)).length}</text>}</g>)}
+        {g.e.map(([a, b], i) => <line key={i} x1={g.p[a]![0]} y1={g.p[a]![1]} x2={g.p[b]![0]} y2={g.p[b]![1]} stroke={used.includes(i) ? '#161616' : '#c6c6c6'} strokeWidth={used.includes(i) ? 3 : 2} strokeLinecap="round" />)}
+        {g.p.map(([x, y], i) => <g key={i} role="button" tabIndex={0} aria-label={`Titik ${i + 1}`} onKeyDown={(e) => e.key === 'Enter' && visit(i)}><circle cx={x} cy={y} r="5" fill={path.at(-1) === i ? '#161616' : '#fff'} stroke="#161616" strokeWidth="1.2" />{tip && <text x={x} y={y + 2} textAnchor="middle" fontSize="5.5" fontWeight="600" fill={path.at(-1) === i ? '#fff' : '#161616'}>{g.e.filter((e) => e.includes(i)).length}</text>}</g>)}
       </svg>}>
       <p className="text-[1.3em] leading-snug">Lewati semua garis tepat satu kali tanpa mengangkat jari.</p>
       <Act quiet onClick={() => setPath(path.slice(0, -1))} disabled={!path.length || done}>Mundur satu garis</Act>

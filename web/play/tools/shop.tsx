@@ -6,7 +6,7 @@ import { Act, Bench } from '../ui.tsx'
 
 const GOODS: [string, string, number][] = [['Pensil', '✏️', 3000], ['Buku tulis', '📓', 5000], ['Pisang', '🍌', 2000], ['Roti', '🍞', 7000], ['Telur', '🥚', 2500], ['Susu kotak', '🥛', 6000], ['Jeruk', '🍊', 3500], ['Sabun', '🧼', 4500]]
 const MONEY = [500, 1000, 2000, 5000, 10000, 20000]
-const TINT: Record<number, string> = { 500: '#737373', 1000: '#4d7c0f', 2000: '#6b7280', 5000: '#a16207', 10000: '#6d28d9', 20000: '#15803d' }
+const TINT: Record<number, string> = { 500: '#6f6f6f', 1000: '#4d7c0f', 2000: '#6b7280', 5000: '#a16207', 10000: '#6929c4', 20000: '#198038' }
 const rp = (n: number) => `Rp${n.toLocaleString('id-ID')}`
 const TOTAL = 5
 const basket = (k: number) => [...GOODS].sort(() => Math.random() - 0.5).slice(0, k < 1 ? 1 : k < 3 ? 2 : 3)
@@ -31,12 +31,12 @@ export default function Shop({ setStatus, finish }: PlayProps) {
   return (
     <Bench board={
       <div className="flex h-full flex-col justify-center gap-[1em] p-[1.5em]">
-        <ul className="flex justify-center gap-[1.5em]">{items.map(([name, e, p]) => <motion.li key={name} initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} className="grid justify-items-center gap-[0.2em]"><span className="text-[4.5em] leading-tight">{e}</span><b className="font-medium">{name}</b><span className="tnum rounded-sm bg-primary px-[0.6em] py-[0.2em] text-on-primary">{rp(p)}</span></motion.li>)}</ul>
+        <ul className="flex justify-center gap-[1.5em]">{items.map(([name, e, p]) => <motion.li key={name} initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} className="grid justify-items-center gap-[0.2em]"><span className="text-[4.5em] leading-tight">{e}</span><b className="font-medium">{name}</b><span className="tnum bg-ink px-[0.6em] py-[0.2em] text-on-ink">{rp(p)}</span></motion.li>)}</ul>
         {change && <p className="text-center text-[1.3em]">Pembeli membayar dengan {rp(given)}.</p>}
-        <div className="min-h-[8em] rounded-md border-2 border-dashed border-line-strong p-[0.8em]"><p className="text-secondary">{change ? 'Kembalian' : 'Uang di meja'}. Sentuh uang untuk mengambilnya lagi.</p><div className="mt-[0.5em] flex flex-wrap gap-[0.4em]">{paid.map((v, i) => <motion.button key={i} type="button" initial={{ scale: 0.5 }} animate={{ scale: 1 }} aria-label={`Ambil ${rp(v)}`} onClick={() => { setPaid(paid.filter((_, k) => k !== i)); setMsg(null) }} className="tnum min-h-[2.8em] rounded-sm px-[0.9em] font-semibold text-white" style={{ background: TINT[v] }}>{rp(v)}</motion.button>)}</div></div>
+        <div className="min-h-[8em] border-2 border-dashed border-line-strong p-[0.8em]"><p className="text-secondary">{change ? 'Kembalian' : 'Uang di meja'}. Sentuh uang untuk mengambilnya lagi.</p><div className="mt-[0.5em] flex flex-wrap gap-[0.4em]">{paid.map((v, i) => <motion.button key={i} type="button" initial={{ scale: 0.5 }} animate={{ scale: 1 }} aria-label={`Ambil ${rp(v)}`} onClick={() => { setPaid(paid.filter((_, k) => k !== i)); setMsg(null) }} className="tnum min-h-[2.8em] px-[0.9em] font-semibold text-white" style={{ background: TINT[v] }}>{rp(v)}</motion.button>)}</div></div>
       </div>}>
       <p className="text-[1.4em] leading-snug">{change ? 'Berapa kembaliannya? Letakkan uangnya di meja.' : 'Bayar belanjaan ini dengan uang pas.'}</p>
-      <div className="grid grid-cols-2 gap-[0.5em]">{MONEY.map((v) => <motion.button whileTap={{ scale: 0.95 }} key={v} type="button" disabled={paid.length > 23} onClick={() => { setPaid([...paid, v]); setMsg(null) }} className="tnum min-h-[3.2em] rounded-sm text-[1.15em] font-semibold text-white" style={{ background: TINT[v] }}>{rp(v)}</motion.button>)}</div>
+      <div className="grid grid-cols-2 gap-[0.5em]">{MONEY.map((v) => <motion.button whileTap={{ scale: 0.95 }} key={v} type="button" disabled={paid.length > 23} onClick={() => { setPaid([...paid, v]); setMsg(null) }} className="tnum min-h-[3.2em] text-[1.15em] font-semibold text-white" style={{ background: TINT[v] }}>{rp(v)}</motion.button>)}</div>
       <Act onClick={check} disabled={!paid.length || msg?.ok}>Periksa</Act>
       <p role="status" className={msg && !msg.ok ? 'text-error' : 'font-medium'}>{msg?.t}</p>
     </Bench>

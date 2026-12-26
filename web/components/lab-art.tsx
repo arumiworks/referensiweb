@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-const f = { fill: '#0a0a0a', stroke: 'none' }
+const f = { fill: '#161616', stroke: 'none' }
 /** One small line drawing for each lab and tool, on a 120 by 60 field. */
 export const LAB_ART: Record<string, ReactNode> = {
   circuit: <><path d="M30 45V15H90V45H66M54 45H30" /><circle cx="60" cy="15" r="7" fill="#fff" /><path d="m55 10 10 10m0-10L55 20M54 38v14M66 41v8" /></>,
@@ -23,7 +23,7 @@ export const LAB_ART: Record<string, ReactNode> = {
   angle: <><path d="M92 48H34L74 10" /><path d="M56 48A22 22 0 0 0 50 33" /></>,
   'number-line': <><path d="M12 36H108M24 32v8M36 32v8M48 32v8M60 32v8M72 32v8M84 32v8M96 32v8" /><path d="M36 30Q54 8 72 30m0 0-6-2m6 2 1-7" /></>,
   fraction: <><circle cx="60" cy="30" r="22" /><path d="M60 30V8A22 22 0 0 1 82 30z" {...f} /><path d="M38 30H82M60 8V52" /></>,
-  binary: <>{[24, 44, 64, 84].map((x, i) => <circle key={x} cx={x + 6} cy="30" r="8" fill={i % 2 ? '#fff' : '#0a0a0a'} />)}</>,
+  binary: <>{[24, 44, 64, 84].map((x, i) => <circle key={x} cx={x + 6} cy="30" r="8" fill={i % 2 ? '#fff' : '#161616'} />)}</>,
   logic: <><path d="M48 14H60a16 16 0 0 1 0 32H48zM30 23H48M30 37H48M76 30H92" /><circle cx="97" cy="30" r="5" {...f} /></>,
   sorting: <path d="M28 50V38M42 50V30M56 50V22M70 50V16M84 50V8" strokeWidth="8" strokeLinecap="butt" />,
   lever: <><path d="M20 38 100 26M60 32 52 50H68z" /><rect x="24" y="21" width="14" height="14" {...f} /><rect x="86" y="18" width="8" height="8" fill="#fff" /></>,
@@ -40,7 +40,7 @@ export const LAB_ART: Record<string, ReactNode> = {
   trig: <><circle cx="36" cy="30" r="18" /><path d="M36 30 49 17V30zM62 30q8-32 16 0t16 0" /></>,
   recipe: <><path d="M30 28H90a30 24 0 0 1-60 0zM52 20q-4-6 2-12M68 20q-4-6 2-12" /></>,
   zakat: <><path d="M36 26H84L78 50H42zM36 26q24-22 48 0" /><circle cx="60" cy="38" r="5" {...f} /></>,
-  fractal: <><path d="M60 6 90 54H30z" {...f} /><path d="M45 30H75L60 54z" fill="#f5f5f5" stroke="none" /></>,
+  fractal: <><path d="M60 6 90 54H30z" {...f} /><path d="M45 30H75L60 54z" fill="#f4f4f4" stroke="none" /></>,
   eclipse: <><circle cx="24" cy="30" r="14" /><circle cx="64" cy="30" r="5" {...f} /><circle cx="96" cy="30" r="9" /><path d="M64 25 88 28M64 35 88 32" strokeDasharray="2 2" /></>,
   clock: <><circle cx="60" cy="30" r="22" /><path d="M60 30V15M60 30 70 36" strokeWidth="2.6" /></>,
   balance: <><path d="M60 10V50M46 50H74M28 18H92M28 18 18 36H38zM92 18 82 36H102z" /></>,

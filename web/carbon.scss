@@ -1,0 +1,45 @@
+// Carbon Design System, white theme only. Loaded into its own layer so Tailwind utilities can adjust layout.
+@use 'sass:meta';
+@use '@carbon/react/scss/config' with (
+  $css--font-face: false,
+  $css--reset: false
+);
+@use '@carbon/react/scss/theme';
+@use '@carbon/react/scss/themes';
+@use '@carbon/react/scss/type';
+@use '@carbon/react/scss/grid';
+@use '@carbon/react/scss/layout';
+
+@layer carbon {
+  :root {
+    @include theme.theme(themes.$white);
+    @include layout.emit-layout-tokens();
+  }
+  @include grid.css-grid();
+  @include meta.load-css('@carbon/react/scss/layer');
+  @include meta.load-css('@carbon/react/scss/components/accordion');
+  @include meta.load-css('@carbon/react/scss/components/breadcrumb');
+  @include meta.load-css('@carbon/react/scss/components/button');
+  @include meta.load-css('@carbon/react/scss/components/content-switcher');
+  @include meta.load-css('@carbon/react/scss/components/form');
+  @include meta.load-css('@carbon/react/scss/components/link');
+  @include meta.load-css('@carbon/react/scss/components/loading');
+  @include meta.load-css('@carbon/react/scss/components/inline-loading');
+  @include meta.load-css('@carbon/react/scss/components/notification');
+  @include meta.load-css('@carbon/react/scss/components/pagination-nav');
+  @include meta.load-css('@carbon/react/scss/components/popover');
+  @include meta.load-css('@carbon/react/scss/components/search');
+  @include meta.load-css('@carbon/react/scss/components/select');
+  @include meta.load-css('@carbon/react/scss/components/skeleton-styles');
+  @include meta.load-css('@carbon/react/scss/components/tile');
+  @include meta.load-css('@carbon/react/scss/components/tooltip');
+  @include meta.load-css('@carbon/react/scss/components/ui-shell');
+
+  .type-page { @include type.type-style('fluid-heading-05', true); }
+  .type-section { @include type.type-style('fluid-heading-04', true); }
+  .type-group { @include type.type-style('heading-03'); }
+  .type-item { @include type.type-style('heading-02'); }
+  .type-lead { @include type.type-style('body-02'); }
+  .type-body { @include type.type-style('body-01'); }
+  .type-help { @include type.type-style('helper-text-01'); }
+}

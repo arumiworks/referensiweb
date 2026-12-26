@@ -15,7 +15,7 @@ export default function Tug(p: PlayProps) {
         return (
           <div className="absolute inset-0">
             <div className="absolute inset-x-0 bottom-0 h-[22%] bg-muted" />
-            {Array.from({ length: 11 }, (_, i) => i - 5).map((i) => <span key={i} className={`absolute bottom-[22%] w-px ${i === 0 ? 'h-[55%] bg-primary' : Math.abs(i) === 5 ? 'h-[40%] bg-primary' : 'h-[6%] bg-line-strong'}`} style={{ left: `${50 + i * 5}%` }} />)}
+            {Array.from({ length: 11 }, (_, i) => i - 5).map((i) => <span key={i} className={`absolute bottom-[22%] w-px ${i === 0 ? 'h-[55%] bg-ink' : Math.abs(i) === 5 ? 'h-[40%] bg-ink' : 'h-[6%] bg-line-strong'}`} style={{ left: `${50 + i * 5}%` }} />)}
             <motion.div className="absolute inset-x-0 bottom-[14%] h-[62%]" animate={{ x: `${-d * 5}%` }} transition={{ type: 'spring', stiffness: 90, damping: 14 }}>
               <div className="absolute top-[45%] left-[8%] h-[0.5em] w-[84%] -translate-y-1/2 rounded-full bg-[#b08850]" />
               <div className="absolute top-[45%] left-1/2 h-[2.6em] w-[1.4em] -translate-x-1/2 bg-error" style={{ clipPath: 'polygon(0 0,100% 0,100% 100%,50% 75%,0 100%)' }} />

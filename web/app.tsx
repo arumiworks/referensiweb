@@ -15,7 +15,7 @@ class Guard extends Component<{ children: ReactNode; at: string }, { broken: boo
   override state = { broken: false }
   static getDerivedStateFromError() { return { broken: true } }
   override componentDidUpdate(p: { at: string }) { if (p.at !== this.props.at && this.state.broken) this.setState({ broken: false }) }
-  override render() { return this.state.broken ? <Notice title="Halaman ini gagal ditampilkan." body="Muat ulang halaman. Kalau masih gagal, buka dari katalog." action={{ label: 'Muat ulang', run: () => location.reload() }} /> : this.props.children }
+  override render() { return this.state.broken ? <Notice title="Halaman ini gagal ditampilkan" body="Muat ulang halaman. Kalau masih gagal, buka dari katalog." action={{ label: 'Muat ulang', run: () => location.reload() }} /> : this.props.children }
 }
 export function App() {
   const { pathname } = useLocation(), kind = useNavigationType()
@@ -25,9 +25,9 @@ export function App() {
     <Guard at={pathname}><Suspense fallback={<Loading />}><Routes>
       <Route path="/" element={<Home />} /><Route path="/ifp/:id" element={<Detail />} /><Route path="/main/:id/:mode" element={<Play />} />
       <Route path="/kurikulum" element={<Curriculum />} /><Route path="/kurikulum/:id" element={<CurriculumOne />} /><Route path="/sumber" element={<Sources />} />
-      <Route path="*" element={<Notice title="Halaman ini tidak ada." body="Alamatnya mungkin salah ketik atau sudah berubah." action={{ label: 'Buka katalog', to: '/' }} />} />
+      <Route path="*" element={<Notice title="Halaman ini tidak ada" body="Alamatnya mungkin salah ketik atau sudah berubah." action={{ label: 'Buka katalog', to: '/' }} />} />
     </Routes></Suspense></Guard>
   )
   if (play) return routes
-  return <><a href="#isi" className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-sm focus:bg-primary focus:px-4 focus:py-3 focus:text-on-primary">Langsung ke isi</a><Header /><main id="isi">{routes}</main><Footer /></>
+  return <><Header /><main id="isi">{routes}</main><Footer /></>
 }

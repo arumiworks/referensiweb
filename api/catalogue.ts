@@ -82,13 +82,15 @@ export async function oneTopic(db: D1Database, code: string) {
 export const sources = async (db: D1Database) => (await db.prepare('SELECT body FROM source ORDER BY site').all<{ body: string }>()).results.map((r) => JSON.parse(r.body) as unknown)
 
 export async function meta(db: D1Database) {
-  const [n, t, c, s] = await db.batch<{ n: number; subject: string }>([
+  const [n, t, c, s, m] = await db.batch<{ n: number; subject: string; mode: string }>([
     db.prepare('SELECT COUNT(*) n FROM ifp'), db.prepare('SELECT COUNT(DISTINCT topic) n FROM ifp_topic'), db.prepare('SELECT COALESCE(SUM(json_array_length(modes)), 0) n FROM ifp'), db.prepare('SELECT subject, COUNT(*) n FROM ifp GROUP BY subject'),
+    db.prepare('SELECT m.value mode, COUNT(*) n FROM ifp i, json_each(i.modes) m GROUP BY m.value'),
   ])
+  const plays = new Map(m!.results.map((r) => [r.mode, r.n]))
   const per = new Map(s!.results.map((r) => [r.subject, r.n]))
   return {
     ifps: n!.results[0]!.n, topics: t!.results[0]!.n, plays: c!.results[0]!.n,
     subjects: Object.entries(SUBJECTS).map(([id, x]) => ({ id, name: x.name, curriculum: x.map, ifps: per.get(id) ?? 0 })),
-    modes: Object.entries(MODES).map(([id, m]) => ({ id, ...m })),
+    modes: Object.entries(MODES).map(([id, x]) => ({ id, ...x, ifps: plays.get(id) ?? 0 })),
   }
 }

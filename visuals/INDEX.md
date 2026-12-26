@@ -93,7 +93,7 @@ MUST BE TRUE
 
 CHARACTERS (keep exactly, about three heads tall for the children)
 - Bima, boy, 9, medium brown skin, short dark curls, violet #6929C4 T-shirt with a white circle on the chest, dark grey trousers, white sneakers.
-- Zahra, girl, 9, light brown skin, cream #FFF1D6 hijab, orange #BA4E00 long-sleeved tunic with a white square on the chest, dark grey trousers, white sneakers.
+- Zahra, girl, 9, light brown skin, golden #FFCF70 hijab, orange #BA4E00 long-sleeved tunic with a white square on the chest, dark grey trousers, white sneakers.
 - Togar, boy, 10, tan skin, straight black hair with a jagged fringe, round thin glasses, teal #007D79 T-shirt with a white triangle on the chest, dark grey trousers, white sneakers.
 - Nona, girl, 10, deep brown skin, black hair in two round curly puffs, magenta #D02670 T-shirt with a white diamond on the chest, dark grey trousers, white sneakers.
 
@@ -282,7 +282,7 @@ MUST BE TRUE
 - Running water
 
 CHARACTERS (keep exactly, about three heads tall for the children)
-- Zahra, girl, 9, light brown skin, cream #FFF1D6 hijab, orange #BA4E00 long-sleeved tunic with a white square on the chest, dark grey trousers, white sneakers.
+- Zahra, girl, 9, light brown skin, golden #FFCF70 hijab, orange #BA4E00 long-sleeved tunic with a white square on the chest, dark grey trousers, white sneakers.
 - Bima, boy, 9, medium brown skin, short dark curls, violet #6929C4 T-shirt with a white circle on the chest, dark grey trousers, white sneakers.
 Attach visuals/out/ref-cast as reference when it exists.
 
@@ -406,7 +406,7 @@ MUST BE TRUE
 
 CHARACTERS (keep exactly, about three heads tall for the children)
 - Bima, boy, 9, medium brown skin, short dark curls, violet #6929C4 T-shirt with a white circle on the chest, dark grey trousers, white sneakers.
-- Zahra, girl, 9, light brown skin, cream #FFF1D6 hijab, orange #BA4E00 long-sleeved tunic with a white square on the chest, dark grey trousers, white sneakers.
+- Zahra, girl, 9, light brown skin, golden #FFCF70 hijab, orange #BA4E00 long-sleeved tunic with a white square on the chest, dark grey trousers, white sneakers.
 - Togar, boy, 10, tan skin, straight black hair with a jagged fringe, round thin glasses, teal #007D79 T-shirt with a white triangle on the chest, dark grey trousers, white sneakers.
 - Nona, girl, 10, deep brown skin, black hair in two round curly puffs, magenta #D02670 T-shirt with a white diamond on the chest, dark grey trousers, white sneakers.
 Attach visuals/out/ref-cast as reference when it exists.
@@ -778,7 +778,7 @@ MUST BE TRUE
 
 CHARACTERS (keep exactly, about three heads tall for the children)
 - Bima, boy, 9, medium brown skin, short dark curls, violet #6929C4 T-shirt with a white circle on the chest, dark grey trousers, white sneakers.
-- Zahra, girl, 9, light brown skin, cream #FFF1D6 hijab, orange #BA4E00 long-sleeved tunic with a white square on the chest, dark grey trousers, white sneakers.
+- Zahra, girl, 9, light brown skin, golden #FFCF70 hijab, orange #BA4E00 long-sleeved tunic with a white square on the chest, dark grey trousers, white sneakers.
 - Togar, boy, 10, tan skin, straight black hair with a jagged fringe, round thin glasses, teal #007D79 T-shirt with a white triangle on the chest, dark grey trousers, white sneakers.
 Attach visuals/out/ref-cast as reference when it exists.
 
@@ -1065,7 +1065,7 @@ MUST BE TRUE
 
 CHARACTERS (keep exactly, about three heads tall for the children)
 - Bima, boy, 9, medium brown skin, short dark curls, violet #6929C4 T-shirt with a white circle on the chest, dark grey trousers, white sneakers.
-- Zahra, girl, 9, light brown skin, cream #FFF1D6 hijab, orange #BA4E00 long-sleeved tunic with a white square on the chest, dark grey trousers, white sneakers.
+- Zahra, girl, 9, light brown skin, golden #FFCF70 hijab, orange #BA4E00 long-sleeved tunic with a white square on the chest, dark grey trousers, white sneakers.
 - Togar, boy, 10, tan skin, straight black hair with a jagged fringe, round thin glasses, teal #007D79 T-shirt with a white triangle on the chest, dark grey trousers, white sneakers.
 - Nona, girl, 10, deep brown skin, black hair in two round curly puffs, magenta #D02670 T-shirt with a white diamond on the chest, dark grey trousers, white sneakers.
 Attach visuals/out/ref-cast as reference when it exists.

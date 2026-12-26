@@ -72,7 +72,7 @@ The same four children stand for the four teams in every race, tug of war and re
 | Team | Ungu, circle | Oranye, square | Toska, triangle | Magenta, diamond |
 | Age | 9 | 9 | 10 | 10 |
 | Skin | #A86B43 | #E0AC7E | #C98A5B | #7D4A30 |
-| Head | Short dark curls | Cream #FFF1D6 hijab | Straight fringe, round thin glasses | Two round curly puffs |
+| Head | Short dark curls | Golden #FFCF70 hijab | Straight fringe, round thin glasses | Two round curly puffs |
 | Top | Violet T-shirt | Orange long-sleeved tunic | Teal T-shirt | Magenta T-shirt |
 | Below | Dark grey trousers, white sneakers | Same | Same | Same |
 | Manner | Tries first, then thinks | Notices details | Counts and measures | Asks why |

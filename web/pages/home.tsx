@@ -43,7 +43,7 @@ export default function Home() {
   const query = new URLSearchParams([...params].filter(([k]) => ['q', 'subject', 'grade', 'mode', 'page', 'topic'].includes(k))).toString()
   const { data, error, loading, retry } = useApi<List>(`/ifp${query ? `?${query}` : ''}`)
   const { data: totals } = useApi<{ modes: { id: string; ifps: number }[] }>('/meta')
-  const empty = new Set(totals?.modes.filter((m) => !m.ifps).map((m) => m.id))
+  const empty = new Set(totals?.modes.filter((m) => m.ifps === 0).map((m) => m.id))
   const active = [...params.keys()].some((k) => k !== 'page')
   const filter = (k: string, label: string, options: [string, string][]) => (
     <Column sm={4} md={2} lg={3}><Select id={`saring-${k}`} labelText={label} size="lg" value={params.get(k) ?? ''} onChange={(e) => set(k, e.target.value)}><SelectItem value="" text="Semua" />{options.map(([v, t]) => <SelectItem key={v} value={v} text={t} />)}</Select></Column>

@@ -36,7 +36,7 @@ export function Versus({ ifp, teams, setStatus, finish, goal, step, scene, summa
     setQs((x) => x.map((q, i) => (i === t ? next() : q)))
   }
   return (
-    <div className="grid h-full grid-rows-[minmax(0,0.8fr)_minmax(0,1fr)]">
+    <div className="grid h-full grid-rows-[minmax(0,0.8fr)_minmax(0,1fr)] max-sm:grid-rows-[minmax(0,0.4fr)_minmax(0,1fr)]">
       <div className="relative min-h-0 overflow-hidden border-b border-line bg-surface">{scene(shown, last)}</div>
       <div className={cn('grid min-h-0', teams === 2 ? 'grid-cols-2' : teams === 3 ? 'grid-cols-3' : 'grid-cols-4')}>
         {qs.map((q, t) => (

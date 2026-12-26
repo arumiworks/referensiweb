@@ -33,14 +33,14 @@ export default function Sort({ ifp, setStatus, finish }: PlayProps) {
   }
   const dragEnd = (card: number, x: number, y: number) => { const b = bins.current.findIndex((e) => { const r = e?.getBoundingClientRect(); return r && x >= r.left && x <= r.right && y >= r.top && y <= r.bottom }); if (b >= 0) drop(card, b) }
   return (
-    <div className="grid h-full min-h-0 grid-rows-[minmax(0,1fr)_minmax(0,1.2fr)] gap-[1em] p-[1.2em]">
+    <div className="grid h-full min-h-0 grid-rows-[minmax(0,1fr)_minmax(0,1.2fr)] gap-[1em] max-sm:grid-rows-[auto_minmax(0,1fr)] p-[1.2em]">
       <div className="flex min-h-0 flex-wrap content-center justify-center gap-[0.6em]" role="group" aria-label="Kartu yang belum dipilah">
         {cards.map((c, i) => !placed.includes(i) && (
           <motion.button key={`${n}-${c.text}`} type="button" drag dragSnapToOrigin dragMomentum={false} dragElastic={1} whileDrag={{ scale: 1.08, zIndex: 20 }}
             onDragEnd={(e) => { const p = 'changedTouches' in e ? (e as TouchEvent).changedTouches[0]! : (e as PointerEvent); dragEnd(i, p.clientX, p.clientY) }}
             onTap={() => setPicked(picked === i ? null : i)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setPicked(i) } }}
             aria-pressed={picked === i} animate={bad?.card === i ? { rotate: [0, -4, 4, 0] } : { rotate: 0 }}
-            className={cn('t-answer relative min-h-[2.8em] touch-none rounded-sm border-2 bg-surface px-[1em] wrap-anywhere', bad?.card === i ? 'border-error text-error' : picked === i ? 'border-primary bg-primary text-on-primary' : 'border-line-strong')}>{c.text}</motion.button>
+            className={cn('t-answer relative min-h-[2.8em] max-sm:min-h-[2.4em] max-sm:px-[0.6em] max-sm:text-[0.95em]! touch-none rounded-sm border-2 bg-surface px-[1em] wrap-anywhere', bad?.card === i ? 'border-error text-error' : picked === i ? 'border-primary bg-primary text-on-primary' : 'border-line-strong')}>{c.text}</motion.button>
         ))}
       </div>
       <div className="grid min-h-0 auto-rows-fr gap-[0.7em]" style={{ gridTemplateColumns: `repeat(${names.length > 3 ? Math.ceil(names.length / 2) : names.length}, minmax(0, 1fr))` }}>

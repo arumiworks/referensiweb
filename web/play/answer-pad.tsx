@@ -54,7 +54,7 @@ export function AnswerPad({ question, onDone, disabled, hidden = [], columns = 2
   }, [chosen, question])
   const look = (o: string): Look => chosen === null ? 'idle' : o === question.answer ? 'right' : o === chosen ? 'wrong' : 'dim'
   return (
-    <div className={cn('flex h-full min-h-0 w-full flex-col gap-[1em]', compact && 'gap-[0.7em]')}>
+    <div className={cn('flex h-full min-h-0 w-full flex-col gap-[1em]', compact && 'compact gap-[0.7em]')}>
       <QuestionText question={question} className="min-h-0 flex-1 overflow-y-auto" />
       <div className={cn('grid shrink-0 gap-[0.6em]', columns === 2 && 'sm:grid-cols-2')} role="group" aria-label="Pilihan jawaban">
         {question.options.map((o, i) => hidden.includes(o)

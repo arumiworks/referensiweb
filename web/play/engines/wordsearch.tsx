@@ -22,8 +22,8 @@ export default function WordSearch({ ifp, setStatus, finish }: PlayProps) {
     if (k >= 0 && !found.includes(k)) { const f = [...found, k]; setFound(f); setFirst(null); if (f.length === g.placed.length) after(() => finish({ summary: `${f.length} kata ditemukan.` }), 1000) } else { setBad(true); after(() => { setBad(false); setFirst(null) }, 500) }
   }
   return (
-    <div className="grid h-full min-h-0 grid-rows-[minmax(0,1.5fr)_minmax(0,1fr)] gap-[1em] p-[1em] lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:grid-rows-1">
-      <div className="mx-auto grid aspect-square h-full max-h-full max-w-full" style={{ gridTemplateColumns: `repeat(${g.size}, 1fr)` }} role="group" aria-label="Kotak huruf">
+    <div className="grid h-full min-h-0 grid-rows-[auto_minmax(0,1fr)] gap-[1em] p-[1em] lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:grid-rows-1">
+      <div className="mx-auto grid aspect-square w-full max-w-[min(100%,55vh)] lg:h-full lg:max-h-full lg:w-auto lg:max-w-full" style={{ gridTemplateColumns: `repeat(${g.size}, 1fr)` }} role="group" aria-label="Kotak huruf">
         {g.letters.map((c, i) => { const o = owner(i); return <button key={i} type="button" onClick={() => tap(i)} aria-label={`${c}, baris ${Math.floor(i / g.size) + 1} kolom ${(i % g.size) + 1}`} className={cn('grid min-h-0 min-w-0 place-items-center border border-line bg-surface text-[1.5em] font-medium', o >= 0 && 'bg-primary text-on-primary', first === i && (bad ? 'bg-error text-white' : 'outline-3 -outline-offset-3 outline-primary'))} style={o >= 0 ? { background: TEAMS[o % 4]!.color } : {}}>{c}</button> })}
       </div>
       <ol className="min-h-0 self-center overflow-y-auto text-[1.15em]">{g.placed.map((p, k) => <li key={p.word} className={cn('flex gap-[0.7em] border-b border-line py-[0.55em]', found.includes(k) && 'text-tertiary')}><b className="tnum font-semibold">{k + 1}</b><span className="flex-1">{p.clue}</span><span className="font-medium">{found.includes(k) ? p.word.toLowerCase() : `${p.word.length} huruf`}</span></li>)}</ol>

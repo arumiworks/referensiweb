@@ -12,6 +12,7 @@ export default function Unscramble({ ifp, setStatus, finish }: PlayProps) {
   const [n, setN] = useState(0)
   const w = words[n]!
   const tiles = useMemo(() => { for (let i = 0; i < 20; i++) { const s = shuffle([...w.word], Math.random); if (s.join('') !== w.word) return s } return [...w.word] }, [w])
+  const box = { width: `min(2.2em, ${78 / tiles.length}vw)` }
   const [used, setUsed] = useState<number[]>([])
   const [state, setState] = useState<'type' | 'right' | 'wrong'>('type')
   const slip = useRef(false)
@@ -30,8 +31,8 @@ export default function Unscramble({ ifp, setStatus, finish }: PlayProps) {
   return (
     <div className="flex h-full flex-col items-center justify-center gap-[1.6em] p-[1.4em]">
       <p className="t-question max-w-[24em] text-center">{w.clue}</p>
-      <motion.div className="flex flex-wrap justify-center gap-[0.35em]" animate={state === 'wrong' ? { x: [0, -10, 10, 0] } : { x: 0 }}>{tiles.map((_, i) => <button key={i} type="button" onClick={() => state === 'type' && setUsed(used.filter((__, k) => k !== i))} aria-label={used[i] === undefined ? `Kotak ${i + 1} kosong` : `Lepas ${tiles[used[i]!]}`} className={cn('grid size-[2.2em] place-items-center rounded-sm border-2 text-[2em] font-semibold max-sm:text-[1.25em]', state === 'right' ? 'border-primary bg-primary text-on-primary' : state === 'wrong' ? 'border-error text-error' : 'border-line-strong bg-surface')}>{used[i] === undefined ? '' : tiles[used[i]!]}</button>)}</motion.div>
-      <div className="flex flex-wrap justify-center gap-[0.35em]" role="group" aria-label="Huruf acak">{tiles.map((c, i) => <motion.button key={`${n}-${i}`} type="button" layout whileTap={{ scale: 0.92 }} disabled={used.includes(i)} onClick={() => tap(i)} className="grid size-[2.2em] place-items-center rounded-sm border-2 border-primary bg-surface text-[2em] font-semibold disabled:border-line disabled:text-transparent max-sm:text-[1.25em]">{c}</motion.button>)}</div>
+      <motion.div className="flex flex-wrap justify-center gap-[0.35em]" animate={state === 'wrong' ? { x: [0, -10, 10, 0] } : { x: 0 }}>{tiles.map((_, i) => <button key={i} type="button" style={box} onClick={() => state === 'type' && setUsed(used.filter((__, k) => k !== i))} aria-label={used[i] === undefined ? `Kotak ${i + 1} kosong` : `Lepas ${tiles[used[i]!]}`} className={cn('grid aspect-square place-items-center rounded-sm border-2 text-[2em] font-semibold max-sm:text-[1.25em]', state === 'right' ? 'border-primary bg-primary text-on-primary' : state === 'wrong' ? 'border-error text-error' : 'border-line-strong bg-surface')}>{used[i] === undefined ? '' : tiles[used[i]!]}</button>)}</motion.div>
+      <div className="flex flex-wrap justify-center gap-[0.35em]" role="group" aria-label="Huruf acak">{tiles.map((c, i) => <motion.button key={`${n}-${i}`} type="button" style={box} layout whileTap={{ scale: 0.92 }} disabled={used.includes(i)} onClick={() => tap(i)} className="grid aspect-square place-items-center rounded-sm border-2 border-primary bg-surface text-[2em] font-semibold disabled:border-line disabled:text-transparent max-sm:text-[1.25em]">{c}</motion.button>)}</div>
       <button type="button" disabled={state !== 'type'} onClick={hint} className="min-h-[3em] rounded-sm border border-line-strong bg-surface px-[1.3em] font-medium">Beri satu huruf</button>
       <p className="sr-only" aria-live="polite">{state === 'right' ? 'Tepat.' : state === 'wrong' ? 'Belum tepat, coba lagi.' : ''}</p>
     </div>

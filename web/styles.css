@@ -54,6 +54,8 @@
 }
 
 @layer components {
+  /* Carbon stacks the crumbs on a phone. Ours are short. */
+  .cds--breadcrumb { display: flex; flex-wrap: wrap; }
   .page { padding-block: 2rem 5rem; margin-top: 3rem; }
 
   /* The play screen. Everything inside is sized in em, so one rule scales it from phone to 86 inch panel. */

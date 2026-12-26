@@ -49,7 +49,7 @@ export default function Detail() {
         </Column>
         {modes.length > 1 && <Column sm={4} md={8} lg={10} as="section" className="mt-10" aria-labelledby="cara">
           <h2 id="cara" className="type-section">Cara bermain</h2>
-          <div className="mt-6 grid gap-6">{KINDS.map(([k, name]) => { const ms = modes.filter((x) => MODES[x].kind === k); return ms.length > 0 && <fieldset key={k}><legend className="type-item mb-2">{name}</legend><div className="grid grid-cols-2 gap-2 md:grid-cols-3">{ms.map((x) => <RadioTile key={x} id={`cara-${x}`} name="cara" value={x} checked={x === mode} onChange={() => choose(x)}>{MODES[x].name}</RadioTile>)}</div></fieldset> })}</div>
+          <div className="mt-6 grid gap-6">{KINDS.map(([k, name]) => { const ms = modes.filter((x) => MODES[x].kind === k); return ms.length > 0 && <fieldset key={k}><legend className="type-item mb-2">{name}</legend><div className="grid grid-cols-2 gap-2 md:grid-cols-3">{ms.map((x) => <RadioTile key={x} className="min-h-12! py-3!" id={`cara-${x}`} name="cara" value={x} checked={x === mode} onChange={() => choose(x)}>{MODES[x].name}</RadioTile>)}</div></fieldset> })}</div>
         </Column>}
       </Grid>
 

@@ -17,7 +17,7 @@ export function Keyboard({ onKey, onDelete, onEnter, enter, marks = {} }: { onKe
       {ROWS.map((row, i) => (
         <div key={row} className="flex justify-center gap-[0.35em]">
           {i === 2 && onEnter && <button type="button" onClick={onEnter} className={cn(base, 'flex-[1.9] border-action bg-action hover:bg-action-hover text-white')}>{enter ?? 'Periksa'}</button>}
-          {[...row].map((c) => <button key={c} type="button" onClick={() => onKey(c)} className={cn(base, 'max-w-[4em] flex-1', marks[c] === 2 && 'border-right bg-right text-white', marks[c] === 1 && 'border-2 border-dashed border-ink', marks[c] === 0 && 'border-line bg-line text-tertiary')}>{c}</button>)}
+          {[...row].map((c) => <button key={c} type="button" onClick={() => onKey(c)} className={cn(base, 'max-w-[4em] flex-1', marks[c] === 2 && 'border-correct bg-correct text-white', marks[c] === 1 && 'border-2 border-dashed border-ink', marks[c] === 0 && 'border-line bg-line text-tertiary')}>{c}</button>)}
           {i === 2 && <button type="button" onClick={onDelete} aria-label="Hapus huruf" className={cn(base, 'flex-[1.4]')}><Erase size="1.3em" /></button>}
         </div>
       ))}

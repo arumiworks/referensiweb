@@ -16,7 +16,7 @@ export function QuestionText({ question, className }: { question: Question; clas
     <div className={cn('flex min-h-0 flex-col items-center justify-center gap-[0.5em] text-center', className)}>
       {question.figure && <QuestionFigure figure={question.figure} />}
       {question.hint && <p className="t-small text-secondary">{question.hint}</p>}
-      <p className={cn('t-question', question.q.length > 60 && 'long')}>{question.q}</p>
+      <p className={cn('t-question', question.q.length > 45 && 'long')}>{question.q}</p>
     </div>
   )
 }
@@ -29,7 +29,7 @@ export function AnswerButton({ label, mark, look = 'idle', onClick, disabled, cl
       animate={look === 'wrong' ? { x: [0, -8, 8, -5, 5, 0] } : { x: 0 }}
       className={cn(
         'key t-answer flex w-full items-center gap-[0.7em] border-2 border-line-strong bg-surface px-[0.9em] py-[0.5em] text-left transition-colors duration-150',
-        look === 'right' && 'border-right bg-right text-white',
+        look === 'right' && 'border-correct bg-correct text-white',
         look === 'wrong' && 'border-error bg-error-soft text-error line-through decoration-2',
         look === 'dim' && 'border-line text-tertiary', className,
       )}

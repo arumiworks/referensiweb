@@ -7,7 +7,7 @@ import { useAfter, useMaker, useMissed } from '../hooks.ts'
 import type { PlayProps } from '../types.ts'
 
 const TOTAL = 10
-const TINT = ['#0f62fe', '#ba4e00', '#198038', '#8a3ffc']
+const TINT = ['#6929c4', '#ba4e00', '#007d79', '#d02670']
 export default function Balloon({ ifp, setStatus, finish }: PlayProps) {
   const next = useMaker(ifp)
   const missed = useMissed()
@@ -50,7 +50,7 @@ export default function Balloon({ ifp, setStatus, finish }: PlayProps) {
             </div>
           ))}
         </div>
-        {popped.length > 0 && <p role="status" className={cn('t-answer absolute bottom-[1em] left-1/2 max-w-[90%] -translate-x-1/2 px-[1em] py-[0.6em] text-center', solved ? 'bg-right text-white' : 'border-2 border-error bg-surface text-error')}>{solved ? `Tepat: ${q.answer}` : `${popped.at(-1)} belum tepat. Coba balon lain.`}</p>}
+        {popped.length > 0 && <p role="status" className={cn('t-answer absolute bottom-[1em] left-1/2 max-w-[90%] -translate-x-1/2 px-[1em] py-[0.6em] text-center', solved ? 'bg-correct text-white' : 'border-2 border-error bg-surface text-error')}>{solved ? `Tepat: ${q.answer}` : `${popped.at(-1)} belum tepat. Coba balon lain.`}</p>}
       </div>
     </div>
   )

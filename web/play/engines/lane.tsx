@@ -38,7 +38,7 @@ export default function Lane({ ifp, setStatus, finish }: PlayProps) {
         <div className="mx-auto grid h-full max-w-[60em]" style={{ gridTemplateColumns: `repeat(${gates.length}, 1fr)` }}>
           {gates.map((g, i) => (
             <button key={g} type="button" aria-label={`Jalur ${i + 1}: ${g}`} aria-pressed={at === i} onClick={() => state === 'run' && setLane(i)} className={cn('relative border-x border-dashed border-line-strong', at === i ? 'bg-surface' : 'bg-transparent')}>
-              <span className={cn('t-answer absolute inset-x-[4%] flex min-h-[3em] items-center justify-center border-2 border-line-strong bg-surface px-[0.5em] text-center wrap-anywhere', state !== 'run' && g === q.answer && 'border-right bg-right text-white', state === 'wrong' && i === at && 'border-error text-error line-through')} style={{ top: `${3 + y * 52}%` }}>{g}</span>
+              <span className={cn('t-answer absolute inset-x-[4%] flex min-h-[3em] items-center justify-center border-2 border-line-strong bg-surface px-[0.5em] text-center wrap-anywhere', state !== 'run' && g === q.answer && 'border-correct bg-correct text-white', state === 'wrong' && i === at && 'border-error text-error line-through')} style={{ top: `${3 + y * 52}%` }}>{g}</span>
             </button>
           ))}
         </div>

@@ -6,8 +6,8 @@ Pusat IFP is a catalogue of our own interactive media for classroom panels. One 
 
 1. `docs/CONTEXT.md`: what the owner wants and has decided.
 2. `docs/PROGRESS.md` and `docs/TASKS.md`: what is done and what is next.
-3. The skill for your job in `.claude/skills/`: `add-ifp`, `map-curriculum`, `add-engine`, `write-indonesian`, `review-ifp`.
-4. Before any change to a screen: `DESIGN.md`, then `docs/ifp-design-system.md`. The second wins on the play board.
+3. The skill for your job in `.claude/skills/`: `add-ifp`, `map-curriculum`, `add-engine`, `write-indonesian`, `simplify-screen`, `review-ifp`.
+4. Before any change to a screen: `DESIGN.md` (Carbon), then `docs/ifp-design-system.md`. The second wins on the play board.
 
 More: `docs/architecture.md`, `docs/api.md`, `docs/curriculum.md`, `docs/deployment.md`.
 

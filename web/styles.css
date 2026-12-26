@@ -31,7 +31,7 @@
   --color-picked: var(--cds-background-selected);
   --color-error: var(--cds-support-error);
   --color-error-soft: #fff1f1;
-  --color-right: #198038;
+  --color-correct: #198038;
   --color-night: #161616;
   /* Play board only. Always shown together with a shape. Blue, green and red already mean something else. */
   --color-team-1: #6929c4;
@@ -65,6 +65,8 @@
   .play :focus-visible { outline: 2px solid var(--cds-focus); outline-offset: 2px; }
   .play .t-question { font-size: 2em; line-height: 1.25; text-wrap: balance; }
   .play .t-question.long { font-size: 1.55em; }
+  .play .compact .t-question { font-size: 1.6em; }
+  .play .compact .t-question.long { font-size: 1.3em; }
   .play .t-answer { font-size: 1.35em; line-height: 1.2; font-weight: 500; }
   .play .t-small { font-size: 0.95em; }
   .play .key { min-height: 3.6em; }

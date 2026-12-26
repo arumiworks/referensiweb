@@ -26,7 +26,7 @@ export default function Sources() {
       <Column sm={4} md={8} lg={16} className="mt-6">
         {shown.length === 0 && <p className="type-lead text-secondary">Judul itu tidak ada. Coba kata lain.</p>}
         <Accordion size="lg" key={find ? 'cari' : 'semua'}>{shown.map((s) => (
-          <AccordionItem key={s.site} open={!!find} title={<span className="flex justify-between gap-4"><span>{s.site}</span><span className="tnum text-secondary">{s.items.length} judul</span></span>} className="[&_.cds--accordion\_\_content]:pe-4!">
+          <AccordionItem key={s.site} open={!!find} title={<span className="flex justify-between gap-4 pe-4"><span>{s.site}</span><span className="tnum text-secondary">{s.items.length} judul</span></span>} className="[&_.cds--accordion\_\_content]:pe-4!">
             <p className="type-body mb-4 text-secondary"><a href={s.url} className="cds--link">Buka situs {s.site}</a>, dilihat {new Date(s.checked).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
             <ul>{s.items.map((x, i) => <li key={i} className="type-body grid gap-x-8 border-t border-line py-3 sm:grid-cols-2"><span>{x.title}</span><span className="text-secondary">{x.ifp ? <><Link className="cds--link" to={x.mode ? `/main/${x.ifp}/${x.mode}` : `/ifp/${x.ifp}`}>{x.mode ? MODES[x.mode as Mode].name : 'Buka media'}</Link>{x.fit === 'topic' ? ', cara bermain berbeda' : ''}</> : x.why}</span></li>)}</ul>
           </AccordionItem>))}</Accordion>

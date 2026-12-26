@@ -90,3 +90,7 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: 1ms !important; }
 }
+
+/* Sky and grass behind the races, not for teenagers. Outside the layers, so it wins over the plain colours. */
+.play:not([data-band='teen']) .scenery { background: #cfe8ff; }
+.play:not([data-band='teen']) .ground { background: #a9d98a; }

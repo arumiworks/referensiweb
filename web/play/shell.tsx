@@ -124,7 +124,7 @@ function Done({ result, teams, onAgain, cheer }: { result: Result; teams: number
       <div className="text-center">
         {w && teams > 1 && (
           <motion.div initial={{ scale: 0.6 }} animate={{ scale: 1 }} transition={{ type: 'spring', stiffness: 160, damping: 14 }} className="mb-[0.6em] flex justify-center gap-[0.5em]">
-            {w.map((t) => <Player key={t} team={t} arms="climb" className="h-[9em]" />)}
+            {w.map((t) => <Player key={t} team={t} arms="cheer" className="h-[9em]" />)}
           </motion.div>
         )}
         <h2 className="text-[2.8em] leading-tight font-light">{w && teams > 1 ? (w.length > 1 ? 'Hasilnya seri' : `${TEAMS[w[0]!]!.name} menang`) : 'Selesai'}</h2>

@@ -7,7 +7,7 @@ import { Loading, Notice } from '../components/states.tsx'
 import { Input } from '../components/ui/field.tsx'
 import { useApi, useTitle } from '../lib/api.ts'
 
-const FIT = { same: 'Topik dan cara bermain sama', topic: 'Topik sama, cara bermain berbeda', none: 'Tidak diambil' } as const
+const FIT = { same: 'Topik sama, cara bermain serupa', topic: 'Topik sama, cara bermain berbeda', none: 'Tidak diambil' } as const
 export default function Sources() {
   useTitle('Sumber')
   const { data, error, retry } = useApi<{ items: { site: string; url: string; checked: string; note?: string; items: Source[] }[] }>('/sources')

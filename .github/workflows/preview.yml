@@ -35,7 +35,14 @@ jobs:
           W="$PWD/node_modules/.bin/wrangler"; cd "$(mktemp -d)"
           names() { "$W" d1 list --json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s.slice(s.indexOf("["))).map(d=>d.name).filter(n=>n.startsWith("pusat-ifp")).join("\n")))'; }
           echo "Before:"; names
-          "$W" delete pusat-ifp-preview --force
+          # `wrangler delete` also looks for old KV assets, which this token may not read and this app never had. Ask for the Worker itself.
+          api() { curl -sS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "$@"; }
+          S="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts"
+          workers() { api "$S" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const r=JSON.parse(s);if(!r.success)throw new Error(JSON.stringify(r.errors));console.log(r.result.map(w=>w.id).filter(n=>n.startsWith("pusat-ifp")).join("\n"))})'; }
+          echo "Workers:"; workers
+          if workers | grep -qx pusat-ifp-preview; then api -X DELETE "$S/pusat-ifp-preview" | head -c 300; echo; fi
+          workers | grep -qx pusat-ifp
+          ! workers | grep -qx pusat-ifp-preview
           if names | grep -qx pusat-ifp-preview; then "$W" d1 delete pusat-ifp-preview --skip-confirmation; fi
           echo "After:"; names
           names | grep -qx pusat-ifp

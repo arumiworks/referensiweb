@@ -24,19 +24,21 @@ jobs:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm build && pnpm db:sql
-      - name: Deploy the preview Worker
+      - name: Delete the preview Worker and its database
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           WRANGLER_SEND_METRICS: 'false'
-          D1_NAME: pusat-ifp-preview
         run: |
-          set -o pipefail
-          node scripts/prepare-d1.ts
-          pnpm exec wrangler d1 migrations apply DB --remote
-          pnpm exec wrangler d1 execute DB --remote --yes --file=.sync.sql
-          pnpm exec wrangler deploy --name pusat-ifp-preview | tee deploy.txt
-          URL=$(grep -oE 'https://[^ ]+\.workers\.dev' deploy.txt | head -1)
-          curl -fsS --retry 5 --retry-all-errors "$URL/api/v1/meta" | head -c 300; echo
-          echo "::notice title=Preview::${URL:-address not found}"
+          set -euo pipefail
+          # Runs outside the repo, so wrangler.jsonc of the live site is never read.
+          W="$PWD/node_modules/.bin/wrangler"; cd "$(mktemp -d)"
+          names() { "$W" d1 list --json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s.slice(s.indexOf("["))).map(d=>d.name).filter(n=>n.startsWith("pusat-ifp")).join("\n")))'; }
+          echo "Before:"; names
+          "$W" delete pusat-ifp-preview --force
+          if names | grep -qx pusat-ifp-preview; then "$W" d1 delete pusat-ifp-preview --skip-confirmation; fi
+          echo "After:"; names
+          names | grep -qx pusat-ifp
+          ! names | grep -qx pusat-ifp-preview
+          echo "Live site:"; curl -fsS https://pusat-ifp.sigrakapp.workers.dev/api/v1/meta | head -c 120; echo
+          echo "Preview answers with: $(curl -s -o /dev/null -w '%{http_code}' https://pusat-ifp-preview.sigrakapp.workers.dev/)"

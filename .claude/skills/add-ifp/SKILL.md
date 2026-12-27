@@ -14,6 +14,6 @@ description: Add or improve one IFP topic pack in content/ifp. Use for any new m
    - `sequences`: 3 to 9 steps with only one right order.
    - `generator`, `lab`, `tool`: only names that exist.
 4. Check every fact at a good source. Put anything that can differ or change in `note`.
-5. Follow `write-indonesian`. Then `pnpm check:content`, and play it on the preview.
+5. Follow `write-indonesian`. Then `pnpm check:content`, and play it with `pnpm dev`.
 
 Keep `status: "draft"`. Do not copy questions from other sites or books.

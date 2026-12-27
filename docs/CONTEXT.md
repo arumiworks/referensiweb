@@ -10,6 +10,7 @@ What the owner asked for and decided. Dates are in 2026.
 - 26 Dec: use the Carbon Design System. It replaces the first `DESIGN.md`, shadcn and Hugeicons. The owner also sent a guide for plain Indonesian and one for plain screens; our short versions are the `write-indonesian` and `simplify-screen` skills.
 - 26 Dec: green pull requests may be merged and deployed automatically.
 - 26 Dec: visuals must fit the age of the pupils and look current and beautiful, not only follow the curriculum. Other agents may make pictures and video that go straight into the IFPs, and heavy 3D libraries are allowed. One master design for illustration, animation and characters is mandatory for every agent: `visuals/MASTER.md`.
+- 27 Dec: no preview site. The preview Worker, its database and the workflow were deleted. Do not bring them back.
 
 ## Decisions we made
 

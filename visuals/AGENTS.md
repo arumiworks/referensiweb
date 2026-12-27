@@ -32,7 +32,7 @@ You can work without knowing the code. You need this page, `MASTER.md` and one t
    `licence` is `CC0-1.0` or `MIT`. `parts` is only for a model: the marker of each part, in the file's own coordinates.
 
 7. Run `pnpm install`, `pnpm visuals` and `pnpm visuals:index`. The first command that complains tells you what to fix.
-8. Open one pull request with up to ten tasks. The preview address appears in the Preview check. Look at your work there on a wide and a narrow screen.
+8. Open one pull request with up to ten tasks. Before that, run `pnpm dev` and look at your work on a wide and a narrow screen.
 
 No access to the repo? Give the files and `notes.json` to the owner. A coding agent puts them in place with the skill `install-visual`.
 

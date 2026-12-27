@@ -38,4 +38,4 @@ More: `docs/architecture.md`, `docs/api.md`, `docs/curriculum.md`, `docs/deploym
 
 ## Pull requests
 
-Branch from `main`, keep one subject per pull request, and wait for the Test check. The Preview check puts the change on a real address, printed as a notice in the run. Look at your change there on a wide and a narrow screen. A merge to `main` deploys by itself.
+Branch from `main`, keep one subject per pull request, and wait for the Test check. There is no preview site, the owner does not want one. Look at your change with `pnpm dev` on a wide and a narrow screen before you push. A merge to `main` deploys by itself, so check the live site after it.

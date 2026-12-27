@@ -14,7 +14,7 @@ Work in the GitHub repo https://github.com/arumiworks/referensiweb (Pusat IFP: i
 5. Look at each result yourself and go through the checklist at the end of MASTER.md. If one answer is "no", make it again.
 6. Save the files and notes.json in visuals/out/<task id>/ exactly as AGENTS.md says.
 7. Run: pnpm install, pnpm visuals, pnpm visuals:index, pnpm test. Fix everything they report.
-8. Open one pull request from a new branch. List the tasks, the tool you used, and anything you are unsure about. Wait until the Test and Preview checks are green, and look at your work on the preview address on a wide and a narrow screen. Leave the merge to the owner.
+8. Open one pull request from a new branch. List the tasks, the tool you used, and anything you are unsure about. Before you push, run pnpm dev and look at your work on a wide and a narrow screen. Wait until the Test check is green. Leave the merge to the owner.
 
 If you cannot make a kind of file, say so and skip it. Do not deliver placeholders, stock pictures, known characters or brands. Do not edit files outside visuals/.
 When you finish, report in Indonesian: tasks done, tasks skipped and why, and the pull request link.
@@ -31,7 +31,7 @@ Work in the GitHub repo https://github.com/arumiworks/referensiweb (Pusat IFP: i
 4. Follow the matching skill in .claude/skills/. Before any picture, animation, character or 3D scene, read visuals/MASTER.md. If a visual is better made by an image or video agent, write a task with the request-visual skill.
 5. Keep all interface text in plain Indonesian, and code, docs and commits in English. Content stays "draft". Do not copy anything from the reference sites. Never commit secrets.
 6. Run pnpm verify and fix everything it reports.
-7. Update docs/PROGRESS.md and docs/TASKS.md in the same branch, then open one pull request with one subject. Wait until the Test and Preview checks are green, and look at the change on the preview address on a wide and a narrow screen. Leave the merge to the owner.
+7. Update docs/PROGRESS.md and docs/TASKS.md in the same branch, then open one pull request with one subject. Before you push, run pnpm dev and look at the change on a wide and a narrow screen. Wait until the Test check is green. Leave the merge to the owner.
 
 When you finish, report in Indonesian: what changed, what you could not check, and the pull request link.
 ```

@@ -15,4 +15,4 @@ Draw only the board. The shell owns the title, teams, controls and result. Put t
 
 Run `pnpm content:schema` when you add a name, then `pnpm verify`.
 
-Then look at it on the preview. `/contact-sheet.html?mode=lab&cols=3&from=0&n=9` shows many boards at once, `mode=all` shows every way to play, and `w=390&h=800&cols=6` shows them on a phone.
+Then look at it with `pnpm dev`. `/contact-sheet.html?mode=lab&cols=3&from=0&n=9` shows many boards at once, `mode=all` shows every way to play, and `w=390&h=800&cols=6` shows them on a phone.

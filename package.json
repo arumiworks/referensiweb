@@ -9,7 +9,7 @@
     "node": ">=22.18"
   },
   "scripts": {
-    "dev": "pnpm db:local && vite",
+    "dev": "node scripts/visuals-cli.ts publish && pnpm db:local && vite",
     "build": "node scripts/visuals-cli.ts publish && vite build",
     "types": "wrangler types && tsc -p tsconfig.api.json && tsc -p tsconfig.web.json && tsc -p tsconfig.scripts.json",
     "check:content": "node scripts/check-content.ts",

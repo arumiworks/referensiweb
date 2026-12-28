@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema.json",
+  "id": "membilang-sampai-50",
+  "title": "Membilang sampai 50",
+  "summary": "Hitung puluhan dan satuan, perkirakan banyak benda, lalu bandingkan bilangannya.",
+  "subject": "matematika",
+  "grades": [
+    2
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K2-01"
+  ],
+  "questions": [
+    {
+      "q": "Ada 3 ikat lidi berisi 10 dan 7 lidi lepas. Berapa banyak lidinya?",
+      "options": [
+        "37",
+        "73",
+        "10",
+        "307"
+      ]
+    },
+    {
+      "q": "Angka 4 pada bilangan 42 berarti",
+      "options": [
+        "4 puluhan",
+        "4 satuan",
+        "42 puluhan"
+      ]
+    },
+    {
+      "q": "27 sama banyak dengan",
+      "options": [
+        "1 puluhan dan 17 satuan",
+        "7 puluhan dan 2 satuan",
+        "2 puluhan dan 17 satuan"
+      ]
+    },
+    {
+      "q": "Mengapa 31 lebih besar dari 29?",
+      "options": [
+        "3 puluhan lebih banyak dari 2 puluhan",
+        "1 lebih besar dari 9",
+        "angkanya lebih sedikit"
+      ]
+    },
+    {
+      "q": "Cara tercepat menghitung 40 kelereng",
+      "options": [
+        "kelompokkan sepuluh-sepuluh",
+        "hitung sambil diacak",
+        "tebak saja"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "Kurang dari 25",
+      "items": [
+        "8",
+        "17",
+        "21",
+        "24",
+        "19",
+        "12"
+      ]
+    },
+    {
+      "name": "Lebih dari 25",
+      "items": [
+        "26",
+        "32",
+        "41",
+        "50",
+        "38",
+        "47"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Urutkan dari yang terkecil",
+      "steps": [
+        "14",
+        "23",
+        "32",
+        "41",
+        "50"
+      ]
+    },
+    {
+      "title": "Urutkan dari yang terbesar",
+      "steps": [
+        "45",
+        "39",
+        "28",
+        "19",
+        "9"
+      ]
+    },
+    {
+      "title": "Melompat sepuluh-sepuluh, mulai dari 5",
+      "steps": [
+        "5",
+        "15",
+        "25",
+        "35",
+        "45"
+      ]
+    }
+  ],
+  "generator": "count-50",
+  "status": "draft"
+}

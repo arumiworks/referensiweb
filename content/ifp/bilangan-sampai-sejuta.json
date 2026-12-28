@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema.json",
+  "id": "bilangan-sampai-sejuta",
+  "title": "Bilangan sampai 1.000.000",
+  "summary": "Baca, tulis, uraikan, dan bandingkan bilangan besar sampai satu juta.",
+  "subject": "matematika",
+  "grades": [
+    5
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K5-09"
+  ],
+  "questions": [
+    {
+      "q": "Bilangan setelah 999.999",
+      "options": [
+        "1.000.000",
+        "100.000",
+        "999.910",
+        "9.999.910"
+      ]
+    },
+    {
+      "q": "Bagaimana membaca 405.060?",
+      "options": [
+        "empat ratus lima ribu enam puluh",
+        "empat ratus lima puluh ribu enam puluh",
+        "empat puluh lima ribu enam puluh",
+        "empat ratus lima ribu enam ratus"
+      ]
+    },
+    {
+      "q": "1.000.000 sama dengan",
+      "options": [
+        "10 ratus ribuan",
+        "100 ribuan",
+        "10 puluh ribuan",
+        "1.000 ratusan"
+      ]
+    },
+    {
+      "q": "Uang Rp350.000 ditukar dengan lembaran Rp10.000. Berapa lembar yang diterima?",
+      "options": [
+        "35 lembar",
+        "350 lembar",
+        "3 lembar",
+        "3.500 lembar"
+      ]
+    },
+    {
+      "q": "Mengapa 102.000 lebih besar dari 98.765?",
+      "options": [
+        "102.000 punya ratus ribuan, 98.765 tidak",
+        "9 lebih besar dari 1",
+        "98.765 tidak punya angka 0"
+      ]
+    },
+    {
+      "q": "Bilangan mana yang paling dekat dengan 500.000?",
+      "options": [
+        "498.700",
+        "512.000",
+        "450.000",
+        "590.000"
+      ]
+    },
+    {
+      "q": "Bilangan 73.512 dan 730.512 berbeda karena angka 0. Apa gunanya angka 0 itu?",
+      "options": [
+        "menjaga tempat ribuan yang kosong",
+        "menambah bilangan dengan 0",
+        "tidak ada, boleh dihapus"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "Kurang dari 500.000",
+      "items": [
+        "49.999",
+        "498.700",
+        "405.060",
+        "95.000",
+        "350.000",
+        "499.999"
+      ]
+    },
+    {
+      "name": "Lebih dari 500.000",
+      "items": [
+        "500.001",
+        "612.450",
+        "905.000",
+        "580.900",
+        "1.000.000",
+        "750.000"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Urutkan dari yang terkecil",
+      "steps": [
+        "9.950",
+        "89.500",
+        "98.050",
+        "805.900",
+        "850.900"
+      ]
+    },
+    {
+      "title": "Urutkan dari yang terbesar",
+      "steps": [
+        "1.000.000",
+        "990.100",
+        "909.900",
+        "99.999",
+        "90.909"
+      ]
+    },
+    {
+      "title": "Membandingkan dua bilangan besar",
+      "steps": [
+        "Hitung banyak angka tiap bilangan",
+        "Kalau sama banyak, bandingkan angka paling kiri",
+        "Kalau angka itu sama, geser satu tempat ke kanan",
+        "Berhenti pada angka pertama yang berbeda"
+      ]
+    }
+  ],
+  "generator": "number-million",
+  "status": "draft"
+}

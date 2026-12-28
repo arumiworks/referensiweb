@@ -220,7 +220,11 @@
         "binary",
         "temperature",
         "density",
-        "ohm"
+        "ohm",
+        "length-informal",
+        "count-50",
+        "length-weight",
+        "number-million"
       ]
     },
     "lab": {

@@ -2,9 +2,14 @@ import Checkmark from '@carbon/icons-react/es/Checkmark'
 import Close from '@carbon/icons-react/es/Close'
 import { motion } from 'motion/react'
 import { useEffect, useRef, useState } from 'react'
+import type { CSSProperties } from 'react'
 import type { Question } from '../../shared/questions.ts'
 import { cn } from '../lib/cn.ts'
 import { QuestionFigure } from './figure.tsx'
+
+/** On a wide team board a tall picture stands beside the answers and a wide one gets the answers in one row. See `.pad-side` in styles.css. */
+const TALL = ['clock', 'tens', 'scale']
+const padOf = (q: Question) => !q.figure || q.figure.kind === 'image' ? '' : TALL.includes(q.figure.kind) ? 'pad-side' : 'pad-row'
 
 /** How long the answer stays on screen, so a class can read it. */
 export const SHOW_RIGHT = 900
@@ -13,7 +18,7 @@ const LETTERS = ['A', 'B', 'C', 'D']
 
 export function QuestionText({ question, className }: { question: Question; className?: string }) {
   return (
-    <div className={cn('flex min-h-0 flex-col items-center justify-center gap-[0.5em] text-center', className)}>
+    <div className={cn('ask flex min-h-0 flex-col items-center justify-center gap-[0.5em] text-center', className)}>
       {question.figure && <QuestionFigure figure={question.figure} />}
       {question.hint && <p className="t-small text-secondary">{question.hint}</p>}
       <p className={cn('t-question', question.q.length > 45 && 'long')}>{question.q}</p>
@@ -54,9 +59,9 @@ export function AnswerPad({ question, onDone, disabled, hidden = [], columns = 2
   }, [chosen, question])
   const look = (o: string): Look => chosen === null ? 'idle' : o === question.answer ? 'right' : o === chosen ? 'wrong' : 'dim'
   return (
-    <div className={cn('flex h-full min-h-0 w-full flex-col gap-[1em]', compact && 'compact gap-[0.7em]')}>
+    <div className={cn('flex h-full min-h-0 w-full flex-col gap-[1em]', compact && 'compact gap-[0.7em]', compact && padOf(question))} style={{ '--n': columns === 2 ? question.options.length : 2 } as CSSProperties}>
       <QuestionText question={question} className="min-h-0 flex-1 overflow-y-auto" />
-      <div className={cn('grid shrink-0 gap-[0.6em]', columns === 2 && 'sm:grid-cols-2')} role="group" aria-label="Pilihan jawaban">
+      <div className={cn('answers grid shrink-0 gap-[0.6em]', columns === 2 && 'sm:grid-cols-2')} role="group" aria-label="Pilihan jawaban">
         {question.options.map((o, i) => hidden.includes(o)
           ? <div key={o} className="key hidden sm:block" />
           : <AnswerButton key={o} label={o} {...(compact ? {} : { mark: LETTERS[i]! })} look={look(o)} disabled={disabled || chosen !== null} onClick={() => setPicked({ for: question, option: o })} />)}

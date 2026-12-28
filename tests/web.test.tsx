@@ -4,6 +4,7 @@ import type { ReactNode } from 'react'
 import { MemoryRouter } from 'react-router'
 import { afterEach, beforeAll, describe, expect, it, vi } from 'vitest'
 import { readContent } from '../scripts/content.ts'
+import { GENERATORS, seeded } from '../shared/generators.ts'
 import { fixedQuestions } from '../shared/questions.ts'
 import { Vector3 } from 'three'
 import { existsSync } from 'node:fs'
@@ -14,6 +15,7 @@ import { MODES, modesOf } from '../shared/modes.ts'
 import type { Mode } from '../shared/modes.ts'
 import { LAB_ART } from '../web/components/lab-art.tsx'
 import { MotionProvider } from '../web/lib/motion.tsx'
+import { QuestionFigure } from '../web/play/figure.tsx'
 import { HOW } from '../web/play/how.ts'
 import { ENGINES } from '../web/play/registry.tsx'
 import { PlayShell } from '../web/play/shell.tsx'
@@ -41,6 +43,12 @@ const cases = (Object.keys(MODES) as Mode[]).filter((m) => m !== 'lab' && m !== 
 describe('ways to play', () => {
   it.each(cases)('%s opens with %s for %i teams', async (m, id, t) => { const r = await board(m, id, t); expect(r.container.querySelectorAll('button').length).toBeGreaterThan(0) })
   it('explains every way to play in three steps', () => { for (const m of Object.keys(MODES) as Mode[]) expect(HOW[m]).toHaveLength(3) })
+})
+describe('question pictures', () => {
+  it.each(['length-informal', 'count-50', 'length-weight'])('%s has a name that does not give the answer away', (k) => {
+    const r = seeded(2)
+    for (let n = 0; n < 60; n++) { const m = GENERATORS[k]!.make(r); if (!m.figure) continue; render(<QuestionFigure figure={m.figure} />); expect(screen.getByRole('img').getAttribute('aria-label')).not.toContain(m.a); cleanup() }
+  })
 })
 describe('visuals', () => {
   it('opens a delivered clip and asks its question', async () => {

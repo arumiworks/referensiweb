@@ -1,6 +1,17 @@
 /** Endless question makers. Every maker returns the right answer plus believable wrong ones. */
 export interface Made { q: string; a: string; wrong: string[]; figure?: Figure }
 export type Figure = { kind: 'count'; emoji: string; n: number } | { kind: 'clock'; h: number; m: number } | { kind: 'image'; url: string }
+  /** `n` equal units laid end to end under a thing. `shown` draws only the first ones, for estimating. */
+  | { kind: 'span'; thing: 'pensil' | 'pita' | 'lidi'; unit: 'klip' | 'kubus'; n: number; shown?: number }
+  /** Ribbons A, B and C that start at the same line. */
+  | { kind: 'ribbons'; lengths: number[] }
+  /** Rods of ten cubes and loose cubes. */
+  | { kind: 'tens'; tens: number; ones: number }
+  | { kind: 'marbles'; n: number; seed: number }
+  /** A pencil above a 12 cm ruler, from one mark to another. */
+  | { kind: 'ruler'; from: number; to: number }
+  /** A kitchen scale of 1 kg. */
+  | { kind: 'scale'; grams: number }
 export type Rng = () => number
 type Maker = (r: Rng) => Made
 
@@ -24,6 +35,23 @@ function near(r: Rng, a: number, step = 1, fmt: (n: number) => string = id, min 
 }
 const num = (r: Rng, q: string, a: number, step = 1, min = 0, fmt = id): Made => ({ q, a: fmt(a), wrong: near(r, a, step, fmt, min) })
 const uniq = (a: string, xs: string[]) => [...new Set(xs)].filter((x) => x !== a).slice(0, 3)
+
+/** The same items in random order. */
+const mix = <T,>(r: Rng, xs: readonly T[]): T[] => xs.map((x) => [r(), x] as const).sort((a, b) => a[0] - b[0]).map((x) => x[1])
+const DIGITS = ['nol', 'satu', 'dua', 'tiga', 'empat', 'lima', 'enam', 'tujuh', 'delapan', 'sembilan']
+/** Reads a whole number from 0 to 1.000.000 aloud, the Indonesian way. */
+export function terbilang(n: number): string {
+  if (n < 10) return DIGITS[n]!
+  if (n === 10) return 'sepuluh'
+  if (n === 11) return 'sebelas'
+  if (n < 20) return `${DIGITS[n - 10]} belas`
+  const [size, word] = n < 100 ? [10, 'puluh'] : n < 1000 ? [100, 'ratus'] : n < 1e6 ? [1000, 'ribu'] : [1e6, 'juta']
+  const head = Math.floor(n / size), rest = n % size
+  // "seratus" and "seribu", but "satu juta".
+  const start = head === 1 && size < 1e6 ? `se${word}` : `${terbilang(head)} ${word}`
+  return rest ? `${start} ${terbilang(rest)}` : start
+}
+const PLACES = ['satuan', 'puluhan', 'ratusan', 'ribuan', 'puluh ribuan', 'ratus ribuan']
 
 const OBJECTS = ['🍎', '🐟', '⭐', '🍌', '🐥', '🌼', '🚲', '⚽', '🥭', '🦋']
 
@@ -77,5 +105,47 @@ export const GENERATORS: Record<string, { name: string; make: Maker }> = {
   'temperature': { name: 'Mengubah satuan suhu', make: (r) => { const c = int(r, 0, 20) * 5; const u = pick(r, ['K', '°F', '°R'] as const); const f = (x: number) => (u === 'K' ? x + 273 : u === '°F' ? (x * 9) / 5 + 32 : (x * 4) / 5); const a = `${id(f(c))} ${u}`; return { q: `${c} °C = …`, a, wrong: uniq(a, [`${id(f(c) + 10)} ${u}`, `${id(f(c + 5) + 3)} ${u}`, `${id(Math.abs(f(c) - 7))} ${u}`]) } } },
   'density': { name: 'Massa jenis', make: (r) => { const v = int(r, 2, 10), p = pick(r, [0.5, 0.8, 2, 2.7, 7.8]); const a = `${id(p)} g/cm³`; return { q: `Massa ${id(p * v)} g dan volume ${v} cm³. Massa jenisnya …`, a, wrong: uniq(a, [`${id(p * v * v)} g/cm³`, `${id(p + 1)} g/cm³`, `${id(p * 2)} g/cm³`]) } } },
   'ohm': { name: 'Hukum Ohm', make: (r) => { const i = int(r, 1, 6), R = int(r, 2, 12); const m = int(r, 0, 2); return m === 0 ? num(r, `Tegangan ${i * R} V, hambatan ${R} Ω. Kuat arusnya …`, i, 1, 1, (n) => `${id(n)} A`) : m === 1 ? num(r, `Kuat arus ${i} A, hambatan ${R} Ω. Tegangannya …`, i * R, 1, 1, (n) => `${id(n)} V`) : num(r, `Tegangan ${i * R} V, kuat arus ${i} A. Hambatannya …`, R, 1, 1, (n) => `${id(n)} Ω`) } },
+  'length-informal': { name: 'Mengukur dengan satuan tidak baku', make: (r) => {
+    const thing = pick(r, ['pensil', 'pita', 'lidi'] as const), unit = pick(r, ['klip', 'kubus'] as const), m = int(r, 0, 3)
+    if (m === 0) { const n = int(r, 2, 8); return { ...num(r, `Berapa ${unit} panjang ${thing} ini?`, n, 1, 1, (x) => `${x} ${unit}`), figure: { kind: 'span', thing, unit, n } } }
+    if (m === 1) { const n = pick(r, [4, 6, 8]); const f = (x: number) => `${x} ${unit}`; return { q: `Kira-kira berapa ${unit} panjang ${thing} ini?`, a: f(n), wrong: pick(r, [[n / 2, n * 2, n * 3], [n * 2, n * 3, n * 4]]).map(f), figure: { kind: 'span', thing, unit, n, shown: 1 } } }
+    if (m === 2) { const lengths = mix(r, [int(r, 2, 4), int(r, 5, 6), int(r, 7, 9)]), long = r() < 0.5; const at = lengths.indexOf(long ? Math.max(...lengths) : Math.min(...lengths)); const names = ['Pita A', 'Pita B', 'Pita C']; return { q: `Pita mana yang paling ${long ? 'panjang' : 'pendek'}?`, a: names[at]!, wrong: names.filter((_, i) => i !== at), figure: { kind: 'ribbons', lengths } } }
+    const [x, y] = pick(r, [['meja', 'bangku'], ['papan', 'rak'], ['tikar', 'karpet']] as const), a = int(r, 3, 12), b = pick(r, [a - 2, a - 1, a + 1, a + 2]), long = r() < 0.5
+    const s = (a > b) === long ? x : y
+    return { q: `Panjang ${x} ${a} jengkal. Panjang ${y} ${b} jengkal. Yang lebih ${long ? 'panjang' : 'pendek'} …`, a: s, wrong: [s === x ? y : x, 'sama panjang'] }
+  } },
+  'count-50': { name: 'Membilang sampai 50', make: (r) => {
+    const n = int(r, 11, 50), t = Math.floor(n / 10), o = n % 10, m = int(r, 0, 5)
+    const wrong = uniq(id(n), mix(r, [o * 10 + t, n + 10, n - 10, n + 1, n - 1, t + o].filter((x) => x > 0 && x <= 60)).map((x) => id(x)))
+    if (m === 0) return { q: 'Berapa banyak kubusnya?', a: id(n), wrong, figure: { kind: 'tens', tens: t, ones: o } }
+    if (m === 1) return { q: `${t} puluhan dan ${o} satuan adalah …`, a: id(n), wrong }
+    if (m === 2) { const k = int(r, 1, o ? t : t - 1); return num(r, `${n} = ${k * 10} + …`, n - k * 10) }
+    if (m === 3) { const level = pick(r, [10, 25, 50]); return { q: 'Kira-kira ada berapa kelereng?', a: `sekitar ${level}`, wrong: [10, 25, 50].filter((x) => x !== level).map((x) => `sekitar ${x}`), figure: { kind: 'marbles', n: level - int(r, 0, 2), seed: int(r, 1, 999) } } }
+    if (m === 4) { const xs = [...new Set([n, o * 10 + t, n + 1, n - 10, int(r, 1, 50)])].filter((x) => x > 0 && x <= 50).slice(0, 4), big = r() < 0.5; const a = big ? Math.max(...xs) : Math.min(...xs); return { q: `Bilangan yang paling ${big ? 'besar' : 'kecil'} adalah …`, a: id(a), wrong: xs.filter((x) => x !== a).map((x) => id(x)) } }
+    return r() < 0.5 ? num(r, `Bilangan setelah ${n - 1} adalah …`, n, 1, 1) : num(r, `Bilangan sebelum ${n} adalah …`, n - 1, 1, 1)
+  } },
+  'length-weight': { name: 'Panjang dan berat', make: (r) => {
+    const m = int(r, 0, 3)
+    if (m === 0) { const from = r() < 0.5 ? 0 : int(r, 1, 3), to = from + int(r, 3, 9), a = `${to - from} cm`; return { q: 'Berapa panjang pensil ini?', a, wrong: uniq(a, [...(from ? [`${to} cm`] : []), ...mix(r, [to - from + 1, to - from - 1, to - from + 2]).map((x) => `${x} cm`)]), figure: { kind: 'ruler', from, to } } }
+    if (m === 1) { const g = int(r, 2, 19) * 50; return { ...num(r, 'Berapa berat pada timbangan ini?', g, 50, 50, (x) => `${id(x)} g`), figure: { kind: 'scale', grams: g } } }
+    const [big, small, k] = r() < 0.5 ? ['m', 'cm', 100] as const : ['kg', 'g', 1000] as const
+    const a = int(r, 1, 9), rest = k === 100 ? int(r, 1, 99) : int(r, 1, 19) * 50
+    if (m === 2) return r() < 0.5
+      ? { q: `${a} ${big} = … ${small}`, a: `${id(a * k)} ${small}`, wrong: [a * k * 10, (a * k) / 10, a + k].map((x) => `${id(x)} ${small}`) }
+      : { q: `${id(a * k)} ${small} = … ${big}`, a: `${a} ${big}`, wrong: [`${a * 10} ${big}`, `${a * 100} ${big}`, `${a + 1} ${big}`] }
+    const v = a * k + rest
+    return { q: `${a} ${big} ${id(rest)} ${small} = … ${small}`, a: `${id(v)} ${small}`, wrong: uniq(`${id(v)} ${small}`, [a * k * 10 + rest, a + rest, a * (k / 10) + rest, v + k].map((x) => `${id(x)} ${small}`)) }
+  } },
+  'number-million': { name: 'Bilangan sampai 1.000.000', make: (r) => {
+    const m = int(r, 0, 4), n = int(r, 10, 999) * 1000 + int(r, 0, 999), digits = [...String(n)].map(Number).reverse()
+    if (m === 0) { const p = int(r, 2, digits.length - 1), a = digits[p]!; return { q: `Angka yang menempati ${PLACES[p]} pada ${id(n)} adalah …`, a: id(a), wrong: uniq(id(a), [...mix(r, digits), 0, 1, 2, 3].map((x) => id(x))) } }
+    if (m === 1) { const ps = digits.map((_, p) => p).filter((p) => p > 0 && digits[p]! > 0 && digits.filter((d) => d === digits[p]).length === 1); if (ps.length) { const p = pick(r, ps), d = digits[p]!; const a = d * 10 ** p; return { q: `Nilai angka ${d} pada ${id(n)} adalah …`, a: id(a), wrong: uniq(id(a), [d * 10 ** (p - 1), d * 10 ** (p + 1), d].filter((x) => x <= 1e6).map((x) => id(x))) } } }
+    const head = int(r, 10, 999), tail = pick(r, [int(r, 1, 9), int(r, 1, 9) * 10, int(r, 1, 9) * 100, int(r, 1, 9) * 100 + int(r, 1, 9)]), v = head * 1000 + tail
+    const slips = [head * 1000 + (tail < 100 ? tail * 10 : Math.floor(tail / 10)), head * 100 + tail, head * 10000 + tail, v + 1000, v + 10].filter((x) => x < 1e6)
+    if (m === 2) return { q: `Lambang bilangan ${terbilang(v)} adalah …`, a: id(v), wrong: uniq(id(v), slips.map((x) => id(x))) }
+    if (m === 3) { const parts = [...String(v)].map((d, i, all) => Number(d) * 10 ** (all.length - 1 - i)).filter(Boolean); return { q: `${parts.map((x) => id(x)).join(' + ')} = …`, a: id(v), wrong: uniq(id(v), slips.map((x) => id(x))) } }
+    const near4 = mix(r, [...new Set([n, n + pick(r, [10, 100, 1000]), Math.floor(n / 10), Math.min(999999, n + 10000), Math.max(10000, n - 9000)])]).slice(0, 4), big = r() < 0.5, a = big ? Math.max(...near4) : Math.min(...near4)
+    return { q: `Bilangan yang paling ${big ? 'besar' : 'kecil'} adalah …`, a: id(a), wrong: near4.filter((x) => x !== a).map((x) => id(x)) }
+  } },
 }
 export const seeded = (seed: number): Rng => () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296 }

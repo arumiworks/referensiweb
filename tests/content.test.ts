@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { schemaText } from '../scripts/build-schema.ts'
 import { readContent } from '../scripts/content.ts'
-import { GENERATORS, seeded } from '../shared/generators.ts'
+import { GENERATORS, seeded, terbilang } from '../shared/generators.ts'
 import { modesOf } from '../shared/modes.ts'
 import { previewOf } from '../shared/preview.ts'
 import { questionMaker } from '../shared/questions.ts'
@@ -18,3 +18,24 @@ describe('content', () => {
   })
 })
 describe('generators', () => { it.each(Object.keys(GENERATORS))('%s makes sound questions', (k) => { const r = seeded(9); for (let n = 0; n < 400; n++) { const m = GENERATORS[k]!.make(r); expect(m.wrong.length).toBeGreaterThan(0); expect(m.wrong).not.toContain(m.a); expect(`${m.q}${m.a}${m.wrong}`).not.toMatch(/NaN|undefined|Infinity/) } }) })
+describe('measuring and large numbers', () => {
+  it('reads numbers aloud the Indonesian way', () => {
+    const said: [number, string][] = [[11, 'sebelas'], [15, 'lima belas'], [100, 'seratus'], [1000, 'seribu'], [11000, 'sebelas ribu'], [100000, 'seratus ribu'], [405060, 'empat ratus lima ribu enam puluh'], [1000000, 'satu juta']]
+    for (const [n, s] of said) expect(terbilang(n)).toBe(s)
+  })
+  it('draws exactly what the right answer says', () => {
+    const r = seeded(4), first = (s: string) => Number(s.replace(/\./g, '').match(/\d+/)?.[0]), seen = new Set<string>()
+    for (const k of ['length-informal', 'count-50', 'length-weight']) for (let n = 0; n < 600; n++) {
+      const m = GENERATORS[k]!.make(r), f = m.figure
+      if (!f) continue
+      seen.add(f.kind)
+      if (f.kind === 'span') expect(first(m.a)).toBe(f.n)
+      if (f.kind === 'tens') expect(first(m.a)).toBe(f.tens * 10 + f.ones)
+      if (f.kind === 'ruler') { expect(first(m.a)).toBe(f.to - f.from); expect(f.to).toBeLessThanOrEqual(12) }
+      if (f.kind === 'scale') expect(first(m.a)).toBe(f.grams)
+      if (f.kind === 'marbles') expect(Math.abs(first(m.a) - f.n)).toBeLessThanOrEqual(2)
+      if (f.kind === 'ribbons') { const at = 'ABC'.indexOf(m.a.at(-1)!); expect(f.lengths[at]).toBe(m.q.includes('panjang') ? Math.max(...f.lengths) : Math.min(...f.lengths)) }
+    }
+    expect([...seen].sort()).toEqual(['marbles', 'ribbons', 'ruler', 'scale', 'span', 'tens'])
+  })
+})

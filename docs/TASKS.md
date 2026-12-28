@@ -2,9 +2,9 @@
 
 Pick from the top. Move a finished line to `PROGRESS.md`.
 
-1. Teacher review of the content. All 238 packs are drafts. Use the `review-ifp` skill to prepare a list for a teacher.
+1. Teacher review of the content. All 242 packs are drafts. Use the `review-ifp` skill to prepare a list for a teacher.
 2. Let Pusat Modul show the IFPs of a topic, through `/api/v1/topic/{code}`. That change belongs in arumiworks/kbm.
-3. Fill curriculum gaps. `pnpm curriculum:gaps` lists them per subject.
+3. Fill curriculum gaps. `pnpm curriculum:gaps` lists them per subject. Matematika and IPA SMP are complete. Next, few topics left: IPAS SD (4), KKA SD (2), IPS SMP (2), PP SMP (2), Informatika SMP (3). Religion and regional languages need an expert to check the texts.
 4. Try the play board on a real panel: touch with two teams at once, reading distance, and the browser that the panel ships with.
 5. Let a teacher type their own questions on the board, kept on that device only.
 6. More drawings for pictures that now use emoji, which look different on each device.

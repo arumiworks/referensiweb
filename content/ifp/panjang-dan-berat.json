@@ -1,0 +1,172 @@
+{
+  "$schema": "../schema.json",
+  "id": "panjang-dan-berat",
+  "title": "Mengukur panjang dan berat",
+  "summary": "Baca penggaris dan timbangan, lalu ubah satuannya: m, cm, kg, dan g.",
+  "subject": "matematika",
+  "grades": [
+    3
+  ],
+  "topics": [
+    "SIGRAK-SD-2026-R1-MTK-K3-03"
+  ],
+  "terms": [
+    {
+      "term": "penggaris",
+      "meaning": "alat ukur pendek dan lurus untuk mengukur buku atau pensil"
+    },
+    {
+      "term": "meteran",
+      "meaning": "alat ukur panjang yang bisa digulung"
+    },
+    {
+      "term": "timbangan",
+      "meaning": "alat untuk mengukur berat"
+    },
+    {
+      "term": "sentimeter",
+      "meaning": "satuan panjang, kira-kira selebar kuku jari kelingking"
+    },
+    {
+      "term": "meter",
+      "meaning": "satuan panjang yang sama dengan 100 cm"
+    },
+    {
+      "term": "gram",
+      "meaning": "satuan berat untuk benda ringan, misalnya sesendok gula"
+    },
+    {
+      "term": "kilogram",
+      "meaning": "satuan berat yang sama dengan 1.000 g"
+    }
+  ],
+  "questions": [
+    {
+      "q": "Mana yang lebih berat, 1 kg kapas atau 1 kg batu?",
+      "options": [
+        "sama berat",
+        "1 kg batu",
+        "1 kg kapas"
+      ]
+    },
+    {
+      "q": "Tinggi Sari 1 m 28 cm. Tinggi Rian 130 cm. Siapa yang lebih tinggi?",
+      "options": [
+        "Rian, selisihnya 2 cm",
+        "Sari, selisihnya 2 cm",
+        "Sari, selisihnya 102 cm",
+        "tingginya sama"
+      ]
+    },
+    {
+      "q": "Pita 1 m dipotong 40 cm. Berapa sisanya?",
+      "options": [
+        "60 cm",
+        "140 cm",
+        "39 cm",
+        "600 cm"
+      ]
+    },
+    {
+      "q": "Sebuah pensil diukur dari angka 2 sampai angka 9 pada penggaris. Mengapa panjangnya bukan 9 cm?",
+      "options": [
+        "pengukuran tidak dimulai dari 0",
+        "penggarisnya terlalu panjang",
+        "pensilnya terlalu pendek"
+      ]
+    },
+    {
+      "q": "Setengah kilogram gula sama dengan",
+      "options": [
+        "500 g",
+        "50 g",
+        "5.000 g",
+        "150 g"
+      ]
+    },
+    {
+      "q": "Tiga kantong beras masing-masing 500 g. Berat semuanya",
+      "options": [
+        "1 kg 500 g",
+        "3 kg",
+        "1 kg 50 g",
+        "530 g"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "set": 1,
+      "name": "Diukur dengan cm",
+      "items": [
+        "panjang pensil",
+        "lebar buku tulis",
+        "panjang sendok",
+        "tinggi gelas"
+      ]
+    },
+    {
+      "set": 1,
+      "name": "Diukur dengan m",
+      "items": [
+        "panjang lapangan bola",
+        "tinggi tiang bendera",
+        "panjang kolam renang",
+        "tinggi pohon kelapa"
+      ]
+    },
+    {
+      "set": 2,
+      "name": "Ditimbang dalam g",
+      "items": [
+        "sebutir telur",
+        "sesendok gula",
+        "sebuah kancing",
+        "sebatang pensil"
+      ]
+    },
+    {
+      "set": 2,
+      "name": "Ditimbang dalam kg",
+      "items": [
+        "sekarung beras",
+        "seekor kambing",
+        "sebuah lemari",
+        "sebuah sepeda"
+      ]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Urutkan dari yang terpendek",
+      "steps": [
+        "95 cm",
+        "1 m 5 cm",
+        "150 cm",
+        "2 m"
+      ]
+    },
+    {
+      "title": "Urutkan dari yang teringan",
+      "steps": [
+        "750 g",
+        "1 kg",
+        "1 kg 250 g",
+        "1.500 g",
+        "2 kg"
+      ]
+    },
+    {
+      "title": "Mengukur buku dengan penggaris",
+      "steps": [
+        "Letakkan penggaris lurus di tepi buku",
+        "Tepatkan angka 0 di satu ujung buku",
+        "Baca angka di ujung yang lain",
+        "Tulis hasilnya dengan satuan cm"
+      ]
+    }
+  ],
+  "generator": "length-weight",
+  "note": "Kata berat dipakai seperti dalam CP Matematika SD. Di IPA SMP, yang dibaca pada timbangan disebut massa.",
+  "status": "draft"
+}

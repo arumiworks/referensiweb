@@ -22,6 +22,13 @@
 - Four question makers with pictures drawn in code: units laid end to end, ribbons, tens and ones, marbles to estimate, a ruler and a kitchen scale.
 - Picture questions on a team board: on a wide screen the picture stands beside the answers, or the answers take one row. Before, the clock in Tarik tambang shrank to about 45 pixels on a 1920 by 1080 board.
 
+## 31 Dec 2026: semi-realistic 3D visuals
+
+- Owner decision: pictures, clips and models are semi-realistic 3D, with real proportions and real materials. `visuals/MASTER.md` and `visuals/style.json` now say that. Clay is no longer the look.
+- Task facts updated from the owner: bayam is green spinach for sayur bening, pura meru has seven roof tiers, congklak starts with seven shells in each small hole, ref-cast backdrop is `#FFF3D6`, Togar has a straight fringe.
+- First ten priority-1 deliveries: `ref-cast`, `clip-metamorfosis`, `clip-perkecambahan`, `clip-pernapasan`, `clip-siklus-air`, `cover-bumi-gunung-api`, `cover-hidup-bersih`, `cover-makanan-sehat`, `cover-membilang-sampai-10`, `cover-metamorfosis`.
+- `term-tifa` stays open. The owner chose Maluku, but the scene still describes a slim hourglass drum with a carved handle. Sources describe Maluku tifa as tubular or goblet-shaped, often without a handle, and the hourglass handled drum as the Papua form.
+
 ## Known limits
 
 - No teacher has reviewed the content.

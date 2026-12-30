@@ -11,6 +11,8 @@ What the owner asked for and decided. Dates are in 2026.
 - 26 Dec: green pull requests may be merged and deployed automatically.
 - 26 Dec: visuals must fit the age of the pupils and look current and beautiful, not only follow the curriculum. Other agents may make pictures and video that go straight into the IFPs, and heavy 3D libraries are allowed. One master design for illustration, animation and characters is mandatory for every agent: `visuals/MASTER.md`.
 - 27 Dec: no preview site. The preview Worker, its database and the workflow were deleted. Do not bring them back.
+- 31 Dec: the interface goes to shadcn/ui with Hugeicons. This replaces the Carbon decision of 26 December. It is made for the 16 by 9 screen of a classroom panel (PID) and for touch. A phone layout is no longer a goal. The screens still run on Carbon until that work is done, so `DESIGN.md` and `docs/ifp-design-system.md` describe the present state, not the direction.
+- 31 Dec: extra visuals have their own folder, `visuals/`. Some agents make them from written briefs, another agent installs them, and the pictures are kept in this repo.
 
 ## Decisions we made
 

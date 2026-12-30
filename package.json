@@ -19,6 +19,8 @@
     "visuals": "node scripts/visuals-cli.ts",
     "visuals:index": "node scripts/visuals-cli.ts index",
     "visuals:prompt": "node scripts/visuals-cli.ts prompt",
+    "visuals:install": "node scripts/visuals-cli.ts install",
+    "visuals:sheet": "node scripts/visuals-cli.ts sheet",
     "test": "vitest run",
     "verify": "pnpm types && pnpm check:content && pnpm visuals && pnpm test && pnpm build",
     "db:sql": "node scripts/build-sql.ts",

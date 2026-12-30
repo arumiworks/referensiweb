@@ -22,6 +22,13 @@
 - Four question makers with pictures drawn in code: units laid end to end, ribbons, tens and ones, marbles to estimate, a ruler and a kitchen scale.
 - Picture questions on a team board: on a wide screen the picture stands beside the answers, or the answers take one row. Before, the clock in Tarik tambang shrank to about 45 pixels on a 1920 by 1080 board.
 
+## 31 Dec 2026: a way in for visuals
+
+- Makers and the installer are now two roles. Raw results wait in `visuals/inbox/`, `pnpm visuals:install` cuts, converts and checks them, and `pnpm visuals:sheet` shows them the way the app cuts them.
+- One short brief per task instead of one page of 151 KB. The queue holds no status, so two deliveries no longer collide in the same line.
+- Covers are 16 by 9. The card gets its own small file. Four pilot tasks come first and wait for the owner's approval.
+- Tried from end to end with drawn test pictures and a test clip, which were removed again. Nothing has been delivered yet.
+
 ## Known limits
 
 - No teacher has reviewed the content.

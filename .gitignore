@@ -6,3 +6,5 @@ dist
 worker-configuration.d.ts
 *.log
 web/public/media
+visuals/.sheet
+visuals/.raw

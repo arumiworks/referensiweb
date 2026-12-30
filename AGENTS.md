@@ -8,7 +8,7 @@ Pusat IFP is a catalogue of our own interactive media for classroom panels. One 
 2. `docs/PROGRESS.md` and `docs/TASKS.md`: what is done and what is next.
 3. The skill for your job in `.claude/skills/`: `add-ifp`, `map-curriculum`, `add-engine`, `write-indonesian`, `simplify-screen`, `review-ifp`, `request-visual`, `install-visual`, `add-3d-scene`.
 4. Before any change to a screen: `DESIGN.md` (Carbon), then `docs/ifp-design-system.md`. The second wins on the play board.
-5. Before any picture, animation, character or 3D scene, also one drawn in code: `visuals/MASTER.md`. It is mandatory. Agents that only make visuals start at `visuals/AGENTS.md`.
+5. Before any picture, animation, character or 3D scene, also one drawn in code: `visuals/MASTER.md`. It is mandatory. Agents that only make visuals start at `visuals/AGENTS.md`. The agent that installs them uses `install-visual`.
 
 More: `docs/architecture.md`, `docs/api.md`, `docs/curriculum.md`, `docs/deployment.md`.
 
@@ -31,9 +31,11 @@ More: `docs/architecture.md`, `docs/api.md`, `docs/curriculum.md`, `docs/deploym
 | `pnpm check:content` | Fast check of all content. |
 | `pnpm content:new <id> <subject> <topic>` | Start an IFP and print the goals it must cover. |
 | `pnpm curriculum:gaps mtk 4` | Topics that no IFP covers yet. |
-| `pnpm visuals` | Check visual tasks and deliveries. |
-| `pnpm visuals:index` | Rewrite `visuals/INDEX.md` after a change in `visuals/`. |
-| `pnpm visuals:prompt <id>` | Print one complete prompt. |
+| `pnpm visuals` | Check visual tasks, the inbox and deliveries, and print their state. |
+| `pnpm visuals:install [id]` | Put results from `visuals/inbox/` in place. |
+| `pnpm visuals:sheet <id>` | Make one picture to judge a delivery with. |
+| `pnpm visuals:index` | Rewrite `visuals/INDEX.md` and `visuals/briefs/` after a change in `visuals/tasks/` or `style.json`. |
+| `pnpm visuals:prompt <id>` | Print one complete brief. |
 | `pnpm content:schema` | Rewrite `content/schema.json` after a change in `shared/ifp.ts`. |
 
 ## Pull requests

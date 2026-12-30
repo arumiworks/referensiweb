@@ -2,7 +2,7 @@
   "id": "ref-cast",
   "kind": "image",
   "slot": "reference",
-  "priority": 1,
+  "priority": 0,
   "size": [
     2400,
     1200

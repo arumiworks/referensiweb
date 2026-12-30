@@ -15,7 +15,7 @@ Read-only, no key, CORS open, cached for five minutes. The live `/llms.txt` list
 
 Errors are JSON with a `message` in Indonesian and a 400, 404 or 500 status. In `questions`, the first option is the right one.
 
-An IFP can hold `media`: pictures, clips and 3D models with a relative `url`, an Indonesian `alt`, and for a clip a `poster` and a question to discuss. The files allow any origin and never change under the same address.
+An IFP can hold `media`: pictures, clips and 3D models with a relative `url`, an Indonesian `alt`, for a cover a small `thumb`, and for a clip a `poster` and a question to discuss. The files allow any origin and never change under the same address.
 
 ## For Pusat Modul
 

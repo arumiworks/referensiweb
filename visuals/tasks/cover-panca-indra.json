@@ -3,10 +3,10 @@
   "kind": "image",
   "slot": "cover",
   "ifp": "panca-indra",
-  "priority": 1,
+  "priority": 0,
   "size": [
-    1600,
-    1200
+    1920,
+    1080
   ],
   "scene": "Bima smells a frangipani flower, Zahra listens to a small bell, Togar looks through a magnifying glass, Nona tastes a slice of papaya. They stand in a loose half circle.",
   "show": [

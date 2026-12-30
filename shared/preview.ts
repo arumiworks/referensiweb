@@ -14,7 +14,7 @@ export type Preview =
 
 export function previewOf(i: Ifp): Preview {
   const cover = coverOf(i)
-  if (cover) return { kind: 'image', url: cover.url, alt: cover.alt }
+  if (cover) return { kind: 'image', url: cover.thumb ?? cover.url, alt: cover.alt }
   if (i.lab) return { kind: 'lab', name: i.lab }
   if (i.tool) return { kind: 'tool', name: i.tool }
   const q = i.questions[0]

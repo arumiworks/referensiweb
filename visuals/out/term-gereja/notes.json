@@ -1,0 +1,15 @@
+{
+  "tool": "GenerateImage",
+  "made": "2026-12-31",
+  "licence": "CC0-1.0",
+  "checked": [
+    "White walls and a steep red tiled roof",
+    "One square bell tower with one plain cross",
+    "Arched door",
+    "No statues, no figures in glass, no letters"
+  ],
+  "sources": [
+    "https://www.britannica.com/topic/church-architecture",
+    "https://en.wikipedia.org/wiki/Church_building"
+  ]
+}

@@ -36,6 +36,15 @@
 - Seven more priority-1 covers: `cover-panca-indra`, `cover-pilah-sampah`, `cover-rantai-makanan`, `cover-sel-organisasi`, `cover-siaga-bencana`, `cover-siklus-air`, `cover-sistem-pencernaan`.
 - `model-jantung`, `model-pencernaan` and `model-pernapasan` stay open. Trial GLBs named the parts, but the heart window, the colon frame and the lung cutaway were not clear enough to teach from the back of a room.
 
+## 31 Dec 2026: third visual batch
+
+- After pull request 9 merged, the live site at `https://pusat-ifp.sigrakapp.workers.dev` showed the seven new covers on wide and narrow screens.
+- Ten more priority-1 term pictures: `term-bayam`, `term-congklak`, `term-durian`, `term-gamelan`, `term-gasing`, `term-gereja`, `term-gobak-sodor`, `term-kelapa`, `term-kelenteng`, `term-kelereng`.
+- The three anatomy models stay open. A second set of GLBs still did not show a clear heart window, colon frame or lung cutaway.
+- `term-angklung`, `term-bakiak`, `term-egrang` and `term-engklek` stay open. The pictures did not keep the asked counts, two planks, hands on the stilt tops, or the hopscotch order.
+- `term-tifa` stays open. The scene is unchanged, and the region stays Maluku.
+- Kartu jelajah keeps a delivered term picture inside the card, beside the word on a wide board, so the word and the buttons stay on the screen.
+
 ## Known limits
 
 - No teacher has reviewed the content.

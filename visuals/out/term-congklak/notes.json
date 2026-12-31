@@ -1,0 +1,15 @@
+{
+  "tool": "GenerateImage",
+  "made": "2026-12-31",
+  "licence": "CC0-1.0",
+  "checked": [
+    "Seven small holes in each row",
+    "Seven shells in each small hole",
+    "One empty store at each end",
+    "No carved animal heads, no letters"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Congklak",
+    "https://en.wikipedia.org/wiki/Mancala"
+  ]
+}

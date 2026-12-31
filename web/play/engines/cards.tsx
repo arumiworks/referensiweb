@@ -25,13 +25,15 @@ export default function Cards({ ifp, setStatus, finish }: PlayProps) {
       <AnimatePresence>
         {open !== null && (
           <motion.div className="absolute inset-0 grid place-items-center bg-ink/40 p-[6%]" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
-            <motion.div layoutId={`card-${open}`} role="dialog" aria-modal="true" aria-label={ifp.terms[open]!.term} className="flex h-full w-full max-w-[52em] flex-col justify-center gap-[1em] border border-line bg-surface p-[2em] text-center shadow-float">
-              {picture && <img src={picture.url} alt={picture.alt} className="mx-auto min-h-0 max-w-full flex-1 object-contain" />}
-              <h2 className="text-[3.2em] wrap-anywhere">{ifp.terms[open]!.term}</h2>
-              <p className="mx-auto max-w-[26em] text-[1.7em] text-secondary">{ifp.terms[open]!.meaning}</p>
-              <div className="mt-[1em] flex flex-wrap justify-center gap-[0.6em]">
-                <button type="button" onClick={() => setOpen(null)} className="t-answer key border-2 border-line-strong px-[1.4em]">Tutup kartu</button>
-                <button type="button" onClick={() => { const n = (open + 1) % ifp.terms.length; setPage(Math.floor(n / PER)); show(n) }} className="t-answer key bg-action hover:bg-action-hover px-[1.4em] text-white">Kartu berikutnya</button>
+            <motion.div layoutId={`card-${open}`} role="dialog" aria-modal="true" aria-label={ifp.terms[open]!.term} className={cn('flex h-full max-h-full min-h-0 w-full flex-col justify-center gap-[1em] overflow-hidden border border-line bg-surface p-[2em] text-center shadow-float', picture ? 'max-w-[72em] lg:flex-row lg:items-stretch lg:gap-[1.4em] lg:text-left' : 'max-w-[52em]')}>
+              {picture && <div className="flex h-full min-h-0 min-w-0 flex-1 items-center justify-center overflow-hidden"><img src={picture.url} alt={picture.alt} className="h-full w-full object-contain" /></div>}
+              <div className={cn('flex shrink-0 flex-col justify-center gap-[1em]', picture && 'lg:w-[18em]')}>
+                <h2 className="text-[3.2em] wrap-anywhere">{ifp.terms[open]!.term}</h2>
+                <p className={cn('mx-auto max-w-[26em] text-[1.7em] text-secondary', picture && 'lg:mx-0')}>{ifp.terms[open]!.meaning}</p>
+                <div className={cn('mt-[1em] flex flex-wrap justify-center gap-[0.6em]', picture && 'lg:justify-start')}>
+                  <button type="button" onClick={() => setOpen(null)} className="t-answer key border-2 border-line-strong px-[1.4em]">Tutup kartu</button>
+                  <button type="button" onClick={() => { const n = (open + 1) % ifp.terms.length; setPage(Math.floor(n / PER)); show(n) }} className="t-answer key bg-action hover:bg-action-hover px-[1.4em] text-white">Kartu berikutnya</button>
+                </div>
               </div>
             </motion.div>
           </motion.div>

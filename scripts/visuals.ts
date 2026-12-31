@@ -116,7 +116,7 @@ export function promptOf(t: Task, ifps: Ifp[]) {
   const file = t.kind === 'image' ? 'image.webp (PNG, JPG and SVG are fine too)' : t.kind === 'video' ? 'clip.mp4 and poster.webp' : 'model.glb'
   return [
     `SCENE\n${t.scene}`, `MUST BE TRUE\n${list(t.show)}`,
-    cast && `CHARACTERS (keep exactly, about three heads tall for the children)\n${cast}${t.id === 'ref-cast' ? '' : '\nAttach visuals/out/ref-cast as reference when it exists.'}`,
+    cast && `CHARACTERS (keep exactly, real child proportions)\n${cast}${t.id === 'ref-cast' ? '' : '\nAttach visuals/out/ref-cast as reference when it exists.'}`,
     `LOOK\n${s.common}\n${s.bands[band]}\n${s.palette}`, `AVOID\n${list([...t.avoid, ...s.never])}`,
     t.parts && `PARTS (use these ids as mesh or group names)\n${t.parts.map((p) => `- ${p.id}: ${p.name}`).join('\n')}`,
     `OUTPUT\n${s.kinds[t.kind]}\n${t.size ? `Size ${t.size[0]} by ${t.size[1]} pixels${t.seconds ? `, about ${t.seconds} seconds` : ''}. ` : ''}Files: ${file}, and notes.json.`,

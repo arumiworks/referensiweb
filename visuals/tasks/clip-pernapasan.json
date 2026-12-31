@@ -9,7 +9,7 @@
     1080
   ],
   "seconds": 12,
-  "scene": "A simple clay chest model cut open: windpipe, two lungs, a dome-shaped diaphragm. Breathing in: the diaphragm flattens and moves down, ribs lift, lungs grow. Breathing out: the reverse. Two calm breaths.",
+  "scene": "A simple semi-realistic 3D chest model cut open: windpipe, two lungs, a dome-shaped diaphragm. Breathing in: the diaphragm flattens and moves down, ribs lift, lungs grow. Breathing out: the reverse. Two calm breaths.",
   "show": [
     "The diaphragm goes down on breathing in",
     "Lungs grow only after the diaphragm moves"

@@ -1,0 +1,17 @@
+{
+  "tool": "three.js render, then ffmpeg",
+  "made": "2026-12-31",
+  "licence": "CC0-1.0",
+  "checked": [
+    "The diaphragm goes down on breathing in",
+    "Lungs grow only after the diaphragm moves",
+    "Two calm breaths",
+    "No gore",
+    "No air from the stomach",
+    "No letters"
+  ],
+  "sources": [
+    "https://www.britannica.com/science/human-respiratory-system",
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+  ]
+}

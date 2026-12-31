@@ -95,6 +95,12 @@ describe('games reach the end', () => {
   beforeAll(async () => { await Promise.all(Object.values(modules).map((f) => f())) })
   const ifp = ifps.find((i) => !i.generator && i.sequences.length && i.groups.length && ['memory', 'unscramble', 'sort', 'quiz'].every((m) => modesOf(i).includes(m as Mode)))!
   const answers = new Set(fixedQuestions(ifp, Math.random).map((q) => `${q.q}|${q.answer}`))
+  // Every picture question uses the same prompt, so the answer comes from the picture, not from the prompt.
+  const pictured = new Map((ifp.media ?? []).flatMap((m) => (m.slot === 'term' && m.term ? [[m.url, m.term] as const] : [])))
+  const isRight = (root: ParentNode, q: string | null, label: string | null | undefined) => {
+    const term = pictured.get(root.querySelector('img')?.getAttribute('src') ?? '')
+    return term ? label === term : answers.has(`${q}|${label}`)
+  }
   const play = async (mode: Mode, teams: number, move: (root: HTMLElement) => void) => {
     const done = vi.fn(), Engine = ENGINES[mode]
     vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] })
@@ -108,7 +114,7 @@ describe('games reach the end', () => {
     } finally { vi.useRealTimers() }
   }
   const btn = (root: Element) => [...root.querySelectorAll('button')].filter((b) => !b.disabled)
-  const answer = (root: HTMLElement, only?: number) => { [...root.querySelectorAll('[aria-label="Pilihan jawaban"]')].forEach((g, i) => { if (only !== undefined && i !== only) return; const q = g.previousElementSibling!.querySelector('.t-question')!.textContent; btn(g).find((b) => answers.has(`${q}|${b.querySelector('span.min-w-0')!.textContent}`))?.click() }) }
+  const answer = (root: HTMLElement, only?: number) => { [...root.querySelectorAll('[aria-label="Pilihan jawaban"]')].forEach((g, i) => { if (only !== undefined && i !== only) return; const ask = g.previousElementSibling!; const q = ask.querySelector('.t-question')!.textContent; btn(g).find((b) => isRight(ask, q, b.querySelector('span.min-w-0')!.textContent))?.click() }) }
   it('quiz counts every right answer', async () => { expect((await play('quiz', 1, answer)).summary).toBe('10 dari 10 jawaban tepat.') })
   it.each([['tug', 0], ['race', 1], ['climb', 1]] as const)('%s is won by the team that answers', async (m, t) => { expect((await play(m, 2, (r) => answer(r, t))).winners).toEqual([t]) })
   it('ladder reaches the top', async () => { expect((await play('ladder', 1, answer)).summary).toContain('teratas') })
@@ -118,7 +124,7 @@ describe('games reach the end', () => {
     expect((await play('boxes', 3, turn('Kotak'))).winners!.length).toBeGreaterThan(0)
     expect((await play('grid', 2, turn('Papan tiga kali tiga'))).winners!.length).toBeGreaterThan(0)
   })
-  it('balloon pops the right answer', async () => { expect((await play('balloon', 1, (r) => { const q = r.querySelector('.t-question')!.textContent; btn(r).find((b) => answers.has(`${q}|${b.getAttribute('aria-label')}`))?.click() })).summary).toContain('10 dari 10') })
+  it('balloon pops the right answer', async () => { expect((await play('balloon', 1, (r) => { const q = r.querySelector('.t-question')!.textContent; btn(r).find((b) => isRight(r, q, b.getAttribute('aria-label')))?.click() })).summary).toContain('10 dari 10') })
   it('matching, sorting and ordering finish without a slip', async () => {
     expect((await play('match', 1, (r) => { const left = btn(r.querySelector('[aria-label="Istilah"]')!)[0]!; left.click(); const m = ifp.terms.find((t) => t.term === left.textContent)!.meaning; act(() => {}); setTimeout(() => btn(r.querySelector('[aria-label="Arti"]')!).find((b) => b.textContent === m)?.click(), 100) })).summary).toMatch(/^(\d+) dari \1 /)
     expect((await play('order', 1, (r) => { const title = r.querySelector('h2')!.textContent, s = ifp.sequences.find((x) => x.title === title)!; const placed = r.querySelectorAll('ol li.bg-correct').length; btn(r).find((b) => b.textContent === s.steps[placed])?.click() })).summary).toContain('tanpa perbaikan')

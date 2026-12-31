@@ -62,6 +62,7 @@
 - `term-tifa` keeps the written scene. The region stays Maluku.
 - The three anatomy models stay open. The four repeatedly failed game pictures stay open. `term-pura` and `term-saluang` were not retried in this batch.
 - `term-megamendung` stays open. The pictures did not show seven countable steps of blue.
+- The play-through tests use `batik`. After `term-kawung` and `term-parang` landed, both picture questions shared the prompt "Gambar apa ini?", so the test player sometimes pressed the other pictured word. The player now takes the answer from the picture. The alt texts do not name the answer. The quiz picture itself is labelled "Gambar soal".
 
 ## Known limits
 

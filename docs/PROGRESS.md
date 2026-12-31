@@ -29,6 +29,13 @@
 - First ten priority-1 deliveries: `ref-cast`, `clip-metamorfosis`, `clip-perkecambahan`, `clip-pernapasan`, `clip-siklus-air`, `cover-bumi-gunung-api`, `cover-hidup-bersih`, `cover-makanan-sehat`, `cover-membilang-sampai-10`, `cover-metamorfosis`.
 - `term-tifa` stays open. The owner chose Maluku, but the scene still describes a slim hourglass drum with a carved handle. Sources describe Maluku tifa as tubular or goblet-shaped, often without a handle, and the hourglass handled drum as the Papua form.
 
+## 31 Dec 2026: second visual batch
+
+- After pull request 8 merged, the live site at `https://pusat-ifp.sigrakapp.workers.dev` showed the new covers and clips on wide and narrow screens.
+- The owner kept the `term-tifa` scene as written. Region stays Maluku.
+- Seven more priority-1 covers: `cover-panca-indra`, `cover-pilah-sampah`, `cover-rantai-makanan`, `cover-sel-organisasi`, `cover-siaga-bencana`, `cover-siklus-air`, `cover-sistem-pencernaan`.
+- `model-jantung`, `model-pencernaan` and `model-pernapasan` stay open. Trial GLBs named the parts, but the heart window, the colon frame and the lung cutaway were not clear enough to teach from the back of a room.
+
 ## Known limits
 
 - No teacher has reviewed the content.

@@ -1,0 +1,15 @@
+{
+  "tool": "GenerateImage",
+  "checked": [
+    "Rice, grasshopper, frog, snake and eagle in that order",
+    "Mushrooms on a log in front",
+    "No animal being eaten",
+    "No letters"
+  ],
+  "sources": [
+    "https://www.britannica.com/science/food-chain",
+    "https://education.nationalgeographic.org/resource/food-chain/"
+  ],
+  "made": "2026-12-31",
+  "licence": "CC0-1.0"
+}

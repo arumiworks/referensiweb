@@ -1,0 +1,16 @@
+{
+  "tool": "GenerateImage, with ref-cast as character reference",
+  "checked": [
+    "Both children completely under the desk",
+    "Head protected with one arm",
+    "Other hand holds a desk leg",
+    "Calm faces, no injuries",
+    "No letters"
+  ],
+  "sources": [
+    "https://www.shakeout.org/dropcoverholdon/",
+    "https://www.ready.gov/earthquakes"
+  ],
+  "made": "2026-12-31",
+  "licence": "CC0-1.0"
+}

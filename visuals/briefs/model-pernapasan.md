@@ -17,15 +17,15 @@ MUST BE TRUE
 - The diaphragm is a dome under both lungs
 
 LOOK
-Handmade look: matte clay and thick cut paper photographed on a small table set. Soft fingerprints, slightly uneven edges, visible paper grain. One idea per picture. One clear subject, a bold silhouette that reads from the back of a classroom, and a quiet backdrop. One large soft key light from the upper left, gentle contact shadows, no hard glare. Warm and optimistic. Correct shapes, counts and proportions matter more than decoration.
-For ages 12 to 15. Editorial studio still life: precise matte models, clean cutaways and exploded views, deep backdrop (#1B2A49, #12403C or #1F1D47) with one bright accent. Cinematic side light, mature and elegant. No smiling objects, no toy faces, no cartoon mascots.
+Semi-realistic 3D: real proportions and real materials, still readable from the back of a classroom. One idea per picture. One clear subject that fills about 70 percent of the frame, a bold silhouette, and a quiet backdrop. One large soft key light from the upper left, gentle contact shadows, no hard glare. Warm and optimistic. Correct shapes, counts and proportions matter more than decoration. Not clay, not cut paper, not a toy.
+For ages 12 to 15. Semi-realistic 3D exhibit: precise models, clean cutaways and exploded views, deep backdrop (#1B2A49, #12403C or #1F1D47) with one bright accent. Cinematic side light, mature and elegant. No smiling objects, no toy faces, no cartoon mascots.
 Coral #FF7A59, sunflower #FFC233, teal #2BB3A3, sky #4AA8FF, violet #8B6CF0, pink #FF8FB1, leaf #7AC74F, cream #FFF7EA, ink #2B1D1A. Use three or four of them in one picture. Real things keep their real colour.
 
 AVOID
 - Skin, ribs hiding the lungs
 - Letters, numbers, labels, captions, logos or watermarks. The app adds real text
 - Buttons, icons, ticks, crosses or any other part of an app
-- Glossy plastic, chrome, neon glow, lens flare, purple-blue gradient backgrounds, sparkles
+- Clay, cut paper, toy plastic, chrome, neon glow, lens flare, purple-blue gradient backgrounds, sparkles
 - Known characters, brands, or the look of a named studio, game or artist
 - Real people as a likeness source
 - Extra fingers, limbs or duplicated parts
@@ -39,8 +39,14 @@ PARTS (use these ids as mesh or group names)
 - diaphragm: diafragma
 
 OUTPUT
-One GLB file, at most 60 000 triangles and 4 MB, textures at most 1024 pixels, y up, no lights, no cameras, no animation, no draco or meshopt compression. Matte materials (roughness 0.7 or more). Name each part's mesh or group with the part id.
+One GLB file, at most 60 000 triangles and 4 MB, textures at most 1024 pixels, y up, no lights, no cameras, no animation, no draco or meshopt compression. Real materials. Name each part's mesh or group with the part id.
 ```
+
+## Earlier attempts missed
+
+- The cut-open lung was not clear enough to see the branches
+
+An image tool has failed here before. Build it in code or in a 3D tool, where a count is a number, or leave the task open.
 
 ## Hand over
 

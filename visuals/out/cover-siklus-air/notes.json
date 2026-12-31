@@ -1,0 +1,14 @@
+{
+  "tool": "GenerateImage",
+  "checked": [
+    "Sea, vapour, cloud, rain, river and groundwater are visible",
+    "No arrows",
+    "No letters"
+  ],
+  "sources": [
+    "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+    "https://www.britannica.com/science/water-cycle"
+  ],
+  "made": "2026-12-31",
+  "licence": "CC0-1.0"
+}

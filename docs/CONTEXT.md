@@ -13,6 +13,7 @@ What the owner asked for and decided. Dates are in 2026.
 - 27 Dec: no preview site. The preview Worker, its database and the workflow were deleted. Do not bring them back.
 - 31 Dec: the interface goes to shadcn/ui with Hugeicons. This replaces the Carbon decision of 26 December. It is made for the 16 by 9 screen of a classroom panel (PID) and for touch. A phone layout is no longer a goal. The screens still run on Carbon until that work is done, so `DESIGN.md` and `docs/ifp-design-system.md` describe the present state, not the direction.
 - 31 Dec: extra visuals have their own folder, `visuals/`. Some agents make them from written briefs, another agent installs them, and the pictures are kept in this repo.
+- 31 Dec: visuals are semi-realistic 3D, with real proportions and real materials, still readable from the back of a classroom. This replaces the clay and cut-paper look in `visuals/MASTER.md`. It applies to every task, including the youngest band, and to Bima, Zahra, Togar and Nona. `ref-cast` uses the cream backdrop `#FFF3D6`. Togar has a straight fringe. Bayam is green spinach for sayur bening. A pura meru has seven roof tiers. Congklak starts with seven shells in each small hole. Tifa is from Maluku. The owner later kept the `term-tifa` scene as written: region stays Maluku, and the scene text is not changed.
 
 ## Decisions we made
 

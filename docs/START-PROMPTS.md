@@ -8,9 +8,9 @@ Copy one block into a new agent session. The agent needs access to this repo.
 You make visual assets for the public GitHub repo https://github.com/arumiworks/referensiweb (Pusat IFP: interactive classroom media for Indonesian primary and lower secondary schools, shown on 75 inch, 16 by 9 touch panels).
 
 1. Read visuals/AGENTS.md and visuals/MASTER.md. Both are mandatory. You need no other file about the code.
-2. Look at visuals/INDEX.md and at the open pull requests. While the pilot is not finished, take only pilot tasks. Otherwise pick up to 5 open tasks of a kind you can really make (image, video or GLB model).
+2. Look at visuals/INDEX.md and at the open pull requests. Pick up to 5 open tasks of a kind you can really make (image, video or GLB model).
 3. Claim them: branch visual/<task>, draft pull request "Visual: <tasks>".
-4. For each task, open visuals/briefs/<task>.md and use its prompt. Adapt the wording to your tool, never the facts, counts or characters. Make at least three versions and look at each one yourself.
+4. For each task, open visuals/briefs/<task>.md and use its prompt. If it lists what earlier attempts missed, build it another way, for example in code or in a 3D tool. Adapt the wording to your tool, never the facts, counts or characters. Make at least three versions and look at each one yourself.
 5. Put the best one and a filled-in notes.json in visuals/inbox/<task>/. Change nothing outside that folder.
 6. Push, and list in the pull request: the tasks, the tool, and what you are unsure about. The Test check stays red with "waiting for the installer". That is right, another agent takes over from there.
 

@@ -1,6 +1,6 @@
 # Master design for illustration, animation and characters
 
-Mandatory. Every picture, clip, 3D model and animated figure in Pusat IFP follows this file, whoever makes it: an image agent, a video agent, a 3D agent, or a coding agent drawing SVG and three.js. `style.json` holds the same rules in the words that go into prompts. Change both together, in one pull request, and only when the owner asks for a new direction. The last one is of 31 December 2026: pictures are made for a 75 inch, 16 by 9 classroom panel, and they sit in a neutral shadcn interface with Hugeicons.
+Mandatory. Every picture, clip, 3D model and animated figure in Pusat IFP follows this file, whoever makes it: an image agent, a video agent, a 3D agent, or a coding agent drawing SVG and three.js. `style.json` holds the same rules in the words that go into prompts. Change both together, in one pull request, and only when the owner asks for a new direction. Pictures are made for a 75 inch, 16 by 9 classroom panel, and they will sit in a neutral shadcn interface with Hugeicons.
 
 Three questions decide whether a visual may ship, in this order:
 
@@ -10,22 +10,22 @@ Three questions decide whether a visual may ship, in this order:
 
 ## 1. One world
 
-Everything looks as if it was made by hand on a small table: matte clay and thick cut paper, lit by one window. This gives warmth and touch, which is where illustration is going in 2026 (hand-made texture, clay, characters, calm 3D motion), and it separates us from glossy stock art. Do not chase a trend that hurts reading from the back row.
+Everything is semi-realistic 3D: real proportions and real materials, still readable from the back of a classroom. This applies to every task, including the youngest band, and to Bima, Zahra, Togar and Nona. Do not chase a trend that hurts reading from the back row.
 
 | Rule | Value |
 |---|---|
-| Materials | Matte clay, thick paper, felt, wood. Roughness 0.7 or more. No chrome, glass shine, neon or glow, except things that really glow (Sun, lava, flame) |
+| Materials | Real materials with believable weight: skin, cloth, wood, leaf, stone, water, metal. No toy clay, no cut paper, no chrome showroom shine, no neon or glow, except things that really glow (Sun, lava, flame) |
 | Light | One large soft key from the upper left, slightly warm (#FFF4E2). Weak cool fill from the back right. Soft contact shadow under everything |
 | Camera | Seen from 10 to 25 degrees above, long lens, no fish-eye. Straight from the side when sizes are compared |
-| Frame | One subject, quiet backdrop to every edge. A cover is 16 by 9: the subject fills about 70 percent of the height and stays inside the middle 75 percent of the width and 85 percent of the height. A term is square, with 6 percent empty at the edges |
+| Frame | One subject at about 70 percent, 6 percent empty at the edges, quiet backdrop to every edge. A cover is 4 by 3, a term is square |
 | Around it | Nothing. No frame, border, rounded corner or shadow, because the app adds them |
-| Edges | Rounded. In 3D a bevel on every block. In SVG round caps and joins |
-| Outlines | None. Shape comes from colour and light. The only lines are details inside the shape |
+| Edges | Real object edges, clean and readable. No ink outlines |
+| Outlines | None. Shape comes from colour, light and material |
 | Text | Never inside a picture, clip or model. The app adds real Indonesian text |
 
 ### Beside the interface
 
-The interface is quiet on purpose: white and neutral grey, black text, one blue for actions, thin line icons. So the picture is the only warm, material thing on the screen. That contrast is the look. It works in one direction only: the interface never becomes clay, and a picture never shows a card, a button, an icon or a rounded frame.
+The interface is quiet on purpose: white and neutral grey, black text, one blue for actions, thin line icons. So the picture is the only warm, material thing on the screen. That contrast is the look, and it works in one direction only: a picture never shows a card, a button, an icon or a rounded frame.
 
 ### Read from the back row
 
@@ -33,17 +33,17 @@ A panel is 165 cm wide and the last row sits 6 to 8 metres away. What must be se
 
 ## 2. Three age bands
 
-The band comes from the grades of the IFP (`shared/age.ts`). Nobody sets it by hand.
+The band comes from the grades of the IFP (`shared/age.ts`). Nobody sets it by hand. Every band is semi-realistic 3D. The band changes how much is in the frame and how calm the backdrop is, not whether the subject is real.
 
 | | early: PAUD to kelas 2 | middle: kelas 3 to 6 | teen: SMP/MTs and up |
 |---|---|---|---|
-| Feeling | A favourite toy | A diorama to explore | A well-made exhibit |
+| Feeling | Clear and friendly | A place to explore | A well-made exhibit |
 | Objects in frame | 1 to 3 | 3 to 8, in three depth layers | One model, opened or exploded |
-| Shapes | Chunky, very round | Round with fine detail | Precise, real proportions |
+| Shapes | Real proportions, large and simple | Real proportions with fine detail | Precise, real proportions |
 | Backdrop | #FFF3D6, #FFE3EA, #D7F0E3 | #CFE8FF, #D7F0E3, #E4E0FF | #1B2A49, #12403C, #1F1D47 |
 | Characters | Yes, as heroes | Yes, doing the thing being learned | Rarely. Ning only, small, for scale or for a daily-life scene |
 | Faces on things | Never | Never | Never |
-| Motion | One slow, springy move | One process from start to end | Exact, linear where physics is linear |
+| Motion | One slow, clear move | One process from start to end | Exact, linear where physics is linear |
 | Board | Cream, larger type, cast and confetti | Pale blue, cast and confetti | Neutral grey, no cast, no confetti |
 
 Research we rely on: when beginning readers saw only pictures that matched the text, comprehension was clearly higher than with extra decoration ([npj Science of Learning, 2020](https://www.nature.com/articles/s41539-020-00073-5)). So leave out the cute extra.
@@ -59,7 +59,7 @@ Research we rely on: when beginning readers saw only pictures that matched the t
 | violet | #8B6CF0 | Inner parts, night |
 | pink | #FF8FB1 | Petals, tissue in models |
 | leaf | #7AC74F | Plants |
-| cream | #FFF7EA | Paper, light clay |
+| cream | #FFF7EA | Light cloth, paper |
 | ink | #2B1D1A | Hair, darkest detail. Never pure black |
 
 - Three or four of these in one picture. Real things keep their real colour.
@@ -74,7 +74,7 @@ A small fixed cast makes the games feel like one family. Do not invent new regul
 
 ### The four teams
 
-The same four children stand for the four teams in every race, tug of war and result screen, and act in covers and clips.
+The same four children stand for the four teams in every race, tug of war and result screen, and act in covers and clips. In pictures, clips and models they are semi-realistic 3D children with real child proportions.
 
 | | Bima | Zahra | Togar | Nona |
 |---|---|---|---|---|
@@ -86,18 +86,18 @@ The same four children stand for the four teams in every race, tug of war and re
 | Below | Dark grey trousers, white sneakers | Same | Same | Same |
 | Manner | Tries first, then thinks | Notices details | Counts and measures | Asks why |
 
-- About three heads tall, round head, small hands with four fingers and a thumb.
-- Face: two small round eyes, a short curved smile, soft cheeks. No outlines, no eyelashes, no big sparkling eyes.
+- Real child proportions, about six to seven heads tall. Hands have four fingers and a thumb.
+- Face: readable from the back of a classroom, calm and clear. No likeness of a real person.
 - The shape on the chest is always there. It is how colour-blind pupils tell the teams apart.
 - Allowed faces: calm, curious, surprised, laughing, thinking. Never crying, ashamed or mocking, and never a sad loser.
 - They come from different islands, but their clothes are ordinary. Traditional dress only when the topic is that dress, and then complete and correct.
 - Nobody is the clever one. Rotate who explains and who tries.
 
-In code: `Player` in `web/play/engines/figures.tsx`. In pictures: the descriptions in `style.json` and, once delivered, `out/ref-cast/`. If the two ever differ, this table wins.
+In code: `Player` in `web/play/engines/figures.tsx` is still the flat board figure. In pictures: the descriptions in `style.json` and `out/ref-cast/`. If a picture and this table differ, this table wins.
 
 ### Shared with Pusat Modul
 
-**Ning** (13, white hijab, school uniform) and **Bu Sri** (weaver from Jepara, about 50) come from the comics of Pusat Modul (`arumiworks/kbm`, `visual/gaya.json`). Use the same descriptions, so pupils meet the same people in both apps. Only the material changes: Pusat Modul draws them flat with ink lines because its pages are printed, we make them of clay because our pages are on a panel. Use Ning in SMP scenes, Bu Sri when the subject is weaving or craft.
+**Ning** (13, white hijab, school uniform) and **Bu Sri** (weaver from Jepara, about 50) come from the comics of Pusat Modul (`arumiworks/kbm`, `visual/gaya.json`). Use the same descriptions, so pupils meet the same people in both apps. Only the material changes: Pusat Modul draws them flat with ink lines because its pages are printed; we make them semi-realistic 3D because our pages are on a panel. Use Ning in SMP scenes, Bu Sri when the subject is weaving or craft.
 
 ## 5. Animation
 
@@ -107,8 +107,8 @@ In code: `Player` in `web/play/engines/figures.tsx`. In pictures: the descriptio
 | Order | Rest, change, rest. Hold the end state for at least one second |
 | Ease | In and out for living things and hands. Constant speed for orbits, rotation and time |
 | Speed | A part travels its own length in 0.4 to 1 second. Steps of a process take 1.5 to 3 seconds |
-| Character moves | 12 poses a second (every pose held for two frames) for a stop-motion feel. Water, light and orbits stay smooth |
-| Squash | At most 8 percent, early and middle only |
+| Character moves | Natural timing, readable from the back of the room. Water, light and orbits stay smooth |
+| Squash | None. Real bodies keep their volume |
 | Camera | Still, or one slow move |
 | Loop | Ends on the frame it started with, no jump |
 | Safety | No flashing, no shaking, at most three brightness changes a second |
@@ -124,6 +124,7 @@ In code, drive a scene from one clock (`update(t)` in `web/play/models/`), never
 - Not to scale is allowed when true scale would hide the lesson (planets, cells, atoms). Then the IFP says so on the screen.
 - Cutaways show a flat, lighter cut face, so that nobody takes the cut for the outside.
 - Each part that a pupil can touch is one named mesh or group with one marker.
+- Delivered pictures and clips are semi-realistic 3D renders or the equivalent, with real proportions and real materials.
 
 ## 7. 2D
 
@@ -142,12 +143,12 @@ In code, drive a scene from one clock (`update(t)` in `web/play/models/`), never
 
 ## 9. Before you deliver
 
-- [ ] Is it the shape that the brief asks for, with the subject inside the safe middle?
 - [ ] Shrink it to 200 pixels wide. Is the subject still clear?
 - [ ] Turn it grey. Can the parts still be told apart?
-- [ ] Count everything the task asks you to count.
+- [ ] Count everything the task asks you to count, on the finished picture, one by one. Can each one be seen, or is one hidden behind another?
 - [ ] Look for letters, extra fingers, extra limbs and melted objects.
-- [ ] Put it beside the pilot picture and two others of the same band. Same light, same material, same angle?
+- [ ] Put it beside three delivered visuals of the same band. Same light, same material, same angle?
 - [ ] Would a pupil learn the point without any words?
+- [ ] Is it semi-realistic 3D, with real proportions and real materials, not clay or cut paper?
 
 One "no" means make it again, not explain it in the notes. `pnpm visuals:sheet <task>` puts most of these views on one page.

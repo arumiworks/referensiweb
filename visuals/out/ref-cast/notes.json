@@ -1,0 +1,14 @@
+{
+  "tool": "GenerateImage, then pad to 2:1 on #FFF3D6",
+  "made": "2026-12-31",
+  "licence": "CC0-1.0",
+  "checked": [
+    "All four in the same scale and light",
+    "Chest shapes circle, square, triangle, diamond",
+    "Hair and clothes as described",
+    "Togar straight fringe and round glasses",
+    "Zahra hijab covers hair, neck and shoulders",
+    "Real child proportions",
+    "No letters"
+  ]
+}

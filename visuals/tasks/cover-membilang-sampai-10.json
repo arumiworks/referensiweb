@@ -5,10 +5,10 @@
   "ifp": "membilang-sampai-10",
   "priority": 1,
   "size": [
-    1920,
-    1080
+    1600,
+    1200
   ],
-  "scene": "Ten round clay ducks in two rows of five cross a small wooden bridge.",
+  "scene": "Ten real ducks in two rows of five cross a small wooden bridge.",
   "show": [
     "Exactly ten ducks, five in each row"
   ],

@@ -1,0 +1,18 @@
+{
+  "tool": "GenerateImage key frames, then ffmpeg crossfade",
+  "made": "2026-12-31",
+  "licence": "CC0-1.0",
+  "checked": [
+    "Stages in the right order",
+    "Eggs hatch and a small caterpillar comes out",
+    "Caterpillar hangs in a J shape before the chrysalis",
+    "Light passes from day to night to day",
+    "Wings are small and crumpled at first",
+    "One butterfly flies off",
+    "No letters"
+  ],
+  "sources": [
+    "https://www.britannica.com/science/metamorphosis",
+    "https://www.floridamuseum.ufl.edu/educators/resource/butterfly-life-cycle/"
+  ]
+}

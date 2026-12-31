@@ -1,0 +1,17 @@
+{
+  "tool": "GenerateImage key frames, then ffmpeg crossfade",
+  "made": "2026-12-31",
+  "licence": "CC0-1.0",
+  "checked": [
+    "One continuous journey of water",
+    "Vapour rises, gathers into a cloud, rain falls",
+    "Both the river and the groundwater reach the sea side",
+    "No arrows",
+    "No lightning",
+    "No letters"
+  ],
+  "sources": [
+    "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+    "https://www.britannica.com/science/water-cycle"
+  ]
+}

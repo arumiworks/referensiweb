@@ -3,10 +3,10 @@
   "kind": "image",
   "slot": "cover",
   "ifp": "siklus-air",
-  "priority": 0,
+  "priority": 1,
   "size": [
-    1920,
-    1080
+    1600,
+    1200
   ],
   "scene": "An island cut open like a slice of cake: sea at the left, mountain with a river at the right, clouds above, rain on the mountain, water soaking into brown soil layers.",
   "show": [

@@ -8,7 +8,7 @@ Pictures, clips and 3D models for the IFPs. Other agents make them, one agent in
 |---|---|---|
 | **Maker**, an image, video or 3D agent | [AGENTS.md](AGENTS.md) | Takes a brief, makes the visual, puts the raw file in `inbox/<task>/` on a branch |
 | **Installer**, a coding agent | [install-visual](../.claude/skills/install-visual/SKILL.md) | Judges it, runs `pnpm visuals:install`, looks at it in the app, finishes the pull request |
-| **Owner** | The pull request | Approves the pilot, merges. A merge goes live by itself |
+| **Owner** | The pull request | Decides about the look and the facts, merges. A merge goes live by itself |
 
 One agent may be maker and installer. It still does both parts.
 
@@ -22,7 +22,7 @@ tasks/<task>.json -> briefs/<task>.md -> inbox/<task>/ -> out/<task>/ -> /media/
 | Path | What it is |
 |---|---|
 | `MASTER.md` | **The mandatory design guide**: look, age bands, colour, the cast, motion |
-| `INDEX.md` | The queue: every task, the pilot first. Generated |
+| `INDEX.md` | The queue: every task, the most needed first. Generated |
 | `briefs/` | One page per task: the prompt and how to hand it over. Generated |
 | `tasks/` | One file per task. The source of the briefs |
 | `style.json` | The words of the master design that go into each prompt |
@@ -35,7 +35,7 @@ Prompts to start an agent with are in [docs/START-PROMPTS.md](../docs/START-PROM
 
 | Slot | Shape | Where |
 |---|---|---|
-| `cover` | 16 by 9 | Catalogue card, detail page, start screen of the board |
+| `cover` | 4 by 3 | Catalogue card, detail page, start screen of the board |
 | `term` | Square | The back of a word card, and a picture question "Gambar apa ini?" in every quiz of that IFP |
 | `clip` | 16 by 9 | A way to play called Tayangan: watch, then discuss |
 | `model` | GLB | A way to play called Jelajah 3D: turn, touch the parts, then guess them |

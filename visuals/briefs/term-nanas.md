@@ -17,8 +17,8 @@ MUST BE TRUE
 - Only the described food, centred, nothing else in the frame
 
 LOOK
-Handmade look: matte clay and thick cut paper photographed on a small table set. Soft fingerprints, slightly uneven edges, visible paper grain. One idea per picture. One clear subject, a bold silhouette that reads from the back of a classroom, and a quiet backdrop. One large soft key light from the upper left, gentle contact shadows, no hard glare. Warm and optimistic. Correct shapes, counts and proportions matter more than decoration.
-For ages 4 to 8. Chunky rounded clay toys, very few objects, large simple shapes, one flat warm backdrop colour (#FFF3D6, #FFE3EA or #D7F0E3). Bright, friendly, calm. Faces only on people and animals, small smile, never on fruit or tools.
+Semi-realistic 3D: real proportions and real materials, still readable from the back of a classroom. One idea per picture. One clear subject that fills about 70 percent of the frame, a bold silhouette, and a quiet backdrop. One large soft key light from the upper left, gentle contact shadows, no hard glare. Warm and optimistic. Correct shapes, counts and proportions matter more than decoration. Not clay, not cut paper, not a toy.
+For ages 4 to 8. Semi-realistic 3D with real proportions, very few objects, large simple shapes, one flat warm backdrop colour (#FFF3D6, #FFE3EA or #D7F0E3). Bright, friendly, calm. Faces only on people and animals, never on fruit or tools.
 Coral #FF7A59, sunflower #FFC233, teal #2BB3A3, sky #4AA8FF, violet #8B6CF0, pink #FF8FB1, leaf #7AC74F, cream #FFF7EA, ink #2B1D1A. Use three or four of them in one picture. Real things keep their real colour.
 
 AVOID
@@ -26,13 +26,13 @@ AVOID
 - Baskets, plates, hands
 - Letters, numbers, labels, captions, logos or watermarks. The app adds real text
 - Buttons, icons, ticks, crosses or any other part of an app
-- Glossy plastic, chrome, neon glow, lens flare, purple-blue gradient backgrounds, sparkles
+- Clay, cut paper, toy plastic, chrome, neon glow, lens flare, purple-blue gradient backgrounds, sparkles
 - Known characters, brands, or the look of a named studio, game or artist
 - Real people as a likeness source
 - Extra fingers, limbs or duplicated parts
 
 OUTPUT
-One still picture, square. The whole object fills about 80 percent of the frame, with at least 6 percent empty at every edge. The backdrop runs to every edge. No frame, no border, no rounded corners.
+One still picture, square. The whole object is visible, with 6 percent of empty space at every edge. The backdrop runs to every edge. No frame, no border, no rounded corners.
 1200 by 1200 pixels.
 ```
 

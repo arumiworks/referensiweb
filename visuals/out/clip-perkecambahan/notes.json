@@ -1,0 +1,17 @@
+{
+  "tool": "GenerateImage key frames, then ffmpeg crossfade",
+  "made": "2026-12-31",
+  "licence": "CC0-1.0",
+  "checked": [
+    "The root appears before the stem",
+    "The root grows down, the stem grows up",
+    "The stem is bent as it pushes up, then straightens",
+    "Two leaves open",
+    "No full-grown plant",
+    "No letters"
+  ],
+  "sources": [
+    "https://www.britannica.com/science/seed-germination",
+    "https://www.rhs.org.uk/propagation/seed-germination"
+  ]
+}

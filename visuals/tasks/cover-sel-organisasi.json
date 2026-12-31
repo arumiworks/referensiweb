@@ -3,10 +3,10 @@
   "kind": "image",
   "slot": "cover",
   "ifp": "sel-organisasi",
-  "priority": 0,
+  "priority": 1,
   "size": [
-    1920,
-    1080
+    1600,
+    1200
   ],
   "scene": "One plant cell opened like a box: stiff green wall, thin membrane, one large pale blue vacuole, one violet nucleus, five green chloroplasts, three orange mitochondria.",
   "show": [

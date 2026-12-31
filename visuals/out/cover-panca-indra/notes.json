@@ -1,0 +1,15 @@
+{
+  "tool": "GenerateImage, with ref-cast as character reference",
+  "checked": [
+    "Each child uses a different sense",
+    "Flower at the nose, bell at the ear, glass at the eye, papaya at the mouth",
+    "Cast matches ref-cast",
+    "No letters"
+  ],
+  "sources": [
+    "https://www.britannica.com/science/human-sensory-reception",
+    "https://www.ncbi.nlm.nih.gov/books/NBK10867/"
+  ],
+  "made": "2026-12-31",
+  "licence": "CC0-1.0"
+}

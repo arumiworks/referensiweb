@@ -1,0 +1,15 @@
+{
+  "tool": "GenerateImage",
+  "made": "2026-12-31",
+  "licence": "CC0-1.0",
+  "checked": [
+    "Chamber, pipe, crater and layers are connected",
+    "Thin lava stream and small ash plume",
+    "No village on fire",
+    "No letters"
+  ],
+  "sources": [
+    "https://pubs.usgs.gov/gip/volc/types.html",
+    "https://www.britannica.com/science/stratovolcano"
+  ]
+}

@@ -1,32 +1,32 @@
 {
-  "common": "Handmade look: matte clay and thick cut paper photographed on a small table set. Soft fingerprints, slightly uneven edges, visible paper grain. One idea per picture. One clear subject, a bold silhouette that reads from the back of a classroom, and a quiet backdrop. One large soft key light from the upper left, gentle contact shadows, no hard glare. Warm and optimistic. Correct shapes, counts and proportions matter more than decoration.",
+  "common": "Semi-realistic 3D: real proportions and real materials, still readable from the back of a classroom. One idea per picture. One clear subject that fills about 70 percent of the frame, a bold silhouette, and a quiet backdrop. One large soft key light from the upper left, gentle contact shadows, no hard glare. Warm and optimistic. Correct shapes, counts and proportions matter more than decoration. Not clay, not cut paper, not a toy.",
   "bands": {
-    "early": "For ages 4 to 8. Chunky rounded clay toys, very few objects, large simple shapes, one flat warm backdrop colour (#FFF3D6, #FFE3EA or #D7F0E3). Bright, friendly, calm. Faces only on people and animals, small smile, never on fruit or tools.",
-    "middle": "For ages 9 to 12. A small diorama of clay and layered cut paper with a foreground, a middle and a background, seen from slightly above. Richer detail that can be explored, backdrop in soft sky blue #CFE8FF, mint #D7F0E3 or lilac #E4E0FF. Curious and adventurous, not babyish.",
-    "teen": "For ages 12 to 15. Editorial studio still life: precise matte models, clean cutaways and exploded views, deep backdrop (#1B2A49, #12403C or #1F1D47) with one bright accent. Cinematic side light, mature and elegant. No smiling objects, no toy faces, no cartoon mascots."
+    "early": "For ages 4 to 8. Semi-realistic 3D with real proportions, very few objects, large simple shapes, one flat warm backdrop colour (#FFF3D6, #FFE3EA or #D7F0E3). Bright, friendly, calm. Faces only on people and animals, never on fruit or tools.",
+    "middle": "For ages 9 to 12. Semi-realistic 3D with real proportions and real materials, a foreground, a middle and a background, seen from slightly above. Richer detail that can be explored, backdrop in soft sky blue #CFE8FF, mint #D7F0E3 or lilac #E4E0FF. Curious and adventurous, not babyish.",
+    "teen": "For ages 12 to 15. Semi-realistic 3D exhibit: precise models, clean cutaways and exploded views, deep backdrop (#1B2A49, #12403C or #1F1D47) with one bright accent. Cinematic side light, mature and elegant. No smiling objects, no toy faces, no cartoon mascots."
   },
   "palette": "Coral #FF7A59, sunflower #FFC233, teal #2BB3A3, sky #4AA8FF, violet #8B6CF0, pink #FF8FB1, leaf #7AC74F, cream #FFF7EA, ink #2B1D1A. Use three or four of them in one picture. Real things keep their real colour.",
   "cast": {
-    "bima": "Bima, boy, 9, medium brown skin, short dark curls, violet #6929C4 T-shirt with a white circle on the chest, dark grey trousers, white sneakers.",
-    "zahra": "Zahra, girl, 9, light brown skin, light blue #A9D5FF hijab that covers hair, neck and shoulders, orange #BA4E00 long-sleeved tunic with a white square on the chest, dark grey trousers, white sneakers.",
-    "togar": "Togar, boy, 10, tan skin, straight black hair with a jagged fringe, round thin glasses, teal #007D79 T-shirt with a white triangle on the chest, dark grey trousers, white sneakers.",
-    "nona": "Nona, girl, 10, deep brown skin, black hair in two round curly puffs, magenta #D02670 T-shirt with a white diamond on the chest, dark grey trousers, white sneakers.",
-    "ning": "Ning, girl, 13, seventh grade. Medium brown skin, round face, dark brown eyes, plain white school hijab, white long-sleeved school shirt, navy blue long skirt, canvas school bag. Curious, slightly clumsy, expressive eyebrows. About 150 cm tall.",
-    "bu-sri": "Bu Sri, weaver from Jepara, about 50. Medium brown skin with soft smile lines, dark hair with a few grey strands in a low bun, plain terracotta long-sleeved kebaya-style blouse, long dark indigo woven skirt. Patient and amused. About 155 cm tall."
+    "bima": "Bima, boy, 9, medium brown skin, short dark curls, violet #6929C4 T-shirt with a white circle on the chest, dark grey trousers, white sneakers. Semi-realistic 3D child with real proportions.",
+    "zahra": "Zahra, girl, 9, light brown skin, light blue #A9D5FF hijab that covers hair, neck and shoulders, orange #BA4E00 long-sleeved tunic with a white square on the chest, dark grey trousers, white sneakers. Semi-realistic 3D child with real proportions.",
+    "togar": "Togar, boy, 10, tan skin, straight black hair with a straight fringe, round thin glasses, teal #007D79 T-shirt with a white triangle on the chest, dark grey trousers, white sneakers. Semi-realistic 3D child with real proportions.",
+    "nona": "Nona, girl, 10, deep brown skin, black hair in two round curly puffs, magenta #D02670 T-shirt with a white diamond on the chest, dark grey trousers, white sneakers. Semi-realistic 3D child with real proportions.",
+    "ning": "Ning, girl, 13, seventh grade. Medium brown skin, round face, dark brown eyes, plain white school hijab, white long-sleeved school shirt, navy blue long skirt, canvas school bag. Curious, slightly clumsy, expressive eyebrows. About 150 cm tall. Semi-realistic 3D.",
+    "bu-sri": "Bu Sri, weaver from Jepara, about 50. Medium brown skin with soft smile lines, dark hair with a few grey strands in a low bun, plain terracotta long-sleeved kebaya-style blouse, long dark indigo woven skirt. Patient and amused. About 155 cm tall. Semi-realistic 3D."
   },
   "never": [
     "Letters, numbers, labels, captions, logos or watermarks. The app adds real text",
     "Buttons, icons, ticks, crosses or any other part of an app",
-    "Glossy plastic, chrome, neon glow, lens flare, purple-blue gradient backgrounds, sparkles",
+    "Clay, cut paper, toy plastic, chrome, neon glow, lens flare, purple-blue gradient backgrounds, sparkles",
     "Known characters, brands, or the look of a named studio, game or artist",
     "Real people as a likeness source",
     "Extra fingers, limbs or duplicated parts"
   ],
   "slots": {
     "reference": "One still picture that other pictures are made from. Even light, every figure whole, nothing cropped, a plain backdrop.",
-    "cover": "One still picture, wide 16 by 9, for a 75 inch classroom panel. The subject fills about 70 percent of the height. Keep all of it inside the middle 75 percent of the width and the middle 85 percent of the height, because some places cut the edges. The backdrop runs to every edge. No frame, no border, no rounded corners, no shadow around the picture: the app adds those.",
-    "term": "One still picture, square. The whole object fills about 80 percent of the frame, with at least 6 percent empty at every edge. The backdrop runs to every edge. No frame, no border, no rounded corners.",
-    "clip": "One silent clip, wide 16 by 9, 24 or 30 frames per second, that starts and ends on a calm frame. Slow, readable moves with ease in and out. The camera moves at most once. No flashing, no shaking, no more than three brightness changes in a second.",
-    "model": "One GLB file, at most 60 000 triangles and 4 MB, textures at most 1024 pixels, y up, no lights, no cameras, no animation, no draco or meshopt compression. Matte materials (roughness 0.7 or more). Name each part's mesh or group with the part id."
+    "cover": "One still picture, 4 by 3. It stands beside text on a 16 by 9 classroom panel, about 80 cm wide. Keep 6 percent of empty space at every edge. The backdrop runs to every edge. No frame, no border, no rounded corners, no shadow around the picture: the app adds those.",
+    "term": "One still picture, square. The whole object is visible, with 6 percent of empty space at every edge. The backdrop runs to every edge. No frame, no border, no rounded corners.",
+    "clip": "One silent clip, 16 by 9, 24 or 30 frames per second, that starts and ends on a calm frame. Slow, readable moves with ease in and out. The camera moves at most once. No flashing, no shaking, no more than three brightness changes in a second.",
+    "model": "One GLB file, at most 60 000 triangles and 4 MB, textures at most 1024 pixels, y up, no lights, no cameras, no animation, no draco or meshopt compression. Real materials. Name each part's mesh or group with the part id."
   }
 }

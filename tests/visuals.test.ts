@@ -42,17 +42,17 @@ describe('installing a visual', () => {
     expect(checkInbox(tasks, at.inbox)).toHaveLength(1)
     await install(cover, at)
     const m = await sharp(join(at.out, cover.id, 'image.webp')).metadata()
-    expect([m.format, m.width, m.height]).toEqual(['webp', 1536, 864])
+    expect([m.format, m.width, m.height]).toEqual(['webp', 1365, 1024])
     expect(await checkDeliveries(tasks, at.out)).toEqual([]); expect(checkInbox(tasks, at.inbox)).toEqual([])
     await install(cover, { ...at, focus: 'top' }); expect(await checkDeliveries(tasks, at.out)).toEqual([])
   })
-  it.each([['the wrong shape', 1024, 1024, notes, /lose 44 percent/], ['too small', 900, 600, notes, /only 900 pixels wide/], ['example notes', 1920, 1080, { ...notes, tool: '<tool and model>' }, /example text/]] as const)('refuses %s and leaves the inbox as it was', async (_, w, h, n, why) => {
+  it.each([['the wrong shape', 1024, 1024, notes, /lose 25 percent/], ['too small', 900, 600, notes, /only 800 pixels wide/], ['example notes', 1600, 1200, { ...notes, tool: '<tool and model>' }, /example text/]] as const)('refuses %s and leaves the inbox as it was', async (_, w, h, n, why) => {
     const at = await raw(w, h, n)
     await expect(install(cover, at)).rejects.toThrow(why)
     expect(existsSync(join(at.inbox, cover.id, 'notes.json'))).toBe(true); expect(readdirSync(at.out)).toEqual([])
   })
   it('replaces a delivered picture only when told to', async () => {
-    const at = await raw(1920, 1080), again = await raw(1920, 1080)
+    const at = await raw(1600, 1200), again = await raw(1600, 1200)
     await install(cover, at)
     await expect(install(cover, { ...again, out: at.out })).rejects.toThrow(/already delivered/)
     await install(cover, { ...again, out: at.out, replace: true }); expect(existsSync(join(again.inbox, cover.id))).toBe(false)

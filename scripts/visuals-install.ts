@@ -70,8 +70,8 @@ export async function sheet(t: Task, tasks: Task[], ifps: Ifp[], dir = 'visuals/
   const cut = (f: string, w: number, h: number) => sharp(f, { density: 150 }).resize(w, h, { fit: 'cover' })
   const wide = t.size![0] / t.size![1], bw = wide > 1.2 ? 960 : 720, bh = Math.round(bw / wide), small = Math.round(200 / wide), right = bw + 80
   const put = async (s: ReturnType<typeof sharp>, left: number, top: number, text: string, w: number) => [{ input: label(text, w), left, top }, { input: await s.png().toBuffer(), left, top: top + 28 }]
-  // How the screens cut a cover now. Drop these two when every place shows it 16 by 9.
-  const cuts = t.slot === 'cover' ? [...await put(cut(main, 520, 251), right, 30, 'On a catalogue card today', 520), ...await put(cut(main, 520, 390), right, 330, 'On the start screen today', 520)] : [], low = cuts.length ? 770 : 30
+  // The card of today cuts a cover to a strip, the start screen shows it whole. Change these two together with the screens.
+  const cuts = t.slot === 'cover' ? [...await put(cut(main, 520, 251), right, 30, 'On a catalogue card today, cut', 520), ...await put(cut(main, 520, 390), right, 330, 'On the start screen today', 520)] : [], low = cuts.length ? 770 : 30
   const parts = [...await put(cut(main, bw, bh), 40, 30, `${t.id}, whole picture`, bw), ...cuts, ...await put(cut(main, 200, small), right, low, 'Small', 200), ...await put(cut(main, 200, small).grayscale(), right + 260, low, 'No colour', 200)]
   for (const [k, x] of near.entries()) parts.push(...await put(cut(mainFile(x)!, 300, Math.round(300 * x.size![1] / x.size![0])), 40 + k * 330, bh + 100, `Beside ${x.id}`, 300))
   await sharp({ create: { width: right + 560, height: Math.max(bh + 460, 940), channels: 3, background: '#ffffff' } }).composite(parts).png().toFile(to)

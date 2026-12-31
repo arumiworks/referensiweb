@@ -16,28 +16,34 @@ MUST BE TRUE
 - Both feet on the foot rests
 - The poles are taller than his shoulders
 
-CHARACTERS (keep exactly, about three heads tall for the children, their clothes come on top of the palette)
-- Togar, boy, 10, tan skin, straight black hair with a jagged fringe, round thin glasses, teal #007D79 T-shirt with a white triangle on the chest, dark grey trousers, white sneakers.
+CHARACTERS (keep exactly, real child proportions, their clothes come on top of the palette)
+- Togar, boy, 10, tan skin, straight black hair with a straight fringe, round thin glasses, teal #007D79 T-shirt with a white triangle on the chest, dark grey trousers, white sneakers. Semi-realistic 3D child with real proportions.
 Attach the picture in visuals/out/ref-cast as reference.
 
 LOOK
-Handmade look: matte clay and thick cut paper photographed on a small table set. Soft fingerprints, slightly uneven edges, visible paper grain. One idea per picture. One clear subject, a bold silhouette that reads from the back of a classroom, and a quiet backdrop. One large soft key light from the upper left, gentle contact shadows, no hard glare. Warm and optimistic. Correct shapes, counts and proportions matter more than decoration.
-For ages 9 to 12. A small diorama of clay and layered cut paper with a foreground, a middle and a background, seen from slightly above. Richer detail that can be explored, backdrop in soft sky blue #CFE8FF, mint #D7F0E3 or lilac #E4E0FF. Curious and adventurous, not babyish.
+Semi-realistic 3D: real proportions and real materials, still readable from the back of a classroom. One idea per picture. One clear subject that fills about 70 percent of the frame, a bold silhouette, and a quiet backdrop. One large soft key light from the upper left, gentle contact shadows, no hard glare. Warm and optimistic. Correct shapes, counts and proportions matter more than decoration. Not clay, not cut paper, not a toy.
+For ages 9 to 12. Semi-realistic 3D with real proportions and real materials, a foreground, a middle and a background, seen from slightly above. Richer detail that can be explored, backdrop in soft sky blue #CFE8FF, mint #D7F0E3 or lilac #E4E0FF. Curious and adventurous, not babyish.
 Coral #FF7A59, sunflower #FFC233, teal #2BB3A3, sky #4AA8FF, violet #8B6CF0, pink #FF8FB1, leaf #7AC74F, cream #FFF7EA, ink #2B1D1A. Use three or four of them in one picture. Real things keep their real colour.
 
 AVOID
 - Falling
 - Letters, numbers, labels, captions, logos or watermarks. The app adds real text
 - Buttons, icons, ticks, crosses or any other part of an app
-- Glossy plastic, chrome, neon glow, lens flare, purple-blue gradient backgrounds, sparkles
+- Clay, cut paper, toy plastic, chrome, neon glow, lens flare, purple-blue gradient backgrounds, sparkles
 - Known characters, brands, or the look of a named studio, game or artist
 - Real people as a likeness source
 - Extra fingers, limbs or duplicated parts
 
 OUTPUT
-One still picture, square. The whole object fills about 80 percent of the frame, with at least 6 percent empty at every edge. The backdrop runs to every edge. No frame, no border, no rounded corners.
+One still picture, square. The whole object is visible, with 6 percent of empty space at every edge. The backdrop runs to every edge. No frame, no border, no rounded corners.
 1200 by 1200 pixels.
 ```
+
+## Earlier attempts missed
+
+- The hands were not on the tops of the poles
+
+An image tool has failed here before. Build it in code or in a 3D tool, where a count is a number, or leave the task open.
 
 ## Hand over
 

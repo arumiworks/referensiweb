@@ -17,8 +17,8 @@ MUST BE TRUE
 - The large intestine frames the small intestine
 
 LOOK
-Handmade look: matte clay and thick cut paper photographed on a small table set. Soft fingerprints, slightly uneven edges, visible paper grain. One idea per picture. One clear subject, a bold silhouette that reads from the back of a classroom, and a quiet backdrop. One large soft key light from the upper left, gentle contact shadows, no hard glare. Warm and optimistic. Correct shapes, counts and proportions matter more than decoration.
-For ages 12 to 15. Editorial studio still life: precise matte models, clean cutaways and exploded views, deep backdrop (#1B2A49, #12403C or #1F1D47) with one bright accent. Cinematic side light, mature and elegant. No smiling objects, no toy faces, no cartoon mascots.
+Semi-realistic 3D: real proportions and real materials, still readable from the back of a classroom. One idea per picture. One clear subject that fills about 70 percent of the frame, a bold silhouette, and a quiet backdrop. One large soft key light from the upper left, gentle contact shadows, no hard glare. Warm and optimistic. Correct shapes, counts and proportions matter more than decoration. Not clay, not cut paper, not a toy.
+For ages 12 to 15. Semi-realistic 3D exhibit: precise models, clean cutaways and exploded views, deep backdrop (#1B2A49, #12403C or #1F1D47) with one bright accent. Cinematic side light, mature and elegant. No smiling objects, no toy faces, no cartoon mascots.
 Coral #FF7A59, sunflower #FFC233, teal #2BB3A3, sky #4AA8FF, violet #8B6CF0, pink #FF8FB1, leaf #7AC74F, cream #FFF7EA, ink #2B1D1A. Use three or four of them in one picture. Real things keep their real colour.
 
 AVOID
@@ -26,21 +26,21 @@ AVOID
 - Skin and genitals
 - Letters, numbers, labels, captions, logos or watermarks. The app adds real text
 - Buttons, icons, ticks, crosses or any other part of an app
-- Glossy plastic, chrome, neon glow, lens flare, purple-blue gradient backgrounds, sparkles
+- Clay, cut paper, toy plastic, chrome, neon glow, lens flare, purple-blue gradient backgrounds, sparkles
 - Known characters, brands, or the look of a named studio, game or artist
 - Real people as a likeness source
 - Extra fingers, limbs or duplicated parts
 
 OUTPUT
-One still picture, wide 16 by 9, for a 75 inch classroom panel. The subject fills about 70 percent of the height. Keep all of it inside the middle 75 percent of the width and the middle 85 percent of the height, because some places cut the edges. The backdrop runs to every edge. No frame, no border, no rounded corners, no shadow around the picture: the app adds those.
-1920 by 1080 pixels.
+One still picture, 4 by 3. It stands beside text on a 16 by 9 classroom panel, about 80 cm wide. Keep 6 percent of empty space at every edge. The backdrop runs to every edge. No frame, no border, no rounded corners, no shadow around the picture: the app adds those.
+1600 by 1200 pixels.
 ```
 
 ## Hand over
 
 Folder: `visuals/inbox/cover-sistem-pencernaan/`
 
-- **The file:** one picture. Any file name, PNG, JPG, WebP or SVG. Ask your tool for the shape closest to 1920 by 1080, at least 1268 pixels wide. The installer cuts off at most 20 percent to reach the exact shape.
+- **The file:** one picture. Any file name, PNG, JPG, WebP or SVG. Ask your tool for the shape closest to 1600 by 1200, at least 1056 pixels wide. The installer cuts off at most 20 percent to reach the exact shape.
 - **`notes.json`:** replace the example text. List only checks you did.
 
 ```json

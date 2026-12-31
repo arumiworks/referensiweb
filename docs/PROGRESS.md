@@ -45,6 +45,15 @@
 - `term-tifa` stays open. The scene is unchanged, and the region stays Maluku.
 - Kartu jelajah keeps a delivered term picture inside the card, beside the word on a wide board, so the word and the buttons stay on the screen.
 
+## 31 Dec 2026: fourth visual batch
+
+- After pull request 10 merged, the live site at `https://pusat-ifp.sigrakapp.workers.dev` showed the ten term pictures on Kartu jelajah, on wide and narrow screens.
+- Ten more priority-1 term pictures: `term-kendang`, `term-kolintang`, `term-layangan`, `term-masjid`, `term-nanas`, `term-pisang`, `term-rambutan`, `term-salak`, `term-sape`, `term-sasando`.
+- The three anatomy models stay open. The cutaways were not retried, because a clear teaching view from the back of a room was still not in hand.
+- `term-angklung`, `term-bakiak`, `term-egrang` and `term-engklek` stay open. The new pictures still missed the two-to-one tube lengths, the two long planks, hands on the stilt tops, or the hopscotch order.
+- `term-pura` stays open. The meru did not keep seven roof tiers. `term-saluang` stays open. The flute showed five holes, not four.
+- `term-tifa` stays open. The scene is unchanged, and the region stays Maluku.
+
 ## Known limits
 
 - No teacher has reviewed the content.

@@ -1,0 +1,14 @@
+{
+  "tool": "GenerateImage",
+  "made": "2026-12-31",
+  "licence": "CC0-1.0",
+  "checked": [
+    "One green dome and one slim minaret",
+    "White walls and an open arched porch",
+    "No lettering, no people"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mosque",
+    "https://id.wikipedia.org/wiki/Masjid"
+  ]
+}

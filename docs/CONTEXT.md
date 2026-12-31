@@ -11,7 +11,7 @@ What the owner asked for and decided. Dates are in 2026.
 - 26 Dec: green pull requests may be merged and deployed automatically.
 - 26 Dec: visuals must fit the age of the pupils and look current and beautiful, not only follow the curriculum. Other agents may make pictures and video that go straight into the IFPs, and heavy 3D libraries are allowed. One master design for illustration, animation and characters is mandatory for every agent: `visuals/MASTER.md`.
 - 27 Dec: no preview site. The preview Worker, its database and the workflow were deleted. Do not bring them back.
-- 31 Dec: visuals are semi-realistic 3D, with real proportions and real materials, still readable from the back of a classroom. This replaces the clay and cut-paper look in `visuals/MASTER.md`. It applies to every task, including the youngest band, and to Bima, Zahra, Togar and Nona. `ref-cast` uses the cream backdrop `#FFF3D6`. Togar has a straight fringe. Bayam is green spinach for sayur bening. A pura meru has seven roof tiers. Congklak starts with seven shells in each small hole. Tifa is from Maluku.
+- 31 Dec: visuals are semi-realistic 3D, with real proportions and real materials, still readable from the back of a classroom. This replaces the clay and cut-paper look in `visuals/MASTER.md`. It applies to every task, including the youngest band, and to Bima, Zahra, Togar and Nona. `ref-cast` uses the cream backdrop `#FFF3D6`. Togar has a straight fringe. Bayam is green spinach for sayur bening. A pura meru has seven roof tiers. Congklak starts with seven shells in each small hole. Tifa is from Maluku. The owner later kept the `term-tifa` scene as written: region stays Maluku, and the scene text is not changed.
 
 ## Decisions we made
 

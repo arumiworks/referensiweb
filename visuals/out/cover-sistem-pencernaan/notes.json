@@ -1,0 +1,16 @@
+{
+  "tool": "GenerateImage",
+  "checked": [
+    "Stomach on the viewer right, liver on the viewer left",
+    "Large intestine frames the small intestine",
+    "Mouth cavity, oesophagus, stomach and liver visible",
+    "No gore, no skin",
+    "No letters"
+  ],
+  "sources": [
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+    "https://www.britannica.com/science/human-digestive-system"
+  ],
+  "made": "2026-12-31",
+  "licence": "CC0-1.0"
+}

@@ -54,6 +54,16 @@
 - `term-pura` stays open. The meru did not keep seven roof tiers. `term-saluang` stays open. The flute showed five holes, not four.
 - `term-tifa` stays open. The scene is unchanged, and the region stays Maluku.
 
+## 31 Dec 2026: fifth visual batch
+
+- After pull request 11 merged, the live site at `https://pusat-ifp.sigrakapp.workers.dev` showed the ten term pictures on Kartu jelajah, on wide and narrow screens. Each picture loaded, stayed inside the card, and the buttons stayed on the screen. No sideways overflow.
+- Five remaining priority-1 term pictures that had not failed a fact check: `term-semangka`, `term-tifa`, `term-tomat`, `term-wihara`, `term-wortel`.
+- Five priority-2 term pictures: `term-gadang`, `term-honai`, `term-joglo`, `term-kawung`, `term-parang`.
+- `term-tifa` keeps the written scene. The region stays Maluku.
+- The three anatomy models stay open. The four repeatedly failed game pictures stay open. `term-pura` and `term-saluang` were not retried in this batch.
+- `term-megamendung` stays open. The pictures did not show seven countable steps of blue.
+- The play-through tests use `batik`. After `term-kawung` and `term-parang` landed, both picture questions shared the prompt "Gambar apa ini?", so the test player sometimes pressed the other pictured word. The player now takes the answer from the picture. The alt texts do not name the answer. The quiz picture itself is labelled "Gambar soal".
+
 ## Known limits
 
 - No teacher has reviewed the content.

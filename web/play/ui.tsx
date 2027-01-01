@@ -14,7 +14,7 @@ export function Slider({ label, value, min, max, step = 1, unit = '', onChange, 
       <div className="flex items-baseline justify-between gap-[1em]"><label htmlFor={id} className="font-medium">{label}</label><output htmlFor={id} className="tnum text-[1.15em] font-semibold">{text}</output></div>
       <div className="mt-[0.2em] flex items-center gap-[0.5em]">
         <Press aria-label={`Kurangi ${label}`} onPress={() => nudge(-1)} className="btn btn-quiet grid size-[2.7em] shrink-0 place-items-center text-[1.1em] font-semibold">−</Press>
-        <input id={id} type="range" min={min} max={max} step={step} value={value} onChange={(e) => onChange(Number(e.target.value))} aria-valuetext={text} className="h-[2.6em] min-w-0 flex-1 accent-action" />
+        <input id={id} type="range" min={min} max={max} step={step} value={value} onChange={(e) => onChange(Number(e.target.value))} aria-valuetext={text} className="play-range min-w-0 flex-1" />
         <Press aria-label={`Tambah ${label}`} onPress={() => nudge(1)} className="btn btn-quiet grid size-[2.7em] shrink-0 place-items-center text-[1.1em] font-semibold">+</Press>
       </div>
     </div>

@@ -12,7 +12,7 @@ describe('content', () => {
   it('has no errors', () => { expect(c.errors).toEqual([]) })
   it('has a fresh schema file', () => { expect(readFileSync('content/schema.json', 'utf8')).toBe(schemaText()) })
   it('is never marked reviewed without a name', () => { for (const i of c.ifps) if (i.status === 'reviewed') expect(i.reviewer).toBeTruthy() })
-  it('gives every IFP a way to play and a preview', () => { for (const i of c.ifps) { expect(modesOf(i).length, i.id).toBeGreaterThan(0); expect(previewOf(i), i.id).toBeTruthy() } })
+  it('gives every IFP a way to play and a preview', () => { for (const i of c.ifps) { expect(modesOf(i).length, i.id).toBeGreaterThan(0); const p = previewOf(i); expect(p.kind === 'image' || (p.kind === 'words' && p.words.length === 3), i.id).toBe(true) } })
   it('always offers the right answer exactly once', () => {
     for (const i of c.ifps.filter((x) => modesOf(x).includes('quiz'))) { const next = questionMaker(i, seeded(5)); for (let k = 0; k < 40; k++) { const q = next(); expect(q.options.filter((o) => o === q.answer), `${i.id}: ${q.q}`).toHaveLength(1); expect(new Set(q.options).size).toBe(q.options.length) } }
   })

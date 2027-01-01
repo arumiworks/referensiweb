@@ -11,6 +11,7 @@ const blank = <T extends z.ZodType>(t: T) => z.preprocess((v) => (v === '' ? und
 const Query = z.object({
   subject: blank(z.enum(SUBJECT_KEYS)), level: blank(z.enum(['fondasi', 'sd', 'smp', 'lanjut'])), grade: blank(z.coerce.number().int().min(0).max(12)),
   mode: blank(z.enum(Object.keys(MODES) as [string, ...string[]])), topic: blank(z.string().max(60)), q: blank(z.string().trim().max(80)), page: blank(z.coerce.number().int().min(1).max(100)),
+  per: blank(z.coerce.number().int().min(1).max(48)),
 })
 
 const app = new Hono<Env>()
@@ -19,10 +20,10 @@ app.use('/api/*', cors({ origin: '*', allowMethods: ['GET'] }))
 app.use('/api/*', async (c, next) => { await next(); if (c.res.ok) c.header('Cache-Control', 'public, max-age=300') })
 const missing = { message: 'Data ini tidak ada.' }
 
-app.get('/api/v1/meta', async (c) => c.json({ ...(await meta(c.env.DB)), commit: c.env.COMMIT || 'dev' }))
+app.get('/api/v1/meta', async (c) => { const grade = c.req.query('grade'); const n = grade === undefined || grade === '' ? undefined : Number(grade); return c.json({ ...(await meta(c.env.DB, Number.isInteger(n) ? n : undefined)), commit: c.env.COMMIT || 'dev' }) })
 app.get('/api/v1/ifp', async (c) => {
   const f = Query.safeParse(c.req.query())
-  return f.success ? c.json(await listIfps(c.env.DB, f.data)) : c.json({ message: 'Saringannya tidak dikenal.', issues: f.error.issues.map((i) => i.path.join('.')) }, 400)
+  return f.success ? c.json(await listIfps(c.env.DB, { ...f.data, perPage: f.data.per })) : c.json({ message: 'Saringannya tidak dikenal.', issues: f.error.issues.map((i) => i.path.join('.')) }, 400)
 })
 app.get('/api/v1/ifp/:id', async (c) => { const id = c.req.param('id'), r = await oneIfp(c.env.DB, id); return r ? c.json({ ...r, urls: urls(new URL(c.req.url).origin, id, r.modes) }) : c.json(missing, 404) })
 app.get('/api/v1/topic/:code', async (c) => { const r = await oneTopic(c.env.DB, c.req.param('code')); return r ? c.json(r) : c.json(missing, 404) })

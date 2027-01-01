@@ -11,6 +11,8 @@ describe('catalogue', () => {
     expect(a.body.total).toBeGreaterThan(200); expect(a.body.items).toHaveLength(24)
     expect(a.body.items[0].id).not.toBe(b.body.items[0].id)
     expect(a.headers.get('Access-Control-Allow-Origin')).toBe('*')
+    expect((await get('/api/v1/ifp?per=8')).body.items).toHaveLength(8)
+    expect((await get('/api/v1/ifp?per=49')).status).toBe(400)
   })
   it('combines filters', async () => {
     const { body } = await get('/api/v1/ifp?subject=matematika&grade=4&mode=quiz&q=pecahan')

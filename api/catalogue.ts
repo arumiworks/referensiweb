@@ -81,9 +81,11 @@ export async function oneTopic(db: D1Database, code: string) {
 }
 export const sources = async (db: D1Database) => (await db.prepare('SELECT body FROM source ORDER BY site').all<{ body: string }>()).results.map((r) => JSON.parse(r.body) as unknown)
 
-export async function meta(db: D1Database) {
+export async function meta(db: D1Database, grade?: number) {
+  const gradeSql = grade === undefined ? 'SELECT subject, COUNT(*) n FROM ifp GROUP BY subject' : "SELECT subject, COUNT(*) n FROM ifp i WHERE i.grades = '[]' OR EXISTS (SELECT 1 FROM json_each(i.grades) g WHERE g.value = ?) GROUP BY subject"
+  const subjectQ = grade === undefined ? db.prepare(gradeSql) : db.prepare(gradeSql).bind(grade)
   const [n, t, c, s, m] = await db.batch<{ n: number; subject: string; mode: string }>([
-    db.prepare('SELECT COUNT(*) n FROM ifp'), db.prepare('SELECT COUNT(DISTINCT topic) n FROM ifp_topic'), db.prepare('SELECT COALESCE(SUM(json_array_length(modes)), 0) n FROM ifp'), db.prepare('SELECT subject, COUNT(*) n FROM ifp GROUP BY subject'),
+    db.prepare('SELECT COUNT(*) n FROM ifp'), db.prepare('SELECT COUNT(DISTINCT topic) n FROM ifp_topic'), db.prepare('SELECT COALESCE(SUM(json_array_length(modes)), 0) n FROM ifp'), subjectQ,
     db.prepare('SELECT m.value mode, COUNT(*) n FROM ifp i, json_each(i.modes) m GROUP BY m.value'),
   ])
   const plays = new Map(m!.results.map((r) => [r.mode, r.n]))

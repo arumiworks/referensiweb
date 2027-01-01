@@ -4,12 +4,12 @@ Read-only, no key, CORS open, cached for five minutes. The live `/llms.txt` list
 
 | Address | Gives |
 |---|---|
-| `GET /api/v1/ifp?q=&subject=&level=&grade=&mode=&topic=&page=` | Search, 24 per page. `level` is `fondasi`, `sd`, `smp` or `lanjut`. |
+| `GET /api/v1/ifp?q=&subject=&level=&grade=&mode=&topic=&page=&per=` | Search, 24 per page. `per` is 1 to 48. `level` is `fondasi`, `sd`, `smp` or `lanjut`. |
 | `GET /api/v1/ifp/{id}` | One IFP with topics, goals (TP), outcomes (CP), play and embed addresses. |
 | `GET /api/v1/topic/{code}` | A curriculum topic and its IFPs. |
 | `GET /api/v1/curriculum` | Subjects and grades with coverage. |
 | `GET /api/v1/curriculum/{id}` | Topics in teaching order. The id is the same as Pusat Modul's `/peta/{id}`, for example `mtk-4`. |
-| `GET /api/v1/meta` | Totals, subjects, modes, and the commit of this deploy. |
+| `GET /api/v1/meta` | Totals, subjects, modes, and the commit of this deploy. `grade` counts subjects for that class. |
 | `GET /api/v1/sources` | Titles on the reference sites and what covers them. |
 | `POST /mcp` | MCP over streamable HTTP, without sessions. Tools: `search_ifp`, `get_ifp`, `list_curriculum`, `get_curriculum`, `get_topic`. |
 

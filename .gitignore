@@ -9,3 +9,5 @@ web/public/media
 visuals/.sheet
 visuals/.raw
 .hugeicons-pro.txt
+.env
+.env.*

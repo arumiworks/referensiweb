@@ -13,6 +13,7 @@ import { MODELS, MODEL_NAMES } from '../shared/models.ts'
 import { BUILD } from '../web/play/models/index.ts'
 import { MODES, modesOf } from '../shared/modes.ts'
 import type { Mode } from '../shared/modes.ts'
+import { GamePicture } from '../web/components/game-picture.tsx'
 import { LAB_ART } from '../web/components/lab-art.tsx'
 import { MotionProvider } from '../web/lib/motion.tsx'
 import { QuestionFigure } from '../web/play/figure.tsx'
@@ -44,6 +45,9 @@ async function board(mode: Mode, id: string, teams: number) {
 const cases = (Object.keys(MODES) as Mode[]).filter((m) => m !== 'lab' && m !== 'tool' && ifps.some((i) => modesOf(i).includes(m))).flatMap((m) => [MODES[m].teams[0], MODES[m].teams[1]].filter((t, i, a) => a.indexOf(t) === i).map((t) => [m, ifps.find((i) => modesOf(i).includes(m))!.id, t] as const))
 describe('ways to play', () => {
   it.each(cases)('%s opens with %s for %i teams', async (m, id, t) => { const r = await board(m, id, t); expect(r.container.querySelectorAll('button').length).toBeGreaterThan(0) })
+  it('shows something for every game before its picture is delivered', () => {
+    for (const i of ifps) for (const m of modesOf(i)) { const r = render(<GamePicture mode={m} ifp={i} />); expect(r.container.querySelector('svg, img'), `${i.id} ${m}`).toBeTruthy(); cleanup() }
+  })
   it('explains every way to play in three steps', () => { for (const m of Object.keys(MODES) as Mode[]) expect(HOW[m]).toHaveLength(3) })
 })
 describe('question pictures', () => {

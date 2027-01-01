@@ -2,6 +2,7 @@ import { cloudflareTest, readD1Migrations } from '@cloudflare/vitest-plugin'
 import { copyFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs'
 import { defineConfig } from 'vitest/config'
 import { readContent } from './scripts/content.ts'
+import { proIcons } from './scripts/icons-pro.ts'
 import { buildSql } from './scripts/sql.ts'
 
 // The Worker assets binding reads dist/. Tests run before the pages build.
@@ -16,8 +17,8 @@ export default defineConfig(async () => ({
         plugins: [cloudflareTest({ remoteBindings: false, wrangler: { configPath: './wrangler.jsonc' }, miniflare: { bindings: { TEST_MIGRATIONS: await readD1Migrations('migrations'), TEST_SYNC: buildSql(readContent()) } } })],
         test: { name: 'api', include: ['tests/api.test.ts'], setupFiles: ['tests/setup-api.ts'] },
       },
-      { test: { name: 'content', include: ['tests/content.test.ts', 'tests/games.test.ts', 'tests/visuals.test.ts'] } },
-      { test: { name: 'web', environment: 'jsdom', include: ['tests/web.test.tsx'] } },
+      { test: { name: 'content', include: ['tests/content.test.ts', 'tests/games.test.ts', 'tests/icons.test.ts', 'tests/visuals.test.ts'] } },
+      { plugins: [proIcons()], test: { name: 'web', environment: 'jsdom', include: ['tests/web.test.tsx', 'tests/blocks.test.tsx'] } },
     ],
   },
 }))

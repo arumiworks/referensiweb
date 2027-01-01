@@ -20,7 +20,7 @@ class Guard extends Component<{ children: ReactNode; at: string }, { broken: boo
 }
 export function App() {
   const { pathname } = useLocation(), kind = useNavigationType()
-  const play = /^\/(main|studio|ifp)\//.test(pathname) || pathname === '/'
+  const play = /^\/(main|studio|ifp|kurikulum)\//.test(pathname) || pathname === '/' || pathname === '/kurikulum' || pathname === '/sumber'
   useEffect(() => { if (kind !== 'POP') scrollTo({ top: 0, behavior: 'instant' }) }, [pathname, kind])
   const routes = (
     <Guard at={pathname}><Suspense fallback={<Loading />}><Routes>

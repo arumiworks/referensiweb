@@ -14,13 +14,13 @@ Branch: `visual/arcade-refresh-7d9a`, from `main` after pull request 7 merged.
 | 3 Base of the new look | Done. Hugeicons, page pieces, tokens, Baloo 2 and Nunito. Carbon still on the screens |
 | 4 Play board | Done for the paper look. Still to look at: longest question, four teams, and a clip |
 | 5 Five new games, Pilah for two teams | Done. Raksasa Lupa, Gambar tersembunyi, Cari yang keliru, Gembok lumbung, Rantai bilangan, and Pilah for two teams |
-| 6 Pages | Catalogue done. Choose a game, curriculum and sources still open |
+| 6 Pages | Catalogue and choose a game done. Curriculum and sources still open |
 | 7 Clean up | Open |
 | 8 Check and report | Open |
 
 ## Next
 
-Redraw the page that chooses a game, then the curriculum and the sources.
+Redraw the curriculum and the sources.
 
 ## Not true yet
 

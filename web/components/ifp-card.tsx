@@ -9,10 +9,10 @@ const INK = ['#1b58bf', '#a83c25', '#12705f', '#855a00', '#5b3fc4'] as const
 export const tintOf = (id: string) => [...id].reduce((h, c) => h + c.charCodeAt(0), 0) % TINT.length
 
 /** Cover, model still, or three paper slips. DESIGN.md, section 7. */
-export function PreviewArt({ preview, id = '' }: { preview: Preview; id?: string }) {
+export function PreviewArt({ preview, id = '', large = false }: { preview: Preview; id?: string; large?: boolean }) {
   if (preview.kind === 'image') return <img src={preview.url} alt="" loading="lazy" className="size-full object-contain" />
   const n = tintOf(id)
-  return <div className="relative size-full" style={{ background: TINT[n] }}>{preview.words.map((w, i) => <span key={w} className="absolute rounded-lg bg-[#fff7ea] px-4 py-2 font-display text-[1.5rem] font-bold shadow-[0_0.25rem_0_#e6d8c3]" style={{ color: INK[n], left: `${10 + i * 8}%`, top: `${16 + i * 22}%`, transform: `rotate(${[-7, 5, -3][i]}deg)` }}>{w}</span>)}</div>
+  return <div className="relative size-full" style={{ background: TINT[n] }}>{preview.words.map((w, i) => <span key={w} className={`absolute rounded-lg bg-[#fff7ea] font-display font-bold shadow-[0_0.25rem_0_#e6d8c3] ${large ? 'px-6 py-3 text-[2.25rem]' : 'px-4 py-2 text-[1.5rem]'}`} style={{ color: INK[n], left: `${10 + i * 8}%`, top: `${16 + i * 22}%`, transform: `rotate(${[-7, 5, -3][i]}deg)` }}>{w}</span>)}</div>
 }
 export function Card({ i }: { i: IfpCard }) {
   return (

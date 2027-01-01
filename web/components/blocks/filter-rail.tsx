@@ -12,7 +12,7 @@ export interface FilterRailProps {
   onMore: () => void
 }
 const ALL = 'semua', MORE = 'lainnya'
-const LABEL = 'mt-7 mb-3 text-[1.625rem] leading-none text-muted-foreground', PLACE = 'min-h-16 justify-start border-transparent bg-transparent px-5'
+const LABEL = 'mt-7 mb-3 text-[1.625rem] leading-none text-muted-foreground', PLACE = 'min-h-16 justify-start whitespace-normal border-transparent bg-transparent px-5 text-left leading-tight'
 
 export function FilterRail({ brand, grade, onGrade, subjects, subject, onSubject, onMore }: FilterRailProps) {
   const four = subjects.slice(0, 4), listed = !subject || four.some((s) => s.id === subject)

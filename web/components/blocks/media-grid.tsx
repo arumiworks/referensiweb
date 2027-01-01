@@ -12,7 +12,7 @@ export const MediaGrid = ({ items, loading = false }: { items: readonly MediaCar
         <Link to={m.to} className="flex h-full flex-col rounded-2xl border-[3px] border-border bg-card p-2 pb-3 text-card-foreground no-underline shadow-[0_0.5rem_0_var(--border)] outline-none active:translate-y-1.5 active:shadow-[0_0.125rem_0_var(--border)] focus-visible:ring-4 focus-visible:ring-ring">
           <div className="aspect-[4/3] w-full overflow-hidden rounded-lg" aria-hidden="true">{m.picture}</div>
           <h3 className="mt-2 line-clamp-2 flex flex-1 items-center px-3 font-display text-[1.875rem] leading-[1.1] font-bold">{m.title}</h3>
-          <p className="truncate px-3 text-[1.25rem] text-muted-foreground">{m.line}</p>
+          <p className="line-clamp-2 px-3 text-[1.25rem] leading-tight text-muted-foreground">{m.line}</p>
         </Link>
       </li>
     ))}

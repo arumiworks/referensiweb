@@ -64,6 +64,14 @@
 - `term-megamendung` stays open. The pictures did not show seven countable steps of blue.
 - The play-through tests use `batik`. After `term-kawung` and `term-parang` landed, both picture questions shared the prompt "Gambar apa ini?", so the test player sometimes pressed the other pictured word. The player now takes the answer from the picture. The alt texts do not name the answer. The quiz picture itself is labelled "Gambar soal".
 
+## 31 Dec 2026: a way in for visuals
+
+- Makers and the installer are now two roles. Raw results wait in `visuals/inbox/`, `pnpm visuals:install` cuts, converts and checks them, and `pnpm visuals:sheet` shows them the way the app cuts them.
+- One short brief per task instead of one long page. The queue holds no status, so two deliveries no longer collide in the same line. `pnpm visuals` prints the state.
+- What earlier attempts got wrong now stands in the task itself (`missed`) and in its brief. Write it there and not here.
+- The catalogue card gets its own small file of each cover.
+- Tried from end to end with drawn test pictures and a test clip, which were removed again. Not tried yet with a GLB model.
+
 ## Known limits
 
 - No teacher has reviewed the content.

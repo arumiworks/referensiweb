@@ -1,6 +1,6 @@
 # Master design for illustration, animation and characters
 
-Mandatory. Every picture, clip, 3D model and animated figure in Pusat IFP follows this file, whoever makes it: an image agent, a video agent, a 3D agent, or a coding agent drawing SVG and three.js. `style.json` holds the same rules in the words that go into prompts. Change both together, in one pull request, and only when the owner asks for a new direction.
+Mandatory. Every picture, clip, 3D model and animated figure in Pusat IFP follows this file, whoever makes it: an image agent, a video agent, a 3D agent, or a coding agent drawing SVG and three.js. `style.json` holds the same rules in the words that go into prompts. Change both together, in one pull request, and only when the owner asks for a new direction. Pictures are made for a 75 inch, 16 by 9 classroom panel, and they will sit in a neutral shadcn interface with Hugeicons.
 
 Three questions decide whether a visual may ship, in this order:
 
@@ -17,10 +17,19 @@ Everything is semi-realistic 3D: real proportions and real materials, still read
 | Materials | Real materials with believable weight: skin, cloth, wood, leaf, stone, water, metal. No toy clay, no cut paper, no chrome showroom shine, no neon or glow, except things that really glow (Sun, lava, flame) |
 | Light | One large soft key from the upper left, slightly warm (#FFF4E2). Weak cool fill from the back right. Soft contact shadow under everything |
 | Camera | Seen from 10 to 25 degrees above, long lens, no fish-eye. Straight from the side when sizes are compared |
-| Frame | One subject at about 70 percent, 6 percent empty at the edges, quiet backdrop |
+| Frame | One subject at about 70 percent, 6 percent empty at the edges, quiet backdrop to every edge. A cover is 4 by 3, a term is square |
+| Around it | Nothing. No frame, border, rounded corner or shadow, because the app adds them |
 | Edges | Real object edges, clean and readable. No ink outlines |
 | Outlines | None. Shape comes from colour, light and material |
 | Text | Never inside a picture, clip or model. The app adds real Indonesian text |
+
+### Beside the interface
+
+The interface is quiet on purpose: white and neutral grey, black text, one blue for actions, thin line icons. So the picture is the only warm, material thing on the screen. That contrast is the look, and it works in one direction only: a picture never shows a card, a button, an icon or a rounded frame.
+
+### Read from the back row
+
+A panel is 165 cm wide and the last row sits 6 to 8 metres away. What must be seen there is at least a tenth of the picture's height. Two shapes that touch differ clearly in lightness, not only in colour. Fine detail is a reward for the child at the board, never the point of the lesson.
 
 ## 2. Three age bands
 
@@ -35,7 +44,7 @@ The band comes from the grades of the IFP (`shared/age.ts`). Nobody sets it by h
 | Characters | Yes, as heroes | Yes, doing the thing being learned | Rarely. Ning only, small, for scale or for a daily-life scene |
 | Faces on things | Never | Never | Never |
 | Motion | One slow, clear move | One process from start to end | Exact, linear where physics is linear |
-| Board | Cream, larger type, cast and confetti | Pale blue, cast and confetti | Carbon grey, no cast, no confetti |
+| Board | Cream, larger type, cast and confetti | Pale blue, cast and confetti | Neutral grey, no cast, no confetti |
 
 Research we rely on: when beginning readers saw only pictures that matched the text, comprehension was clearly higher than with extra decoration ([npj Science of Learning, 2020](https://www.nature.com/articles/s41539-020-00073-5)). So leave out the cute extra.
 
@@ -84,7 +93,7 @@ The same four children stand for the four teams in every race, tug of war and re
 - They come from different islands, but their clothes are ordinary. Traditional dress only when the topic is that dress, and then complete and correct.
 - Nobody is the clever one. Rotate who explains and who tries.
 
-In code: `Player` in `web/play/engines/figures.tsx` is still the flat board figure. In pictures: the descriptions in `style.json` and, once delivered, `out/ref-cast/`. If a picture and this table differ, this table wins.
+In code: `Player` in `web/play/engines/figures.tsx` is still the flat board figure. In pictures: the descriptions in `style.json` and `out/ref-cast/`. If a picture and this table differ, this table wins.
 
 ### Shared with Pusat Modul
 
@@ -121,7 +130,7 @@ In code, drive a scene from one clock (`update(t)` in `web/play/models/`), never
 
 - Laboratory drawings and game pieces are SVG in the app: flat shapes, no outlines, the palette above, one soft shadow at most.
 - Pictures are for what a drawing in code cannot do well: living things, places, instruments, cloth, food.
-- Icons come from Carbon and never act as illustration.
+- Icons come from the free Hugeicons set and never act as illustration. The screens still use Carbon icons until they move. Never commit a file of Hugeicons Pro: its licence does not allow the files in a public repo.
 
 ## 8. Truth, culture and care
 
@@ -136,10 +145,10 @@ In code, drive a scene from one clock (`update(t)` in `web/play/models/`), never
 
 - [ ] Shrink it to 200 pixels wide. Is the subject still clear?
 - [ ] Turn it grey. Can the parts still be told apart?
-- [ ] Count everything the task asks you to count.
+- [ ] Count everything the task asks you to count, on the finished picture, one by one. Can each one be seen, or is one hidden behind another?
 - [ ] Look for letters, extra fingers, extra limbs and melted objects.
 - [ ] Put it beside three delivered visuals of the same band. Same light, same material, same angle?
 - [ ] Would a pupil learn the point without any words?
 - [ ] Is it semi-realistic 3D, with real proportions and real materials, not clay or cut paper?
 
-One "no" means make it again, not explain it in the notes.
+One "no" means make it again, not explain it in the notes. `pnpm visuals:sheet <task>` puts most of these views on one page.

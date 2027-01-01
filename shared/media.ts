@@ -8,6 +8,8 @@ export interface Media {
   slot: 'cover' | 'term' | 'clip' | 'model'
   url: string
   alt: string
+  /** The same picture, 640 pixels wide, for `cover`. The catalogue shows 24 of them at once. */
+  thumb?: string
   /** The word this picture shows, for `term`. */
   term?: string
   /** First frame of a clip. */
@@ -17,7 +19,7 @@ export interface Media {
   parts?: Part[]
 }
 /** The picture that stands for an IFP: a delivered cover, or a still of its first 3D scene. */
-export const coverOf = (i: { media?: Media[]; models?: readonly ModelName[] | undefined }): { url: string; alt: string } | undefined => {
+export const coverOf = (i: { media?: Media[]; models?: readonly ModelName[] | undefined }): { url: string; alt: string; thumb?: string } | undefined => {
   const m = i.media?.find((x) => x.slot === 'cover'), name = i.models?.[0]
   return m ?? (name ? { url: stillOf(name), alt: MODELS[name].alt } : undefined)
 }

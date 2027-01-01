@@ -20,5 +20,8 @@
   "term": "engklek",
   "cast": [
     "nona"
+  ],
+  "missed": [
+    "The squares were not in the asked order"
   ]
 }

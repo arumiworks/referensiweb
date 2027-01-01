@@ -16,14 +16,17 @@
   },
   "never": [
     "Letters, numbers, labels, captions, logos or watermarks. The app adds real text",
+    "Buttons, icons, ticks, crosses or any other part of an app",
     "Clay, cut paper, toy plastic, chrome, neon glow, lens flare, purple-blue gradient backgrounds, sparkles",
     "Known characters, brands, or the look of a named studio, game or artist",
     "Real people as a likeness source",
     "Extra fingers, limbs or duplicated parts"
   ],
-  "kinds": {
-    "image": "Deliver one still image. Keep 6 percent of empty space at every edge, because cards crop it.",
-    "video": "Deliver one silent clip, 24 or 30 frames per second, H.264 MP4, that starts and ends on a calm frame. Slow, readable moves with ease in and out. The camera moves at most once. No flashing, no shaking, no more than three brightness changes in a second. Also deliver the best frame as poster.webp.",
-    "model": "Deliver one GLB file, at most 60 000 triangles and 4 MB, textures at most 1024 pixels, y up, no lights, no cameras, no animation, no draco or meshopt compression. Real materials. Name each part's mesh or group with the part id. In notes.json give the marker position of each part in the file's own coordinates."
+  "slots": {
+    "reference": "One still picture that other pictures are made from. Even light, every figure whole, nothing cropped, a plain backdrop.",
+    "cover": "One still picture, 4 by 3. It stands beside text on a 16 by 9 classroom panel, about 80 cm wide. Keep 6 percent of empty space at every edge. The backdrop runs to every edge. No frame, no border, no rounded corners, no shadow around the picture: the app adds those.",
+    "term": "One still picture, square. The whole object is visible, with 6 percent of empty space at every edge. The backdrop runs to every edge. No frame, no border, no rounded corners.",
+    "clip": "One silent clip, 16 by 9, 24 or 30 frames per second, that starts and ends on a calm frame. Slow, readable moves with ease in and out. The camera moves at most once. No flashing, no shaking, no more than three brightness changes in a second.",
+    "model": "One GLB file, at most 60 000 triangles and 4 MB, textures at most 1024 pixels, y up, no lights, no cameras, no animation, no draco or meshopt compression. Real materials. Name each part's mesh or group with the part id."
   }
 }

@@ -87,7 +87,7 @@ function KitchenScale({ grams }: Of<'scale'>) {
       <path d="M-44-69h88q-4 9-16 9h-56q-12 0-16-9z" fill="#a8b0b8" /><path d="M-7-61H7v8H-7z" fill="#7d868f" />
       <rect x="-55" y="-54" width="110" height="110" rx="16" fill={P.teal} /><circle r="51" fill={P.cream} />
       {Array.from({ length: 21 }, (_, i) => { const [x1, y1] = at(i * 50, 49.5), [x2, y2] = at(i * 50, i % 2 ? 45 : 41); return <path key={i} d={`M${x1} ${y1}L${x2} ${y2}`} stroke={P.ink} strokeWidth={i % 2 ? 0.8 : 1.7} /> })}
-      {[0, 200, 400, 600, 800, 1000].map((g) => { const [x, y] = at(g, 28.5); return <text key={g} x={x} y={y} fontSize="13" fontWeight="700" textAnchor="middle" dominantBaseline="central" fill={P.ink}>{g === 1000 ? '1 kg' : g || '0 g'}</text> })}
+      {[0, 200, 400, 600, 800, 1000].map((g) => { const [x, y] = at(g, g === 400 || g === 600 ? 33 : 30); const dx = g === 0 || g === 400 ? -5 : g === 600 || g === 1000 ? 5 : 0; return <text key={g} x={x + dx} y={y + (g === 0 || g === 1000 ? 3 : 0)} fontSize="10" fontWeight="700" textAnchor="middle" dominantBaseline="central" fill={P.ink}>{g === 1000 ? '1 kg' : g || '0 g'}</text> })}
       <g transform={`rotate(${deg(grams)})`}><path d="M-2.2 7 0-43 2.2 7z" fill="#d94b45" /></g><circle r="4" fill={P.ink} />
     </svg>
   )

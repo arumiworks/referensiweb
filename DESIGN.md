@@ -50,8 +50,9 @@ Both are open fonts under the SIL Open Font License 1.1 and come from Fontsource
 | Question, two teams | 46 px | 1.95 |
 | Answer, two teams | 42 px | 1.75 |
 | Long answer (over 18 letters), two teams | 34 px | 1.45 |
-| Question, three or four teams | 36 px | 1.5 |
-| Answer, three or four teams | 34 px | 1.45 |
+| Question, three teams | 36 px | 1.5 |
+| Answer, three teams | 34 px | 1.45 |
+| Question and answer, four teams | 28 px | 1.15 |
 | Page title | 52 px | |
 | Title of a card, name of a game | 30 to 34 px | |
 | Text for the teacher at the panel | 28 to 30 px | |
@@ -95,7 +96,7 @@ A text goes down one step when it does not fit, never two. Titles are plain phra
 2. **Play:** title and progress on top, the scene, the questions, the controls at the bottom edge.
 3. **Result:** who reached what, then what to discuss again.
 
-Teams: two teams each have one half, three or four each have a column. The scene takes 42 percent of the height with two teams and 32 percent with more. A team is a colour, a shape and a name together. Every team answers its own question, so nobody waits.
+Teams: two teams each have one half, three or four each have a column. The scene takes 42 percent of the height with two teams, 32 percent with three, and 28 percent with four, so the longest question stays on the board. A team is a colour, a shape and a name together. Every team answers its own question, so nobody waits.
 
 Everything inside `.play` is in `em`. One rule on `.play` scales it. shadcn components use `rem`, so on the board use our own `Press` buttons, not shadcn's.
 

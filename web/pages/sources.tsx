@@ -19,14 +19,14 @@ export default function Sources() {
   const all = data.items.flatMap((s) => s.items), n = (k: Source['fit']) => all.filter((x) => x.fit === k).length, find = q.trim().toLowerCase()
   const shown = data.items.map((s) => ({ ...s, items: s.items.filter((x) => !find || x.title.toLowerCase().includes(find)) })).filter((s) => s.items.length)
   return (
-    <div className="min-h-dvh bg-background px-12 py-10 text-foreground">
+    <div className="flex h-dvh flex-col overflow-hidden bg-background px-12 py-10 text-foreground">
       <p><Link to="/" className="inline-flex items-center gap-3 font-display text-[1.5rem] font-bold no-underline"><Icon name="return" size="2rem" />Katalog</Link></p>
       <h1 className="mt-6 font-display text-[2.75rem] leading-none font-extrabold">Sumber</h1>
       <p className="mt-4 max-w-[60rem] text-[1.75rem] leading-snug text-muted-foreground">Kami mendata {all.length} judul dari {data.items.length} situs. Untuk {n('same')} judul, topik dan cara bermainnya serupa. Untuk {n('topic')} judul, topiknya sama tetapi cara bermainnya berbeda. Ada {n('none')} judul yang tidak kami ambil.</p>
       <p className="mt-4 max-w-[60rem] text-[1.75rem] leading-snug text-muted-foreground">Kami mencocokkan dari judul dan keterangan di katalog tiap situs, tanpa membuka permainannya. Isi, kode, dan gambar di sini buatan sendiri.</p>
       <div className="mt-8"><SearchField value={q} onChange={setQ} label="Cari judul" /></div>
       {shown.length === 0 && <p className="mt-8 text-[1.75rem] text-muted-foreground">Judul itu tidak ada. Coba kata lain.</p>}
-      <div className="mt-8">
+      <div className="mt-8 min-h-0 flex-1 overflow-y-auto pb-4">
         <TopicList {...(find && shown[0] ? { first: shown[0].site } : {})} rows={shown.map((s) => ({
           id: s.site, title: s.site, line: `${s.items.length} judul`,
           content: (

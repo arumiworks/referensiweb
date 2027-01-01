@@ -100,7 +100,8 @@
   .play .four .compact .t-question, .play .four .compact .t-question.long { font-size: 1.15em; }
   .play .four .compact .t-answer { font-size: 1.15em; }
   .play .four .compact .key { min-height: 3.7em; }
-  .play .four .pad-side > .ask > [role='img'] { height: 100%; max-height: none; width: 100%; }
+  .play .four .pad-side { padding-left: 0.35em; }
+  .play .four .pad-side > .ask > [role='img'] { height: 92%; max-height: none; width: 92%; justify-self: center; align-self: center; }
   .play .t-answer { font-size: 1.75em; line-height: 1.15; font-weight: 700; }
   .play .compact .t-answer { font-size: 1.35em; }
   .play .t-small { font-size: 0.95em; }

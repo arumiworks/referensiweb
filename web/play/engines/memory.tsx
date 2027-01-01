@@ -35,8 +35,8 @@ export default function Memory({ ifp, teams, setStatus, finish }: PlayProps) {
         {deck.map((c, i) => {
           const done = owner[c.pair], up = open.includes(i) || done !== undefined
           return (
-            <MotionPress key={i} onPress={() => tap(i)} disabled={up} aria-label={up ? c.text : `Kartu ${i + 1} tertutup`} animate={{ rotateY: up ? 0 : 180 }} transition={{ duration: 0.32 }} className={cn('relative grid min-h-0 place-items-center overflow-hidden border-2 p-[0.6em] text-center', up ? 'bg-surface' : 'bg-ink', done !== undefined ? 'border-line' : 'border-ink')}>
-              {up ? <span className={cn('wrap-anywhere', c.big ? 't-answer text-[1.5em]' : 'text-[1.1em] leading-snug')}>{c.text}</span> : <span className="text-[2em] font-semibold text-on-ink" style={{ transform: 'scaleX(-1)' }}>{i + 1}</span>}
+            <MotionPress key={i} onPress={() => tap(i)} disabled={up} aria-label={up ? c.text : `Kartu ${i + 1} tertutup`} animate={{ rotateY: up ? 0 : 180 }} transition={{ duration: 0.32 }} className={cn('relative grid min-h-0 place-items-center overflow-hidden rounded-[1em] border-[0.18em] p-[0.6em] text-center shadow-[0_0.2em_0_var(--color-border)]', up ? 'border-[#fff7ea] bg-card' : 'border-[#0b5f5c] bg-[#007d79]', done !== undefined && 'opacity-80')}>
+              {up ? <span className={cn('wrap-anywhere', c.big ? 't-answer text-[1.5em]' : 'text-[1.1em] leading-snug')}>{c.text}</span> : <span className="size-[2.4em] bg-[#fff7ea]" style={{ transform: 'scaleX(-1) rotate(45deg)' }} aria-hidden="true" />}
               {done !== undefined && teams > 1 && <TeamShape team={done} className="absolute top-[0.4em] right-[0.4em] size-[1.1em]" />}
             </MotionPress>
           )

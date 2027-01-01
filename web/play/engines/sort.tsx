@@ -35,22 +35,22 @@ export default function Sort({ ifp, setStatus, finish }: PlayProps) {
   }
   const dragEnd = (card: number, x: number, y: number) => { const b = bins.current.findIndex((e) => { const r = e?.getBoundingClientRect(); return r && x >= r.left && x <= r.right && y >= r.top && y <= r.bottom }); if (b >= 0) drop(card, b) }
   return (
-    <div className="grid h-full min-h-0 grid-rows-[minmax(0,1fr)_minmax(0,1.2fr)] gap-[1em] max-sm:grid-rows-[auto_minmax(0,1fr)] p-[1.2em]">
-      <div className="flex min-h-0 flex-wrap content-center justify-center gap-[0.6em]" role="group" aria-label="Kartu yang belum dipilah">
+    <div className="grid h-full min-h-0 grid-rows-[minmax(0,1.2fr)_minmax(0,1fr)] gap-[1em] p-[1.2em]">
+      <div className="grid min-h-0 auto-rows-fr gap-[0.7em]" style={{ gridTemplateColumns: `repeat(${names.length > 3 ? Math.ceil(names.length / 2) : names.length}, minmax(0, 1fr))` }}>
+        {names.map((g, b) => (
+          <section key={g} ref={(e) => { bins.current[b] = e }} className={cn('flex min-h-0 flex-col rounded-[1.2em] border-[0.2em] bg-[#e7c48a]', bad?.bin === b ? 'border-error' : picked !== null ? 'border-[#8a5a2b]' : 'border-[#c49a62]')}>
+            <Press onPress={() => picked !== null && drop(picked, b)} className="t-answer min-h-[2.8em] shrink-0 px-[0.5em] font-display font-bold" aria-label={`Letakkan di ${g}`}>{g}</Press>
+            <Tap onPress={() => picked !== null && drop(picked, b)} className="flex min-h-0 flex-1 flex-wrap content-start gap-[0.4em] overflow-y-auto p-[0.6em]">{placed.filter((i) => cards[i]!.g === b).map((i) => <motion.span key={i} initial={{ scale: 0.6 }} animate={{ scale: 1 }} className="rounded-[0.6em] bg-[#fff7ea] px-[0.6em] py-[0.25em] text-[1.05em] font-medium">{cards[i]!.text}</motion.span>)}</Tap>
+          </section>
+        ))}
+      </div>
+      <div className="flex min-h-0 flex-wrap content-center justify-center gap-[0.6em] rounded-[1.1em] bg-[#f3e2c4] p-[0.6em]" role="group" aria-label="Kartu yang belum dipilah">
         {cards.map((c, i) => !placed.includes(i) && (
           <MotionPress key={`${n}-${c.text}`} drag dragSnapToOrigin dragMomentum={false} dragElastic={1} whileDrag={{ scale: 1.08, zIndex: 20 }}
             onDragEnd={(e: MouseEvent | TouchEvent | PointerEvent) => { const p = 'changedTouches' in e ? (e as TouchEvent).changedTouches[0]! : (e as PointerEvent); dragEnd(i, p.clientX, p.clientY) }}
             onPress={() => setPicked(picked === i ? null : i)} onKeyDown={(e: KeyboardEvent) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setPicked(i) } }}
             aria-pressed={picked === i} animate={bad?.card === i ? { rotate: [0, -4, 4, 0] } : { rotate: 0 }}
-            className={cn('t-answer relative min-h-[2.8em] max-sm:min-h-[2.4em] max-sm:px-[0.6em] max-sm:text-[0.95em]! touch-none border-2 bg-surface px-[1em] wrap-anywhere', bad?.card === i ? 'border-error text-error' : picked === i ? 'border-ink bg-ink text-on-ink' : 'border-line-strong')}>{c.text}</MotionPress>
-        ))}
-      </div>
-      <div className="grid min-h-0 auto-rows-fr gap-[0.7em]" style={{ gridTemplateColumns: `repeat(${names.length > 3 ? Math.ceil(names.length / 2) : names.length}, minmax(0, 1fr))` }}>
-        {names.map((g, b) => (
-          <section key={g} ref={(e) => { bins.current[b] = e }} className={cn('flex min-h-0 flex-col border-2 border-dashed bg-surface', bad?.bin === b ? 'border-error' : picked !== null ? 'border-ink' : 'border-line-strong')}>
-            <Press onPress={() => picked !== null && drop(picked, b)} className="t-answer min-h-[2.8em] shrink-0 border-b border-line px-[0.5em]" aria-label={`Letakkan di ${g}`}>{g}</Press>
-            <Tap onPress={() => picked !== null && drop(picked, b)} className="flex min-h-0 flex-1 flex-wrap content-start gap-[0.4em] overflow-y-auto p-[0.6em]">{placed.filter((i) => cards[i]!.g === b).map((i) => <motion.span key={i} initial={{ scale: 0.6 }} animate={{ scale: 1 }} className="bg-muted px-[0.6em] py-[0.25em] text-[1.05em] font-medium">{cards[i]!.text}</motion.span>)}</Tap>
-          </section>
+            className={cn('btn t-answer relative min-h-[2.8em] touch-none px-[1em] wrap-anywhere', bad?.card === i ? 'btn-wrong' : picked === i ? 'btn-main' : 'btn-quiet')}>{c.text}</MotionPress>
         ))}
       </div>
       <p className="sr-only" aria-live="polite">{bad ? 'Belum tepat, coba kelompok lain.' : ''}</p>

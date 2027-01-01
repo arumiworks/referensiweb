@@ -18,11 +18,11 @@ export default function Cards({ ifp, setStatus, finish }: PlayProps) {
   return (
     <div className="relative flex h-full min-h-0 flex-col gap-[0.8em] p-[1.2em]">
       <div className="grid min-h-0 flex-1 auto-rows-fr grid-cols-2 gap-[0.7em] lg:grid-cols-4" role="group" aria-label="Kartu">
-        {items.map((t) => <MotionPress layoutId={`card-${t.i}`} key={t.i} onPress={() => show(t.i)} className={cn('t-answer grid min-h-0 place-items-center border-2 bg-surface p-[0.6em] text-center text-[1.6em] wrap-anywhere', seen.includes(t.i) ? 'border-line text-muted-foreground' : 'border-ink')}>{t.term}</MotionPress>)}
+        {items.map((t) => <MotionPress layoutId={`card-${t.i}`} key={t.i} onPress={() => show(t.i)} className={cn('btn btn-quiet t-answer grid min-h-0 place-items-center rounded-[1em] p-[0.6em] text-center text-[1.6em] wrap-anywhere', seen.includes(t.i) && 'opacity-70')}>{t.term}</MotionPress>)}
       </div>
       <div className="flex flex-wrap items-center justify-center gap-[0.6em]">
-        {pages > 1 && Array.from({ length: pages }, (_, i) => <Press key={i} aria-pressed={page === i} aria-label={`Halaman ${i + 1}`} onPress={() => setPage(i)} className={cn('tnum min-h-[3em] min-w-[3em] border font-medium', page === i ? 'border-ink bg-ink text-on-ink' : 'border-line-strong bg-surface')}>{i + 1}</Press>)}
-        {seen.length === ifp.terms.length && <Press onPress={() => finish({ summary: `${ifp.terms.length} kartu sudah dibahas.` })} className="min-h-[3em] bg-action hover:bg-action-hover px-[1.4em] font-medium text-white">Selesai membahas</Press>}
+        {pages > 1 && Array.from({ length: pages }, (_, i) => <Press key={i} aria-pressed={page === i} aria-label={`Halaman ${i + 1}`} onPress={() => setPage(i)} className={cn('btn tnum min-h-[3em] min-w-[3em] font-bold', page === i ? 'btn-main' : 'btn-quiet')}>{i + 1}</Press>)}
+        {seen.length === ifp.terms.length && <Press onPress={() => finish({ summary: `${ifp.terms.length} kartu sudah dibahas.` })} className="btn btn-main min-h-[3em] px-[1.4em] font-bold">Selesai membahas</Press>}
       </div>
       <AnimatePresence>
         {open !== null && (

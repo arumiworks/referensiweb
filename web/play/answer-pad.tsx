@@ -1,6 +1,6 @@
-import Checkmark from '@carbon/icons-react/es/Checkmark'
-import Close from '@carbon/icons-react/es/Close'
 import { motion } from 'motion/react'
+import { Icon } from '../components/icon.tsx'
+import { Confetti } from './confetti.tsx'
 import { useEffect, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import type { Question } from '../../shared/questions.ts'
@@ -33,13 +33,14 @@ export function AnswerButton({ label, mark, look = 'idle', onPress, disabled, cl
     <MotionPress onPress={() => onPress?.()} disabled={disabled} whileTap={{ scale: 0.97 }}
       animate={look === 'wrong' ? { x: [0, -8, 8, -5, 5, 0] } : { x: 0 }}
       className={cn(
-        'key t-answer flex w-full items-center gap-[0.7em] border-2 border-line-strong bg-surface px-[0.9em] py-[0.5em] text-left transition-colors duration-150',
-        look === 'right' && 'border-correct bg-correct text-white',
-        look === 'wrong' && 'border-error bg-error-soft text-error line-through decoration-2',
-        look === 'dim' && 'border-line text-muted-foreground', className,
+        'btn key t-answer flex w-full items-center gap-[0.7em] px-[0.9em] py-[0.5em] text-left',
+        look === 'idle' && 'btn-answer',
+        look === 'right' && 'btn-right',
+        look === 'wrong' && 'btn-wrong',
+        look === 'dim' && 'btn-dim', className,
       )}
     >
-      {look === 'right' ? <Checkmark size="1.4em" className="shrink-0" /> : look === 'wrong' ? <Close size="1.4em" className="shrink-0" /> : mark && <span className="t-small w-[1.4em] shrink-0 text-center text-muted-foreground">{mark}</span>}
+      {look === 'right' ? <Icon name="right" size="1.4em" className="shrink-0" /> : look === 'wrong' ? <Icon name="wrong" size="1.4em" className="shrink-0" /> : mark && <span className="t-small w-[1.4em] shrink-0 text-center text-muted-foreground">{mark}</span>}
       <span className="min-w-0 wrap-anywhere">{label}</span>
     </MotionPress>
   )
@@ -59,11 +60,12 @@ export function AnswerPad({ question, onDone, disabled, hidden = [], columns = 2
   }, [chosen, question])
   const look = (o: string): Look => chosen === null ? 'idle' : o === question.answer ? 'right' : o === chosen ? 'wrong' : 'dim'
   return (
-    <div className={cn('flex h-full min-h-0 w-full flex-col gap-[1em]', compact && 'compact gap-[0.7em]', compact && padOf(question))} style={{ '--n': columns === 2 ? question.options.length : 2 } as CSSProperties}>
-      <QuestionText question={question} className="min-h-0 flex-1 overflow-y-auto" />
-      <div className={cn('answers grid shrink-0 gap-[0.6em]', columns === 2 && 'sm:grid-cols-2')} role="group" aria-label="Pilihan jawaban">
+    <div className={cn('relative flex h-full min-h-0 w-full flex-col gap-[1em]', compact && 'compact gap-[0.7em]', compact && padOf(question))} style={{ '--n': columns === 2 ? question.options.length : 2 } as CSSProperties}>
+      <Confetti show={chosen === question.answer} />
+      <QuestionText question={question} className="min-h-0 flex-1 overflow-hidden" />
+      <div className={cn('answers grid shrink-0 gap-[0.6em]', columns === 2 && 'grid-cols-2')} role="group" aria-label="Pilihan jawaban">
         {question.options.map((o, i) => hidden.includes(o)
-          ? <div key={o} className="key hidden sm:block" />
+          ? <div key={o} className="key" />
           : <AnswerButton key={o} label={o} {...(compact ? {} : { mark: LETTERS[i]! })} look={look(o)} disabled={disabled || chosen !== null} onPress={() => setPicked({ for: question, option: o })} />)}
       </div>
       <p className="sr-only" aria-live="polite">{chosen === null ? '' : chosen === question.answer ? 'Jawaban tepat.' : `Jawaban yang tepat: ${question.answer}.`}</p>

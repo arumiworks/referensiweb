@@ -19,7 +19,7 @@ describe('the Pro icons', () => {
     const icons = { solid: { PlayIcon: shapesOf(svg) }, stroke: {} }, line = pack(icons)
     expect(unpack(`${line}\n`)).toEqual(icons)
     const load = proIcons(line).load as (id: string) => string | undefined
-    expect(load('\0#icons-solid')).toContain('export const PlayIcon = [["path"'); expect(load('\0#icons-stroke')).toBe("export * from '@hugeicons/core-free-icons'")
+    expect(load('\0icons-solid')).toContain('export const PlayIcon = [["path"'); expect(load('\0icons-stroke')).toBe("export * from '@hugeicons/core-free-icons'")
   })
-  it('needs no Pro icons', () => expect((proIcons('').load as (id: string) => string)('\0#icons-solid')).toMatch(/^export \* from/))
+  it('needs no Pro icons', () => expect((proIcons('').load as (id: string) => string)('\0icons-solid')).toMatch(/^export \* from/))
 })

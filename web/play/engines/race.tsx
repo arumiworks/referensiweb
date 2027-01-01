@@ -11,7 +11,7 @@ export default function Race(p: PlayProps) {
       summary={() => `${GOAL} lompatan sampai garis akhir.`}
       scene={(pos, last) => (
         <div className="ground absolute inset-0 grid" style={{ gridTemplateRows: `repeat(${pos.length}, 1fr)` }}>
-          <div className="absolute inset-y-0 right-[7%] w-[1.2em]" style={{ background: 'repeating-conic-gradient(#161616 0 25%, #fff 0 50%) 0 0 / 1.2em 1.2em' }} />
+          <div className="absolute inset-y-[8%] right-[3%] flex w-[2.4em] flex-col justify-between" aria-hidden="true">{Array.from({ length: 7 }, (_, i) => <span key={i} className="h-[1.5em] w-full" style={{ background: ['#c62f3b', '#1f63d6', '#e0a100', '#1b7f3b'][i % 4], clipPath: 'polygon(0 0,100% 50%,0 100%)' }} />)}</div>
           {pos.map((x, t) => (
             <div key={t} className="relative min-h-0 border-b border-dashed border-line-strong last:border-0">
               {Array.from({ length: GOAL }, (_, i) => <span key={i} className="absolute bottom-0 h-[15%] w-px bg-line-strong" style={{ left: `${8 + i * 10}%` }} />)}

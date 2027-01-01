@@ -58,14 +58,18 @@ export function Stage({ source, still, marks, picked, wrong, onPick, onState, ba
       try { built = await load(source) } catch { gl.dispose(); if (!gone) setState('none'); return }
       if (gone) { gl.dispose(); clean(built.group); return }
       const { scene, dispose } = light(gl, built, info.backdrop)
-      gl.setPixelRatio(Math.min(devicePixelRatio, 2))
+      gl.setPixelRatio(devicePixelRatio)
+      const lost = (e: Event) => { e.preventDefault(); if (!gone) setState('none') }
+      gl.domElement.addEventListener('webglcontextlost', lost)
       const cam = new PerspectiveCamera(36, 1, 0.1, 160), frame = framer(built, 36)
       const c = new OrbitControls(cam, gl.domElement); c.enableDamping = true; c.enablePan = false; c.minPolarAngle = 0.25; c.maxPolarAngle = 1.75
       const home = new Vector3(), top = new Vector3(0, 1, 0)
       let touched = false; c.addEventListener('start', () => { touched = true })
       const fit = () => { const w = el.clientWidth, h = el.clientHeight; if (!w || !h) return; gl.setSize(w, h); cam.aspect = w / h; const f = frame(cam.aspect); c.minDistance = f.far * 0.4; c.maxDistance = f.far * 1.5; if (!touched) { home.copy(f.position).sub(f.target); c.target.copy(f.target); cam.position.copy(f.position) } cam.updateProjectionMatrix() }
       gl.domElement.style.touchAction = 'none'; el.prepend(gl.domElement); fit()
-      const ro = new ResizeObserver(fit); ro.observe(el)
+      const ro = new ResizeObserver(() => { fit(); dirty = true }); ro.observe(el)
+      let dirty = true
+      c.addEventListener('change', () => { dirty = true })
       // A tap on the object itself works too. A drag does not count as a tap.
       const ray = new Raycaster(); let down: [number, number] | null = null
       gl.domElement.addEventListener('pointerdown', (e) => { down = [e.clientX, e.clientY] })
@@ -73,15 +77,19 @@ export function Stage({ source, still, marks, picked, wrong, onPick, onState, ba
       const v = new Vector3(), t0 = performance.now(); let clock = 0, last = t0
       gl.setAnimationLoop((now) => {
         const dt = Math.min(0.1, (now - last) / 1000); last = now
-        if (!live.current.still) { clock += dt; built.update?.(clock) }
+        const moving = !live.current.still
+        if (moving) { clock += dt; built.update?.(clock); dirty = true }
         // Sways instead of spinning, so a cutaway always shows its open side.
-        if (!touched && !live.current.still && !bare) cam.position.copy(home).applyAxisAngle(top, 0.32 * Math.sin(clock * 0.4)).add(c.target)
-        c.update(); gl.render(scene, cam)
+        if (!touched && moving && !bare) { cam.position.copy(home).applyAxisAngle(top, 0.32 * Math.sin(clock * 0.4)).add(c.target); dirty = true }
+        if (c.update()) dirty = true
+        if (!dirty) return
+        dirty = false
+        gl.render(scene, cam)
         const w = el.clientWidth, h = el.clientHeight
         for (const [id, o] of Object.entries(built.at)) { const d = dots.current[id]; if (!d) continue; o.getWorldPosition(v).project(cam); const half = d.offsetWidth / 2 + 4, x = ((v.x + 1) / 2) * w; d.style.transform = `translate(${Math.min(w - half, Math.max(half, x)) - half + 4}px, ${Math.max(4, ((1 - v.y) / 2) * h - d.offsetHeight - 14)}px)` }
       })
       setState('ready')
-      stop = () => { gl.setAnimationLoop(null); ro.disconnect(); c.dispose(); dispose(); clean(built.group); gl.dispose(); gl.domElement.remove() }
+      stop = () => { gl.setAnimationLoop(null); ro.disconnect(); c.dispose(); dispose(); clean(built.group); gl.domElement.removeEventListener('webglcontextlost', lost); gl.dispose(); gl.domElement.remove() }
     })()
     return () => { gone = true; stop() }
   }, [key, bare])

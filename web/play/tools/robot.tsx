@@ -1,7 +1,5 @@
-import ArrowUp from '@carbon/icons-react/es/ArrowUp'
-import RotateClockwise from '@carbon/icons-react/es/RotateClockwise'
-import RotateCounterclockwise from '@carbon/icons-react/es/RotateCounterclockwise'
 import { motion } from 'motion/react'
+import { Icon } from '../../components/icon.tsx'
 import { useEffect, useState } from 'react'
 import { cn } from '../../lib/cn.ts'
 import { useAfter } from '../hooks.ts'
@@ -21,7 +19,7 @@ const DIR = [[1, 0], [0, 1], [-1, 0], [0, -1]] as const
 export const expand = (p: Cmd[]) => p.flatMap((c, i) => (c === 'x2' ? (i > 0 && p[i - 1] !== 'x2' ? [{ c: p[i - 1]!, i }] : []) : [{ c, i }]))
 export function find(level: string[], ch: string): { x: number; y: number } { for (let y = 0; y < level.length; y++) { const x = level[y]!.indexOf(ch); if (x >= 0) return { x, y } } return { x: 0, y: 0 } }
 const NAME: Record<Cmd, string> = { F: 'Maju', L: 'Belok kiri', R: 'Belok kanan', x2: 'Ulangi sekali' }
-const sign = (c: Cmd) => (c === 'F' ? <ArrowUp size="1.4em" /> : c === 'L' ? <RotateCounterclockwise size="1.4em" /> : c === 'R' ? <RotateClockwise size="1.4em" /> : <b>×2</b>)
+const sign = (c: Cmd) => (c === 'F' ? <Icon name="forward" size="1.4em" /> : c === 'L' ? <Icon name="turnLeft" size="1.4em" /> : c === 'R' ? <Icon name="turnRight" size="1.4em" /> : <b>×2</b>)
 export default function Robot({ setStatus, finish }: PlayProps) {
   const after = useAfter()
   const [n, setN] = useState(0)

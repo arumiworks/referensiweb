@@ -114,34 +114,41 @@
   .cds--breadcrumb { display: flex; flex-wrap: wrap; }
   .page { padding-block: 2rem 5rem; margin-top: 3rem; }
 
-  /* The play screen. Everything inside is sized in em, so one rule scales it from phone to 86 inch panel. */
+  /* The play page is a 16 by 9 board. A window that is not 16 by 9 gets a margin, not a phone layout. */
+  .play-stage { width: 100vw; height: 100dvh; display: grid; place-items: center; background: #2b1d1a; }
   .play {
-    font-size: clamp(15px, min(1.25vw, 2.2vh), 40px);
-    height: 100dvh; display: grid; grid-template: auto minmax(0, 1fr) auto / minmax(0, 1fr);
+    --board: min(100vw, calc(100dvh * 16 / 9));
+    width: var(--board); height: calc(var(--board) * 9 / 16);
+    font-size: calc(var(--board) * 24 / 1920);
+    display: grid; grid-template: minmax(0, 1fr) auto / minmax(0, 1fr);
     user-select: none; -webkit-user-select: none; overscroll-behavior: none;
     /* Two fingers on the board are two pupils, never a pinch. See web/play/press.tsx. */
-    touch-action: none; background: var(--color-muted);
+    touch-action: none; background: var(--color-background); color: var(--color-foreground);
+    font-family: var(--font-sans);
   }
-  /* Warmer and larger for the youngest, calm for teenagers. See visuals/MASTER.md. */
-  .play[data-band='early'] { background: #fff3d6; font-size: clamp(16px, min(1.35vw, 2.35vh), 43px); }
-  .play[data-band='middle'] { background: #eaf4ff; }
-  .play :focus-visible { outline: 2px solid var(--cds-focus); outline-offset: 2px; }
-  .play .t-question { font-size: 2em; line-height: 1.25; text-wrap: balance; }
-  .play .t-question.long { font-size: 1.55em; }
-  .play .compact .t-question { font-size: 1.6em; }
-  .play .compact .t-question.long { font-size: 1.3em; }
-  .play .t-answer { font-size: 1.35em; line-height: 1.2; font-weight: 500; }
+  .play[data-band='early'] { font-size: calc(var(--board) * 26 / 1920); }
+  .play :focus-visible { outline: 4px solid var(--color-ring); outline-offset: 2px; }
+  .play .t-question { font-size: 2.45em; line-height: 1.2; text-wrap: balance; font-weight: 700; }
+  .play .t-question.long { font-size: 1.95em; }
+  .play .compact .t-question { font-size: 1.7em; }
+  .play .compact .t-question.long { font-size: 1.4em; }
+  .play .t-answer { font-size: 1.75em; line-height: 1.15; font-weight: 700; }
+  .play .compact .t-answer { font-size: 1.35em; }
   .play .t-small { font-size: 0.95em; }
-  .play .key { min-height: 3.6em; }
-  /* Lets every track shrink, so a long word never pushes the board off a narrow screen. */
+  .play .key { min-height: 5.3em; }
+  .play .compact .key { min-height: 3.7em; }
   .play :where(.grid, .flex) > * { min-width: 0; }
   .tnum { font-variant-numeric: tabular-nums; }
-  @media (max-width: 640px) {
-    .play .t-question { font-size: 1.5em; }
-    .play .t-question.long { font-size: 1.25em; }
-    .play .t-answer { font-size: 1.1em; }
-    .play .compact .t-question, .play .compact .t-question.long { font-size: 1.15em; }
-  }
+  .play .btn { border-radius: 1em; font-family: var(--font-display); transition: transform 0s, box-shadow 0s; }
+  .play .btn:active:not(:disabled) { transform: translateY(0.25em); }
+  .play .btn-main { background: var(--color-primary); color: #fff; box-shadow: 0 0.33em 0 var(--color-primary-edge); }
+  .play .btn-main:active:not(:disabled) { box-shadow: 0 0.08em 0 var(--color-primary-edge); }
+  .play .btn-quiet, .play .btn-answer { background: #fff; color: var(--color-foreground); border: 0.12em solid var(--color-input); box-shadow: 0 0.33em 0 var(--color-border); }
+  .play .btn-quiet:active:not(:disabled), .play .btn-answer:active:not(:disabled) { box-shadow: 0 0.08em 0 var(--color-border); }
+  .play .btn-answer { font-family: var(--font-sans); font-weight: 700; }
+  .play .btn-right { background: var(--color-correct); color: #fff; box-shadow: 0 0.33em 0 var(--color-correct-edge); }
+  .play .btn-wrong { background: var(--color-error-soft); color: var(--color-error-ink); border: 0.12em solid var(--color-error); box-shadow: 0 0.33em 0 var(--color-error); }
+  .play .btn-dim { background: #fff; color: var(--color-muted-foreground); border: 0.12em solid var(--color-input); opacity: 0.45; box-shadow: 0 0.33em 0 var(--color-border); }
 }
 
 [data-motion='off'] :is(*, *::before, *::after) { animation: none !important; transition: none !important; }
@@ -150,16 +157,18 @@
 }
 
 /* Sky and grass behind the races, not for teenagers. Outside the layers, so it wins over the plain colours. */
-.play:not([data-band='teen']) .scenery { background: #cfe8ff; }
-.play:not([data-band='teen']) .ground { background: #a9d98a; }
+.play .scenery { background: var(--color-tint-soal); }
+.play[data-kind='jelajah'] .scenery { background: var(--color-tint-jelajah); }
+.play[data-kind='istilah'] .scenery { background: var(--color-tint-istilah); }
+.play[data-kind='kata'] .scenery { background: var(--color-tint-kata); }
+.play[data-kind='susun'] .scenery { background: var(--color-tint-susun); }
+.play .ground { background: #7ac74f; }
+.play .ground-deep { background: #5fae3b; }
 
 /* Picture questions on a team board. A wide board is low, so the picture may not stand on top of two rows of answers. Outside the layers for the same reason. */
-@media (width >= 64rem) {
-  .pad-side { display: grid; grid-template: minmax(0, 1fr) auto / minmax(0, 2fr) minmax(0, 3fr); }
-  .pad-side > .ask { display: contents; }
-  .pad-side > .ask > [role='img'] { grid-area: 1 / 1 / span 2; width: 100%; height: 100%; max-height: none; }
-  .pad-side > .ask > .t-question { grid-area: 1 / 2; align-self: center; text-align: center; }
-  .pad-side > .answers { grid-area: 2 / 2; }
-  .pad-row > .answers { grid-template-columns: repeat(var(--n), minmax(0, 1fr)); }
-}
-@media (width < 40rem) { .compact .count { font-size: 1.5em; } }
+.play .pad-side { display: grid; grid-template: minmax(0, 1fr) auto / minmax(0, 2fr) minmax(0, 3fr); }
+.play .pad-side > .ask { display: contents; }
+.play .pad-side > .ask > [role='img'] { grid-area: 1 / 1 / span 2; width: 100%; height: 100%; max-height: none; }
+.play .pad-side > .ask > .t-question { grid-area: 1 / 2; align-self: center; text-align: center; }
+.play .pad-side > .answers { grid-area: 2 / 2; }
+.play .pad-row > .answers { grid-template-columns: repeat(var(--n), minmax(0, 1fr)); }

@@ -97,8 +97,9 @@ export function proIcons(line = process.env.HUGEICONS_PRO || (existsSync(LINE) ?
   }
   return {
     name: 'icons-pro',
-    resolveId: (id) => (/^#icons-(solid|stroke)$/.test(id) ? `\0${id}` : undefined),
-    load: (id) => (id.startsWith('\0#icons-') ? sourceOf(id.slice(8) as Style) : undefined),
+    // The resolved id must not contain #, or the browser treats the rest as a URL fragment and the module never loads.
+    resolveId: (id) => (/^#icons-(solid|stroke)$/.test(id) ? `\0icons-${id.slice(7)}` : undefined),
+    load: (id) => (id.startsWith('\0icons-') ? sourceOf(id.slice(7) as Style) : undefined),
     buildStart() { this.info(icons ? `Hugeicons Pro, ${Object.values(icons).reduce((n, set) => n + Object.keys(set).length, 0)} icons` : 'No HUGEICONS_PRO, free icons unless the Pro package is installed') },
   }
 }

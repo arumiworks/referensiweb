@@ -16,6 +16,6 @@ export const SHAPES = [
 export const TeamShape = ({ team, className, color }: { team: number; className?: string; color?: string }) =>
   <svg viewBox="0 0 24 24" className={cn('size-[1.2em] shrink-0', className)} fill={color ?? TEAMS[team]!.color} aria-hidden="true">{SHAPES[team]}</svg>
 export const TeamName = ({ team, score, active }: { team: number; score?: number | string; active?: boolean }) =>
-  <span className={cn('inline-flex items-center gap-[0.5em] px-[0.7em] py-[0.35em] font-medium', active ? cn(TEAMS[team]!.bg, 'text-white') : 'bg-surface')}>
-    <TeamShape team={team} {...(active ? { color: '#fff' } : {})} />{TEAMS[team]!.name}{score !== undefined && <b className="tnum pl-[0.3em] font-semibold">{score}</b>}
+  <span className={cn('flex min-h-[2.6em] w-full items-center gap-[0.5em] rounded-full px-[0.8em] font-display font-bold text-white', TEAMS[team]!.bg, active && 'ring-4 ring-white/70')}>
+    <TeamShape team={team} color="#fff" />{TEAMS[team]!.name}{score !== undefined && <b className="tnum ml-auto font-extrabold">{score}</b>}
   </span>

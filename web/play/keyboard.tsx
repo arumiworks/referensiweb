@@ -1,5 +1,5 @@
-import Erase from '@carbon/icons-react/es/Erase'
 import { useEffect, useRef } from 'react'
+import { Icon } from '../components/icon.tsx'
 import { cn } from '../lib/cn.ts'
 import { ROWS } from './words.ts'
 import { Press } from './press.tsx'
@@ -20,7 +20,7 @@ export function Keyboard({ onKey, onDelete, onEnter, enter, marks = {} }: { onKe
         <div key={row} className="flex justify-center gap-[0.35em]">
           {i === 2 && onEnter && <Press onPress={onEnter} className={cn(base, 'flex-[1.9] border-action bg-action hover:bg-action-hover text-white')}>{enter ?? 'Periksa'}</Press>}
           {[...row].map((c) => <Press key={c} onPress={() => onKey(c)} className={cn(base, 'max-w-[4em] flex-1', marks[c] === 2 && 'border-correct bg-correct text-white', marks[c] === 1 && 'border-2 border-dashed border-ink', marks[c] === 0 && 'border-line bg-line text-muted-foreground')}>{c}</Press>)}
-          {i === 2 && <Press onPress={onDelete} aria-label="Hapus huruf" className={cn(base, 'flex-[1.4]')}><Erase size="1.3em" /></Press>}
+          {i === 2 && <Press onPress={onDelete} aria-label="Hapus huruf" className={cn(base, 'flex-[1.4]')}><Icon name="erase" size="1.3em" /></Press>}
         </div>
       ))}
     </div>

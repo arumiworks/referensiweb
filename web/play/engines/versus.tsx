@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 import { cn } from '../../lib/cn.ts'
 import { AnswerPad } from '../answer-pad.tsx'
+import { Confetti } from '../confetti.tsx'
 import { useMaker, useMissed } from '../hooks.ts'
 import { TEAMS, TeamName } from '../teams.tsx'
 import type { PlayProps } from '../types.ts'
@@ -35,14 +36,16 @@ export function Versus({ ifp, teams, setStatus, finish, goal, step, scene, summa
     if (w !== null) { over.current = true; setTimeout(() => finish({ winners: [w], summary: summary(pos.current, w), review: missed.list() }), 1100); return }
     setQs((x) => x.map((q, i) => (i === t ? next() : q)))
   }
+  const sceneShare = teams === 2 ? '42%' : '32%'
   return (
-    <div className="grid h-full grid-rows-[minmax(0,0.8fr)_minmax(0,1fr)] max-sm:grid-rows-[minmax(0,0.4fr)_minmax(0,1fr)]">
-      <div className="relative min-h-0 scenery overflow-hidden border-b border-line bg-surface">{scene(shown, last)}</div>
+    <div className="relative grid h-full" style={{ gridTemplateRows: `${sceneShare} minmax(0, 1fr)` }}>
+      <Confetti show={Boolean(last?.right)} />
+      <div className="relative min-h-0 scenery overflow-hidden">{scene(shown, last)}</div>
       <div className={cn('grid min-h-0', teams === 2 ? 'grid-cols-2' : teams === 3 ? 'grid-cols-3' : 'grid-cols-4')}>
         {qs.map((q, t) => (
-          <section key={t} aria-label={TEAMS[t]!.name} className={cn('flex min-h-0 min-w-0 flex-col gap-[0.6em] border-t-[0.35em] p-[0.8em]', TEAMS[t]!.border, t > 0 && 'border-l border-l-line', teams > 2 && 'text-[0.78em]')}>
-            <div className="t-small"><TeamName team={t} score={shown[t]!} /></div>
-            <div className="min-h-0 flex-1"><AnswerPad question={q} onDone={(r) => done(t, r)} compact columns={teams > 2 ? 1 : 2} /></div>
+          <section key={t} aria-label={TEAMS[t]!.name} className={cn('flex min-h-0 min-w-0 flex-col gap-[0.35em] px-[0.7em] py-[0.45em]', t > 0 && 'border-l border-border', teams > 2 && 'text-[0.86em]')}>
+            <TeamName team={t} score={shown[t]!} />
+            <div className="min-h-0 flex-1 overflow-hidden"><AnswerPad question={q} onDone={(r) => done(t, r)} compact columns={teams > 2 ? 1 : 2} /></div>
           </section>
         ))}
       </div>

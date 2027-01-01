@@ -15,8 +15,8 @@ export default function Race(p: PlayProps) {
           {pos.map((x, t) => (
             <div key={t} className="relative min-h-0 border-b border-dashed border-line-strong last:border-0">
               {Array.from({ length: GOAL }, (_, i) => <span key={i} className="absolute bottom-0 h-[15%] w-px bg-line-strong" style={{ left: `${8 + i * 10}%` }} />)}
-              <motion.div className="absolute bottom-[4%] h-[88%]" animate={{ left: `${3 + x * 10.4}%` }} transition={{ duration: 0.55, ease: 'easeOut' }}>
-                <motion.div key={last?.team === t ? last.id : 0} className="h-full" animate={last?.team === t ? (last.right ? { y: ['0%', '-22%', '0%'] } : { rotate: [0, -8, 8, 0] }) : {}} transition={{ duration: 0.55 }}><Player team={t} sack className="h-full" /></motion.div>
+              <motion.div className="absolute bottom-[2%] h-[96%] w-[5.2em]" animate={{ left: `${3 + x * 10.4}%` }} transition={{ duration: 0.55, ease: 'easeOut' }}>
+                <motion.div key={last?.team === t ? last.id : 0} className="h-full" animate={last?.team === t ? (last.right ? { y: ['0%', '-22%', '0%'] } : { rotate: [0, -8, 8, 0] }) : {}} transition={{ duration: 0.55 }}><Player team={t} sack className="h-full w-full" /></motion.div>
               </motion.div>
             </div>
           ))}

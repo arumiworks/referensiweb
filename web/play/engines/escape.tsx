@@ -75,9 +75,9 @@ export default function Escape({ ifp, teams, setStatus, finish }: PlayProps) {
       ) : (
         <div className={cn('grid min-h-0', teams === 2 ? 'grid-cols-2' : teams === 3 ? 'grid-cols-3' : 'grid-cols-4')}>
           {qs.map((q, t) => (
-            <section key={t} aria-label={TEAMS[t]!.name} className={cn('flex min-h-0 min-w-0 flex-col gap-[0.35em] px-[0.7em] py-[0.45em]', t > 0 && 'border-l border-border', teams > 2 && 'text-[0.86em]')}>
+            <section key={t} aria-label={TEAMS[t]!.name} className={cn('flex min-h-0 min-w-0 flex-col gap-[0.3em] px-[0.5em] py-[0.35em]', t > 0 && 'border-l border-border', teams === 4 && 'four')}>
               <TeamName team={t} score={locksOf(teams)[t]!.filter((l) => open[l]).length} />
-              <div className="min-h-0 flex-1 overflow-hidden"><AnswerPad question={q} onDone={(r) => done(t, r)} compact columns={teams > 2 ? 1 : 2} /></div>
+              <div className="min-h-0 flex-1 overflow-hidden"><AnswerPad question={q} onDone={(r) => done(t, r)} compact columns={teams > 2 ? 1 : 2} side /></div>
             </section>
           ))}
         </div>

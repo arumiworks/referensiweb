@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { shuffle } from '../../../shared/questions.ts'
 import { cn } from '../../lib/cn.ts'
 import { useAfter } from '../hooks.ts'
+import { TeamName } from '../teams.tsx'
 import type { PlayProps } from '../types.ts'
 import { MotionPress, Press, Tap } from '../press.tsx'
 
@@ -71,7 +72,7 @@ function SortRace({ ifp, setStatus, finish }: PlayProps) {
   const [placed, setPlaced] = useState<[number[], number[]]>([[], []])
   const [picked, setPicked] = useState<[number | null, number | null]>([null, null])
   const over = useRef(false)
-  useEffect(() => setStatus(`${placed[0].length} dan ${placed[1].length} dari ${pack.cards.length}`), [placed, pack, setStatus])
+  useEffect(() => setStatus(`Tim Lingkaran ${placed[0].length}, Tim Kotak ${placed[1].length}, dari ${pack.cards.length} kartu`), [placed, pack, setStatus])
   const drop = (team: 0 | 1, card: number, bin: number) => {
     if (over.current || placed[team].includes(card)) return
     if (pack.cards[card]!.g !== bin) return
@@ -82,17 +83,18 @@ function SortRace({ ifp, setStatus, finish }: PlayProps) {
   return (
     <div className="grid h-full min-h-0 grid-cols-2">
       {([0, 1] as const).map((team) => (
-        <section key={team} aria-label={team === 0 ? 'Tim Lingkaran' : 'Tim Kotak'} className={cn('grid min-h-0 grid-rows-[minmax(0,1.1fr)_minmax(0,1fr)] gap-[0.5em] p-[0.6em]', team === 1 && 'border-l border-border')}>
-          <div className="grid min-h-0 grid-cols-2 gap-[0.4em]">
+        <section key={team} aria-label={team === 0 ? 'Tim Lingkaran' : 'Tim Kotak'} className={cn('grid min-h-0 grid-rows-[auto_minmax(0,1.15fr)_minmax(0,1fr)] gap-[0.5em] p-[0.6em]', team === 1 && 'border-l border-border')}>
+          <TeamName team={team} score={placed[team].length} />
+          <div className="grid min-h-0 grid-cols-2 gap-[0.45em]">
             {pack.names.map((g, b) => (
-              <Press key={g} onPress={() => picked[team] !== null && drop(team, picked[team]!, b)} className="flex min-h-0 flex-col rounded-[0.9em] border-[0.16em] border-[#c49a62] bg-[#e7c48a] p-[0.4em] text-left">
-                <b className="font-display">{g}</b>
-                <span className="text-[0.9em]">{placed[team].filter((i) => pack.cards[i]!.g === b).map((i) => pack.cards[i]!.text).join(', ')}</span>
+              <Press key={g} onPress={() => picked[team] !== null && drop(team, picked[team]!, b)} className="flex min-h-0 flex-col rounded-[0.9em] border-[0.16em] border-[#c49a62] bg-[#e7c48a] p-[0.5em] text-left">
+                <b className="font-display text-[1.25em]">{g}</b>
+                <span className="text-[1.15em]">{placed[team].filter((i) => pack.cards[i]!.g === b).map((i) => pack.cards[i]!.text).join(', ')}</span>
               </Press>
             ))}
           </div>
-          <div className="flex min-h-0 flex-wrap content-start gap-[0.35em] overflow-y-auto rounded-[0.9em] bg-[#f3e2c4] p-[0.4em]">
-            {pack.cards.map((c, i) => !placed[team].includes(i) && <Press key={c.text} aria-pressed={picked[team] === i} onPress={() => setPicked(picked.map((x, t) => (t === team ? i : x)) as [number | null, number | null])} className={cn('btn min-h-[2.6em] px-[0.6em]', picked[team] === i ? 'btn-main' : 'btn-quiet')}>{c.text}</Press>)}
+          <div className="flex min-h-0 flex-wrap content-center justify-center gap-[0.45em] overflow-y-auto rounded-[0.9em] bg-[#f3e2c4] p-[0.5em]">
+            {pack.cards.map((c, i) => !placed[team].includes(i) && <Press key={c.text} aria-pressed={picked[team] === i} onPress={() => setPicked(picked.map((x, t) => (t === team ? i : x)) as [number | null, number | null])} className={cn('btn t-answer min-h-[2.8em] px-[0.8em]', picked[team] === i ? 'btn-main' : 'btn-quiet')}>{c.text}</Press>)}
           </div>
         </section>
       ))}

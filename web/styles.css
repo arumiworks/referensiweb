@@ -97,11 +97,16 @@
   .play .t-question.long { font-size: 1.95em; }
   .play .compact .t-question { font-size: 1.7em; }
   .play .compact .t-question.long { font-size: 1.4em; }
+  .play .four .compact .t-question, .play .four .compact .t-question.long { font-size: 1.15em; }
+  .play .four .compact .t-answer { font-size: 1.15em; }
+  .play .four .compact .key { min-height: 3.7em; }
+  .play .four .pad-side > .ask > [role='img'] { height: 100%; max-height: none; width: 100%; }
   .play .t-answer { font-size: 1.75em; line-height: 1.15; font-weight: 700; }
   .play .compact .t-answer { font-size: 1.35em; }
   .play .t-small { font-size: 0.95em; }
   .play .key { min-height: 5.3em; }
   .play .compact .key { min-height: 3.7em; }
+  .play .compact .answers.grid-cols-2 .key { min-height: 3.7em; }
   .play :where(.grid, .flex) > * { min-width: 0; }
   .tnum { font-variant-numeric: tabular-nums; }
   .play .btn { border-radius: 1em; font-family: var(--font-display); transition: transform 0s, box-shadow 0s; }

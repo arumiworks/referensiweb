@@ -18,7 +18,8 @@ export default function Curriculum() {
       <aside aria-label="Mata pelajaran" className="sticky top-0 flex h-dvh w-96 shrink-0 flex-col border-r-[3px] border-border bg-card px-8 py-8">
         <Link to="/" className="font-display text-[2rem] font-extrabold no-underline">Pusat IFP</Link>
         <p className="mt-8 mb-3 text-[1.625rem] text-muted-foreground">Mata pelajaran</p>
-        <nav className="grid min-h-0 flex-1 content-start gap-3 overflow-y-auto">{subjects.map((s) => <button key={s.code} type="button" className={`min-h-16 rounded-xl border-[3px] px-5 text-left font-display text-[1.5rem] leading-tight font-bold ${s.code === chosen.code ? 'border-primary bg-primary text-primary-foreground' : 'border-transparent'}`} onClick={() => setParams({ mapel: s.code }, { replace: true })}>{s.name}</button>)}</nav>
+        <nav className="grid min-h-0 flex-1 content-start gap-2 overflow-y-auto pb-6">{subjects.map((s) => <button key={s.code} type="button" className={`min-h-16 rounded-xl border-[3px] px-5 text-left font-display text-[1.35rem] leading-tight font-bold ${s.code === chosen.code ? 'border-primary bg-primary text-primary-foreground' : 'border-transparent'}`} onClick={() => setParams({ mapel: s.code }, { replace: true })}>{s.name}</button>)}</nav>
+        <p className="pt-2 text-[1.25rem] leading-snug text-muted-foreground">Geser untuk mata pelajaran lain.</p>
         <div className="pt-6"><Button asChild><Link to="/"><Icon name="return" size="2rem" />Katalog</Link></Button></div>
       </aside>
       <main className="min-w-0 flex-1 px-12 py-10">

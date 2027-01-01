@@ -41,13 +41,13 @@ export function AnswerButton({ label, mark, look = 'idle', onPress, disabled, cl
       )}
     >
       {look === 'right' ? <Icon name="right" size="1.4em" className="shrink-0" /> : look === 'wrong' ? <Icon name="wrong" size="1.4em" className="shrink-0" /> : mark && <span className="t-small w-[1.4em] shrink-0 text-center text-muted-foreground">{mark}</span>}
-      <span className="min-w-0 wrap-anywhere">{label}</span>
+      <span className="min-w-0 break-words">{label}</span>
     </MotionPress>
   )
 }
 
 /** One question with its answers. Reveals the right answer, waits, then calls `onDone`. */
-export function AnswerPad({ question, onDone, disabled, hidden = [], columns = 2, compact }: { question: Question; onDone: (right: boolean) => void; disabled?: boolean; hidden?: string[]; columns?: 1 | 2; compact?: boolean }) {
+export function AnswerPad({ question, onDone, disabled, hidden = [], columns = 2, compact, side = true }: { question: Question; onDone: (right: boolean) => void; disabled?: boolean; hidden?: string[]; columns?: 1 | 2; compact?: boolean; side?: boolean }) {
   const [picked, setPicked] = useState<{ for: Question; option: string } | null>(null)
   const chosen = picked?.for === question ? picked.option : null
   const done = useRef(onDone)
@@ -60,7 +60,7 @@ export function AnswerPad({ question, onDone, disabled, hidden = [], columns = 2
   }, [chosen, question])
   const look = (o: string): Look => chosen === null ? 'idle' : o === question.answer ? 'right' : o === chosen ? 'wrong' : 'dim'
   return (
-    <div className={cn('relative flex h-full min-h-0 w-full flex-col gap-[1em]', compact && 'compact gap-[0.7em]', compact && padOf(question))} style={{ '--n': columns === 2 ? question.options.length : 2 } as CSSProperties}>
+    <div className={cn('relative flex h-full min-h-0 w-full flex-col gap-[1em]', compact && 'compact gap-[0.7em]', compact && side && padOf(question))} style={{ '--n': columns === 2 ? question.options.length : 2 } as CSSProperties}>
       <Confetti show={chosen === question.answer} />
       <QuestionText question={question} className="min-h-0 flex-1 overflow-hidden" />
       <div className={cn('answers grid shrink-0 gap-[0.6em]', columns === 2 && 'grid-cols-2')} role="group" aria-label="Pilihan jawaban">

@@ -1,7 +1,8 @@
 import { Component, Suspense, lazy, useEffect } from 'react'
 import type { ReactNode } from 'react'
-import { Route, Routes, useLocation, useNavigationType } from 'react-router'
-import { Footer, Header } from './components/chrome.tsx'
+import { Link, Route, Routes, useLocation, useNavigationType } from 'react-router'
+import { PageMessage } from './components/blocks/page-message.tsx'
+import { Button } from './components/ui/button.tsx'
 import { Loading, Notice } from './components/states.tsx'
 import Home from './pages/home.tsx'
 
@@ -20,16 +21,13 @@ class Guard extends Component<{ children: ReactNode; at: string }, { broken: boo
 }
 export function App() {
   const { pathname } = useLocation(), kind = useNavigationType()
-  const play = /^\/(main|studio|ifp|kurikulum)\//.test(pathname) || pathname === '/' || pathname === '/kurikulum' || pathname === '/sumber'
   useEffect(() => { if (kind !== 'POP') scrollTo({ top: 0, behavior: 'instant' }) }, [pathname, kind])
-  const routes = (
+  return (
     <Guard at={pathname}><Suspense fallback={<Loading />}><Routes>
       <Route path="/" element={<Home />} /><Route path="/ifp/:id" element={<Detail />} /><Route path="/main/:id/:mode" element={<Play />} />
       <Route path="/kurikulum" element={<Curriculum />} /><Route path="/kurikulum/:id" element={<CurriculumOne />} /><Route path="/sumber" element={<Sources />} />
       <Route path="/studio/:name" element={<Studio />} />
-      <Route path="*" element={<Notice title="Halaman ini tidak ada" body="Alamatnya mungkin salah ketik atau sudah berubah." action={{ label: 'Buka katalog', to: '/' }} />} />
+      <Route path="*" element={<PageMessage title="Halaman ini tidak ada" body="Alamatnya mungkin salah ketik atau sudah berubah." action={<Button asChild><Link to="/">Katalog</Link></Button>} />} />
     </Routes></Suspense></Guard>
   )
-  if (play) return routes
-  return <div className="flex min-h-dvh flex-col"><Header /><main id="isi" className="flex-1">{routes}</main><Footer /></div>
 }

@@ -1,16 +1,6 @@
-@layer theme, base, carbon, components, utilities;
+@layer theme, base, components, utilities;
 @import 'tailwindcss';
 
-@font-face {
-  font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 100 700; font-display: swap;
-  src: url('@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-ext-wght-normal.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 100 700; font-display: swap;
-  src: url('@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-wght-normal.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
 @font-face {
   font-family: 'Baloo 2 Variable'; font-style: normal; font-weight: 400 800; font-display: swap;
   src: url('@fontsource-variable/baloo-2/files/baloo-2-latin-ext-wght-normal.woff2') format('woff2');
@@ -32,41 +22,20 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-/* Names used by Tailwind classes. Every value comes from Carbon, see DESIGN.md. */
 @theme {
   --color-*: initial;
   --color-white: #ffffff;
   --color-transparent: transparent;
   --color-current: currentColor;
-  --color-ink: var(--cds-text-primary);
-  --color-on-ink: var(--cds-text-inverse);
-  --color-secondary: var(--cds-text-secondary);
-  --color-tertiary: var(--cds-text-helper);
-  --color-muted-foreground: var(--cds-text-secondary);
-  --color-surface: var(--cds-background);
-  --color-muted: var(--cds-layer-01);
-  --color-line: var(--cds-border-subtle-00);
-  --color-line-strong: var(--cds-border-strong-01);
-  --color-action: var(--cds-button-primary, #0f62fe);
-  --color-action-hover: var(--cds-button-primary-hover, #0050e6);
-  --color-picked: var(--cds-background-selected);
-  --color-error: var(--cds-support-error);
-  --color-error-soft: #fff1f1;
-  --color-correct: #198038;
-  --color-night: #161616;
-  /* Play board only. Always shown together with a shape. Blue, green and red already mean something else. */
   --color-team-1: #6929c4;
   --color-team-2: #ba4e00;
   --color-team-3: #007d79;
   --color-team-4: #d02670;
-  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, '.SFNSText-Regular', sans-serif;
   --radius-*: initial;
   --radius-full: 9999px;
   --ease-out-soft: cubic-bezier(0, 0, 0.38, 0.9);
 }
 
-/* Put this into web/styles.css after the first `@theme` block, in phase 3. Tried with Tailwind 4 in a copy of the repo. Values: DESIGN.md, section 2.
-   --color-secondary changes its meaning here from a text colour to a ground, so rename text-secondary and text-tertiary first. */
 :root {
   --background: #fff7ea; --foreground: #2b1d1a;
   --card: #ffffff; --card-foreground: #2b1d1a; --popover: #ffffff; --popover-foreground: #2b1d1a;
@@ -89,7 +58,7 @@
   --color-correct: #1b7f3b; --color-correct-edge: #12592a; --color-error: #c62f3b; --color-error-soft: #ffe9ea; --color-error-ink: #a8232e;
   --radius-sm: 0.75rem; --radius-md: 1rem; --radius-lg: 1.25rem; --radius-xl: var(--radius); --radius-2xl: 1.75rem; --radius-full: 9999px;
   --font-sans: 'Nunito Variable', system-ui, sans-serif; --font-display: 'Baloo 2 Variable', 'Nunito Variable', system-ui, sans-serif;
-  /* Old names that Carbon pages still use until phase 7. */
+  /* Old names still used on the play board. */
   --color-ink: var(--foreground); --color-on-ink: #ffffff; --color-surface: var(--background);
   --color-line: var(--border); --color-line-strong: var(--input);
   --color-action: var(--primary); --color-action-hover: var(--primary-edge); --color-picked: var(--accent);
@@ -101,7 +70,7 @@
 }
 
 @layer base {
-  *, ::before, ::after { border-color: var(--color-line); }
+  *, ::before, ::after { border-color: var(--color-border); }
   html { color-scheme: light; scroll-behavior: smooth; scroll-padding-top: 4rem; }
   body { background: var(--color-background); color: var(--color-foreground); font-family: var(--font-sans); line-height: 1.5; -webkit-font-smoothing: antialiased; }
   h1, h2, h3 { text-wrap: balance; }
@@ -110,10 +79,6 @@
 }
 
 @layer components {
-  /* Carbon stacks the crumbs on a phone. Ours are short. */
-  .cds--breadcrumb { display: flex; flex-wrap: wrap; }
-  .page { padding-block: 2rem 5rem; margin-top: 3rem; }
-
   /* The play page is a 16 by 9 board. A window that is not 16 by 9 gets a margin, not a phone layout. */
   .play-stage { width: 100vw; height: 100dvh; display: grid; place-items: center; background: #2b1d1a; }
   .play {

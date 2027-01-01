@@ -1,0 +1,19 @@
+{
+  "id": "game-lab-stats",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "Five stacks of paper blocks of different height in a row. A long paper ruler lies level across them at the average height, blocks above it jump into the gaps below it.",
+  "show": [
+    "Five stacks",
+    "The ruler is level"
+  ],
+  "avoid": [
+    "Digits"
+  ],
+  "alt": "Lima tumpukan balok yang diratakan"
+}

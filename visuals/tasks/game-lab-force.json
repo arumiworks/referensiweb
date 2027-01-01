@@ -1,0 +1,23 @@
+{
+  "id": "game-lab-force",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [
+    1600,
+    1200
+  ],
+  "cast": [
+    "bima"
+  ],
+  "scene": "Bima pushes a wooden market cart with two pumpkins. A wide paper arrow strip lies under the cart in the direction of the move.",
+  "show": [
+    "Bima is behind the cart",
+    "The strip points forward"
+  ],
+  "avoid": [
+    "An accident",
+    "Motor vehicles"
+  ],
+  "alt": "Bima mendorong gerobak berisi labu"
+}

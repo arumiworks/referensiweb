@@ -62,7 +62,9 @@
   .play {
     font-size: clamp(15px, min(1.25vw, 2.2vh), 40px);
     height: 100dvh; display: grid; grid-template: auto minmax(0, 1fr) auto / minmax(0, 1fr);
-    user-select: none; -webkit-user-select: none; overscroll-behavior: none; background: var(--color-muted);
+    user-select: none; -webkit-user-select: none; overscroll-behavior: none;
+    /* Two fingers on the board are two pupils, never a pinch. See web/play/press.tsx. */
+    touch-action: none; background: var(--color-muted);
   }
   /* Warmer and larger for the youngest, calm for teenagers. See visuals/MASTER.md. */
   .play[data-band='early'] { background: #fff3d6; font-size: clamp(16px, min(1.35vw, 2.35vh), 43px); }

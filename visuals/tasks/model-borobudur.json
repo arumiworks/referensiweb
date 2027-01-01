@@ -1,0 +1,45 @@
+{
+  "id": "model-borobudur",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "kerajaan-nusantara",
+  "priority": 1,
+  "scene": "The Borobudur temple as a whole, seen from above: a wide square base, square terraces with low walls and niches, three round terraces with bell-shaped openwork stupas, and one large closed stupa on top. Grey volcanic stone. One stairway in the middle of each side.",
+  "show": [
+    "Six square levels and three round ones",
+    "72 small stupas on the round terraces, in rings of 32, 24 and 16",
+    "One large closed stupa in the middle"
+  ],
+  "avoid": [
+    "People, statues with faces",
+    "Trees on the temple"
+  ],
+  "alt": "Candi berundak dari batu dengan banyak stupa",
+  "parts": [
+    {
+      "id": "base",
+      "name": "kaki candi",
+      "note": "Bagian paling bawah, disebut kamadhatu."
+    },
+    {
+      "id": "square-terraces",
+      "name": "teras persegi",
+      "note": "Lorong berelief panjang, disebut rupadhatu."
+    },
+    {
+      "id": "round-terraces",
+      "name": "teras melingkar",
+      "note": "Tiga teras tanpa relief, disebut arupadhatu."
+    },
+    {
+      "id": "small-stupas",
+      "name": "stupa berlubang",
+      "note": "Tujuh puluh dua stupa kecil di tiga teras melingkar."
+    },
+    {
+      "id": "main-stupa",
+      "name": "stupa induk",
+      "note": "Stupa terbesar di puncak."
+    }
+  ]
+}

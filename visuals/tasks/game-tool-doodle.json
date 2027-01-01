@@ -1,0 +1,20 @@
+{
+  "id": "game-tool-doodle",
+  "kind": "image",
+  "slot": "game",
+  "priority": 2,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "A big sheet of cream paper on an easel. A fat brush has just painted a smiling cat in three simple strokes of coral, teal and sunflower. Two round paint pots stand in front.",
+  "show": [
+    "The cat is clear in few strokes",
+    "Exactly two paint pots"
+  ],
+  "avoid": [
+    "A palette with a thumb hole",
+    "Letters"
+  ],
+  "alt": "Kertas gambar dengan lukisan kucing sederhana"
+}

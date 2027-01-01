@@ -1,0 +1,19 @@
+{
+  "id": "game-lab-mirror",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "A torch at the lower left sends a yellow paper beam to a flat mirror at the top, and the beam goes on to a small target at the lower right.",
+  "show": [
+    "Both angles at the mirror are the same"
+  ],
+  "avoid": [
+    "More than one beam",
+    "Lasers"
+  ],
+  "alt": "Sinar senter yang dipantulkan cermin"
+}

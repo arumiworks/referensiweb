@@ -1,0 +1,30 @@
+{
+  "id": "ref-cast-paper",
+  "kind": "image",
+  "slot": "reference",
+  "look": "paper",
+  "priority": 1,
+  "size": [
+    2400,
+    1200
+  ],
+  "cast": [
+    "bima",
+    "zahra",
+    "togar",
+    "nona"
+  ],
+  "scene": "Character sheet of the four team children side by side as cut-paper figures, full body, front view, standing relaxed with arms slightly away from the body, in that order from left to right. Plain #FFF3D6 backdrop.",
+  "show": [
+    "All four in the same scale and light, about three heads tall",
+    "The chest shapes in order: circle, square, triangle, diamond",
+    "Hair and clothes exactly as described",
+    "One cream paper border around each figure"
+  ],
+  "avoid": [
+    "Different poses",
+    "Props",
+    "Confetti"
+  ],
+  "alt": "Lembar acuan empat tokoh tim dari guntingan kertas"
+}

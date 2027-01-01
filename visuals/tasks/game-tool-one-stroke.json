@@ -1,0 +1,20 @@
+{
+  "id": "game-tool-one-stroke",
+  "kind": "image",
+  "slot": "game",
+  "priority": 2,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "One thick coral paper ribbon that draws a house with a cross inside without lifting, with a mitten finger at its end. Five round dots mark the corners.",
+  "show": [
+    "The line is one ribbon, never broken",
+    "Five corner dots"
+  ],
+  "avoid": [
+    "A pencil",
+    "Two ribbons"
+  ],
+  "alt": "Pita yang menggambar rumah dalam satu garis"
+}

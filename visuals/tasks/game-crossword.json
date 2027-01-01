@@ -1,0 +1,20 @@
+{
+  "id": "game-crossword",
+  "kind": "image",
+  "slot": "game",
+  "priority": 1,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "White paper squares that cross each other like a plus with a long arm: five across and four down, sharing one square. The shared square is bright coral. A big yellow pencil stands on it, its point on the paper.",
+  "show": [
+    "Five squares across, four down, one of them shared",
+    "Only the shared square is coral"
+  ],
+  "avoid": [
+    "Letters or numbers",
+    "A full black and white grid"
+  ],
+  "alt": "Kotak teka-teki silang dan pensil kuning"
+}

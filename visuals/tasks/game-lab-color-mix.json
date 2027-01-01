@@ -1,0 +1,19 @@
+{
+  "id": "game-lab-color-mix",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "Three drops of paint, red, yellow and blue, run together on cream paper. Where two meet, orange, green and violet appear.",
+  "show": [
+    "Six colours in the right places: orange between red and yellow, green between yellow and blue, violet between blue and red"
+  ],
+  "avoid": [
+    "A brush",
+    "More colours"
+  ],
+  "alt": "Tiga warna dasar yang bercampur"
+}

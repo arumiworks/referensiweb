@@ -15,5 +15,9 @@
   "avoid": [
     "Arrows"
   ],
-  "alt": "Pulau kecil dengan laut, awan, hujan, dan sungai"
+  "alt": "Pulau kecil dengan laut, awan, hujan, dan sungai",
+  "redo": true,
+  "missed": [
+    "The vapour rose from the land. It must rise from the sea."
+  ]
 }

@@ -1,0 +1,24 @@
+{
+  "id": "game-tug",
+  "kind": "image",
+  "slot": "game",
+  "priority": 1,
+  "size": [
+    1600,
+    1200
+  ],
+  "cast": [
+    "bima",
+    "zahra"
+  ],
+  "scene": "A thick rope across the whole picture with a red cloth tied in the middle. Bima pulls at the left, leaning back with his heels in the grass, Zahra pulls at the right. The rope is bent tight and the cloth is a little left of the middle.",
+  "show": [
+    "One rope, one red cloth, one child on each side",
+    "Both lean back, away from each other"
+  ],
+  "avoid": [
+    "A mud pit",
+    "A child who falls"
+  ],
+  "alt": "Bima dan Zahra saling menarik tali"
+}

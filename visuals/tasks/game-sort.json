@@ -1,0 +1,20 @@
+{
+  "id": "game-sort",
+  "kind": "image",
+  "slot": "game",
+  "priority": 1,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "Three round woven rattan baskets in a row, one with a coral rim, one with a sky rim, one with a leaf rim. Shells lie in the first, leaves in the second, pebbles in the third. One more shell flies in an arc toward the first basket.",
+  "show": [
+    "Each basket holds only its own kind",
+    "The flying shell goes to the basket with shells"
+  ],
+  "avoid": [
+    "Rubbish bins",
+    "A conveyor belt"
+  ],
+  "alt": "Tiga keranjang berisi kerang, daun, dan batu"
+}

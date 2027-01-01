@@ -1,0 +1,20 @@
+{
+  "id": "game-lab-cipher",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "Two paper rings in each other, the outer teal, the inner coral, each with twelve small blank tabs. The inner ring turns by one step, a curved ribbon shows it.",
+  "show": [
+    "Twelve tabs on each ring",
+    "The inner ring is moved by one step"
+  ],
+  "avoid": [
+    "Letters",
+    "Spies"
+  ],
+  "alt": "Dua cincin sandi yang sedang diputar"
+}

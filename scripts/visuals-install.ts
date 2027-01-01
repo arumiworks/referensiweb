@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os'
 import { extname, join } from 'node:path'
 import { bandOf } from '../shared/age.ts'
 import type { Ifp } from '../shared/ifp.ts'
-import { INBOX, NotesSchema, OUT, checkDeliveries, mainFile } from './visuals.ts'
+import { INBOX, NotesSchema, OUT, checkDeliveries, lookOf, mainFile, sizeOf } from './visuals.ts'
 import type { Task } from './visuals.ts'
 
 export const FOCUS = ['centre', 'top', 'bottom', 'left', 'right'] as const
@@ -32,7 +32,7 @@ async function picture(from: string, to: string, [w, h]: readonly [number, numbe
 export async function install(t: Task, { focus = 'centre', replace = false, inbox = INBOX, out = OUT, raw = RAW }: { focus?: Focus; replace?: boolean; inbox?: string; out?: string; raw?: string } = {}) {
   const fresh = existsSync(join(inbox, t.id)), from = join(fresh ? inbox : raw, t.id), target = join(out, t.id)
   if (!existsSync(from)) throw new Error(`${from} does not exist`)
-  if (existsSync(target) && fresh && !replace) throw new Error(`${target} is already delivered. Add --replace when the owner wants the new one`)
+  if (existsSync(target) && fresh && !replace && !t.redo) throw new Error(`${target} is already delivered. Add --replace when the owner wants the new one`)
   const notes = join(from, 'notes.json')
   if (!existsSync(notes)) throw new Error(`${notes} is missing`)
   const n = NotesSchema.safeParse(JSON.parse(readFileSync(notes, 'utf8')))
@@ -44,7 +44,7 @@ export async function install(t: Task, { focus = 'centre', replace = false, inbo
     copyFileSync(notes, join(work, 'notes.json'))
     if (t.kind === 'image') await picture(only(from, PICTURE, 'picture'), join(work, 'image.webp'), t.size!, focus)
     if (t.kind === 'video') { copyFileSync(only(from, ['.mp4'], 'MP4'), join(work, 'clip.mp4')); await picture(only(from, PICTURE, 'poster picture'), join(work, 'poster.webp'), t.size!, focus) }
-    if (t.kind === 'model') copyFileSync(only(from, ['.glb'], 'GLB'), join(work, 'model.glb'))
+    if (t.kind === 'model') { copyFileSync(only(from, ['.glb'], 'GLB'), join(work, 'model.glb')); await picture(only(from, PICTURE, 'still picture'), join(work, 'poster.webp'), sizeOf(t), focus) }
     const errors = await checkDeliveries([t], temp)
     if (errors.length) throw new Error(errors.join('\n'))
     rmSync(target, { recursive: true, force: true }); mkdirSync(target, { recursive: true })
@@ -54,7 +54,7 @@ export async function install(t: Task, { focus = 'centre', replace = false, inbo
 }
 
 const label = (s: string, width: number) => Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="26"><text x="0" y="18" font-family="sans-serif" font-size="15" fill="#18181b">${s}</text></svg>`)
-/** One picture to judge a delivery with: as the app cuts it, small, without colour, and beside others of the same age band. */
+/** One picture to judge a delivery with: as the app cuts it, small, without colour, and beside others of the same look and age band. */
 export async function sheet(t: Task, tasks: Task[], ifps: Ifp[], dir = 'visuals/.sheet') {
   const sharp = (await import('sharp')).default, main = mainFile(t)
   if (!main) throw new Error(`${t.id} is not delivered yet`)
@@ -66,7 +66,7 @@ export async function sheet(t: Task, tasks: Task[], ifps: Ifp[], dir = 'visuals/
     return to
   }
   const band = (x: Task) => { const i = ifps.find((y) => y.id === x.ifp); return i ? bandOf(i.grades) : null }
-  const near = tasks.filter((x) => x.id !== t.id && x.kind === 'image' && mainFile(x) && (band(x) === band(t) || x.slot === 'reference')).sort((a, b) => Number(b.slot === t.slot) - Number(a.slot === t.slot)).slice(0, 3)
+  const near = tasks.filter((x) => x.id !== t.id && x.kind === 'image' && mainFile(x) && !x.redo && lookOf(x) === lookOf(t) && (band(x) === band(t) || x.slot === 'reference')).sort((a, b) => Number(b.slot === t.slot) - Number(a.slot === t.slot)).slice(0, 3)
   const cut = (f: string, w: number, h: number) => sharp(f, { density: 150 }).resize(w, h, { fit: 'cover' })
   const wide = t.size![0] / t.size![1], bw = wide > 1.2 ? 960 : 720, bh = Math.round(bw / wide), small = Math.round(200 / wide), right = bw + 80
   const put = async (s: ReturnType<typeof sharp>, left: number, top: number, text: string, w: number) => [{ input: label(text, w), left, top }, { input: await s.png().toBuffer(), left, top: top + 28 }]

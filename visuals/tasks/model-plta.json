@@ -1,0 +1,45 @@
+{
+  "id": "model-plta",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "energi",
+  "priority": 1,
+  "scene": "A hydroelectric power station cut open from the side: a lake behind a tall concrete dam, a steep pipe through the dam down to a turbine in a small power house, a shaft up to the generator, water flowing out into the river below, one pylon with cables.",
+  "show": [
+    "The lake is higher than the river",
+    "The pipe leads from the lake to the turbine",
+    "Turbine and generator share one shaft"
+  ],
+  "avoid": [
+    "Houses under water",
+    "Text, arrows"
+  ],
+  "alt": "Bendungan yang dipotong sehingga jalur airnya terlihat",
+  "parts": [
+    {
+      "id": "reservoir",
+      "name": "waduk",
+      "note": "Air yang tinggi menyimpan energi."
+    },
+    {
+      "id": "dam",
+      "name": "bendungan",
+      "note": "Menahan air supaya permukaannya tetap tinggi."
+    },
+    {
+      "id": "penstock",
+      "name": "pipa pesat",
+      "note": "Air turun dengan deras lewat pipa ini."
+    },
+    {
+      "id": "turbine",
+      "name": "turbin",
+      "note": "Berputar karena didorong air."
+    },
+    {
+      "id": "generator",
+      "name": "generator",
+      "note": "Mengubah gerak putar menjadi listrik."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "game-clip",
+  "kind": "image",
+  "slot": "game",
+  "priority": 1,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "A small bamboo-framed cinema screen standing on two legs in the grass. On the screen a seed has grown into a young shoot with two leaves, in three paper layers. Three rounded paper heads of pupils, seen from behind, watch it from below the frame.",
+  "show": [
+    "The plant is on the screen, the heads are in front of it",
+    "The heads are seen from behind, without faces"
+  ],
+  "avoid": [
+    "A triangle play sign",
+    "Film strips"
+  ],
+  "alt": "Layar tayangan dengan tunas yang sedang tumbuh"
+}

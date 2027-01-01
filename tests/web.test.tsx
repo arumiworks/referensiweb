@@ -18,6 +18,8 @@ import { MotionProvider } from '../web/lib/motion.tsx'
 import { QuestionFigure } from '../web/play/figure.tsx'
 import { HOW } from '../web/play/how.ts'
 import { ENGINES } from '../web/play/registry.tsx'
+import { AnswerPad } from '../web/play/answer-pad.tsx'
+import { Press } from '../web/play/press.tsx'
 import { PlayShell } from '../web/play/shell.tsx'
 
 const { ifps } = readContent()
@@ -87,6 +89,31 @@ describe('play frame', () => {
     expect(await screen.findByText(/^Jawaban (yang )?tepat/)).toBeTruthy()
   })
   it('hides the exit when embedded', () => { render(<MemoryRouter><MotionProvider><PlayShell ifp={ifps[0]!} mode={modesOf(ifps[0]!)[0]!} embedded /></MotionProvider></MemoryRouter>); expect(screen.queryByRole('button', { name: 'Keluar' })).toBeNull() })
+})
+
+describe('touch', () => {
+  const at = (pointerId: number, x = 0) => ({ pointerId, pointerType: 'touch', clientX: x, clientY: 0, button: 0 })
+  it('counts two fingers on two boards at the same moment', async () => {
+    const a = vi.fn(), b = vi.fn(), q = { q: '1 + 1', answer: '2', options: ['2', '3'] }
+    vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] })
+    try {
+      render(<><AnswerPad question={q} onDone={a} /><AnswerPad question={{ ...q }} onDone={b} /></>)
+      const [left, right] = screen.getAllByRole('button', { name: /2/ }) as [HTMLElement, HTMLElement]
+      // No click event here: a browser does not send one while another finger is down.
+      fireEvent.pointerDown(left, at(1)); fireEvent.pointerDown(right, at(2)); fireEvent.pointerUp(right, at(2)); fireEvent.pointerUp(left, at(1))
+      await act(async () => { await vi.advanceTimersByTimeAsync(1000) })
+      expect(a).toHaveBeenCalledExactlyOnceWith(true); expect(b).toHaveBeenCalledExactlyOnceWith(true)
+    } finally { vi.useRealTimers() }
+  })
+  it('counts a tap once, a key press, and nothing when the finger slides away', () => {
+    const done = vi.fn()
+    render(<Press onPress={done}>Mulai</Press>)
+    const b = screen.getByRole('button')
+    fireEvent.pointerDown(b, at(1)); fireEvent.pointerUp(b, at(1)); fireEvent.click(b); expect(done).toHaveBeenCalledTimes(1)
+    fireEvent.pointerDown(b, at(3)); fireEvent.pointerUp(b, at(3, 500)); expect(done).toHaveBeenCalledTimes(1)
+    fireEvent.pointerDown(b, at(4)); fireEvent.pointerCancel(b, at(4)); fireEvent.pointerUp(b, at(4)); expect(done).toHaveBeenCalledTimes(1)
+  })
+  it('works from a keyboard, which sends only a click', () => { const done = vi.fn(); render(<Press onPress={done}>Mulai</Press>); fireEvent.click(screen.getByRole('button')); expect(done).toHaveBeenCalledOnce() })
 })
 
 const modules = import.meta.glob('../web/play/engines/*.tsx')

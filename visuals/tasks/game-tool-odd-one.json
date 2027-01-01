@@ -1,0 +1,19 @@
+{
+  "id": "game-tool-odd-one",
+  "kind": "image",
+  "slot": "game",
+  "priority": 2,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "Five rubber sandals in one row, seen from above. Four are sky blue, the fourth from the left is coral and a little raised.",
+  "show": [
+    "Exactly five sandals, one of them coral"
+  ],
+  "avoid": [
+    "Arrows that point to it",
+    "A second difference"
+  ],
+  "alt": "Lima sandal, satu berbeda warna"
+}

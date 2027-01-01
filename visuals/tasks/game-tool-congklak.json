@@ -1,0 +1,20 @@
+{
+  "id": "game-tool-congklak",
+  "kind": "image",
+  "slot": "game",
+  "priority": 2,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "A wooden congklak board seen from a little above: two rows of seven small holes and one large store at each end. A mitten hand drops cowrie shells one by one, three are in the air.",
+  "show": [
+    "Two rows of seven holes and two stores",
+    "Exactly three shells in the air"
+  ],
+  "avoid": [
+    "Marbles",
+    "Six holes in a row"
+  ],
+  "alt": "Papan congklak dan kerang yang sedang dibagikan"
+}

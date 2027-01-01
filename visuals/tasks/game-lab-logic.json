@@ -1,0 +1,19 @@
+{
+  "id": "game-lab-logic",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "Two small switches at the left feed two ribbons into one paper gate in the middle, and one ribbon leads from it to a lamp at the right. Both switches are on and the lamp shines.",
+  "show": [
+    "Two inputs, one gate, one lamp"
+  ],
+  "avoid": [
+    "Digits",
+    "Technical symbols"
+  ],
+  "alt": "Dua sakelar, satu gerbang, dan satu lampu"
+}

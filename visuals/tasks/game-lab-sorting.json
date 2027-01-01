@@ -1,0 +1,19 @@
+{
+  "id": "game-lab-sorting",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "Five pencils of different length in a row. Two neighbours change places along two curved ribbons, the others already stand from short to long.",
+  "show": [
+    "Exactly five pencils",
+    "The two that move are neighbours"
+  ],
+  "avoid": [
+    "Digits"
+  ],
+  "alt": "Lima pensil yang sedang diurutkan"
+}

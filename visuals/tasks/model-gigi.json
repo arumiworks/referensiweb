@@ -1,0 +1,44 @@
+{
+  "id": "model-gigi",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "organ-tubuh",
+  "priority": 1,
+  "scene": "A human molar in the gum, cut in half lengthwise: white shiny enamel on the crown, yellowish dentine inside, a soft pink pulp chamber with fine vessels, two roots in the gum and jaw bone.",
+  "show": [
+    "The enamel covers only the crown",
+    "The pulp runs down into both roots"
+  ],
+  "avoid": [
+    "Decay, blood",
+    "A smiling tooth"
+  ],
+  "alt": "Gigi geraham yang dibelah sehingga lapisannya terlihat",
+  "parts": [
+    {
+      "id": "enamel",
+      "name": "email",
+      "note": "Lapisan terluar dan jaringan paling keras di tubuh."
+    },
+    {
+      "id": "dentine",
+      "name": "dentin",
+      "note": "Lapisan di bawah email yang membentuk sebagian besar gigi."
+    },
+    {
+      "id": "pulp",
+      "name": "rongga pulpa",
+      "note": "Berisi saraf dan pembuluh darah."
+    },
+    {
+      "id": "gum",
+      "name": "gusi",
+      "note": "Jaringan lunak yang memeluk gigi."
+    },
+    {
+      "id": "root",
+      "name": "akar gigi",
+      "note": "Menahan gigi di dalam tulang rahang."
+    }
+  ]
+}

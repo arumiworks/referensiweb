@@ -1,0 +1,19 @@
+{
+  "id": "game-lab-angle",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "A big paper fan opened to less than a quarter turn, with a curved ribbon between its two outer ribs.",
+  "show": [
+    "The opening is clearly smaller than a right angle",
+    "The ribbon touches both ribs"
+  ],
+  "avoid": [
+    "A protractor with digits"
+  ],
+  "alt": "Kipas kertas yang membentuk sudut"
+}

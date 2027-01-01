@@ -6,6 +6,7 @@ import type { CSSProperties } from 'react'
 import type { Question } from '../../shared/questions.ts'
 import { cn } from '../lib/cn.ts'
 import { QuestionFigure } from './figure.tsx'
+import { usePress } from './press.tsx'
 
 /** On a wide team board a tall picture stands beside the answers and a wide one gets the answers in one row. See `.pad-side` in styles.css. */
 const TALL = ['clock', 'tens', 'scale']
@@ -28,9 +29,10 @@ export function QuestionText({ question, className }: { question: Question; clas
 
 export type Look = 'idle' | 'right' | 'wrong' | 'dim'
 export function AnswerButton({ label, mark, look = 'idle', onClick, disabled, className }: { label: string; mark?: string; look?: Look; onClick?: () => void; disabled?: boolean; className?: string }) {
+  const press = usePress(() => onClick?.(), disabled)
   return (
     <motion.button
-      type="button" onClick={onClick} disabled={disabled} whileTap={{ scale: 0.97 }}
+      type="button" {...press} disabled={disabled} whileTap={{ scale: 0.97 }}
       animate={look === 'wrong' ? { x: [0, -8, 8, -5, 5, 0] } : { x: 0 }}
       className={cn(
         'key t-answer flex w-full items-center gap-[0.7em] border-2 border-line-strong bg-surface px-[0.9em] py-[0.5em] text-left transition-colors duration-150',

@@ -1,0 +1,19 @@
+{
+  "id": "game-lab-binary",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "A row of four hanging lanterns. The first and the third shine, the second and the fourth are dark. Each has a pull string.",
+  "show": [
+    "Exactly four lanterns, on, off, on, off"
+  ],
+  "avoid": [
+    "Digits",
+    "A computer chip"
+  ],
+  "alt": "Empat lentera, dua menyala dan dua padam"
+}

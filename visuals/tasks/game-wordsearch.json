@@ -1,0 +1,20 @@
+{
+  "id": "game-wordsearch",
+  "kind": "image",
+  "slot": "game",
+  "priority": 1,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "A square sheet with five by five cream tiles, each with a grey bar in place of a letter. A big magnifying glass with a teal ring lies over it, and under the glass three tiles in one slanting line are bright sunflower.",
+  "show": [
+    "Exactly three bright tiles in one diagonal",
+    "The glass is round and lies over them"
+  ],
+  "avoid": [
+    "Readable letters",
+    "A detective hat"
+  ],
+  "alt": "Kaca pembesar di atas kotak huruf yang tersembunyi"
+}

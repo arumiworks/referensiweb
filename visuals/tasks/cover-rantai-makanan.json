@@ -16,5 +16,6 @@
   "avoid": [
     "Blood, an animal being eaten"
   ],
-  "alt": "Padi, belalang, katak, ular, dan elang di sawah"
+  "alt": "Padi, belalang, katak, ular, dan elang di sawah",
+  "redo": true
 }

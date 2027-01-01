@@ -1,0 +1,20 @@
+{
+  "id": "game-lab-weight",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "The same rice sack on three spring scales in front of three paper skies: a grey moon, a red planet, a big striped planet. The spring is short, longer, longest.",
+  "show": [
+    "The same sack three times",
+    "The spring is longest at the striped planet"
+  ],
+  "avoid": [
+    "Astronauts",
+    "Digits"
+  ],
+  "alt": "Karung yang sama ditimbang di tiga tempat di angkasa"
+}

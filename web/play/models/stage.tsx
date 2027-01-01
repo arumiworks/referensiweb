@@ -27,9 +27,15 @@ async function load(s: Source): Promise<Built> {
   file.traverse((o) => { if (o instanceof Mesh) { o.castShadow = true; o.receiveShadow = true } })
   group.add(file)
   const at: Built['at'] = {}
-  for (const p of s.media.parts ?? []) if (p.at) at[p.id] = spot(file, ...p.at)
+  for (const p of s.media.parts ?? []) {
+    if (p.at) at[p.id] = spot(file, ...p.at)
+    // The names were checked when the file was installed, so a tap on the object itself finds its part too.
+    file.traverse((o) => { if (o.name === p.id || o.name.startsWith(`${p.id}_`) || o.name.startsWith(`${p.id}.`)) o.traverse((x) => { x.userData.part ??= p.id }) })
+  }
   return { group, at, camera: [2.4, 1.6, 6.4] }
 }
+/** What stands in the place of a scene while it loads, and for good where it cannot run. */
+const stillFor = (s: Source) => ('name' in s ? stillOf(s.name) : s.media.poster)
 const clean = (o: Object3D) => o.traverse((x) => { const m = x as Mesh; m.geometry?.dispose(); for (const q of [m.material].flat() as (Material & { map?: { dispose(): void } | null })[]) { q?.map?.dispose(); q?.dispose() } })
 
 /** Turns, zooms and shows markers on the parts. Without WebGL the list of parts still works. */
@@ -79,7 +85,8 @@ export function Stage({ source, still, marks, picked, wrong, onPick, onState, ba
   }, [key, bare])
   return (
     <div ref={host} className="absolute inset-0 overflow-hidden" role="group" aria-label={info.alt} style={{ background: info.backdrop }} data-state={state}>
-      {state === 'none' && <>{'name' in source && <img src={stillOf(source.name)} alt={info.alt} className="absolute inset-0 size-full object-cover" />}<p className="absolute inset-x-0 bottom-0 bg-surface p-[0.8em] text-center text-secondary">Perangkat ini tidak bisa memutar gambar 3D. Belajar dari gambar dan daftar bagian.</p></>}
+      {state !== 'ready' && !bare && stillFor(source) && <img src={stillFor(source)} alt={info.alt} className="absolute inset-0 size-full object-cover" />}
+      {state === 'none' && <p className="absolute inset-x-0 bottom-0 bg-surface p-[0.8em] text-center text-secondary">Perangkat ini tidak bisa memutar gambar 3D. Belajar dari gambar dan daftar bagian.</p>}
       {state === 'ready' && !bare && info.parts.map((p, i) => (
         <button key={p.id} ref={(e) => { dots.current[p.id] = e }} type="button" onClick={() => onPick?.(p.id)} aria-label={marks === 'names' ? p.name : `Titik ${i + 1}`} aria-pressed={picked === p.id}
           className={cn('absolute top-0 left-0 grid after:absolute after:top-full after:left-1/2 after:h-[14px] after:w-[2px] after:-translate-x-1/2 after:bg-white after:shadow-[0_0_3px_rgb(0_0_0/.5)] after:content-[\'\'] min-h-[max(2.3em,36px)] min-w-[max(2.3em,36px)] place-items-center rounded-full border-2 border-white px-[0.7em] text-[0.95em] font-semibold whitespace-nowrap shadow-[0_2px_10px_rgb(0_0_0/.35)] transition-colors duration-150', wrong === p.id ? 'bg-error text-white' : picked === p.id ? (marks === 'names' ? 'z-10 bg-action text-white' : 'z-10 bg-correct text-white') : 'bg-white/95 text-ink')}>{marks === 'names' ? p.name : i + 1}</button>

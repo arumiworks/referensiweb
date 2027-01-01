@@ -16,5 +16,6 @@
   "avoid": [
     "Labels, fast food"
   ],
-  "alt": "Piring berisi sayur, buah, nasi, ikan, dan tempe"
+  "alt": "Piring berisi sayur, buah, nasi, ikan, dan tempe",
+  "redo": true
 }

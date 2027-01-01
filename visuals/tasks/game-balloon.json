@@ -1,0 +1,20 @@
+{
+  "id": "game-balloon",
+  "kind": "image",
+  "slot": "game",
+  "priority": 1,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "Three big balloons in coral, sky and leaf rise over a low row of tiled village roofs. Each carries a small blank cream card on its string. The sky balloon is popping: its paper skin opens like a flower and its card falls out.",
+  "show": [
+    "Exactly three balloons, one popping",
+    "Three blank cards"
+  ],
+  "avoid": [
+    "Needles or darts",
+    "Hot-air balloons"
+  ],
+  "alt": "Tiga balon membawa kartu, satu meletus"
+}

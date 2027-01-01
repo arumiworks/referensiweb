@@ -8,12 +8,13 @@
     1600,
     1200
   ],
-  "scene": "Ten real ducks in two rows of five cross a small wooden bridge.",
+  "scene": "Ten ducks in two rows of five cross a small wooden bridge.",
   "show": [
     "Exactly ten ducks, five in each row"
   ],
   "avoid": [
     "Any numeral"
   ],
-  "alt": "Sepuluh bebek berbaris di jembatan"
+  "alt": "Sepuluh bebek berbaris di jembatan",
+  "redo": true
 }

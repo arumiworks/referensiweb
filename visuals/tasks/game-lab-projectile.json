@@ -1,0 +1,18 @@
+{
+  "id": "game-lab-projectile",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "A small bamboo catapult throws a rattan ball. The path of the ball is shown by five balls that rise and fall in one smooth arch and end at a round basket.",
+  "show": [
+    "The five balls lie on one arch, highest in the middle"
+  ],
+  "avoid": [
+    "Cannons, weapons"
+  ],
+  "alt": "Bola rotan yang melambung ke keranjang"
+}

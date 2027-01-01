@@ -56,3 +56,12 @@ export function modesOf(i: Pick<Ifp, 'terms' | 'questions' | 'groups' | 'sequenc
   if (i.terms.some((t) => (wordOf(t.term)?.length ?? 0) >= 4)) out.push('secret')
   return out
 }
+
+/** Everything that has its own picture in the app: each way to play, each laboratory and each board tool. */
+export type GameKey = Exclude<Mode, 'lab' | 'tool'> | `lab-${(typeof LABS)[number]}` | `tool-${(typeof TOOLS)[number]}`
+export const GAME_KEYS: readonly GameKey[] = [
+  ...(Object.keys(MODES) as Mode[]).filter((m): m is Exclude<Mode, 'lab' | 'tool'> => m !== 'lab' && m !== 'tool'),
+  ...LABS.map((l) => `lab-${l}` as const), ...TOOLS.map((t) => `tool-${t}` as const),
+]
+/** Which picture stands for a way to play of one IFP. */
+export const gameKeyOf = (mode: Mode, i: { lab?: string | undefined; tool?: string | undefined }): GameKey => (mode === 'lab' ? `lab-${i.lab}` : mode === 'tool' ? `tool-${i.tool}` : mode) as GameKey

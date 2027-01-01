@@ -1,0 +1,19 @@
+{
+  "id": "game-lab-area",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "A vegetable garden of four by three square beds seen from above, with a low bamboo fence all around it. A paper measuring tape runs along one side.",
+  "show": [
+    "Twelve beds, four in each row, three rows",
+    "The fence goes all the way round"
+  ],
+  "avoid": [
+    "A house"
+  ],
+  "alt": "Kebun dua belas petak dengan pagar bambu"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "game-lab-transform",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [
+    1600,
+    1200
+  ],
+  "scene": "A paper fish at the left and its mirror image at the right of a dashed fold line. A third fish below is turned by a quarter.",
+  "show": [
+    "The mirror image has the same size",
+    "Exactly three fish"
+  ],
+  "avoid": [
+    "Other animals"
+  ],
+  "alt": "Ikan kertas, bayangannya, dan hasil putarannya"
+}

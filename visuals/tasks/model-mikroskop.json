@@ -1,0 +1,44 @@
+{
+  "id": "model-mikroskop",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "sel-organisasi",
+  "priority": 2,
+  "scene": "A classic school light microscope: heavy foot, curved arm, tube with eyepiece, turning nosepiece with three objectives, stage with a glass slide, large focus knob and a small mirror at the bottom. Painted metal in cream and dark teal.",
+  "show": [
+    "Exactly three objectives of different length",
+    "The slide lies on the stage under the shortest objective"
+  ],
+  "avoid": [
+    "Brand marks",
+    "Cables"
+  ],
+  "alt": "Mikroskop cahaya sekolah",
+  "parts": [
+    {
+      "id": "eyepiece",
+      "name": "lensa okuler",
+      "note": "Lensa yang dekat dengan mata."
+    },
+    {
+      "id": "objective",
+      "name": "lensa objektif",
+      "note": "Lensa yang dekat dengan benda, perbesarannya bisa dipilih."
+    },
+    {
+      "id": "stage",
+      "name": "meja benda",
+      "note": "Tempat meletakkan kaca preparat."
+    },
+    {
+      "id": "focus",
+      "name": "pengatur fokus",
+      "note": "Memperjelas bayangan dengan menggerakkan tabung atau meja."
+    },
+    {
+      "id": "mirror",
+      "name": "cermin",
+      "note": "Mengarahkan cahaya ke benda yang diamati."
+    }
+  ]
+}

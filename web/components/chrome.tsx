@@ -28,7 +28,7 @@ export function Header() {
 export const Footer = () => (
   <footer className="bg-muted">
     <div className="cds--css-grid py-10">
-      <p className="type-body cds--css-grid-column cds--sm:col-span-4 cds--md:col-span-8 cds--lg:col-span-8 text-secondary">Pusat IFP dibuat Arumi Works dengan lisensi MIT. Tidak ada data murid yang disimpan.</p>
+      <p className="type-body cds--css-grid-column cds--sm:col-span-4 cds--md:col-span-8 cds--lg:col-span-8 text-muted-foreground">Pusat IFP dibuat Arumi Works dengan lisensi MIT. Tidak ada data murid yang disimpan.</p>
       <div className="cds--css-grid-column cds--sm:col-span-4 cds--md:col-span-8 cds--lg:col-span-8 max-lg:mt-6"><nav aria-label="Lainnya" className="flex flex-wrap gap-x-6 lg:justify-end"><a className="cds--link py-1" href={`${PUSAT_MODUL}/peta`}>Pusat Modul</a><a className="cds--link py-1" href="/llms.txt">Panduan agent</a><a className="cds--link py-1" href="https://github.com/arumiworks/referensiweb">Kode sumber</a></nav></div>
     </div>
   </footer>

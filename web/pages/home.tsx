@@ -23,7 +23,7 @@ function Demo() {
     <div aria-hidden="true">
       <div className="overflow-hidden border-8 border-ink bg-surface">
         <div className="relative h-32 overflow-hidden border-b border-line sm:h-36"><div className="absolute inset-x-0 bottom-0 h-[20%] bg-muted" /><span className="absolute bottom-[20%] left-1/2 h-[50%] w-px bg-ink" /><motion.div className="absolute inset-x-0 bottom-[12%] h-[62%]" animate={{ x: `${pull}%` }} transition={{ type: 'spring', stiffness: 70, damping: 13 }}><div className="absolute top-[45%] left-[12%] h-1.5 w-[76%] rounded-full bg-[#b08850]" />{[0, 1, 2].map((i) => <div key={i} className="absolute h-full" style={{ left: `${10 + i * 9}%`, transform: `rotate(${shown ? -16 : -6}deg)`, transition: 'transform .4s' }}><Player team={0} arms="pull" className="h-full" /></div>)}{[0, 1, 2].map((i) => <div key={i} className="absolute h-full" style={{ right: `${10 + i * 9}%`, transform: 'rotate(6deg)' }}><Player team={1} arms="pull" className="h-full -scale-x-100" /></div>)}</motion.div></div>
-        <div className="p-4 sm:p-6"><AnimatePresence mode="wait" initial={false}><motion.div key={n} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }}><p className="flex h-14 items-center justify-center text-center text-lg leading-tight sm:text-2xl">{q}</p><div className="mt-3 grid grid-cols-2 gap-2">{o.map((x, i) => <span key={x} className={`truncate border-2 px-3 py-2.5 text-[15px] font-medium transition-colors ${shown && i === a ? 'border-correct bg-correct text-white' : shown ? 'border-line text-tertiary' : 'border-line-strong'}`}>{x}</span>)}</div></motion.div></AnimatePresence></div>
+        <div className="p-4 sm:p-6"><AnimatePresence mode="wait" initial={false}><motion.div key={n} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }}><p className="flex h-14 items-center justify-center text-center text-lg leading-tight sm:text-2xl">{q}</p><div className="mt-3 grid grid-cols-2 gap-2">{o.map((x, i) => <span key={x} className={`truncate border-2 px-3 py-2.5 text-[15px] font-medium transition-colors ${shown && i === a ? 'border-correct bg-correct text-white' : shown ? 'border-line text-muted-foreground' : 'border-line-strong'}`}>{x}</span>)}</div></motion.div></AnimatePresence></div>
       </div>
     </div>
   )
@@ -54,7 +54,7 @@ export default function Home() {
         <Grid className="items-center py-10 lg:py-12">
           <Column sm={4} md={8} lg={8}>
             <h1 className="type-page">Media interaktif untuk papan di kelas</h1>
-            <p className="type-lead mt-4 text-secondary">Untuk SD/MI dan SMP/MTs. Setiap media menunjukkan capaian dan tujuan pembelajaran yang didukungnya.</p>
+            <p className="type-lead mt-4 text-muted-foreground">Untuk SD/MI dan SMP/MTs. Setiap media menunjukkan capaian dan tujuan pembelajaran yang didukungnya.</p>
           </Column>
           <Column sm={4} md={8} lg={{ span: 7, offset: 9 }} className="max-lg:mt-8"><Demo /></Column>
         </Grid>
@@ -69,10 +69,10 @@ export default function Home() {
           {filter('mode', 'Cara bermain', Object.entries(MODES).filter(([k]) => !empty.has(k)).map(([k, m]) => [k, m.name]))}
         </Grid>
         <Grid><Column sm={4} md={8} lg={16}>
-          <div className="mt-4 mb-4 flex min-h-12 items-center justify-between gap-4"><p role="status" className="type-body text-secondary">{error ? '' : data ? `${data.total} media` : 'Memuat katalog'}</p>{active && <Button kind="ghost" onClick={() => { setQ(''); setParams({}, { replace: true, preventScrollReset: true }) }}>Hapus saringan</Button>}</div>
+          <div className="mt-4 mb-4 flex min-h-12 items-center justify-between gap-4"><p role="status" className="type-body text-muted-foreground">{error ? '' : data ? `${data.total} media` : 'Memuat katalog'}</p>{active && <Button kind="ghost" onClick={() => { setQ(''); setParams({}, { replace: true, preventScrollReset: true }) }}>Hapus saringan</Button>}</div>
           {error ? <div><p className="type-lead mb-4">{error.message}</p><Button kind="tertiary" onClick={retry}>Coba lagi</Button></div>
             : !data ? <div className={CARDS}>{Array.from({ length: 8 }, (_, i) => <CardSkeleton key={i} />)}</div>
-            : data.total === 0 ? <div className="py-8"><p className="type-group">Belum ada media yang cocok</p><p className="type-lead mt-2 text-secondary">Coba kata yang lebih umum atau hapus salah satu saringan.</p></div>
+            : data.total === 0 ? <div className="py-8"><p className="type-group">Belum ada media yang cocok</p><p className="type-lead mt-2 text-muted-foreground">Coba kata yang lebih umum atau hapus salah satu saringan.</p></div>
             : <motion.ul layout className={CARDS} aria-busy={loading} style={{ opacity: loading ? 0.6 : 1 }}>{data.items.map((i, k) => <motion.li key={i.id} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: Math.min(k, 8) * 0.03 }}><Card i={i} /></motion.li>)}</motion.ul>}
           {data && data.pages > 1 && <div className="mt-8 flex justify-center"><PaginationNav aria-label="Halaman katalog" size="lg" totalItems={data.pages} page={data.page - 1} itemsShown={5} disableOverflow translateWithId={(id) => PAGES[id] ?? id} onChange={(n) => { if (n + 1 === data.page) return; set('page', n ? `${n + 1}` : ''); list.current?.scrollIntoView() }} /></div>}
         </Column></Grid>

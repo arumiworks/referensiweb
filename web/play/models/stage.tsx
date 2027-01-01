@@ -86,7 +86,7 @@ export function Stage({ source, still, marks, picked, wrong, onPick, onState, ba
   return (
     <div ref={host} className="absolute inset-0 overflow-hidden" role="group" aria-label={info.alt} style={{ background: info.backdrop }} data-state={state}>
       {state !== 'ready' && !bare && stillFor(source) && <img src={stillFor(source)} alt={info.alt} className="absolute inset-0 size-full object-cover" />}
-      {state === 'none' && <p className="absolute inset-x-0 bottom-0 bg-surface p-[0.8em] text-center text-secondary">Perangkat ini tidak bisa memutar gambar 3D. Belajar dari gambar dan daftar bagian.</p>}
+      {state === 'none' && <p className="absolute inset-x-0 bottom-0 bg-surface p-[0.8em] text-center text-muted-foreground">Perangkat ini tidak bisa memutar gambar 3D. Belajar dari gambar dan daftar bagian.</p>}
       {state === 'ready' && !bare && info.parts.map((p, i) => (
         <button key={p.id} ref={(e) => { dots.current[p.id] = e }} type="button" onClick={() => onPick?.(p.id)} aria-label={marks === 'names' ? p.name : `Titik ${i + 1}`} aria-pressed={picked === p.id}
           className={cn('absolute top-0 left-0 grid after:absolute after:top-full after:left-1/2 after:h-[14px] after:w-[2px] after:-translate-x-1/2 after:bg-white after:shadow-[0_0_3px_rgb(0_0_0/.5)] after:content-[\'\'] min-h-[max(2.3em,36px)] min-w-[max(2.3em,36px)] place-items-center rounded-full border-2 border-white px-[0.7em] text-[0.95em] font-semibold whitespace-nowrap shadow-[0_2px_10px_rgb(0_0_0/.35)] transition-colors duration-150', wrong === p.id ? 'bg-error text-white' : picked === p.id ? (marks === 'names' ? 'z-10 bg-action text-white' : 'z-10 bg-correct text-white') : 'bg-white/95 text-ink')}>{marks === 'names' ? p.name : i + 1}</button>

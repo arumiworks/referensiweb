@@ -29,7 +29,7 @@ export default function Music({ setStatus, finish }: PlayProps) {
       <Act onClick={() => setAt(playing ? null : 0)} disabled={!playing && !Object.values(grid).some(Boolean)}>{playing ? 'Berhenti' : 'Mainkan susunan'}</Act>
       <Act quiet onClick={() => { setAt(null); setGrid({}) }}>Kosongkan</Act>
       <Act quiet onClick={() => { setAt(null); finish({ summary: `${Object.values(grid).filter(Boolean).length} nada disusun.` }) }}>Selesai</Act>
-      <p className="text-secondary">Tanpa pengeras suara, ikuti kotak yang menyala sambil bertepuk tangan.</p>
+      <p className="text-muted-foreground">Tanpa pengeras suara, ikuti kotak yang menyala sambil bertepuk tangan.</p>
     </Bench>
   )
 }

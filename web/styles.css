@@ -22,6 +22,7 @@
   --color-on-ink: var(--cds-text-inverse);
   --color-secondary: var(--cds-text-secondary);
   --color-tertiary: var(--cds-text-helper);
+  --color-muted-foreground: var(--cds-text-secondary);
   --color-surface: var(--cds-background);
   --color-muted: var(--cds-layer-01);
   --color-line: var(--cds-border-subtle-00);

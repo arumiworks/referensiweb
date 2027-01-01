@@ -122,10 +122,10 @@ export function Angle(p: LabProps) {
       <circle r="44" fill={C.pale} stroke={C.soft} strokeWidth="0.5" />{Array.from({ length: 36 }, (_, i) => i * 10).map((a) => <g key={a}><path d={`M${xy(a, 44)}L${xy(a, a % 30 ? 41 : 38)}`} stroke={C.ink} strokeWidth="0.4" />{a % 30 === 0 && <text x={xy(a, 50).split(' ')[0]} y={xy(a, 50).split(' ')[1]} fontSize="4" textAnchor="middle" dominantBaseline="central">{a}</text>}</g>)}
       {d === 90 ? <path d="M12 0V-12H0" fill="none" stroke={C.orange} strokeWidth="1.2" /> : d > 0 && <path d={`M0 0L${xy(0, 16)}A16 16 0 ${d > 180 ? 1 : 0} 0 ${xy(d, 16)}z`} fill={C.orange} opacity="0.3" stroke={C.orange} strokeWidth="0.8" />}
       <path d={`M0 0H42M0 0L${xy(d, 42)}`} stroke={C.ink} strokeWidth="1.6" strokeLinecap="round" /><circle cx={xy(d, 42).split(' ')[0]} cy={xy(d, 42).split(' ')[1]} r="4" fill={C.blue} /><circle r="1.8" fill={C.ink} /></svg>}>
-      <p className="tnum text-[2.6em]">{d}° <span className="text-[0.55em] text-secondary">sudut {angleKind(d)}</span></p>
+      <p className="tnum text-[2.6em]">{d}° <span className="text-[0.55em] text-muted-foreground">sudut {angleKind(d)}</span></p>
       <Slider label="Besar sudut" value={d} min={0} max={355} step={5} unit="°" onChange={setD} />
       <dl>{d <= 90 && <Fact name="Penyiku" value={`${90 - d}°`} />}{d <= 180 && <Fact name="Pelurus" value={`${180 - d}°`} />}</dl>
-      <p className="text-secondary">Titik biru bisa diseret.</p>
+      <p className="text-muted-foreground">Titik biru bisa diseret.</p>
     </Lab>
   )
 }
@@ -194,7 +194,7 @@ export function MapScale(p: LabProps) {
       <g transform="translate(110 14)"><path d="M0-8 2.5 0H-2.5z" fill={C.ink} /><text y="5" fontSize="4" textAnchor="middle">U</text></g><g transform="translate(6 74)"><path d="M0 0H18M0-1.5v3M9-1.5v3M18-1.5v3" stroke={C.ink} strokeWidth="0.6" /><text x="21" y="1.3" fontSize="3.4">{say((2 * s) / 100000)} km</text></g></svg>}>
       <Slider label="Jarak pada peta" value={cm} min={1} max={9} step={0.5} unit="cm" onChange={setCm} />
       <Choice label="Skala" value={s} options={[50000, 100000, 200000, 500000].map((v) => [v, `1 : ${say(v)}`] as const)} onChange={setS} />
-      <dl><Fact name="Dalam cm" value={`${say(cm)} × ${say(s)}`} /><Fact name="Jarak sebenarnya" value={`${say(km)} km`} /></dl><p className="t-small text-secondary">Petanya khayalan. Panjang di layar berbeda pada tiap ukuran papan.</p>
+      <dl><Fact name="Dalam cm" value={`${say(cm)} × ${say(s)}`} /><Fact name="Jarak sebenarnya" value={`${say(km)} km`} /></dl><p className="t-small text-muted-foreground">Petanya khayalan. Panjang di layar berbeda pada tiap ukuran papan.</p>
     </Lab>
   )
 }

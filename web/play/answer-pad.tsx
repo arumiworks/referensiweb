@@ -21,7 +21,7 @@ export function QuestionText({ question, className }: { question: Question; clas
   return (
     <div className={cn('ask flex min-h-0 flex-col items-center justify-center gap-[0.5em] text-center', className)}>
       {question.figure && <QuestionFigure figure={question.figure} />}
-      {question.hint && <p className="t-small text-secondary">{question.hint}</p>}
+      {question.hint && <p className="t-small text-muted-foreground">{question.hint}</p>}
       <p className={cn('t-question', question.q.length > 45 && 'long')}>{question.q}</p>
     </div>
   )
@@ -38,10 +38,10 @@ export function AnswerButton({ label, mark, look = 'idle', onClick, disabled, cl
         'key t-answer flex w-full items-center gap-[0.7em] border-2 border-line-strong bg-surface px-[0.9em] py-[0.5em] text-left transition-colors duration-150',
         look === 'right' && 'border-correct bg-correct text-white',
         look === 'wrong' && 'border-error bg-error-soft text-error line-through decoration-2',
-        look === 'dim' && 'border-line text-tertiary', className,
+        look === 'dim' && 'border-line text-muted-foreground', className,
       )}
     >
-      {look === 'right' ? <Checkmark size="1.4em" className="shrink-0" /> : look === 'wrong' ? <Close size="1.4em" className="shrink-0" /> : mark && <span className="t-small w-[1.4em] shrink-0 text-center text-tertiary">{mark}</span>}
+      {look === 'right' ? <Checkmark size="1.4em" className="shrink-0" /> : look === 'wrong' ? <Close size="1.4em" className="shrink-0" /> : mark && <span className="t-small w-[1.4em] shrink-0 text-center text-muted-foreground">{mark}</span>}
       <span className="min-w-0 wrap-anywhere">{label}</span>
     </motion.button>
   )

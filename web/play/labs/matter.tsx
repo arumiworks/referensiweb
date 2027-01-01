@@ -52,7 +52,7 @@ export function Ph(p: LabProps) {
       <Choice label="Cairan" value={i} options={LIQUIDS.map((l, k) => [k, l[0]] as const)} onChange={setI} />
       <button type="button" disabled={seen} onClick={() => setDip([...dip, name])} className="t-answer min-h-[2.8em] border-2 border-line-strong bg-surface disabled:opacity-50">Celupkan indikator</button>
       <dl><Fact name="pH" value={seen ? `sekitar ${ph}` : '?'} /><Fact name="Sifat" value={seen ? kind : '?'} /><Fact name="Lakmus merah" value={seen ? (ph > 7 ? 'menjadi biru' : 'tetap merah') : '?'} /><Fact name="Lakmus biru" value={seen ? (ph < 7 ? 'menjadi merah' : 'tetap biru') : '?'} /></dl>
-      <p className="t-small text-secondary">Nilai pH nyata bisa sedikit berbeda menurut merek dan kepekatannya. Jangan mencampur bahan pembersih di rumah.</p>
+      <p className="t-small text-muted-foreground">Nilai pH nyata bisa sedikit berbeda menurut merek dan kepekatannya. Jangan mencampur bahan pembersih di rumah.</p>
     </Lab>
   )
 }
@@ -110,7 +110,7 @@ export function ColorMix(p: LabProps) {
     ]} board={<div className="grid h-full grid-rows-[1fr_auto] gap-[1em] p-[1.4em]"><motion.div className="grid place-items-center border-2 border-line-strong" animate={{ backgroundColor: hex }}><div className="size-full" style={{ background: shade }} /></motion.div><div className="grid grid-cols-3 gap-[1em]">{[['m', 'Merah'], ['k', 'Kuning'], ['b', 'Biru']].map(([k, n]) => <button key={k} type="button" aria-pressed={s.includes(k!)} onClick={() => flip(k!)} className={`flex min-h-[4em] items-center justify-center gap-[0.6em] border-2 text-[1.3em] font-medium ${s.includes(k!) ? 'border-ink bg-ink text-on-ink' : 'border-line-strong'}`}><span className="size-[1.6em] rounded-full border-2 border-white" style={{ background: MIX[k!]![0] }} />{n}</button>)}</div></div>}>
       <Slider label="Gelap ke terang" value={tone} min={-3} max={3} onChange={setTone} format={(v) => (v === 0 ? 'asli' : v > 0 ? `tambah putih ${v}` : `tambah hitam ${-v}`)} />
       <dl><Fact name="Hasil" value={`${name}${tone > 0 ? ' muda' : tone < 0 ? ' tua' : ''}`} /></dl>
-      <p className="t-small text-secondary">Ini campuran warna cat. Campuran warna cahaya di layar hasilnya berbeda.</p>
+      <p className="t-small text-muted-foreground">Ini campuran warna cat. Campuran warna cahaya di layar hasilnya berbeda.</p>
     </Lab>
   )
 }
@@ -143,7 +143,7 @@ export function Matter(p: LabProps) {
     ]} board={<svg viewBox="-6 -6 112 64" className="size-full" role="img" aria-label={`Partikel air berwujud ${state}`}><path d="M0-4V50H100V-4" fill="none" stroke={C.ink} strokeWidth="1.4" />{state === 'gas' && <path d={`M${box}-4V50`} stroke={C.ink} strokeWidth="1.8" />}{pts.current.map((q, i) => <circle key={i} cx={still && state === 'padat' ? home[i]!.x : q.x} cy={still && state === 'padat' ? home[i]!.y : q.y} r="2.9" fill={state === 'padat' ? '#4589ff' : state === 'cair' ? C.blue : C.orange} />)}</svg>}>
       <Slider label="Suhu air" value={c} min={-30} max={150} step={5} unit="°C" onChange={setC} />{state === 'gas' && <Slider label="Lebar wadah" value={box} min={50} max={100} step={10} unit="%" onChange={setBox} />}
       <dl><Fact name="Wujud" value={state} /><Fact name="Jarak partikel" value={{ padat: 'sangat rapat', cair: 'rapat', gas: 'berjauhan' }[state]} /><Fact name="Gerak partikel" value={{ padat: 'bergetar di tempat', cair: 'saling bergeser', gas: 'bebas dan cepat' }[state]} /></dl>
-      <p className="t-small text-secondary">Titik lebur dan didih memakai tekanan 1 atm. Partikel digambar jauh lebih besar dari aslinya.</p>
+      <p className="t-small text-muted-foreground">Titik lebur dan didih memakai tekanan 1 atm. Partikel digambar jauh lebih besar dari aslinya.</p>
     </Lab>
   )
 }
@@ -163,11 +163,11 @@ export function FoodWeb(p: LabProps) {
       { ask: 'Hilangkan semua katak. Perhatikan belalang dan ular.', ok: v[2] === 0 && v[1] > 0 && v[3] > 0, why: 'Belalang bertambah karena pemangsanya hilang, ular berkurang karena kehilangan makanan.' },
       { ask: 'Kembalikan katak, lalu hilangkan padi.', ok: v[0] === 0 && v[2] > 0, why: 'Tanpa produsen, semua konsumen di atasnya ikut berkurang.' },
       { ask: 'Buat belalang bertambah tanpa menyentuh jumlah belalang.', ok: v[1] === 50 && trend(1) === 'bertambah', why: 'Belalang bertambah kalau makanannya banyak atau pemangsanya sedikit.' },
-    ]} board={<div className="grid h-full grid-cols-4 items-end gap-[1em] p-[1.4em]">{N.map(([n, e, role], i) => <div key={n} className="flex h-full flex-col items-center justify-end gap-[0.4em]"><div className="flex min-h-0 w-full flex-1 items-end justify-center gap-[0.5em]"><span className="w-[30%] bg-line" style={{ height: `${v[i]}%` }} title="sekarang" /><motion.span className="w-[30%] bg-ink" initial={false} animate={{ height: `${after[i]}%` }} /></div><span className="text-[3.4em] leading-none" style={{ opacity: v[i] === 0 ? 0.2 : 1 }}>{e}</span><b className="font-medium">{n}</b><span className="t-small text-center text-secondary">{role}</span><span className="font-medium">{trend(i)}</span></div>)}</div>}>
+    ]} board={<div className="grid h-full grid-cols-4 items-end gap-[1em] p-[1.4em]">{N.map(([n, e, role], i) => <div key={n} className="flex h-full flex-col items-center justify-end gap-[0.4em]"><div className="flex min-h-0 w-full flex-1 items-end justify-center gap-[0.5em]"><span className="w-[30%] bg-line" style={{ height: `${v[i]}%` }} title="sekarang" /><motion.span className="w-[30%] bg-ink" initial={false} animate={{ height: `${after[i]}%` }} /></div><span className="text-[3.4em] leading-none" style={{ opacity: v[i] === 0 ? 0.2 : 1 }}>{e}</span><b className="font-medium">{n}</b><span className="t-small text-center text-muted-foreground">{role}</span><span className="font-medium">{trend(i)}</span></div>)}</div>}>
       {N.map(([n], i) => <Slider key={n} label={n} value={v[i]!} min={0} max={100} step={10} onChange={set(i)} />)}
       <p>Batang abu-abu: jumlah awal. Batang hitam: perkiraan musim berikutnya.</p>
       <p>Padi → belalang → katak → ular. Panah menunjukkan arah aliran energi.</p>
-      <p className="t-small text-secondary">Model sederhana untuk melihat arah perubahan, bukan ramalan jumlah nyata.</p>
+      <p className="t-small text-muted-foreground">Model sederhana untuk melihat arah perubahan, bukan ramalan jumlah nyata.</p>
     </Lab>
   )
 }

@@ -23,8 +23,8 @@ export default function CurriculumOne() {
           <h2 className="type-section">Semester {s}</h2>
           <ol className="mt-4 border-t border-line">{list.map((t) => (
             <li key={t.code} className="grid gap-x-8 gap-y-4 border-b border-line py-6 lg:grid-cols-[1.4fr_1fr]">
-              <div><h3 className="type-group">{t.title}</h3><ul className="type-body mt-3 grid gap-2 text-secondary">{t.goals.map((g) => <li key={g}>{g}</li>)}</ul><p className="type-help mt-3 text-tertiary">{t.hours} JP</p></div>
-              {t.ifps.length ? <ul className="content-start">{t.ifps.map((x) => <li key={x.id}><Link to={`/ifp/${x.id}`} className="cds--link cds--link--lg flex min-h-11 items-center">{x.title}</Link></li>)}</ul> : <p className="type-body text-tertiary">Belum ada media</p>}
+              <div><h3 className="type-group">{t.title}</h3><ul className="type-body mt-3 grid gap-2 text-muted-foreground">{t.goals.map((g) => <li key={g}>{g}</li>)}</ul><p className="type-help mt-3 text-muted-foreground">{t.hours} JP</p></div>
+              {t.ifps.length ? <ul className="content-start">{t.ifps.map((x) => <li key={x.id}><Link to={`/ifp/${x.id}`} className="cds--link cds--link--lg flex min-h-11 items-center">{x.title}</Link></li>)}</ul> : <p className="type-body text-muted-foreground">Belum ada media</p>}
             </li>))}</ol>
         </Column>) })}
     </Grid>

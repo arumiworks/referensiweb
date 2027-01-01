@@ -53,8 +53,8 @@ export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; 
   return (
     <div ref={root} className="play text-ink" data-band={bandOf(ifp.grades)} data-embedded={embedded || undefined}>
       <header className="flex items-center gap-[1em] border-b border-line bg-surface px-[1.2em] py-[0.6em]">
-        <h1 className="min-w-0 truncate text-[1.15em]">{ifp.title} <span className="text-secondary">{m.name}</span></h1>
-        <p className="tnum ml-auto shrink-0 text-secondary" aria-live="polite">{phase === 'play' ? status : ''}</p>
+        <h1 className="min-w-0 truncate text-[1.15em]">{ifp.title} <span className="text-muted-foreground">{m.name}</span></h1>
+        <p className="tnum ml-auto shrink-0 text-muted-foreground" aria-live="polite">{phase === 'play' ? status : ''}</p>
       </header>
 
       <main className="relative min-h-0 overflow-hidden">
@@ -64,7 +64,7 @@ export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; 
               <div>
                 {cover ? <img src={cover.url} alt={cover.alt} className="mb-[1em] aspect-[4/3] max-h-[42vh] max-w-full object-cover" /> : band !== 'teen' && <Cast />}
                 <h2 className="text-[2.8em] leading-tight font-light">{ifp.title}</h2>
-                <p className="mt-[0.5em] text-[1.4em] text-secondary">{m.about}</p>
+                <p className="mt-[0.5em] text-[1.4em] text-muted-foreground">{m.about}</p>
                 {goal && <p className="mt-[1em] max-w-[34em] text-[1.1em]"><b className="block font-semibold">Tujuan belajar</b>{goal}</p>}
               </div>
               <div className="bg-surface p-[1.5em]">
@@ -89,7 +89,7 @@ export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; 
           )}
           {phase === 'play' && (
             <motion.div key={`play-${round}`} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="h-full">
-              <Suspense fallback={<p className="grid h-full place-items-center text-secondary">Menyiapkan papan</p>}><Engine ifp={ifp} teams={teams} setStatus={setStatus} finish={finish} /></Suspense>
+              <Suspense fallback={<p className="grid h-full place-items-center text-muted-foreground">Menyiapkan papan</p>}><Engine ifp={ifp} teams={teams} setStatus={setStatus} finish={finish} /></Suspense>
             </motion.div>
           )}
           {phase === 'done' && result && <Done key="done" cheer={band !== 'teen' && !still} result={result} teams={teams} onAgain={start} />}
@@ -128,12 +128,12 @@ function Done({ result, teams, onAgain, cheer }: { result: Result; teams: number
           </motion.div>
         )}
         <h2 className="text-[2.8em] leading-tight font-light">{w && teams > 1 ? (w.length > 1 ? 'Hasilnya seri' : `${TEAMS[w[0]!]!.name} menang`) : 'Selesai'}</h2>
-        <p className="mt-[0.4em] text-[1.4em] text-secondary">{result.summary}</p>
+        <p className="mt-[0.4em] text-[1.4em] text-muted-foreground">{result.summary}</p>
       </div>
       {result.review && result.review.length > 0 && (
         <div className="mx-auto w-full max-w-[44em] bg-surface p-[1.3em]">
           <h3 className="text-[1.2em] font-semibold">Bahas lagi bersama kelas</h3>
-          <dl className="mt-[0.7em] divide-y divide-line">{result.review.map((r) => <div key={r.q} className="grid gap-x-[1.5em] py-[0.5em] sm:grid-cols-[1.6fr_1fr]"><dt className="text-secondary">{r.q}</dt><dd className="font-medium">{r.a}</dd></div>)}</dl>
+          <dl className="mt-[0.7em] divide-y divide-line">{result.review.map((r) => <div key={r.q} className="grid gap-x-[1.5em] py-[0.5em] sm:grid-cols-[1.6fr_1fr]"><dt className="text-muted-foreground">{r.q}</dt><dd className="font-medium">{r.a}</dd></div>)}</dl>
         </div>
       )}
       <div className="flex justify-center"><Act onClick={onAgain}>Main lagi</Act></div>

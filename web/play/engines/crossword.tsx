@@ -27,7 +27,7 @@ export default function Crossword({ ifp, setStatus, finish }: PlayProps) {
     if (i < cur.length) setAt({ k: at.k, i })
   }
   const del = () => { const c = cur[at.i]!; if (fill[c]) setFill({ ...fill, [c]: '' }); else if (at.i > 0) { setFill({ ...fill, [cur[at.i - 1]!]: '' }); setAt({ k: at.k, i: at.i - 1 }) } }
-  const list = (dx: number, title: string) => <div><h3 className="font-medium">{title}</h3><ul>{g.placed.map((p, k) => p.dx === dx && <li key={p.word}><button type="button" aria-pressed={at.k === k} onClick={() => setAt({ k, i: 0 })} className={cn('flex min-h-[2.6em] w-full gap-[0.6em] px-[0.6em] py-[0.35em] text-left', at.k === k && 'bg-ink text-on-ink', solved(k) && at.k !== k && 'text-tertiary line-through')}><b className="tnum font-semibold">{num.get(`${p.x},${p.y}`)}</b>{p.clue}</button></li>)}</ul></div>
+  const list = (dx: number, title: string) => <div><h3 className="font-medium">{title}</h3><ul>{g.placed.map((p, k) => p.dx === dx && <li key={p.word}><button type="button" aria-pressed={at.k === k} onClick={() => setAt({ k, i: 0 })} className={cn('flex min-h-[2.6em] w-full gap-[0.6em] px-[0.6em] py-[0.35em] text-left', at.k === k && 'bg-ink text-on-ink', solved(k) && at.k !== k && 'text-muted-foreground line-through')}><b className="tnum font-semibold">{num.get(`${p.x},${p.y}`)}</b>{p.clue}</button></li>)}</ul></div>
   return (
     <div className="grid h-full min-h-0 grid-rows-[minmax(0,1fr)_auto] gap-[0.7em] p-[0.8em]">
       <div className="grid min-h-0 grid-rows-[minmax(0,1.2fr)_minmax(0,1fr)] gap-[1em] lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:grid-rows-1">

@@ -31,7 +31,7 @@ export default function Ships({ setStatus, finish }: PlayProps) {
       <p className="text-[1.2em] leading-snug">Tiga kapal bersembunyi dengan panjang 4, 3, dan 2 titik. Sebutkan koordinatnya dulu, baru kirim radar.</p>
       <Slider label="Nilai x" value={x} min={-5} max={5} onChange={setX} format={n} />
       <Slider label="Nilai y" value={y} min={-5} max={5} onChange={setY} format={n} />
-      <p className="tnum text-[1.8em]">({n(x)}, {n(y)}) <span className="text-[0.6em] text-secondary">{quadrant(x, y)}</span></p>
+      <p className="tnum text-[1.8em]">({n(x)}, {n(y)}) <span className="text-[0.6em] text-muted-foreground">{quadrant(x, y)}</span></p>
       <Act onClick={fire} disabled={shots.includes(`${x},${y}`)}>Kirim radar</Act>
       <p role="status" className={cn('font-medium')}>{last ? (all.includes(last) ? 'Kena bagian kapal.' : `Kosong. Bagian kapal terdekat berjarak ${near(last)} langkah mendatar dan tegak.`) : `${hits.length} titik kena`}</p>
     </Bench>

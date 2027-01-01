@@ -32,7 +32,7 @@ export function Moon(p: LabProps) {
     </svg>}>
       <Slider label="Hari ke" value={d} min={0} max={29} onChange={setD} />
       <dl><Fact name="Fase" value={name} /><Fact name="Bagian terang" value={`${say(((1 - Math.cos(a)) / 2) * 100, 0)}%`} /></dl>
-      <p className="t-small text-secondary">Jarak dan ukuran tidak sesuai skala. Dari Indonesia yang dekat khatulistiwa, sabit bisa tampak rebah.</p>
+      <p className="t-small text-muted-foreground">Jarak dan ukuran tidak sesuai skala. Dari Indonesia yang dekat khatulistiwa, sabit bisa tampak rebah.</p>
     </Lab>
   )
 }
@@ -53,7 +53,7 @@ export function Planets(p: LabProps) {
       <Slider label="Umur di Bumi" value={age} min={5} max={60} unit="tahun" onChange={setAge} />
       <dl><Fact name={`Umur di ${pl[0]}`} value={`${say(age / pl[1], 1)} tahun`} /><Fact name="Satu putaran" value={`${say(pl[1])} tahun Bumi`} /><Fact name="Jarak dari Matahari" value={`${say(pl[2])} kali Bumi`} /></dl>
       <Act quiet onClick={() => setRun(!run)}>{run ? 'Hentikan putaran' : 'Putar lagi'}</Act>
-      <p className="t-small text-secondary">Jarak, ukuran, dan kecepatan digambar supaya muat di layar, bukan sesuai skala.</p>
+      <p className="t-small text-muted-foreground">Jarak, ukuran, dan kecepatan digambar supaya muat di layar, bukan sesuai skala.</p>
     </Lab>
   )
 }
@@ -77,7 +77,7 @@ export function Eclipse(p: LabProps) {
       <Choice label="Lintasan Bulan" value={tilt ? 'miring' : 'sejajar'} options={[['sejajar', 'Sejajar'], ['miring', 'Miring']]} onChange={(v) => setTilt(v === 'miring')} />
       <dl><Fact name="Yang terjadi" value={solar ? 'gerhana Matahari' : lunar ? 'gerhana Bulan' : 'tidak ada gerhana'} /></dl>
       <p className="font-medium">Jangan melihat Matahari langsung, juga saat gerhana. Pakai kacamata gerhana khusus atau proyeksi lubang kecil.</p>
-      <p className="t-small text-secondary">Jarak dan ukuran tidak sesuai skala.</p>
+      <p className="t-small text-muted-foreground">Jarak dan ukuran tidak sesuai skala.</p>
     </Lab>
   )
 }
@@ -100,7 +100,7 @@ export function Weight(p: LabProps) {
       <Slider label="Massa" value={m} min={5} max={80} step={5} unit="kg" onChange={setM} />
       <Choice label="Tempat" value={i} options={G.map((x, k) => [k, x[0]] as const)} onChange={setI} />
       <dl><Fact name="Berat" value={`${say(m * g, 0)} N`} /><Fact name="Gravitasi" value={`${say(g)} m/s²`} /><Fact name="Massa" value={`${m} kg, tetap`} /></dl>
-      <p className="t-small text-secondary">Lompatan dihitung dari lompatan 40 cm di Bumi dengan kecepatan awal yang sama. Jupiter dan Saturnus tidak punya permukaan padat, jadi ini hanya perbandingan.</p>
+      <p className="t-small text-muted-foreground">Lompatan dihitung dari lompatan 40 cm di Bumi dengan kecepatan awal yang sama. Jupiter dan Saturnus tidak punya permukaan padat, jadi ini hanya perbandingan.</p>
     </Lab>
   )
 }

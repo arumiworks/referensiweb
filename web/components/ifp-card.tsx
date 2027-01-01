@@ -21,9 +21,9 @@ export function Card({ i }: { i: IfpCard }) {
     <Link to={`/ifp/${i.id}`} className="cds--tile cds--tile--clickable group flex h-full flex-col p-0!">
       <div className={i.preview.kind === 'image' ? 'h-44' : 'grid h-44 place-items-center p-4 pb-0'} aria-hidden="true"><PreviewArt preview={i.preview} /></div>
       <div className="flex flex-1 flex-col p-4">
-        <p className="type-help text-tertiary">{SUBJECTS[i.subject].name}, {gradeLabel(i.grades)}</p>
+        <p className="type-help text-muted-foreground">{SUBJECTS[i.subject].name}, {gradeLabel(i.grades)}</p>
         <h3 className="type-group mt-1 text-ink">{i.title}</h3>
-        <p className="type-body mt-2 line-clamp-2 text-secondary">{i.summary}</p>
+        <p className="type-body mt-2 line-clamp-2 text-muted-foreground">{i.summary}</p>
         <p className="type-body mt-auto flex items-end justify-between gap-3 pt-6 text-ink">{i.modes.length === 1 ? MODES[i.modes[0]!].name : `${i.modes.length} cara bermain`}<ArrowRight size={20} className="shrink-0 text-action" /></p>
       </div>
     </Link>

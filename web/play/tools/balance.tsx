@@ -34,7 +34,7 @@ export default function Balance({ setStatus, finish }: PlayProps) {
         <Act quiet disabled={!div} onClick={() => act({ ...s, a: 1, d: s.d / s.a }, `Bagi ${s.a}`)}>Bagi rata kedua sisi</Act>
       </div>}
       <ol className="text-[1.1em]"><li>{show(e)}</li>{log.slice(-5).map((l, i) => <li key={i} className="border-t border-line py-[0.2em]">{l}</li>)}</ol>
-      {solved && <p className="text-secondary">Periksa: ganti x dengan {e.x}, kedua sisi menjadi {e.a * e.x + e.b}.</p>}
+      {solved && <p className="text-muted-foreground">Periksa: ganti x dengan {e.x}, kedua sisi menjadi {e.a * e.x + e.b}.</p>}
     </Bench>
   )
 }

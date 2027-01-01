@@ -16,7 +16,7 @@ export default function Cards({ ifp, setStatus, finish }: PlayProps) {
   return (
     <div className="relative flex h-full min-h-0 flex-col gap-[0.8em] p-[1.2em]">
       <div className="grid min-h-0 flex-1 auto-rows-fr grid-cols-2 gap-[0.7em] lg:grid-cols-4" role="group" aria-label="Kartu">
-        {items.map((t) => <motion.button layoutId={`card-${t.i}`} key={t.i} type="button" onClick={() => show(t.i)} className={cn('t-answer grid min-h-0 place-items-center border-2 bg-surface p-[0.6em] text-center text-[1.6em] wrap-anywhere', seen.includes(t.i) ? 'border-line text-secondary' : 'border-ink')}>{t.term}</motion.button>)}
+        {items.map((t) => <motion.button layoutId={`card-${t.i}`} key={t.i} type="button" onClick={() => show(t.i)} className={cn('t-answer grid min-h-0 place-items-center border-2 bg-surface p-[0.6em] text-center text-[1.6em] wrap-anywhere', seen.includes(t.i) ? 'border-line text-muted-foreground' : 'border-ink')}>{t.term}</motion.button>)}
       </div>
       <div className="flex flex-wrap items-center justify-center gap-[0.6em]">
         {pages > 1 && Array.from({ length: pages }, (_, i) => <button key={i} type="button" aria-pressed={page === i} aria-label={`Halaman ${i + 1}`} onClick={() => setPage(i)} className={cn('tnum min-h-[3em] min-w-[3em] border font-medium', page === i ? 'border-ink bg-ink text-on-ink' : 'border-line-strong bg-surface')}>{i + 1}</button>)}
@@ -29,7 +29,7 @@ export default function Cards({ ifp, setStatus, finish }: PlayProps) {
               {picture && <div className="flex h-full min-h-0 min-w-0 flex-1 items-center justify-center overflow-hidden"><img src={picture.url} alt={picture.alt} className="h-full w-full object-contain" /></div>}
               <div className={cn('flex shrink-0 flex-col justify-center gap-[1em]', picture && 'lg:w-[18em]')}>
                 <h2 className="text-[3.2em] wrap-anywhere">{ifp.terms[open]!.term}</h2>
-                <p className={cn('mx-auto max-w-[26em] text-[1.7em] text-secondary', picture && 'lg:mx-0')}>{ifp.terms[open]!.meaning}</p>
+                <p className={cn('mx-auto max-w-[26em] text-[1.7em] text-muted-foreground', picture && 'lg:mx-0')}>{ifp.terms[open]!.meaning}</p>
                 <div className={cn('mt-[1em] flex flex-wrap justify-center gap-[0.6em]', picture && 'lg:justify-start')}>
                   <button type="button" onClick={() => setOpen(null)} className="t-answer key border-2 border-line-strong px-[1.4em]">Tutup kartu</button>
                   <button type="button" onClick={() => { const n = (open + 1) % ifp.terms.length; setPage(Math.floor(n / PER)); show(n) }} className="t-answer key bg-action hover:bg-action-hover px-[1.4em] text-white">Kartu berikutnya</button>

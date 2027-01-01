@@ -34,7 +34,7 @@ export default function Model({ ifp, setStatus, finish }: PlayProps) {
     <Bench board={<Stage key={n} source={sources[n]!} still={still} marks={quiz ? 'numbers' : 'names'} picked={quiz ? quiz.hit : open} wrong={quiz?.miss ?? null} onPick={pick} onState={setView} />}>
       {quiz ? (
         <section className="grid gap-[0.8em]" aria-label="Tebak bagian">
-          <p className="text-[1.15em] text-secondary">Sentuh bagian ini</p><p className="text-[2.2em] leading-tight font-semibold wrap-anywhere">{ask!.name}</p>
+          <p className="text-[1.15em] text-muted-foreground">Sentuh bagian ini</p><p className="text-[2.2em] leading-tight font-semibold wrap-anywhere">{ask!.name}</p>
           <p role="status" className={cn('min-h-[3em] text-[1.15em]', quiz.miss && 'text-error')}>{quiz.hit ? `Tepat. ${part!.note}` : quiz.miss ? 'Belum tepat. Putar bendanya, lalu coba lagi.' : ''}</p>
           {quiz.hit && <Act onClick={next}>{quiz.k + 1 < quiz.order.length ? 'Bagian berikutnya' : 'Selesai'}</Act>}
           {!quiz.hit && <Act quiet onClick={() => setQuiz(null)}>Lihat nama lagi</Act>}
@@ -44,7 +44,7 @@ export default function Model({ ifp, setStatus, finish }: PlayProps) {
         <div role="status" className="min-h-[6em] bg-surface p-[1em]">{part ? <><p className="text-[1.5em] font-semibold">{part.name}</p><p className="mt-[0.2em] text-[1.15em]">{part.note}</p></> : <p className="text-[1.15em]">{view === 'none' ? '' : 'Putar bendanya dengan jari. '}Sentuh satu nama untuk membaca keterangannya.</p>}</div>
         <div className="flex flex-wrap gap-[0.4em]" role="group" aria-label="Bagian">{info.parts.map((p) => <button key={p.id} type="button" aria-pressed={open === p.id} onClick={() => setOpen(p.id)} className={cn('min-h-[max(2.6em,44px)] border px-[0.8em] font-medium', open === p.id ? 'border-ink bg-ink text-on-ink' : 'border-line-strong bg-surface')}>{p.name}</button>)}</div>
         {view !== 'none' && <Act onClick={() => { setOpen(null); setQuiz({ order: shuffle(info.parts.map((p) => p.id), Math.random), k: 0, slips: [], hit: null, miss: null }) }}>Tebak bagian</Act>}
-        {info.note && <p className="t-small text-secondary">{info.note}</p>}
+        {info.note && <p className="t-small text-muted-foreground">{info.note}</p>}
       </>)}
     </Bench>
   )

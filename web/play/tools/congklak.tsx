@@ -59,7 +59,7 @@ export default function Congklak({ setStatus, finish }: PlayProps) {
         <div className="grid gap-[1.4em]"><div className="grid grid-cols-7 gap-[0.7em] max-sm:gap-[0.2em]">{[14, 13, 12, 11, 10, 9, 8].map(hole)}</div><div className="grid grid-cols-7 gap-[0.7em] max-sm:gap-[0.2em]">{[0, 1, 2, 3, 4, 5, 6].map(hole)}</div></div>
         {store(7, 0)}
       </div>
-      <p className="text-center text-secondary">Biji terakhir di lumbung sendiri: main lagi. Di lubang berisi: ambil dan teruskan. Di lubang kosong milik sendiri: ambil biji di seberangnya.</p>
+      <p className="text-center text-muted-foreground">Biji terakhir di lumbung sendiri: main lagi. Di lubang berisi: ambil dan teruskan. Di lubang kosong milik sendiri: ambil biji di seberangnya.</p>
     </div>
   )
 }

@@ -137,7 +137,7 @@ export function Force(p: LabProps) {
       <Choice label="Lantai" value={mu} options={[[0, 'Es'], [0.2, 'Kayu'], [0.4, 'Kasar']]} onChange={on(setMu)} />
       <Act quiet onClick={() => reset(!run)}>{run ? 'Kembali ke tengah' : 'Lepaskan'}</Act>
       <dl><Fact name="Resultan gaya" value={f === 0 ? '0 N' : `${say(Math.abs(f))} N ke ${f > 0 ? 'kanan' : 'kiri'}`} />{!junior && <Fact name="Percepatan" value={`${say(Math.abs(acc))} m/s²`} />}</dl>
-      <p className="t-small text-secondary">Model ini memakai gravitasi 10 m/s² dan gesekan diam sama besar dengan gesekan bergerak.</p>
+      <p className="t-small text-muted-foreground">Model ini memakai gravitasi 10 m/s² dan gesekan diam sama besar dengan gesekan bergerak.</p>
     </Lab>
   )
 }
@@ -180,7 +180,7 @@ export function Sound(p: LabProps) {
       <Slider label="Amplitudo" value={amp} min={1} max={10} onChange={setAmp} />
       <Act quiet onClick={() => tone(f, 0.8, 'sine')}>Bunyikan nada</Act>
       <dl><Fact name="Panjang gelombang di udara" value={`${say(340 / f)} m`} /><Fact name="Periode" value={`${say(1000 / f)} ms`} /><Fact name="Jenis" value={kind} /></dl>
-      <p className="t-small text-secondary">Cepat rambat bunyi di udara dihitung 340 m/s. Nadanya boleh dilewati, gambarnya sudah cukup untuk misi.</p>
+      <p className="t-small text-muted-foreground">Cepat rambat bunyi di udara dihitung 340 m/s. Nadanya boleh dilewati, gambarnya sudah cukup untuk misi.</p>
     </Lab>
   )
 }

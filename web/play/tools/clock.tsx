@@ -32,7 +32,7 @@ export default function Clock({ setStatus, finish }: PlayProps) {
         <svg ref={svg} viewBox="-52 -52 104 104" className="absolute inset-0 size-full touch-none" aria-hidden="true" onPointerDown={(e) => { drag.current = true; e.currentTarget.setPointerCapture(e.pointerId); turn(e) }} onPointerMove={turn} onPointerUp={() => { drag.current = false }}><circle r="50" fill="transparent" /></svg>
         <ClockFace h={h} m={m} className="pointer-events-none size-full" />
       </div>}>
-      <p className="text-secondary">Tunjukkan</p>
+      <p className="text-muted-foreground">Tunjukkan</p>
       <p className="text-[2em] leading-tight">{timeWords(gh, gm)}</p>
       <Slider label="Jarum panjang" value={m} min={0} max={55} step={5} unit="menit" onChange={(v) => { setT(h * 60 + v); setMsg(null) }} />
       <Slider label="Jarum pendek" value={h || 12} min={1} max={12} unit="" onChange={(v) => { setT((v % 12) * 60 + m); setMsg(null) }} />

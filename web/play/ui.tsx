@@ -24,7 +24,7 @@ export function Choice<T extends string | number>({ label, value, options, onCha
 /** The board's button: Carbon's look, sized in em. `wide` puts the label left and the icon right, as Carbon does. */
 export const Act = ({ children, onClick, disabled, quiet, wide }: { children: ReactNode; onClick: () => void; disabled?: boolean; quiet?: boolean; wide?: boolean }) =>
   <button type="button" onClick={onClick} disabled={disabled} className={cn('t-answer min-h-[max(2.8em,48px)] shrink-0 border-2 px-[1.2em] disabled:opacity-50', wide && 'flex min-h-[3.4em] items-center justify-between', quiet ? 'border-line-strong bg-surface' : 'border-action bg-action hover:bg-action-hover hover:border-action-hover text-white')}>{children}</button>
-export const Fact = ({ name, value }: { name: string; value: ReactNode }) => <div className="flex items-baseline justify-between gap-[1em] border-b border-line py-[0.35em]"><dt className="text-secondary">{name}</dt><dd className="tnum text-right text-[1.15em] font-semibold">{value}</dd></div>
+export const Fact = ({ name, value }: { name: string; value: ReactNode }) => <div className="flex items-baseline justify-between gap-[1em] border-b border-line py-[0.35em]"><dt className="text-muted-foreground">{name}</dt><dd className="tnum text-right text-[1.15em] font-semibold">{value}</dd></div>
 
 /** Board on the left, controls on the right (below on a narrow screen). */
 export function Bench({ board, children }: { board: ReactNode; children: ReactNode }) {

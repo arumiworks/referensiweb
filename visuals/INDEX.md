@@ -25,11 +25,13 @@ A task is **open** when `visuals/out/<task>/` does not exist, or its brief says 
 | [cover-siklus-air](briefs/cover-siklus-air.md) | image | paper | 1600 x 1200 | Siklus air (middle) | 1 |
 | [cover-sistem-pencernaan](briefs/cover-sistem-pencernaan.md) | image | paper | 1600 x 1200 | Sistem pencernaan (teen) | 1 |
 | [game-balloon](briefs/game-balloon.md) | image | paper | 1600 x 1200 | the game Balon jawaban | 1 |
+| [game-boss](briefs/game-boss.md) | image | paper | 1600 x 1200 | the game Raksasa Lupa | 1 |
 | [game-boxes](briefs/game-boxes.md) | image | paper | 1600 x 1200 | the game Kotak misteri | 1 |
 | [game-cards](briefs/game-cards.md) | image | paper | 1600 x 1200 | the game Kartu jelajah | 1 |
 | [game-climb](briefs/game-climb.md) | image | paper | 1600 x 1200 | the game Panjat pinang | 1 |
 | [game-clip](briefs/game-clip.md) | image | paper | 1600 x 1200 | the game Tayangan | 1 |
 | [game-crossword](briefs/game-crossword.md) | image | paper | 1600 x 1200 | the game Teka-teki silang | 1 |
+| [game-escape](briefs/game-escape.md) | image | paper | 1600 x 1200 | the game Gembok lumbung | 1 |
 | [game-grid](briefs/game-grid.md) | image | paper | 1600 x 1200 | the game Rebut petak | 1 |
 | [game-ladder](briefs/game-ladder.md) | image | paper | 1600 x 1200 | the game Tangga juara | 1 |
 | [game-lane](briefs/game-lane.md) | image | paper | 1600 x 1200 | the game Lari tiga jalur | 1 |
@@ -39,9 +41,11 @@ A task is **open** when `visuals/out/<task>/` does not exist, or its brief says 
 | [game-order](briefs/game-order.md) | image | paper | 1600 x 1200 | the game Urutkan | 1 |
 | [game-quiz](briefs/game-quiz.md) | image | paper | 1600 x 1200 | the game Kuis kilat | 1 |
 | [game-race](briefs/game-race.md) | image | paper | 1600 x 1200 | the game Balap karung | 1 |
+| [game-reveal](briefs/game-reveal.md) | image | paper | 1600 x 1200 | the game Gambar tersembunyi | 1 |
 | [game-secret](briefs/game-secret.md) | image | paper | 1600 x 1200 | the game Kata rahasia | 1 |
 | [game-snakes](briefs/game-snakes.md) | image | paper | 1600 x 1200 | the game Ular tangga | 1 |
 | [game-sort](briefs/game-sort.md) | image | paper | 1600 x 1200 | the game Pilah | 1 |
+| [game-spot](briefs/game-spot.md) | image | paper | 1600 x 1200 | the game Cari yang keliru | 1 |
 | [game-tug](briefs/game-tug.md) | image | paper | 1600 x 1200 | the game Tarik tambang | 1 |
 | [game-unscramble](briefs/game-unscramble.md) | image | paper | 1600 x 1200 | the game Susun huruf | 1 |
 | [game-wordsearch](briefs/game-wordsearch.md) | image | paper | 1600 x 1200 | the game Cari kata | 1 |
@@ -99,6 +103,7 @@ A task is **open** when `visuals/out/<task>/` does not exist, or its brief says 
 | [cover-masa-praaksara](briefs/cover-masa-praaksara.md) | image | paper | 1600 x 1200 | Manusia praaksara (teen) | 2 |
 | [cover-tata-surya](briefs/cover-tata-surya.md) | image | paper | 1600 x 1200 | Jelajah tata surya (teen) | 2 |
 | [game-tool-balance](briefs/game-tool-balance.md) | image | paper | 1600 x 1200 | the game Papan alat, balance | 2 |
+| [game-tool-chain](briefs/game-tool-chain.md) | image | paper | 1600 x 1200 | the game Papan alat, chain | 2 |
 | [game-tool-clock](briefs/game-tool-clock.md) | image | paper | 1600 x 1200 | the game Papan alat, clock | 2 |
 | [game-tool-congklak](briefs/game-tool-congklak.md) | image | paper | 1600 x 1200 | the game Papan alat, congklak | 2 |
 | [game-tool-doodle](briefs/game-tool-doodle.md) | image | paper | 1600 x 1200 | the game Papan alat, doodle | 2 |

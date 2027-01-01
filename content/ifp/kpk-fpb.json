@@ -11,6 +11,7 @@
     "SIGRAK-SD-2026-R1-MTK-K5-02"
   ],
   "generator": "gcd-lcm",
+  "tool": "chain",
   "terms": [
     {
       "term": "kelipatan",

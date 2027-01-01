@@ -8,7 +8,10 @@ import { MotionPress, Press, Tap } from '../press.tsx'
 
 
 const MAX = 12
-export default function Sort({ ifp, setStatus, finish }: PlayProps) {
+export default function Sort(p: PlayProps) {
+  return p.teams > 1 ? <SortRace {...p} /> : <SortOne {...p} />
+}
+function SortOne({ ifp, setStatus, finish }: PlayProps) {
   const after = useAfter()
   const [rounds] = useState(() => [...new Set(ifp.groups.map((g) => g.set))].map((s) => {
     const gs = shuffle(ifp.groups.filter((g) => g.set === s), Math.random).slice(0, 6)
@@ -54,6 +57,45 @@ export default function Sort({ ifp, setStatus, finish }: PlayProps) {
         ))}
       </div>
       <p className="sr-only" aria-live="polite">{bad ? 'Belum tepat, coba kelompok lain.' : ''}</p>
+    </div>
+  )
+}
+function SortRace({ ifp, setStatus, finish }: PlayProps) {
+  const after = useAfter()
+  const [pack] = useState(() => {
+    const gs = shuffle(ifp.groups.filter((g) => g.set === ifp.groups[0]!.set), Math.random).slice(0, 4)
+    const names = gs.map((g) => g.name)
+    const cards = shuffle(gs.flatMap((g, i) => shuffle(g.items, Math.random).slice(0, 3).map((text) => ({ text, g: i }))), Math.random)
+    return { names, cards }
+  })
+  const [placed, setPlaced] = useState<[number[], number[]]>([[], []])
+  const [picked, setPicked] = useState<[number | null, number | null]>([null, null])
+  const over = useRef(false)
+  useEffect(() => setStatus(`${placed[0].length} dan ${placed[1].length} dari ${pack.cards.length}`), [placed, pack, setStatus])
+  const drop = (team: 0 | 1, card: number, bin: number) => {
+    if (over.current || placed[team].includes(card)) return
+    if (pack.cards[card]!.g !== bin) return
+    const next = placed.map((p, t) => (t === team ? [...p, card] : p)) as [number[], number[]]
+    setPlaced(next); setPicked(picked.map((x, t) => (t === team ? null : x)) as [number | null, number | null])
+    if (next[team].length === pack.cards.length) { over.current = true; after(() => finish({ winners: [team], summary: `${team === 0 ? 'Tim Lingkaran' : 'Tim Kotak'} menempatkan semua kartu lebih dulu.` }), 800) }
+  }
+  return (
+    <div className="grid h-full min-h-0 grid-cols-2">
+      {([0, 1] as const).map((team) => (
+        <section key={team} aria-label={team === 0 ? 'Tim Lingkaran' : 'Tim Kotak'} className={cn('grid min-h-0 grid-rows-[minmax(0,1.1fr)_minmax(0,1fr)] gap-[0.5em] p-[0.6em]', team === 1 && 'border-l border-border')}>
+          <div className="grid min-h-0 grid-cols-2 gap-[0.4em]">
+            {pack.names.map((g, b) => (
+              <Press key={g} onPress={() => picked[team] !== null && drop(team, picked[team]!, b)} className="flex min-h-0 flex-col rounded-[0.9em] border-[0.16em] border-[#c49a62] bg-[#e7c48a] p-[0.4em] text-left">
+                <b className="font-display">{g}</b>
+                <span className="text-[0.9em]">{placed[team].filter((i) => pack.cards[i]!.g === b).map((i) => pack.cards[i]!.text).join(', ')}</span>
+              </Press>
+            ))}
+          </div>
+          <div className="flex min-h-0 flex-wrap content-start gap-[0.35em] overflow-y-auto rounded-[0.9em] bg-[#f3e2c4] p-[0.4em]">
+            {pack.cards.map((c, i) => !placed[team].includes(i) && <Press key={c.text} aria-pressed={picked[team] === i} onPress={() => setPicked(picked.map((x, t) => (t === team ? i : x)) as [number | null, number | null])} className={cn('btn min-h-[2.6em] px-[0.6em]', picked[team] === i ? 'btn-main' : 'btn-quiet')}>{c.text}</Press>)}
+          </div>
+        </section>
+      ))}
     </div>
   )
 }

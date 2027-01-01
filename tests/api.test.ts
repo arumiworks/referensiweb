@@ -22,7 +22,8 @@ describe('catalogue', () => {
   it('gives goals, outcomes and play addresses', async () => {
     const { body } = await get('/api/v1/ifp/pecahan-martabak')
     expect(body.topics[0].goals.length).toBeGreaterThan(0); expect(body.outcomes.length).toBeGreaterThan(0)
-    expect(body.urls.play[0].embed).toBe('https://ifp.test/main/pecahan-martabak/lab?sematan=1')
+    expect(body.urls.play[0].embed).toBe('https://ifp.test/main/pecahan-martabak/tug?sematan=1')
+    expect(body.modes).toContain('lab')
   })
   it('uses the same curriculum ids as Pusat Modul', async () => {
     const { body } = await get('/api/v1/curriculum/mtk-4')

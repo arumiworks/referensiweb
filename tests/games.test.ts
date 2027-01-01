@@ -17,6 +17,11 @@ import { LEVELS, expand, find } from '../web/play/tools/robot.tsx'
 import { place } from '../web/play/tools/ships.tsx'
 import { shuffled } from '../web/play/tools/slide.tsx'
 import { crossword, markGuess, wordSearch, wordsOf } from '../web/play/words.ts'
+import { MODE_ORDER, modesOf as modes, orderModes } from '../shared/modes.ts'
+import { MODES } from '../shared/modes.ts'
+import { spotRound } from '../web/play/engines/spot.tsx'
+import { locksOf } from '../web/play/engines/escape.tsx'
+import { moves } from '../web/play/tools/chain.tsx'
 
 const { ifps } = readContent()
 describe('word games', () => {
@@ -68,4 +73,24 @@ describe('lab models', () => {
     expect(swaps('pilih')).toBeLessThan(Math.min(swaps('gelembung'), swaps('sisip'))); expect(cmp('sisip')).toBeLessThan(10); expect(cmp('gelembung')).toBeGreaterThanOrEqual(10); expect(cmp('pilih')).toBeGreaterThanOrEqual(10)
   })
   it('moves the food chain the right way', () => { const b = web(50, 50, 50, 50), f = web(50, 50, 0, 50), g = web(0, 50, 50, 50); expect(f[1]).toBeGreaterThan(b[1] + 4); expect(f[3]).toBeLessThan(b[3] - 4); expect(g[1]).toBeLessThan(b[1] - 4); expect(g[2]).toBeLessThan(b[2] - 4); expect(g[3]).toBeLessThan(b[3] - 4) })
+})
+describe('the new games', () => {
+  it('lists every way to play once', () => { expect([...MODE_ORDER].sort()).toEqual((Object.keys(MODES) as (keyof typeof MODES)[]).sort()); expect(new Set(MODE_ORDER).size).toBe(MODE_ORDER.length) })
+  it('puts looking games first for the youngest classes', () => { expect(orderModes(['quiz', 'tool', 'cards', 'model'], [1, 2]).slice(0, 3)).toEqual(['model', 'cards', 'tool']) })
+  it('builds a spot round with exactly one wrong card', () => {
+    for (const i of ifps.filter((x) => modes(x).includes('spot'))) {
+      const r = spotRound(i.terms, seeded(4))
+      expect(r.cards.filter((c) => !c.ok), i.id).toHaveLength(1)
+      expect(r.cards[r.wrong]!.meaning).not.toBe(i.terms.find((t) => t.term === r.cards[r.wrong]!.term)!.meaning)
+    }
+  })
+  it('gives each lock to a team', () => { expect(locksOf(2)).toEqual([[0, 1], [2, 3]]); expect(locksOf(4)).toEqual([[0], [1], [2], [3]]); expect(locksOf(3)).toEqual([[0], [1], [2], [3]]) })
+  it('only allows a factor or a multiple on the number chain', () => {
+    expect(moves(null, [])).toEqual([2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30])
+    for (const n of moves(6, [6])) expect(6 % n === 0 || n % 6 === 0).toBe(true)
+    const used: number[] = []
+    let last: number | null = null
+    while (moves(last, used).length) { const n: number = moves(last, used)[0]!; used.push(n); last = n }
+    expect(moves(last, used)).toEqual([])
+  })
 })

@@ -1,0 +1,27 @@
+{
+  "id": "game-boss",
+  "kind": "image",
+  "slot": "game",
+  "priority": 1,
+  "size": [
+    1600,
+    1200
+  ],
+  "cast": [
+    "bima",
+    "zahra",
+    "togar",
+    "nona"
+  ],
+  "scene": "A huge, round, sleepy forgetting monster made of many layers of violet and blue paper, with small horns like mangosteen leaves and a surprised face. Three paper layers of its belly are already peeling off and fly away. In front, small and from behind, the four team children stand in one row and hold up glowing paper lanterns.",
+  "show": [
+    "One monster, four children, four lanterns",
+    "The monster is surprised and a bit funny, never scary",
+    "The layers peel off like paper"
+  ],
+  "avoid": [
+    "Weapons, fire, blood",
+    "A dragon, a skull, a health bar"
+  ],
+  "alt": "Empat anak dengan lentera menghadapi raksasa kertas yang lucu"
+}

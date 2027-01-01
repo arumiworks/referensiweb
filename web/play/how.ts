@@ -24,4 +24,8 @@ export const HOW: Record<Mode, [string, string, string]> = {
   secret: ['Baca petunjuk, lalu tebak katanya.', 'Kotak hijau berarti huruf dan tempatnya tepat.', 'Kotak bergaris putus berarti hurufnya ada di tempat lain.'],
   sort: ['Sentuh satu kartu, atau seret langsung.', 'Letakkan di kelompok yang tepat.', 'Jelaskan alasan pilihanmu.'],
   order: ['Baca semua kartu dulu.', 'Sentuh kartu dari yang paling awal.', 'Kartu yang belum tepat akan kembali.'],
+  boss: ['Semua tim melawan raksasa yang sama.', 'Jawaban tepat melepas satu lapis kertasnya.', 'Jaga lima lentera kelas tetap menyala.'],
+  reveal: ['Pilih satu ubin pada giliran timmu.', 'Jawab tepat untuk membukanya.', 'Tebak gambarnya sebelum semua ubin terbuka.'],
+  spot: ['Baca keempat kartu.', 'Sentuh satu kartu yang keliru.', 'Pilih arti yang betul.'],
+  escape: ['Tiap tim membuka gemboknya sendiri.', 'Tiga jawaban tepat memunculkan satu angka.', 'Susun angka sesuai urutan bentuk di pintu.'],
 }

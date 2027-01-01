@@ -1,6 +1,6 @@
 import { HugeiconsIcon } from '@hugeicons/react'
 import type { IconSvgElement } from '@hugeicons/react'
-import { ArrowLeft01Icon, ArrowRight01Icon, ArrowTurnBackwardIcon, ArrowTurnForwardIcon, ArrowUp01Icon, Cancel01Icon, Cards01Icon, Cards02Icon, CubeIcon, DiceIcon, EraserIcon, Flag02Icon, GiftIcon, GridIcon, HelpSquareIcon, HotAirBalloonIcon, Link01Icon, LockKeyIcon, MaximizeScreenIcon, MinimizeScreenIcon, PauseIcon, PlayCircleIcon, PlayIcon, PuzzleIcon, RankingIcon, RefreshIcon, Road01Icon, RunningShoesIcon, SearchAreaIcon, ShoppingBasket01Icon, SortingOneNineIcon, TestTube01Icon, TextSquareIcon, Tick02Icon, TicTacToeIcon, WorkoutBattleRopesIcon } from '#icons-solid'
+import { ArrowLeft01Icon, ArrowRight01Icon, ArrowTurnBackwardIcon, ArrowTurnForwardIcon, ArrowUp01Icon, BrainIcon, Cancel01Icon, Cards01Icon, Cards02Icon, CubeIcon, DiceIcon, EraserIcon, Flag02Icon, GiftIcon, GridIcon, HelpSquareIcon, HotAirBalloonIcon, Image01Icon, Link01Icon, LockKeyIcon, MaximizeScreenIcon, MinimizeScreenIcon, PauseIcon, PlayCircleIcon, PlayIcon, PuzzleIcon, RankingIcon, RefreshIcon, Road01Icon, RunningShoesIcon, SearchAreaIcon, SearchFocusIcon, ShoppingBasket01Icon, SortingOneNineIcon, SquareUnlock01Icon, TestTube01Icon, TextSquareIcon, Tick02Icon, TicTacToeIcon, WorkoutBattleRopesIcon } from '#icons-solid'
 import { AlertCircleIcon, ArrowLeft02Icon, ArrowRight02Icon, BookOpen01Icon, Books01Icon, Cancel01Icon as CloseIcon, LinkSquare02Icon, Menu01Icon, MoreHorizontalIcon, Mortarboard01Icon, Search02Icon } from '#icons-stroke'
 import type { Mode } from '../../shared/modes.ts'
 
@@ -21,6 +21,7 @@ export const GAME_ICONS: Record<Mode, IconSvgElement> = {
   lab: TestTube01Icon, tool: PuzzleIcon, model: CubeIcon, clip: PlayCircleIcon, cards: Cards01Icon, quiz: HelpSquareIcon, tug: WorkoutBattleRopesIcon, race: RunningShoesIcon, climb: Flag02Icon,
   balloon: HotAirBalloonIcon, lane: Road01Icon, snakes: DiceIcon, boxes: GiftIcon, ladder: RankingIcon, grid: TicTacToeIcon, memory: Cards02Icon, match: Link01Icon, unscramble: TextSquareIcon,
   wordsearch: SearchAreaIcon, crossword: GridIcon, secret: LockKeyIcon, sort: ShoppingBasket01Icon, order: SortingOneNineIcon,
+  boss: BrainIcon, reveal: Image01Icon, spot: SearchFocusIcon, escape: SquareUnlock01Icon,
 }
 /** Lines are at least 2 wide, to be seen from the back of the class. A solid icon has no lines, and a width would make it fat. */
 const draw = (icon: IconSvgElement, size: number | string, className?: string) => {

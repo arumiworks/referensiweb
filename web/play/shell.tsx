@@ -26,7 +26,7 @@ type Phase = 'intro' | 'play' | 'done'
  */
 export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; mode: Mode; goal?: string; embedded: boolean; autoStart?: boolean }) {
   const m = MODES[mode]
-  const [min, max] = m.teams
+  const [min, max] = mode === 'tool' && ifp.tool === 'chain' ? [2, 2] as const : m.teams
   const [phase, setPhase] = useState<Phase>(autoStart ? 'play' : 'intro')
   const [teams, setTeams] = useState<number>(min)
   const [round, setRound] = useState(0)

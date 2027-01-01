@@ -56,4 +56,5 @@ export const LAB_ART: Record<string, ReactNode> = {
   wheel: <><circle cx="60" cy="32" r="22" /><path d="M60 10V54M38 32H82M44.500 16.500 75.500 47.500M75.500 16.500 44.500 47.500" /><path d="M55 3H65L60 12z" {...f} /></>,
   'odd-one': <>{[0, 1, 2, 3, 4, 5].map((i) => i === 4 ? <rect key={i} x="54" y="34" width="13" height="13" {...f} /> : <circle key={i} cx={40.500 + (i % 3) * 20} cy={17 + Math.floor(i / 3) * 23} r="7" />)}</>,
   doodle: <><path d="M22 42q12-32 24-8t22-10 14 18" strokeWidth="2.6" /><path d="m84 40 14-22 6 4-14 22-7 4z" fill="#fff" /></>,
+  chain: <><circle cx="28" cy="30" r="12" /><circle cx="60" cy="30" r="12" /><circle cx="92" cy="30" r="12" /><path d="M40 30h8M72 30h8" /></>,
 }

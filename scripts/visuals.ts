@@ -27,7 +27,7 @@ const TaskSchema = z.strictObject({
 })
 export type Task = z.infer<typeof TaskSchema>
 const filled = text.refine((x) => !x.startsWith('<'), 'still holds the example text')
-export const NotesSchema = z.strictObject({ tool: filled, made: z.iso.date(), licence: z.enum(['MIT', 'CC0-1.0']), checked: z.array(filled).min(1), sources: z.array(z.url().refine((x) => !x.includes('example.org'), 'still holds the example address')).optional(), parts: z.record(z.string(), point).optional() })
+export const NotesSchema = z.strictObject({ tool: filled, made: z.iso.date(), licence: z.enum(['MIT', 'CC0-1.0', 'CC-BY-4.0']), attribution: filled.optional(), checked: z.array(filled).min(1), sources: z.array(z.url().refine((x) => !x.includes('example.org'), 'still holds the example address')).optional(), parts: z.record(z.string(), point).optional() }).refine((n) => n.licence !== 'CC-BY-4.0' || !!n.attribution, { message: 'CC BY 4.0 needs attribution', path: ['attribution'] })
 const LookSchema = z.object({ common: text, bands: z.record(z.string(), text), cast: text, never: z.array(text) })
 const StyleSchema = z.object({ palette: text, cast: z.record(z.string(), text), never: z.array(text), looks: z.object({ paper: LookSchema, real: LookSchema }), tints: z.record(z.string(), text), slots: z.record(z.string(), z.object({ look: z.enum(['paper', 'real']).optional(), text })) })
 
@@ -81,7 +81,7 @@ export function attachMedia(ifps: Ifp[]) {
     if (t.term) m.term = t.term
     if (t.ask) m.ask = t.ask
     if (t.kind !== 'image' && existsSync(poster(t))) m.poster = `/media/${t.id}.${hash(poster(t))}.webp`
-    if (t.parts) { const at = existsSync(join(OUT, t.id, 'notes.json')) ? NotesSchema.safeParse(json(join(OUT, t.id, 'notes.json'))).data?.parts ?? {} : {}; m.parts = t.parts.map((p) => at[p.id] ? { ...p, at: at[p.id]! } : p) }
+    if (t.parts) { const notes = existsSync(join(OUT, t.id, 'notes.json')) ? NotesSchema.safeParse(json(join(OUT, t.id, 'notes.json'))).data : undefined; const at = notes?.parts ?? {}; m.parts = t.parts.map((p) => at[p.id] ? { ...p, at: at[p.id]! } : p); if (notes?.attribution) m.credit = notes.attribution }
     ;(i.media ??= []).push(m)
   }
   return errors

@@ -43,12 +43,6 @@ OUTPUT
 One GLB file, at most 60 000 triangles and 4 MB, at most 60 separate pieces and 6 textures of at most 1024 pixels, y up, no lights, no cameras, no animation, no draco, meshopt or ktx2 compression. Real materials and real proportions. Name each part's mesh or group with the part id. Add one still picture of the model, 4 by 3, on the plain backdrop #E8EEF7.
 ```
 
-## Earlier attempts missed
-
-- The large intestine did not clearly frame the small intestine
-
-An image tool has failed here before. Build it in code or in a 3D tool, where a count is a number, or leave the task open.
-
 ## Hand over
 
 Folder: `visuals/inbox/model-pencernaan/`

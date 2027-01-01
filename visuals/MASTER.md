@@ -139,7 +139,8 @@ In code, drive a scene from one clock (`update(t)` in `web/play/models/`), never
 
 - **Made in code:** `web/play/models/`, helpers in `kit.ts`, names and facts in `shared/models.ts`, the one light in `light.ts`. First choice for geometry, orbits, molecules and everything that is exact.
 - **Delivered:** one GLB and one still picture. Limits, checked by the installer: 4 MB, 60 000 triangles, 60 separate pieces, 6 textures of 1024 pixels, no camera, light or animation inside, no Draco, Meshopt or KTX2, everything in one file, y up.
-- **Why so small:** the panel in a school often has a modest chip and draws on a 4K screen with shadows. A texture of 1024 pixels takes about 5.6 MB of graphics memory once it is unpacked, whatever its file size. Compressed geometry would need an extra decoder that the app does not load.
+- **Why these limits stay:** a texture of 1024 pixels takes about 5.6 MB of graphics memory once it is unpacked, whatever its file size. Compressed geometry would need an extra decoder that the app does not load. The users are on high-end machines, so the stage keeps the full pixel ratio.
+- **Licence:** a delivered file is MIT or CC0-1.0, unless it comes from BodyParts3D. Then `notes.json` uses `CC-BY-4.0` and an `attribution` line, and the board shows that credit.
 - **Parts:** each part a pupil can touch is one named mesh or group with the part id, and one marker position in `notes.json`.
 - **Cutaways** show a flat, lighter cut face, so that nobody takes the cut for the outside.
 - **Not to scale** is allowed when true scale would hide the lesson. Then the IFP says so on the screen.

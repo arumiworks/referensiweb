@@ -31,4 +31,5 @@ Teachers of SD/MI and SMP/MTs in Indonesia open Pusat IFP on the touch panel in 
 - **The content tables are rewritten on every deploy.** Never edit rows by hand, never rely on a row number.
 - **Sizes on the board are `em`,** set once on `.play`. A component from shadcn uses `rem` and does not grow with the board.
 - **A picture tool is bad at counting.** When a task failed for that reason, its brief says so. Build it in code.
+- **BodyParts3D is CC BY 4.0.** A model made from it keeps the attribution on the board. Do not record that file as CC0.
 - **Facts about regions are easily wrong.** Name the region and two sources in `notes.json`.

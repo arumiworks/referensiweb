@@ -16,6 +16,6 @@ tests/        Vitest: content and games (Node), api (workerd), web (jsdom)
 
 **Play board.** `web/play/shell.tsx` owns the goal, team choice, status line, result and controls. An engine gets `{ ifp, teams, setStatus, finish }` and draws only the board. Labs share `labs/lab.tsx` (missions) and `ui.tsx` (sliders, choices).
 
-**Routes.** `/`, `/ifp/:id`, `/main/:id/:mode` (`?sematan=1` for iframes, `?mulai=1` skips the start screen), `/kurikulum`, `/kurikulum/:id`, `/sumber`. A missing file under `/media/` or `/assets/` answers 404.
+**Routes.** `/`, `/ifp/:id`, `/main/:id/:mode` (`?sematan=1` for iframes, `?mulai=1` skips the start screen), `/kurikulum`, `/kurikulum/:id`, `/sumber`, `/studio/panel`. A missing file under `/media/` or `/assets/` answers 404. The play page stays 16 by 9.
 
 **Local work.** `pnpm dev` runs the pages, the API and local D1 together. The pages are on http://127.0.0.1:5173.

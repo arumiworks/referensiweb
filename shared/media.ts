@@ -17,6 +17,8 @@ export interface Media {
   /** What the class talks about after a clip. */
   ask?: string
   parts?: Part[]
+  /** Credit that a CC BY model must keep on the screen. */
+  credit?: string
 }
 /** The picture that stands for an IFP: a delivered cover, a still of its first 3D scene, or the still of a delivered model. */
 export const coverOf = (i: { media?: Media[]; models?: readonly ModelName[] | undefined }): { url: string; alt: string; thumb?: string } | undefined => {

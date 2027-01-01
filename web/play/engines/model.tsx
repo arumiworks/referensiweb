@@ -47,6 +47,7 @@ export default function Model({ ifp, setStatus, finish }: PlayProps) {
         <div className="flex flex-wrap gap-[0.4em]" role="group" aria-label="Bagian">{info.parts.map((p) => <Press key={p.id} aria-pressed={open === p.id} onPress={() => setOpen(p.id)} className={cn('btn min-h-[max(2.6em,44px)] px-[0.8em] font-medium', open === p.id ? 'btn-main' : 'bg-[#fff7ea] text-foreground shadow-[0_0.2em_0_var(--color-border)]')}>{p.name}</Press>)}</div>
         {view !== 'none' && <Act onPress={() => { setOpen(null); setQuiz({ order: shuffle(info.parts.map((p) => p.id), Math.random), k: 0, slips: [], hit: null, miss: null }) }}>Tebak bagian</Act>}
         {info.note && <p className="t-small text-muted-foreground">{info.note}</p>}
+        {'media' in sources[n]! && sources[n]!.media.credit && <p className="t-small text-muted-foreground">{sources[n]!.media.credit}</p>}
       </>)}
     </Bench>
   )

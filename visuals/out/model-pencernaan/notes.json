@@ -1,0 +1,48 @@
+{
+  "tool": "Blender 5.2, BodyParts3D lewat human-atlas",
+  "made": "2027-01-02",
+  "licence": "CC-BY-4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science, CC BY 4.0. Bentuk diolah dari human-atlas.",
+  "checked": [
+    "Hati ada di kiri gambar, lambung di kanan.",
+    "Usus besar naik di kiri gambar, melintang, lalu turun di kanan, dan membingkai usus halus.",
+    "Mulut dan lidah, kerongkongan, lambung, hati, usus halus, dan usus besar terlihat sebagai bagian terpisah.",
+    "Berkas di bawah 4 MB dan di bawah 60000 segitiga."
+  ],
+  "sources": [
+    "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+    "https://github.com/ashemag/human-atlas"
+  ],
+  "parts": {
+    "mouth": [
+      -0.0006,
+      1.5273,
+      0.0402
+    ],
+    "oesophagus": [
+      0.0074,
+      1.3312,
+      -0.0046
+    ],
+    "stomach": [
+      0.07,
+      1.18,
+      0.07
+    ],
+    "liver": [
+      -0.08,
+      1.2,
+      0.08
+    ],
+    "small-intestine": [
+      0.02,
+      0.97,
+      0.06
+    ],
+    "large-intestine": [
+      -0.1,
+      1.02,
+      0.07
+    ]
+  }
+}

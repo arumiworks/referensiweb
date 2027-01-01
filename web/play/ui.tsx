@@ -32,7 +32,7 @@ export const Fact = ({ name, value }: { name: string; value: ReactNode }) => <di
 export function Bench({ board, children }: { board: ReactNode; children: ReactNode }) {
   return (
     <div className="grid h-full min-h-0 grid-rows-[minmax(0,1.1fr)_minmax(0,1fr)] lg:grid-cols-[minmax(0,1.7fr)_minmax(18em,1fr)] lg:grid-rows-1">
-      <div className="relative min-h-0 min-w-0 overflow-hidden bg-surface">{board}</div>
+      <div className="relative m-[0.6em] min-h-0 min-w-0 overflow-hidden rounded-[1.1em] border-[0.45em] border-[#fff7ea] bg-card shadow-[0_0.25em_0_var(--color-border)]">{board}</div>
       <div className="flex min-h-0 flex-col gap-[0.8em] overflow-y-auto border-line bg-muted p-[1em] max-lg:border-t lg:border-l">{children}</div>
     </div>
   )

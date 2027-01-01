@@ -44,8 +44,8 @@ export default function Boxes({ ifp, teams, setStatus, finish }: PlayProps) {
       {open === null ? (
         <div className="grid min-h-0 flex-1 grid-cols-3 gap-[0.8em] sm:grid-cols-4" role="group" aria-label="Kotak">
           {owner.map((o, i) => (
-            <MotionPress key={i} whileTap={{ scale: 0.96 }} disabled={o !== null} onPress={() => setOpen(i)} aria-label={o === null ? `Kotak ${i + 1}` : `Kotak ${i + 1} terbuka`} className={cn('relative grid min-h-0 place-items-center overflow-hidden border-2', o === null ? 'border-ink bg-surface' : 'border-line bg-transparent')}>
-              {o === null ? <><span className="absolute inset-x-0 top-[28%] h-[0.6em] bg-ink" /><span className="absolute inset-y-0 left-1/2 w-[0.6em] -translate-x-1/2 bg-ink" /><span className="relative grid size-[2em] place-items-center rounded-full bg-ink text-[1.8em] font-semibold text-on-ink">{i + 1}</span></> : o === 'none' ? <span className="text-muted-foreground">Hangus</span> : <span className="grid justify-items-center gap-[0.3em]"><TeamShape team={o} className="size-[2.4em]" />{prizes[i]!.label}</span>}
+            <MotionPress key={i} whileTap={{ scale: 0.96 }} disabled={o !== null} onPress={() => setOpen(i)} aria-label={o === null ? `Kotak ${i + 1}` : `Kotak ${i + 1} terbuka`} className={cn('relative grid min-h-0 place-items-center overflow-hidden rounded-[1em] border-[0.18em] shadow-[0_0.2em_0_#c49a62]', o === null ? 'border-[#c49a62] bg-[#e7c48a]' : 'border-border bg-transparent shadow-none')}>
+              {o === null ? <><span className="absolute inset-x-0 top-[28%] h-[0.55em] bg-[#c62f3b]" /><span className="absolute inset-y-0 left-1/2 w-[0.55em] -translate-x-1/2 bg-[#c62f3b]" /><span className="relative grid size-[2em] place-items-center rounded-full bg-[#fff7ea] text-[1.8em] font-semibold">{i + 1}</span></> : o === 'none' ? <span className="text-muted-foreground">Hangus</span> : <span className="grid justify-items-center gap-[0.3em]"><TeamShape team={o} className="size-[2.4em]" />{prizes[i]!.label}</span>}
             </MotionPress>
           ))}
         </div>

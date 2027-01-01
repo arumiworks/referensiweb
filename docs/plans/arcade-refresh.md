@@ -12,7 +12,7 @@ Branch: `visual/arcade-refresh-7d9a`, from `main` after pull request 7 merged.
 | 1 Visuals, touch, documents | Done. `pnpm visuals` reports 38 delivered and 132 open |
 | 2 Deploy and local work | Done. Media 404, commit on meta, check-live, one `pnpm dev` |
 | 3 Base of the new look | Done. Hugeicons, page pieces, tokens, Baloo 2 and Nunito. Carbon still on the screens |
-| 4 Play board | In progress. Press, 16 by 9 frame, paper buttons, team bars, cast, confetti, `/studio/panel`. Each game scene still needs its paper look |
+| 4 Play board | In progress. Press, 16 by 9 frame, paper buttons, team bars, cast, confetti, `/studio/panel`. Paper scenes are in for tug, race, climb, balloon, sort, memory, cards, boxes, grid, match, unscramble, wordsearch and Jelajah 3D. Ladder, snakes, lane, crossword, clip, labs and tools still need theirs |
 | 5 Five new games, Pilah for two teams | Open |
 | 6 Pages | Open |
 | 7 Clean up | Open |

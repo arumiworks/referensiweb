@@ -9,7 +9,7 @@
     "node": ">=22.18"
   },
   "scripts": {
-    "dev": "node scripts/visuals-cli.ts publish && pnpm db:local && vite",
+    "dev": "node scripts/visuals-cli.ts publish && pnpm db:local && node scripts/dev.ts",
     "build": "node scripts/visuals-cli.ts publish && vite build",
     "types": "wrangler types && tsc -p tsconfig.api.json && tsc -p tsconfig.web.json && tsc -p tsconfig.scripts.json",
     "check:content": "node scripts/check-content.ts",
@@ -24,7 +24,7 @@
     "test": "vitest run",
     "verify": "pnpm types && pnpm check:content && pnpm visuals && pnpm test && pnpm build",
     "db:sql": "node scripts/build-sql.ts",
-    "db:local": "wrangler d1 migrations apply DB --local && pnpm db:sql && wrangler d1 execute DB --local --yes --file=.sync.sql",
+    "db:local": "wrangler d1 migrations apply DB --local --force && pnpm db:sql && wrangler d1 execute DB --local --yes --file=.sync.sql",
     "content:schema": "node scripts/build-schema.ts"
   },
   "dependencies": {

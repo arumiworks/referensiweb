@@ -4,7 +4,7 @@ import { defineConfig } from 'vite'
 import { readContent } from './scripts/content.ts'
 import { gameArt, readTasks } from './scripts/visuals.ts'
 
-// `pnpm dev` starts only the pages. Run `pnpm exec wrangler dev` beside it for the API.
+// `pnpm dev` starts the pages here and the API with wrangler. See scripts/dev.ts.
 export default defineConfig({
   publicDir: 'web/public',
   plugins: [react(), tailwindcss()],

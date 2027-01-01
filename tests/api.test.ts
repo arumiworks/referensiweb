@@ -2,7 +2,7 @@ import { env } from 'cloudflare:test'
 import { describe, expect, it } from 'vitest'
 import app from '../api/index.ts'
 
-const get = async (path: string) => { const r = await app.request(`https://ifp.test${path}`, {}, env as never); return { status: r.status, headers: r.headers, body: (r.headers.get('Content-Type')?.includes('json') ? await r.json() : await r.text()) as any } }
+const get = async (path: string) => { const r = await app.request(`https://ifp.test${path}`, {}, env as never); const type = r.headers.get('Content-Type') ?? ''; return { status: r.status, headers: r.headers, body: (type.includes('json') ? await r.json() : type.startsWith('image/') ? null : await r.text()) as any } }
 const rpc = async (method: string, params?: unknown) => { const r = await app.request('https://ifp.test/mcp', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params }) }, env as never); return (await r.json()) as any }
 
 describe('catalogue', () => {
@@ -32,6 +32,15 @@ describe('catalogue', () => {
   })
   it('counts curriculum rows once per topic', async () => { const rows = (await get('/api/v1/curriculum')).body.items; expect(rows.length).toBeGreaterThan(50); for (const r of rows) { expect(r.linked).toBeLessThanOrEqual(r.topics); expect(r.levels.length).toBeGreaterThan(0) } })
   it('lists the eight sources', async () => { expect((await get('/api/v1/sources')).body.items).toHaveLength(8) })
+  it('shows the commit of this deploy', async () => { expect((await get('/api/v1/meta')).body.commit).toBe('dev') })
+})
+describe('files', () => {
+  it('answers 404 for a missing media file and keeps an existing one', async () => {
+    const missing = await get('/media/does-not-exist.webp')
+    expect(missing.status).toBe(404); expect(String(missing.body)).not.toMatch(/<html/i)
+    const found = await get('/media/check.webp')
+    expect(found.status).toBe(200); expect(found.headers.get('Content-Type') ?? '').toMatch(/^image\//)
+  })
 })
 describe('agents', () => {
   it('serves llms.txt with absolute addresses', async () => { const r = await get('/llms.txt'); expect(r.body).toContain('https://ifp.test/mcp') })

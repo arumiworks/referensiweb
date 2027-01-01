@@ -1,7 +1,13 @@
 import { cloudflareTest, readD1Migrations } from '@cloudflare/vitest-plugin'
+import { copyFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs'
 import { defineConfig } from 'vitest/config'
 import { readContent } from './scripts/content.ts'
 import { buildSql } from './scripts/sql.ts'
+
+// The Worker assets binding reads dist/. Tests run before the pages build.
+mkdirSync('dist/media', { recursive: true })
+if (!existsSync('dist/index.html')) writeFileSync('dist/index.html', '<!doctype html><html><body>Pusat IFP</body></html>')
+copyFileSync('web/public/stills/cell.webp', 'dist/media/check.webp')
 
 export default defineConfig(async () => ({
   test: {

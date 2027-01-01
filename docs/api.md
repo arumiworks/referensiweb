@@ -9,7 +9,7 @@ Read-only, no key, CORS open, cached for five minutes. The live `/llms.txt` list
 | `GET /api/v1/topic/{code}` | A curriculum topic and its IFPs. |
 | `GET /api/v1/curriculum` | Subjects and grades with coverage. |
 | `GET /api/v1/curriculum/{id}` | Topics in teaching order. The id is the same as Pusat Modul's `/peta/{id}`, for example `mtk-4`. |
-| `GET /api/v1/meta` | Totals, subjects, modes. |
+| `GET /api/v1/meta` | Totals, subjects, modes, and the commit of this deploy. |
 | `GET /api/v1/sources` | Titles on the reference sites and what covers them. |
 | `POST /mcp` | MCP over streamable HTTP, without sessions. Tools: `search_ifp`, `get_ifp`, `list_curriculum`, `get_curriculum`, `get_topic`. |
 

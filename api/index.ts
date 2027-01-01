@@ -6,7 +6,7 @@ import { SUBJECT_KEYS } from '../shared/subjects.ts'
 import { llms, mcp, urls } from './agent.ts'
 import { curriculumPage, curriculumRows, listIfps, meta, oneIfp, oneTopic, sources } from './catalogue.ts'
 
-type Env = { Bindings: { DB: D1Database; ASSETS: Fetcher } }
+type Env = { Bindings: { DB: D1Database; ASSETS: Fetcher; COMMIT: string } }
 const blank = <T extends z.ZodType>(t: T) => z.preprocess((v) => (v === '' ? undefined : v), t.optional())
 const Query = z.object({
   subject: blank(z.enum(SUBJECT_KEYS)), level: blank(z.enum(['fondasi', 'sd', 'smp', 'lanjut'])), grade: blank(z.coerce.number().int().min(0).max(12)),
@@ -19,7 +19,7 @@ app.use('/api/*', cors({ origin: '*', allowMethods: ['GET'] }))
 app.use('/api/*', async (c, next) => { await next(); if (c.res.ok) c.header('Cache-Control', 'public, max-age=300') })
 const missing = { message: 'Data ini tidak ada.' }
 
-app.get('/api/v1/meta', async (c) => c.json(await meta(c.env.DB)))
+app.get('/api/v1/meta', async (c) => c.json({ ...(await meta(c.env.DB)), commit: c.env.COMMIT || 'dev' }))
 app.get('/api/v1/ifp', async (c) => {
   const f = Query.safeParse(c.req.query())
   return f.success ? c.json(await listIfps(c.env.DB, f.data)) : c.json({ message: 'Saringannya tidak dikenal.', issues: f.error.issues.map((i) => i.path.join('.')) }, 400)
@@ -41,7 +41,9 @@ app.post('/mcp', async (c) => {
 app.all('/mcp', (c) => c.text('Send JSON-RPC with POST.', 405, { Allow: 'POST' }))
 
 // Right after a deploy an old page can ask for a file that is gone. Answer 404 instead of the HTML page.
-app.get('/assets/*', async (c) => { const r = await c.env.ASSETS.fetch(c.req.raw); return r.headers.get('Content-Type')?.startsWith('text/html') ? c.text('Not found', 404) : r })
+const fileOr404 = async (c: { env: Env['Bindings']; req: { raw: Request }; text: (t: string, s: 404) => Response }) => { const r = await c.env.ASSETS.fetch(c.req.raw); return r.headers.get('Content-Type')?.startsWith('text/html') ? c.text('Not found', 404) : r }
+app.get('/assets/*', (c) => fileOr404(c))
+app.get('/media/*', (c) => fileOr404(c))
 app.notFound((c) => c.json({ message: 'Alamat ini tidak ada.' }, 404))
 app.onError((e, c) => { console.error(e); return c.json({ message: 'Data belum bisa dimuat. Coba lagi sebentar lagi.' }, 500) })
 export default app

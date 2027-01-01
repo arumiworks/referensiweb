@@ -15,33 +15,65 @@ jobs:
     needs: test
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     env:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       WRANGLER_SEND_METRICS: 'false'
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-      - name: Check the Cloudflare secrets
-        run: |
-          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
-            echo "::error::Not deployed. Set CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID, see docs/deployment.md."; exit 1
-          fi
       - run: npm install --global "$(node -p "require('./package.json').packageManager")"
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      # Without the secret HUGEICONS_PRO the app shows the free icons.
       - run: pnpm build && pnpm db:sql
-      - run: node scripts/prepare-d1.ts && pnpm exec wrangler d1 migrations apply DB --remote
-      - run: pnpm exec wrangler d1 execute DB --remote --yes --file=.sync.sql
-      - name: Deploy the Worker and try it
+        env:
+          HUGEICONS_PRO: ${{ secrets.HUGEICONS_PRO }}
+      - name: Check the Cloudflare secrets
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::Not deployed. Set CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID, see docs/deployment.md."; exit 1
+          fi
+      - name: Upload the Worker without switching
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           set -o pipefail
-          pnpm exec wrangler deploy | tee deploy.txt
+          pnpm exec wrangler versions upload --var "COMMIT:${GITHUB_SHA}" --tag "${GITHUB_SHA}" --message "Deploy ${GITHUB_SHA}" | tee upload.txt
+          VERSION=$(grep -oE '[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}' upload.txt | tail -1)
+          if [ -z "$VERSION" ]; then echo "::error::No Worker version id in the upload log."; exit 1; fi
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+      - name: Migrations and content
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          node scripts/prepare-d1.ts
+          pnpm exec wrangler d1 migrations apply DB --remote
+          pnpm exec wrangler d1 execute DB --remote --yes --file=.sync.sql
+      - name: Switch to the new Worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -o pipefail
+          if ! pnpm exec wrangler versions deploy "${VERSION}@100" --yes | tee deploy.txt; then
+            echo "::error::Switch failed. Go back with: pnpm exec wrangler rollback"
+            exit 1
+          fi
           URL=$(grep -oE 'https://[^ ]+\.workers\.dev' deploy.txt | head -1)
-          curl -fsS --retry 5 --retry-all-errors "$URL/api/v1/meta" | head -c 300; echo
-          echo "::notice title=Live::${URL:-address not found}"
+          echo "URL=${URL:-https://pusat-ifp.sigrakapp.workers.dev}" >> "$GITHUB_ENV"
+      - name: Check the live site
+        run: |
+          if ! node scripts/check-live.ts "${URL}" "${GITHUB_SHA}"; then
+            echo "::error::Live check failed. Go back with: pnpm exec wrangler rollback"
+            exit 1
+          fi
+          echo "::notice title=Live::${URL}"

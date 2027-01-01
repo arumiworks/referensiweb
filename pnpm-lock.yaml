@@ -202,9 +202,15 @@ importers:
       '@carbon/react':
         specifier: ^1.123.0
         version: 1.123.0(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(sass@1.109.0)
+      '@fontsource-variable/baloo-2':
+        specifier: ^6.0.2
+        version: 6.0.2
       '@fontsource-variable/ibm-plex-sans':
         specifier: ^6.0.0
         version: 6.0.0
+      '@fontsource-variable/nunito':
+        specifier: ^6.0.2
+        version: 6.0.2
       '@hugeicons/core-free-icons':
         specifier: ^4.5.2
         version: 4.5.2
@@ -635,8 +641,14 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
+  '@fontsource-variable/baloo-2@6.0.2':
+    resolution: {integrity: sha512-gKReiQHL+AD2y//k6FRI4jGGVb2nYXj0fKlQRPLo2Tt+F8dvchGV0MwQMF2s3c8jLTfjE5akw0GaFHuH32fV7g==}
+
   '@fontsource-variable/ibm-plex-sans@6.0.0':
     resolution: {integrity: sha512-XuTi4BvcZcSWqGz2nnmUUPUrX86DooWbYVTQ5118aBZ5EesQe+tzPw0si2eKUcDnzDtATSltPiwnAVYzj/RGXQ==}
+
+  '@fontsource-variable/nunito@6.0.2':
+    resolution: {integrity: sha512-eGfJQv5VPjITzOCZk2kENATPr6mPXC42j45jrOyruEbJHS1Mg4Z3zp4lDSqu8lav058qSW+EjQS5zkKqqd8oSA==}
 
   '@hugeicons/core-free-icons@4.5.2':
     resolution: {integrity: sha512-0c7HkO43UsyVca3NNXELOdH0NA0RMe8Wflvp/RZYImwXOHbtk3+CQK0jkOAsjnicxI91fzaYDf1I7CxJxrKfLg==}
@@ -3304,7 +3316,11 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
+  '@fontsource-variable/baloo-2@6.0.2': {}
+
   '@fontsource-variable/ibm-plex-sans@6.0.0': {}
+
+  '@fontsource-variable/nunito@6.0.2': {}
 
   '@hugeicons/core-free-icons@4.5.2': {}
 

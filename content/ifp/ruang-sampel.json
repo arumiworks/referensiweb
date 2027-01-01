@@ -4,12 +4,8 @@
   "title": "Kejadian dan ruang sampel",
   "summary": "Kenali istilah peluang lewat dadu, koin, dan kartu.",
   "subject": "matematika",
-  "grades": [
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K9-07"
-  ],
+  "grades": [9],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K9-07"],
   "terms": [
     {
       "term": "peluang",
@@ -39,21 +35,11 @@
   "questions": [
     {
       "q": "Banyak hasil yang mungkin dari dua koin",
-      "options": [
-        "4",
-        "2",
-        "3",
-        "8"
-      ]
+      "options": ["4", "2", "3", "8"]
     },
     {
       "q": "Peluang muncul mata dadu genap",
-      "options": [
-        "1/2",
-        "1/3",
-        "1/6",
-        "2/3"
-      ]
+      "options": ["1/2", "1/3", "1/6", "2/3"]
     }
   ],
   "status": "draft"

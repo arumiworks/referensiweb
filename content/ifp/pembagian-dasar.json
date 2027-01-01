@@ -4,14 +4,8 @@
   "title": "Pembagian dasar",
   "summary": "Pembagian bilangan yang hasilnya bulat.",
   "subject": "matematika",
-  "grades": [
-    3,
-    4
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K3-02",
-    "SIGRAK-SD-2026-R1-MTK-K4-01"
-  ],
+  "grades": [3, 4],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K3-02", "SIGRAK-SD-2026-R1-MTK-K4-01"],
   "generator": "divide",
   "status": "draft"
 }

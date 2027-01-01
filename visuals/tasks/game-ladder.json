@@ -3,21 +3,10 @@
   "kind": "image",
   "slot": "game",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
-  "cast": [
-    "togar"
-  ],
+  "size": [1600, 1200],
+  "cast": ["togar"],
   "scene": "A wide flight of stairs that rises from the lower left to the upper right, each step in another colour. Togar stands on the fourth step and looks up. On the top step waits a big golden cup with two handles. One step in the middle is wider and has a small flag: a safe place.",
-  "show": [
-    "Exactly seven steps",
-    "The safe step is wider and has the flag"
-  ],
-  "avoid": [
-    "Money, coins, banknotes",
-    "Words on the steps"
-  ],
+  "show": ["Exactly seven steps", "The safe step is wider and has the flag"],
+  "avoid": ["Money, coins, banknotes", "Words on the steps"],
   "alt": "Togar menaiki tangga menuju piala"
 }

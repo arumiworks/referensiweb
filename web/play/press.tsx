@@ -1,6 +1,6 @@
 import { motion } from 'motion/react'
-import { forwardRef, useRef } from 'react'
 import type { ButtonHTMLAttributes, MouseEvent, PointerEvent } from 'react'
+import { forwardRef, useRef } from 'react'
 
 /** A browser sends its own click right after a tap. It may not count twice. */
 const ECHO = 700
@@ -10,18 +10,26 @@ const ECHO = 700
  * `click` stays for keyboards and screen readers. Needs `touch-action: none` on `.play`, or the browser takes two fingers for a pinch.
  */
 export function usePress(fire: () => void, disabled = false) {
-  const down = useRef(new Set<number>()), last = useRef(0)
+  const down = useRef(new Set<number>()),
+    last = useRef(0)
   return {
-    onPointerDown: (e: PointerEvent<HTMLElement>) => { if (!disabled && e.button <= 0) down.current.add(e.pointerId) },
+    onPointerDown: (e: PointerEvent<HTMLElement>) => {
+      if (!disabled && e.button <= 0) down.current.add(e.pointerId)
+    },
     onPointerUp: (e: PointerEvent<HTMLElement>) => {
       if (!down.current.delete(e.pointerId) || disabled) return
       const r = e.currentTarget.getBoundingClientRect()
       // A finger keeps its target when it slides away, so check where it was lifted.
       if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) return
-      last.current = Date.now(); fire()
+      last.current = Date.now()
+      fire()
     },
-    onPointerCancel: (e: PointerEvent<HTMLElement>) => { down.current.delete(e.pointerId) },
-    onClick: (_: MouseEvent<HTMLElement>) => { if (!disabled && Date.now() - last.current > ECHO) fire() },
+    onPointerCancel: (e: PointerEvent<HTMLElement>) => {
+      down.current.delete(e.pointerId)
+    },
+    onClick: (_: MouseEvent<HTMLElement>) => {
+      if (!disabled && Date.now() - last.current > ECHO) fire()
+    },
   }
 }
 
@@ -32,13 +40,21 @@ export const Press = forwardRef<HTMLButtonElement, Omit<ButtonHTMLAttributes<HTM
 Press.displayName = 'Press'
 
 /** A board button that still uses motion. Use it in place of `<motion.button onClick>`. */
-export const MotionPress = forwardRef<HTMLButtonElement, Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'onClick'> & { onPress: () => void } & Record<string, unknown>>(
-  ({ onPress, disabled = false, ...p }, ref) => <motion.button ref={ref} type="button" {...(p as object)} disabled={Boolean(disabled)} {...usePress(onPress as () => void, Boolean(disabled))} />,
-)
+export const MotionPress = forwardRef<
+  HTMLButtonElement,
+  Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'onClick'> & { onPress: () => void } & Record<string, unknown>
+>(({ onPress, disabled = false, ...p }, ref) => (
+  <motion.button ref={ref} type="button" {...(p as object)} disabled={Boolean(disabled)} {...usePress(onPress as () => void, Boolean(disabled))} />
+))
 MotionPress.displayName = 'MotionPress'
 
 /** Press for a drawing or a drop area that is not a button. */
-export function Tap({ onPress, disabled = false, as = 'div', ...p }: { onPress: () => void; disabled?: boolean; as?: 'div' | 'g' | 'circle' } & Record<string, unknown>) {
+export function Tap({
+  onPress,
+  disabled = false,
+  as = 'div',
+  ...p
+}: { onPress: () => void; disabled?: boolean; as?: 'div' | 'g' | 'circle' } & Record<string, unknown>) {
   const press = usePress(onPress, disabled) as object
   if (as === 'g') return <g {...(p as object)} {...press} />
   if (as === 'circle') return <circle {...(p as object)} {...press} />

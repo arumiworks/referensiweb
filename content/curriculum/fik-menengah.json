@@ -1,450 +1,400 @@
 {
- "code": "FIK",
- "name": "Fikih",
- "kind": "wajib",
- "levels": [
-  "mts"
- ],
- "topics": [
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K7-01",
-   "subject": "FIK",
-   "grade": 7,
-   "semester": 1,
-   "title": "Taharah dari Hadas",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan pengertian taharah serta macam-macam hadas.",
-    "Murid mampu menjelaskan ketentuan wudu, mandi wajib, dan tayamum.",
-    "Murid mampu mempraktikkan wudu dan tayamum dengan benar.",
-    "Murid mampu menganalisis kesalahan bersuci yang sering terjadi di masyarakat."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K7-02",
-   "subject": "FIK",
-   "grade": 7,
-   "semester": 1,
-   "title": "Taharah dari Najis",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan macam-macam najis.",
-    "Murid mampu menjelaskan cara menyucikan najis sesuai jenisnya.",
-    "Murid mampu mempraktikkan cara menyucikan najis dan beristinja.",
-    "Murid mampu mengamati kebersihan sarana bersuci di madrasah dan menyajikan hasilnya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K7-03",
-   "subject": "FIK",
-   "grade": 7,
-   "semester": 1,
-   "title": "Macam-macam Salat",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menjelaskan ketentuan salat fardu.",
-    "Murid mampu membedakan macam-macam salat sunah.",
-    "Murid mampu menganalisis keutamaan salat berjamaah dan salat Jumat."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K7-04",
-   "subject": "FIK",
-   "grade": 7,
-   "semester": 1,
-   "title": "Makna Bacaan Salat",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menerjemahkan bacaan salat.",
-    "Murid mampu menjelaskan makna bacaan salat.",
-    "Murid mampu merefleksikan kekhusyukan salat berdasarkan makna bacaannya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K7-05",
-   "subject": "FIK",
-   "grade": 7,
-   "semester": 2,
-   "title": "Salat dan Rukhsahnya",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan pengertian rukhsah dalam salat.",
-    "Murid mampu menjelaskan ketentuan salat jamak dan salat qasar.",
-    "Murid mampu menjelaskan tata cara salat bagi orang sakit.",
-    "Murid mampu mempraktikkan salat jamak dan salat qasar."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K7-06",
-   "subject": "FIK",
-   "grade": 7,
-   "semester": 2,
-   "title": "Macam-macam Sujud",
-   "hours": 10,
-   "goals": [
-    "Murid mampu membedakan sujud sahwi, sujud tilawah, dan sujud syukur.",
-    "Murid mampu menganalisis sebab dan tata cara setiap jenis sujud.",
-    "Murid mampu mempraktikkan sujud sahwi, sujud tilawah, dan sujud syukur."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K7-07",
-   "subject": "FIK",
-   "grade": 7,
-   "semester": 2,
-   "title": "Makanan dan Minuman yang Halal dan Haram",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengklasifikasi makanan dan minuman yang halal dan haram.",
-    "Murid mampu menganalisis hikmah mengonsumsi makanan dan minuman yang halal.",
-    "Murid mampu mengamati label halal pada produk di sekitarnya dan mencatat hasilnya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K7-08",
-   "subject": "FIK",
-   "grade": 7,
-   "semester": 2,
-   "title": "Hewan yang Halal dan Haram",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengklasifikasi hewan yang halal dan haram dimakan.",
-    "Murid mampu menjelaskan ketentuan penyembelihan hewan.",
-    "Murid mampu menganalisis kasus makanan dari hewan di masyarakat."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K8-01",
-   "subject": "FIK",
-   "grade": 8,
-   "semester": 1,
-   "title": "Puasa Ramadan dan Ibadah Sunah yang Menyertainya",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan ketentuan puasa Ramadan.",
-    "Murid mampu menganalisis hal yang membatalkan puasa serta rukhsahnya.",
-    "Murid mampu menjelaskan ibadah sunah yang menyertai bulan Ramadan.",
-    "Murid mampu menyusun rencana ibadah selama bulan Ramadan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K8-02",
-   "subject": "FIK",
-   "grade": 8,
-   "semester": 1,
-   "title": "Puasa Sunah",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan macam-macam puasa sunah dan waktunya.",
-    "Murid mampu menerapkan puasa sunah sesuai kemampuan.",
-    "Murid mampu menganalisis hikmah puasa sunah."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K8-03",
-   "subject": "FIK",
-   "grade": 8,
-   "semester": 1,
-   "title": "Zakat",
-   "hours": 8,
-   "goals": [
-    "Murid mampu membedakan zakat fitrah dan zakat mal.",
-    "Murid mampu menjelaskan golongan yang berhak menerima zakat.",
-    "Murid mampu menghitung zakat dalam contoh sederhana."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K8-04",
-   "subject": "FIK",
-   "grade": 8,
-   "semester": 1,
-   "title": "Jenis-jenis Infak",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menjelaskan pengertian dan jenis-jenis infak.",
-    "Murid mampu membedakan infak, sedekah, hibah, hadiah, dan wakaf.",
-    "Murid mampu mengumpulkan data kegiatan infak di masyarakat dan membandingkannya dengan ketentuan syariat."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K8-05",
-   "subject": "FIK",
-   "grade": 8,
-   "semester": 2,
-   "title": "Haji",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan syarat, rukun, dan wajib haji.",
-    "Murid mampu menjelaskan urutan pelaksanaan haji.",
-    "Murid mampu mempraktikkan manasik haji."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K8-06",
-   "subject": "FIK",
-   "grade": 8,
-   "semester": 2,
-   "title": "Umrah dan Macam-macam Haji",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan ketentuan umrah.",
-    "Murid mampu membedakan haji ifrad, haji tamatu, dan haji qiran.",
-    "Murid mampu menganalisis hikmah haji dan umrah."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K8-07",
-   "subject": "FIK",
-   "grade": 8,
-   "semester": 2,
-   "title": "Kurban dan Akikah",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menjelaskan ketentuan kurban.",
-    "Murid mampu menjelaskan ketentuan akikah.",
-    "Murid mampu membedakan ketentuan kurban dan akikah."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K8-08",
-   "subject": "FIK",
-   "grade": 8,
-   "semester": 2,
-   "title": "Jual Beli dan Khiyar",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menjelaskan rukun dan syarat jual beli.",
-    "Murid mampu menjelaskan macam-macam khiyar.",
-    "Murid mampu menganalisis praktik jual beli di sekitarnya berdasarkan ketentuan syariat."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K9-01",
-   "subject": "FIK",
-   "grade": 9,
-   "semester": 1,
-   "title": "Pemulasaraan Jenazah: Memandikan dan Mengafani",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan kewajiban muslim terhadap jenazah.",
-    "Murid mampu menjelaskan tata cara memandikan jenazah.",
-    "Murid mampu menjelaskan tata cara mengafani jenazah.",
-    "Murid mampu mempraktikkan cara memandikan dan mengafani jenazah dengan alat peraga."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K9-02",
-   "subject": "FIK",
-   "grade": 9,
-   "semester": 1,
-   "title": "Pemulasaraan Jenazah: Menyalatkan dan Menguburkan",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan syarat dan rukun salat jenazah.",
-    "Murid mampu menjelaskan tata cara menguburkan jenazah.",
-    "Murid mampu mempraktikkan salat jenazah.",
-    "Murid mampu menjelaskan adab takziah dan ziarah kubur."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K9-03",
-   "subject": "FIK",
-   "grade": 9,
-   "semester": 1,
-   "title": "Qiradl",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menjelaskan pengertian, rukun, dan syarat qiradl.",
-    "Murid mampu menganalisis pembagian keuntungan dan kerugian dalam qiradl.",
-    "Murid mampu membandingkan qiradl dengan praktik usaha bersama di masyarakat."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K9-04",
-   "subject": "FIK",
-   "grade": 9,
-   "semester": 1,
-   "title": "Larangan Riba",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menjelaskan pengertian, hukum, dan macam-macam riba.",
-    "Murid mampu menganalisis akibat riba bagi pribadi dan masyarakat.",
-    "Murid mampu membandingkan sistem bunga dan sistem bagi hasil."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K9-05",
-   "subject": "FIK",
-   "grade": 9,
-   "semester": 2,
-   "title": "'Ariyah dan Wadi'ah",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menjelaskan ketentuan 'ariyah atau pinjam-meminjam.",
-    "Murid mampu menjelaskan ketentuan wadi'ah atau titipan.",
-    "Murid mampu menerapkan sikap amanah dalam pinjaman dan titipan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K9-06",
-   "subject": "FIK",
-   "grade": 9,
-   "semester": 2,
-   "title": "Utang-piutang dan Gadai",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menjelaskan ketentuan utang-piutang dan adabnya.",
-    "Murid mampu menjelaskan ketentuan gadai.",
-    "Murid mampu menganalisis praktik utang-piutang dan gadai di masyarakat."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K9-07",
-   "subject": "FIK",
-   "grade": 9,
-   "semester": 2,
-   "title": "Hiwalah dan Ijarah",
-   "hours": 6,
-   "goals": [
-    "Murid mampu menjelaskan ketentuan hiwalah.",
-    "Murid mampu menjelaskan ketentuan ijarah.",
-    "Murid mampu mengidentifikasi contoh hiwalah dan ijarah di sekitarnya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-MTS-2026-R1-FIK-K9-08",
-   "subject": "FIK",
-   "grade": 9,
-   "semester": 2,
-   "title": "Ketentuan Warisan",
-   "hours": 6,
-   "goals": [
-    "Murid mampu menjelaskan pengertian, sebab, dan penghalang warisan.",
-    "Murid mampu menjelaskan ahli waris dan bagiannya secara garis besar.",
-    "Murid mampu menghargai pembagian warisan yang adil sesuai syariat."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MTS-9941-2025-FIK-D-02"
-   ]
-  }
- ],
- "outcomes": [
-  {
-   "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-01",
-   "phase": "D",
-   "element": "Pemahaman Konsep",
-   "text": "Menerapkan dan menganalisis ketentuan taharah dari hadas dan najis, macam-macam salat dan rukhsahnya; menerjemahkan bacaan salat; membedakan dan menganalisis macam-macam sujud; menerapkan dan menganalisis ketentuan puasa Ramadan dan rangkaian ibadah sunah yang menyertainya; menerapkan dan menganalisis ketentuan puasa sunah, jenis-jenis infak dan zakat; membedakan dan menganalisis ketentuan kurban dan akikah; pelaksanaan haji dan umrah beserta macam-macamnya; mengklasifikasi dan menganalisis makanan, minuman, dan hewan yang halal dan haram; menjelaskan dan menerapkan ketentuan pemulasaraan jenazah."
-  },
-  {
-   "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-02",
-   "phase": "D",
-   "element": "Pemahaman Konsep",
-   "text": "Menganalisis ketentuan jual beli, khiyar, qiradl, larangan riba, ‘ariyah, wadi’ah, hutang-piutang, gadai, hiwalah, ijarah; dan menjelaskan ketentuan warisan."
-  },
-  {
-   "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-03",
-   "phase": "D",
-   "element": "Keterampilan Proses",
-   "text": "Melakukan pengamatan ibadah sebagai pengamalan rukun Islam dan kegiatan muamalah yang terjadi di masyarakat serta mencatat hasil pengamatan."
-  },
-  {
-   "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-04",
-   "phase": "D",
-   "element": "Keterampilan Proses",
-   "text": "Mengidentifikasi dan menyusun daftar pertanyaan yang akan digunakan untuk menggali data terhadap permasalahan fikih ibadah dan muamalah yang diangkat sebagai masalah penelitian."
-  },
-  {
-   "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-05",
-   "phase": "D",
-   "element": "Keterampilan Proses",
-   "text": "Mencari informasi dari beberapa sumber primer maupun sekunder melalui wawancara, observasi dan lain sebagainya untuk menjawab pertanyaan yang disajikan."
-  },
-  {
-   "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-06",
-   "phase": "D",
-   "element": "Keterampilan Proses",
-   "text": "Menganalisis data dengan melakukan komparasi antara ketentuan ibadah dan muamalah yang sesuai syariat dengan realitas yang dilakukan seseorang."
-  },
-  {
-   "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-07",
-   "phase": "D",
-   "element": "Keterampilan Proses",
-   "text": "Menarasikan temuan hasil investigasi berupa kritik sosial berupa kritik sosial dari sebuah fenomena sosial keagamaan yang terjadi di masyarakat, kemudian merefleksikan hasil temuannya kepada diri mereka sendiri agar menjadi muslim yang semakin baik."
-  },
-  {
-   "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-08",
-   "phase": "D",
-   "element": "Keterampilan Proses",
-   "text": "Menyajikan informasi secara lisan, tulisan, dan/atau media lain dalam bentuk digital maupun nondigital."
-  }
- ]
+  "code": "FIK",
+  "name": "Fikih",
+  "kind": "wajib",
+  "levels": ["mts"],
+  "topics": [
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K7-01",
+      "subject": "FIK",
+      "grade": 7,
+      "semester": 1,
+      "title": "Taharah dari Hadas",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan pengertian taharah serta macam-macam hadas.",
+        "Murid mampu menjelaskan ketentuan wudu, mandi wajib, dan tayamum.",
+        "Murid mampu mempraktikkan wudu dan tayamum dengan benar.",
+        "Murid mampu menganalisis kesalahan bersuci yang sering terjadi di masyarakat."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K7-02",
+      "subject": "FIK",
+      "grade": 7,
+      "semester": 1,
+      "title": "Taharah dari Najis",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan macam-macam najis.",
+        "Murid mampu menjelaskan cara menyucikan najis sesuai jenisnya.",
+        "Murid mampu mempraktikkan cara menyucikan najis dan beristinja.",
+        "Murid mampu mengamati kebersihan sarana bersuci di madrasah dan menyajikan hasilnya."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K7-03",
+      "subject": "FIK",
+      "grade": 7,
+      "semester": 1,
+      "title": "Macam-macam Salat",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menjelaskan ketentuan salat fardu.",
+        "Murid mampu membedakan macam-macam salat sunah.",
+        "Murid mampu menganalisis keutamaan salat berjamaah dan salat Jumat."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K7-04",
+      "subject": "FIK",
+      "grade": 7,
+      "semester": 1,
+      "title": "Makna Bacaan Salat",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menerjemahkan bacaan salat.",
+        "Murid mampu menjelaskan makna bacaan salat.",
+        "Murid mampu merefleksikan kekhusyukan salat berdasarkan makna bacaannya."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K7-05",
+      "subject": "FIK",
+      "grade": 7,
+      "semester": 2,
+      "title": "Salat dan Rukhsahnya",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan pengertian rukhsah dalam salat.",
+        "Murid mampu menjelaskan ketentuan salat jamak dan salat qasar.",
+        "Murid mampu menjelaskan tata cara salat bagi orang sakit.",
+        "Murid mampu mempraktikkan salat jamak dan salat qasar."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K7-06",
+      "subject": "FIK",
+      "grade": 7,
+      "semester": 2,
+      "title": "Macam-macam Sujud",
+      "hours": 10,
+      "goals": [
+        "Murid mampu membedakan sujud sahwi, sujud tilawah, dan sujud syukur.",
+        "Murid mampu menganalisis sebab dan tata cara setiap jenis sujud.",
+        "Murid mampu mempraktikkan sujud sahwi, sujud tilawah, dan sujud syukur."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K7-07",
+      "subject": "FIK",
+      "grade": 7,
+      "semester": 2,
+      "title": "Makanan dan Minuman yang Halal dan Haram",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengklasifikasi makanan dan minuman yang halal dan haram.",
+        "Murid mampu menganalisis hikmah mengonsumsi makanan dan minuman yang halal.",
+        "Murid mampu mengamati label halal pada produk di sekitarnya dan mencatat hasilnya."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K7-08",
+      "subject": "FIK",
+      "grade": 7,
+      "semester": 2,
+      "title": "Hewan yang Halal dan Haram",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengklasifikasi hewan yang halal dan haram dimakan.",
+        "Murid mampu menjelaskan ketentuan penyembelihan hewan.",
+        "Murid mampu menganalisis kasus makanan dari hewan di masyarakat."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K8-01",
+      "subject": "FIK",
+      "grade": 8,
+      "semester": 1,
+      "title": "Puasa Ramadan dan Ibadah Sunah yang Menyertainya",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan ketentuan puasa Ramadan.",
+        "Murid mampu menganalisis hal yang membatalkan puasa serta rukhsahnya.",
+        "Murid mampu menjelaskan ibadah sunah yang menyertai bulan Ramadan.",
+        "Murid mampu menyusun rencana ibadah selama bulan Ramadan."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K8-02",
+      "subject": "FIK",
+      "grade": 8,
+      "semester": 1,
+      "title": "Puasa Sunah",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan macam-macam puasa sunah dan waktunya.",
+        "Murid mampu menerapkan puasa sunah sesuai kemampuan.",
+        "Murid mampu menganalisis hikmah puasa sunah."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K8-03",
+      "subject": "FIK",
+      "grade": 8,
+      "semester": 1,
+      "title": "Zakat",
+      "hours": 8,
+      "goals": [
+        "Murid mampu membedakan zakat fitrah dan zakat mal.",
+        "Murid mampu menjelaskan golongan yang berhak menerima zakat.",
+        "Murid mampu menghitung zakat dalam contoh sederhana."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K8-04",
+      "subject": "FIK",
+      "grade": 8,
+      "semester": 1,
+      "title": "Jenis-jenis Infak",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menjelaskan pengertian dan jenis-jenis infak.",
+        "Murid mampu membedakan infak, sedekah, hibah, hadiah, dan wakaf.",
+        "Murid mampu mengumpulkan data kegiatan infak di masyarakat dan membandingkannya dengan ketentuan syariat."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K8-05",
+      "subject": "FIK",
+      "grade": 8,
+      "semester": 2,
+      "title": "Haji",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan syarat, rukun, dan wajib haji.",
+        "Murid mampu menjelaskan urutan pelaksanaan haji.",
+        "Murid mampu mempraktikkan manasik haji."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K8-06",
+      "subject": "FIK",
+      "grade": 8,
+      "semester": 2,
+      "title": "Umrah dan Macam-macam Haji",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan ketentuan umrah.",
+        "Murid mampu membedakan haji ifrad, haji tamatu, dan haji qiran.",
+        "Murid mampu menganalisis hikmah haji dan umrah."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K8-07",
+      "subject": "FIK",
+      "grade": 8,
+      "semester": 2,
+      "title": "Kurban dan Akikah",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menjelaskan ketentuan kurban.",
+        "Murid mampu menjelaskan ketentuan akikah.",
+        "Murid mampu membedakan ketentuan kurban dan akikah."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K8-08",
+      "subject": "FIK",
+      "grade": 8,
+      "semester": 2,
+      "title": "Jual Beli dan Khiyar",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menjelaskan rukun dan syarat jual beli.",
+        "Murid mampu menjelaskan macam-macam khiyar.",
+        "Murid mampu menganalisis praktik jual beli di sekitarnya berdasarkan ketentuan syariat."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-02"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K9-01",
+      "subject": "FIK",
+      "grade": 9,
+      "semester": 1,
+      "title": "Pemulasaraan Jenazah: Memandikan dan Mengafani",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan kewajiban muslim terhadap jenazah.",
+        "Murid mampu menjelaskan tata cara memandikan jenazah.",
+        "Murid mampu menjelaskan tata cara mengafani jenazah.",
+        "Murid mampu mempraktikkan cara memandikan dan mengafani jenazah dengan alat peraga."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K9-02",
+      "subject": "FIK",
+      "grade": 9,
+      "semester": 1,
+      "title": "Pemulasaraan Jenazah: Menyalatkan dan Menguburkan",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan syarat dan rukun salat jenazah.",
+        "Murid mampu menjelaskan tata cara menguburkan jenazah.",
+        "Murid mampu mempraktikkan salat jenazah.",
+        "Murid mampu menjelaskan adab takziah dan ziarah kubur."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-01"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K9-03",
+      "subject": "FIK",
+      "grade": 9,
+      "semester": 1,
+      "title": "Qiradl",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menjelaskan pengertian, rukun, dan syarat qiradl.",
+        "Murid mampu menganalisis pembagian keuntungan dan kerugian dalam qiradl.",
+        "Murid mampu membandingkan qiradl dengan praktik usaha bersama di masyarakat."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-02"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K9-04",
+      "subject": "FIK",
+      "grade": 9,
+      "semester": 1,
+      "title": "Larangan Riba",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menjelaskan pengertian, hukum, dan macam-macam riba.",
+        "Murid mampu menganalisis akibat riba bagi pribadi dan masyarakat.",
+        "Murid mampu membandingkan sistem bunga dan sistem bagi hasil."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-02"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K9-05",
+      "subject": "FIK",
+      "grade": 9,
+      "semester": 2,
+      "title": "'Ariyah dan Wadi'ah",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menjelaskan ketentuan 'ariyah atau pinjam-meminjam.",
+        "Murid mampu menjelaskan ketentuan wadi'ah atau titipan.",
+        "Murid mampu menerapkan sikap amanah dalam pinjaman dan titipan."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-02"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K9-06",
+      "subject": "FIK",
+      "grade": 9,
+      "semester": 2,
+      "title": "Utang-piutang dan Gadai",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menjelaskan ketentuan utang-piutang dan adabnya.",
+        "Murid mampu menjelaskan ketentuan gadai.",
+        "Murid mampu menganalisis praktik utang-piutang dan gadai di masyarakat."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-02"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K9-07",
+      "subject": "FIK",
+      "grade": 9,
+      "semester": 2,
+      "title": "Hiwalah dan Ijarah",
+      "hours": 6,
+      "goals": [
+        "Murid mampu menjelaskan ketentuan hiwalah.",
+        "Murid mampu menjelaskan ketentuan ijarah.",
+        "Murid mampu mengidentifikasi contoh hiwalah dan ijarah di sekitarnya."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-02"]
+    },
+    {
+      "code": "SIGRAK-MTS-2026-R1-FIK-K9-08",
+      "subject": "FIK",
+      "grade": 9,
+      "semester": 2,
+      "title": "Ketentuan Warisan",
+      "hours": 6,
+      "goals": [
+        "Murid mampu menjelaskan pengertian, sebab, dan penghalang warisan.",
+        "Murid mampu menjelaskan ahli waris dan bagiannya secara garis besar.",
+        "Murid mampu menghargai pembagian warisan yang adil sesuai syariat."
+      ],
+      "outcomes": ["CP-PAI-BA-MTS-9941-2025-FIK-D-02"]
+    }
+  ],
+  "outcomes": [
+    {
+      "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-01",
+      "phase": "D",
+      "element": "Pemahaman Konsep",
+      "text": "Menerapkan dan menganalisis ketentuan taharah dari hadas dan najis, macam-macam salat dan rukhsahnya; menerjemahkan bacaan salat; membedakan dan menganalisis macam-macam sujud; menerapkan dan menganalisis ketentuan puasa Ramadan dan rangkaian ibadah sunah yang menyertainya; menerapkan dan menganalisis ketentuan puasa sunah, jenis-jenis infak dan zakat; membedakan dan menganalisis ketentuan kurban dan akikah; pelaksanaan haji dan umrah beserta macam-macamnya; mengklasifikasi dan menganalisis makanan, minuman, dan hewan yang halal dan haram; menjelaskan dan menerapkan ketentuan pemulasaraan jenazah."
+    },
+    {
+      "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-02",
+      "phase": "D",
+      "element": "Pemahaman Konsep",
+      "text": "Menganalisis ketentuan jual beli, khiyar, qiradl, larangan riba, ‘ariyah, wadi’ah, hutang-piutang, gadai, hiwalah, ijarah; dan menjelaskan ketentuan warisan."
+    },
+    {
+      "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-03",
+      "phase": "D",
+      "element": "Keterampilan Proses",
+      "text": "Melakukan pengamatan ibadah sebagai pengamalan rukun Islam dan kegiatan muamalah yang terjadi di masyarakat serta mencatat hasil pengamatan."
+    },
+    {
+      "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-04",
+      "phase": "D",
+      "element": "Keterampilan Proses",
+      "text": "Mengidentifikasi dan menyusun daftar pertanyaan yang akan digunakan untuk menggali data terhadap permasalahan fikih ibadah dan muamalah yang diangkat sebagai masalah penelitian."
+    },
+    {
+      "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-05",
+      "phase": "D",
+      "element": "Keterampilan Proses",
+      "text": "Mencari informasi dari beberapa sumber primer maupun sekunder melalui wawancara, observasi dan lain sebagainya untuk menjawab pertanyaan yang disajikan."
+    },
+    {
+      "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-06",
+      "phase": "D",
+      "element": "Keterampilan Proses",
+      "text": "Menganalisis data dengan melakukan komparasi antara ketentuan ibadah dan muamalah yang sesuai syariat dengan realitas yang dilakukan seseorang."
+    },
+    {
+      "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-07",
+      "phase": "D",
+      "element": "Keterampilan Proses",
+      "text": "Menarasikan temuan hasil investigasi berupa kritik sosial berupa kritik sosial dari sebuah fenomena sosial keagamaan yang terjadi di masyarakat, kemudian merefleksikan hasil temuannya kepada diri mereka sendiri agar menjadi muslim yang semakin baik."
+    },
+    {
+      "code": "CP-PAI-BA-MTS-9941-2025-FIK-D-08",
+      "phase": "D",
+      "element": "Keterampilan Proses",
+      "text": "Menyajikan informasi secara lisan, tulisan, dan/atau media lain dalam bentuk digital maupun nondigital."
+    }
+  ]
 }

@@ -4,95 +4,46 @@
   "title": "Zat aditif dan zat adiktif",
   "summary": "Bedakan bahan tambahan makanan yang aman dan zat yang merugikan.",
   "subject": "ipa",
-  "grades": [
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K8-05",
-    "SIGRAK-SMP-2026-R1-PJOK-K9-06"
-  ],
+  "grades": [8, 9],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K8-05", "SIGRAK-SMP-2026-R1-PJOK-K9-06"],
   "groups": [
     {
       "name": "Pewarna alami",
-      "items": [
-        "kunyit",
-        "daun suji",
-        "bunga telang",
-        "buah naga"
-      ]
+      "items": ["kunyit", "daun suji", "bunga telang", "buah naga"]
     },
     {
       "name": "Pemanis alami",
-      "items": [
-        "gula aren",
-        "madu",
-        "gula tebu"
-      ]
+      "items": ["gula aren", "madu", "gula tebu"]
     },
     {
       "name": "Tidak boleh untuk makanan",
-      "items": [
-        "boraks",
-        "formalin",
-        "rodamin B"
-      ]
+      "items": ["boraks", "formalin", "rodamin B"]
     }
   ],
   "questions": [
     {
       "q": "Zat adiktif dalam rokok",
-      "options": [
-        "nikotin",
-        "kafein",
-        "vitamin C",
-        "klorofil"
-      ]
+      "options": ["nikotin", "kafein", "vitamin C", "klorofil"]
     },
     {
       "q": "Zat adiktif dalam kopi",
-      "options": [
-        "kafein",
-        "nikotin",
-        "formalin",
-        "boraks"
-      ]
+      "options": ["kafein", "nikotin", "formalin", "boraks"]
     },
     {
       "q": "Cara membaca kemasan yang benar",
-      "options": [
-        "periksa izin edar dan tanggal kedaluwarsa",
-        "lihat gambarnya saja",
-        "pilih warna paling terang",
-        "abaikan komposisi"
-      ]
+      "options": ["periksa izin edar dan tanggal kedaluwarsa", "lihat gambarnya saja", "pilih warna paling terang", "abaikan komposisi"]
     },
     {
       "q": "Jika ditawari zat terlarang, sikap yang tepat",
-      "options": [
-        "menolak dan bercerita kepada orang tepercaya",
-        "mencoba sedikit",
-        "menyimpannya",
-        "memberi kepada teman"
-      ]
+      "options": ["menolak dan bercerita kepada orang tepercaya", "mencoba sedikit", "menyimpannya", "memberi kepada teman"]
     },
     {
       "q": "Pengawet alami yang umum",
-      "options": [
-        "garam",
-        "formalin",
-        "boraks",
-        "rodamin B"
-      ]
+      "options": ["garam", "formalin", "boraks", "rodamin B"]
     },
     {
       "q": "Penyedap yang dibuat dari bahan alami",
-      "options": [
-        "kaldu jamur",
-        "rodamin B",
-        "boraks",
-        "siklamat"
-      ]
+      "options": ["kaldu jamur", "rodamin B", "boraks", "siklamat"]
     }
   ],
   "status": "draft"

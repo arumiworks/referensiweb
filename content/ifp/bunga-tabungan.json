@@ -4,12 +4,8 @@
   "title": "Bunga tabungan",
   "summary": "Hitung bunga tunggal dari tabungan selama beberapa bulan.",
   "subject": "matematika",
-  "grades": [
-    8
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K8-02"
-  ],
+  "grades": [8],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K8-02"],
   "generator": "interest",
   "note": "Bunga di sini hanya untuk latihan hitung. Kelas madrasah dapat membahas pandangan fikih tentang riba secara terpisah.",
   "status": "draft"

@@ -4,14 +4,8 @@
   "title": "Cahaya, cermin, dan lensa",
   "summary": "Arahkan sinar ke cermin sampai mengenai sasaran.",
   "subject": "ipas",
-  "grades": [
-    5,
-    8
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K5-07",
-    "SIGRAK-SMP-2026-R1-IPA-K8-09"
-  ],
+  "grades": [5, 8],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K5-07", "SIGRAK-SMP-2026-R1-IPA-K8-09"],
   "lab": "mirror",
   "terms": [
     {
@@ -46,40 +40,21 @@
   "groups": [
     {
       "name": "Tembus cahaya",
-      "items": [
-        "kaca bening",
-        "air jernih",
-        "plastik bening"
-      ]
+      "items": ["kaca bening", "air jernih", "plastik bening"]
     },
     {
       "name": "Tidak tembus cahaya",
-      "items": [
-        "kayu",
-        "batu",
-        "buku",
-        "logam"
-      ]
+      "items": ["kayu", "batu", "buku", "logam"]
     }
   ],
   "questions": [
     {
       "q": "Sudut datang 40°. Sudut pantulnya",
-      "options": [
-        "40°",
-        "50°",
-        "80°",
-        "90°"
-      ]
+      "options": ["40°", "50°", "80°", "90°"]
     },
     {
       "q": "Rabun jauh dibantu dengan lensa",
-      "options": [
-        "cekung",
-        "cembung",
-        "datar",
-        "silinder saja"
-      ]
+      "options": ["cekung", "cembung", "datar", "silinder saja"]
     }
   ],
   "status": "draft"

@@ -4,14 +4,8 @@
   "title": "Mesin kapsul angka",
   "summary": "Putar roda untuk memilih angka, nama kelompok, atau tantangan pembuka.",
   "subject": "matematika",
-  "grades": [
-    0,
-    1
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K1-01",
-    "SIGRAK-SD-2026-R1-MTK-K1-05"
-  ],
+  "grades": [0, 1],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K1-01", "SIGRAK-SD-2026-R1-MTK-K1-05"],
   "tool": "wheel",
   "status": "draft"
 }

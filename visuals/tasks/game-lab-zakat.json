@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "Two hands pass a woven basket of rice to two other hands. Above the basket float a few grains of rice.",
-  "show": [
-    "Four hands, one basket",
-    "Nobody has a face in the picture"
-  ],
-  "avoid": [
-    "Money, coins",
-    "Religious writing, a mosque"
-  ],
+  "show": ["Four hands, one basket", "Nobody has a face in the picture"],
+  "avoid": ["Money, coins", "Religious writing, a mosque"],
   "alt": "Bakul beras berpindah dari tangan ke tangan"
 }

@@ -5,15 +5,8 @@
   "ifp": "jalur-rempah",
   "priority": 1,
   "scene": "A wooden sailing ship after the large ship relief of Borobudur, eighth to ninth century: planked hull, an outrigger on each side, two masts of joined poles, tilted rectangular sails of woven fibre, two steering oars at the stern.",
-  "show": [
-    "An outrigger on both sides",
-    "Two masts, each with a tilted rectangular sail",
-    "Steering oars at the stern, no middle rudder"
-  ],
-  "avoid": [
-    "European sails, cannons",
-    "Flags, people"
-  ],
+  "show": ["An outrigger on both sides", "Two masts, each with a tilted rectangular sail", "Steering oars at the stern, no middle rudder"],
+  "avoid": ["European sails, cannons", "Flags, people"],
   "alt": "Kapal layar kayu bercadik ganda",
   "parts": [
     {

@@ -5,15 +5,8 @@
   "ifp": "kemagnetan",
   "priority": 1,
   "scene": "A simple classroom alternating current generator on a wooden base: a horseshoe magnet with a red and a blue pole, one wide copper coil between the poles on a shaft with a hand crank, two slip rings on the shaft and two carbon brushes that touch them, wires to a small bulb.",
-  "show": [
-    "The coil can turn freely between the poles",
-    "Two separate slip rings, one brush on each",
-    "Red is the north pole, blue the south pole"
-  ],
-  "avoid": [
-    "A split ring",
-    "Letters on the magnet"
-  ],
+  "show": ["The coil can turn freely between the poles", "Two separate slip rings, one brush on each", "Red is the north pole, blue the south pole"],
+  "avoid": ["A split ring", "Letters on the magnet"],
   "alt": "Generator sederhana dengan engkol dan lampu",
   "parts": [
     {

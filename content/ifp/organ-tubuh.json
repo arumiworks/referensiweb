@@ -4,18 +4,8 @@
   "title": "Organ tubuh dan fungsinya",
   "summary": "Cocokkan organ dengan tugasnya, lalu kelompokkan ke sistemnya.",
   "subject": "ipas",
-  "grades": [
-    4,
-    5,
-    6,
-    7,
-    8
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K6-01",
-    "SIGRAK-SD-2026-R1-IPAS-K6-02",
-    "SIGRAK-SMP-2026-R1-IPA-K8-01"
-  ],
+  "grades": [4, 5, 6, 7, 8],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K6-01", "SIGRAK-SD-2026-R1-IPAS-K6-02", "SIGRAK-SMP-2026-R1-IPA-K8-01"],
   "terms": [
     {
       "term": "jantung",
@@ -57,27 +47,15 @@
   "groups": [
     {
       "name": "Pencernaan",
-      "items": [
-        "lambung",
-        "usus halus",
-        "kerongkongan"
-      ]
+      "items": ["lambung", "usus halus", "kerongkongan"]
     },
     {
       "name": "Pernapasan",
-      "items": [
-        "hidung",
-        "trakea",
-        "paru-paru"
-      ]
+      "items": ["hidung", "trakea", "paru-paru"]
     },
     {
       "name": "Peredaran darah",
-      "items": [
-        "jantung",
-        "arteri",
-        "vena"
-      ]
+      "items": ["jantung", "arteri", "vena"]
     }
   ],
   "status": "draft"

@@ -3,16 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "Five glass jars in a row with coloured water from red over yellow and green to blue and violet. A strip of paper hangs in the third jar. A cut lime and a bar of soap stand at the two ends.",
-  "show": [
-    "Exactly five jars, red at the lime, violet at the soap"
-  ],
-  "avoid": [
-    "Skulls, smoke"
-  ],
+  "show": ["Exactly five jars, red at the lime, violet at the soap"],
+  "avoid": ["Skulls, smoke"],
   "alt": "Lima gelas berwarna dari asam sampai basa"
 }

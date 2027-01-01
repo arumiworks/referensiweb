@@ -4,16 +4,8 @@
   "title": "Peluang dadu dan bola",
   "summary": "Lempar dadu ratusan kali dan bandingkan hasilnya dengan peluang teori.",
   "subject": "matematika",
-  "grades": [
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K6-04",
-    "SIGRAK-SMP-2026-R1-MTK-K9-07"
-  ],
+  "grades": [6, 7, 8, 9],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K6-04", "SIGRAK-SMP-2026-R1-MTK-K9-07"],
   "lab": "dice",
   "generator": "probability",
   "status": "draft"

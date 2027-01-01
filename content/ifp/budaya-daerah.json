@@ -4,13 +4,7 @@
   "title": "Keragaman budaya",
   "summary": "Pasangkan tarian, rumah adat, dan pakaian dengan daerahnya.",
   "subject": "ips",
-  "grades": [
-    4,
-    5,
-    6,
-    7,
-    8
-  ],
+  "grades": [4, 5, 6, 7, 8],
   "topics": [
     "SIGRAK-SD-2026-R1-IPAS-K4-07",
     "SIGRAK-SD-2026-R1-PP-K5-03",
@@ -59,41 +53,21 @@
   "groups": [
     {
       "name": "Tari",
-      "items": [
-        "Saman",
-        "Kecak",
-        "Jaipong",
-        "Pendet"
-      ]
+      "items": ["Saman", "Kecak", "Jaipong", "Pendet"]
     },
     {
       "name": "Rumah adat",
-      "items": [
-        "Tongkonan",
-        "Honai",
-        "Joglo",
-        "Lamin"
-      ]
+      "items": ["Tongkonan", "Honai", "Joglo", "Lamin"]
     },
     {
       "name": "Makanan khas",
-      "items": [
-        "rendang",
-        "papeda",
-        "gudeg",
-        "pempek"
-      ]
+      "items": ["rendang", "papeda", "gudeg", "pempek"]
     }
   ],
   "questions": [
     {
       "q": "Papeda adalah makanan khas",
-      "options": [
-        "Papua dan Maluku",
-        "Jawa Barat",
-        "Aceh",
-        "Lampung"
-      ]
+      "options": ["Papua dan Maluku", "Jawa Barat", "Aceh", "Lampung"]
     }
   ],
   "status": "draft"

@@ -5,14 +5,8 @@
   "ifp": "sel-organisasi",
   "priority": 2,
   "scene": "A classic school light microscope: heavy foot, curved arm, tube with eyepiece, turning nosepiece with three objectives, stage with a glass slide, large focus knob and a small mirror at the bottom. Painted metal in cream and dark teal.",
-  "show": [
-    "Exactly three objectives of different length",
-    "The slide lies on the stage under the shortest objective"
-  ],
-  "avoid": [
-    "Brand marks",
-    "Cables"
-  ],
+  "show": ["Exactly three objectives of different length", "The slide lies on the stage under the shortest objective"],
+  "avoid": ["Brand marks", "Cables"],
   "alt": "Mikroskop cahaya sekolah",
   "parts": [
     {

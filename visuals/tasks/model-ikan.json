@@ -5,14 +5,8 @@
   "ifp": "klasifikasi-makhluk",
   "priority": 2,
   "scene": "A carp of the kind kept in Indonesian ponds, seen from the side, mouth closed, swimming straight. Golden brown scales in clear rows, a visible gill cover, all fins spread, a fine line along the side.",
-  "show": [
-    "The line along the side runs from the gill cover to the tail",
-    "One back fin, a pair of breast fins, a forked tail fin"
-  ],
-  "avoid": [
-    "Water, bubbles",
-    "A hook"
-  ],
+  "show": ["The line along the side runs from the gill cover to the tail", "One back fin, a pair of breast fins, a forked tail fin"],
+  "avoid": ["Water, bubbles", "A hook"],
   "alt": "Ikan air tawar dengan sirip terbuka",
   "parts": [
     {

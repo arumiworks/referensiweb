@@ -4,12 +4,8 @@
   "title": "Pewarisan sifat",
   "summary": "Kenali istilah genetika dan hitung peluang keturunan.",
   "subject": "ipa",
-  "grades": [
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K9-03"
-  ],
+  "grades": [9],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K9-03"],
   "terms": [
     {
       "term": "gen",
@@ -47,30 +43,15 @@
   "questions": [
     {
       "q": "Persilangan Mm × Mm. Perbandingan fenotipe pada dominansi penuh",
-      "options": [
-        "3 : 1",
-        "1 : 1",
-        "1 : 2 : 1",
-        "9 : 3"
-      ]
+      "options": ["3 : 1", "1 : 1", "1 : 2 : 1", "9 : 3"]
     },
     {
       "q": "Persilangan MM × mm menghasilkan keturunan pertama",
-      "options": [
-        "semua Mm",
-        "semua mm",
-        "semua MM",
-        "setengah mm"
-      ]
+      "options": ["semua Mm", "semua mm", "semua MM", "setengah mm"]
     },
     {
       "q": "Tokoh yang meneliti pewarisan sifat pada kacang ercis",
-      "options": [
-        "Gregor Mendel",
-        "Isaac Newton",
-        "Louis Pasteur",
-        "Charles Darwin"
-      ]
+      "options": ["Gregor Mendel", "Isaac Newton", "Louis Pasteur", "Charles Darwin"]
     }
   ],
   "status": "draft"

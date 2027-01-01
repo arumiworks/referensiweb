@@ -4,17 +4,9 @@
   "slot": "cover",
   "ifp": "kerajaan-nusantara",
   "priority": 2,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A cutaway relief wall with a merchant ship in stone relief at the left and a small brick temple of the Majapahit period at the right, joined by one river.",
-  "show": [
-    "Red brick for the temple, grey stone for the ship"
-  ],
-  "avoid": [
-    "Kings with faces",
-    "Religious figures"
-  ],
+  "show": ["Red brick for the temple, grey stone for the ship"],
+  "avoid": ["Kings with faces", "Religious figures"],
   "alt": "Relief kapal dan candi bata di tepi sungai"
 }

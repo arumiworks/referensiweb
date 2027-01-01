@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "Four cream cards in two rows. Three show a fish in water. In the fourth a fish sits in a bird nest on a branch. A big round magnifying glass with a coral ring hovers over this fourth card.",
-  "show": [
-    "Exactly four cards, one of them wrong",
-    "The glass is over the wrong one"
-  ],
-  "avoid": [
-    "A cross or a tick",
-    "A detective"
-  ],
+  "show": ["Exactly four cards, one of them wrong", "The glass is over the wrong one"],
+  "avoid": ["A cross or a tick", "A detective"],
   "alt": "Empat kartu, satu di antaranya janggal: ikan di sarang burung"
 }

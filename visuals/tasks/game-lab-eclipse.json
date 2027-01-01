@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "The Sun at the left, the Moon in the middle and the Earth at the right on one straight line. The Moon drops a dark cone that ends in a small dark spot on the Earth.",
-  "show": [
-    "Sun, Moon, Earth in this order on one line",
-    "The dark spot is small"
-  ],
-  "avoid": [
-    "Faces",
-    "People who look at the Sun"
-  ],
+  "show": ["Sun, Moon, Earth in this order on one line", "The dark spot is small"],
+  "avoid": ["Faces", "People who look at the Sun"],
   "alt": "Matahari, Bulan, dan Bumi segaris dengan bayangannya"
 }

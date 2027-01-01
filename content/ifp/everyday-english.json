@@ -4,95 +4,40 @@
   "title": "Everyday phrases",
   "summary": "Pilih jawaban yang wajar untuk percakapan sehari-hari.",
   "subject": "bahasa-inggris",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIG-K2-01",
-    "SIGRAK-SD-2026-R1-BIG-K1-01",
-    "SIGRAK-SD-2026-R1-BIG-K4-04",
-    "SIGRAK-SMP-2026-R1-BIG-K9-04"
-  ],
+  "grades": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "topics": ["SIGRAK-SD-2026-R1-BIG-K2-01", "SIGRAK-SD-2026-R1-BIG-K1-01", "SIGRAK-SD-2026-R1-BIG-K4-04", "SIGRAK-SMP-2026-R1-BIG-K9-04"],
   "questions": [
     {
       "q": "\"How are you?\"",
-      "options": [
-        "I'm fine, thank you.",
-        "I'm eleven.",
-        "It's red.",
-        "Good night."
-      ]
+      "options": ["I'm fine, thank you.", "I'm eleven.", "It's red.", "Good night."]
     },
     {
       "q": "\"Thank you!\"",
-      "options": [
-        "You're welcome.",
-        "I'm sorry.",
-        "Yes, please.",
-        "Goodbye."
-      ]
+      "options": ["You're welcome.", "I'm sorry.", "Yes, please.", "Goodbye."]
     },
     {
       "q": "\"I'm sorry I'm late.\"",
-      "options": [
-        "That's all right.",
-        "Congratulations!",
-        "Happy birthday!",
-        "See you."
-      ]
+      "options": ["That's all right.", "Congratulations!", "Happy birthday!", "See you."]
     },
     {
       "q": "You bump into a friend. You say",
-      "options": [
-        "I'm sorry.",
-        "Well done.",
-        "Good idea.",
-        "Cheers."
-      ]
+      "options": ["I'm sorry.", "Well done.", "Good idea.", "Cheers."]
     },
     {
       "q": "\"Would you like some water?\"",
-      "options": [
-        "Yes, please.",
-        "Yes, I can swim.",
-        "It is Monday.",
-        "I am tall."
-      ]
+      "options": ["Yes, please.", "Yes, I can swim.", "It is Monday.", "I am tall."]
     },
     {
       "q": "Your friend wins a race. You say",
-      "options": [
-        "Congratulations!",
-        "Get well soon.",
-        "Excuse me.",
-        "I'm lost."
-      ]
+      "options": ["Congratulations!", "Get well soon.", "Excuse me.", "I'm lost."]
     },
     {
       "q": "A sign says \"No littering\". It means",
-      "options": [
-        "jangan membuang sampah sembarangan",
-        "dilarang parkir",
-        "awas licin",
-        "harap tenang"
-      ]
+      "options": ["jangan membuang sampah sembarangan", "dilarang parkir", "awas licin", "harap tenang"]
     },
     {
       "q": "\"Could you help me, please?\"",
-      "options": [
-        "Sure.",
-        "No littering.",
-        "I'm ten.",
-        "It's under the table."
-      ]
+      "options": ["Sure.", "No littering.", "I'm ten.", "It's under the table."]
     }
   ],
   "status": "draft"

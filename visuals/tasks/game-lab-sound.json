@@ -3,17 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A skin drum is hit by a mallet. From the drum three curved paper waves spread to an ear-shaped seashell at the right.",
-  "show": [
-    "Exactly three waves, equal distances"
-  ],
-  "avoid": [
-    "Loudspeakers",
-    "Notes"
-  ],
+  "show": ["Exactly three waves, equal distances"],
+  "avoid": ["Loudspeakers", "Notes"],
   "alt": "Gendang yang mengirim gelombang bunyi"
 }

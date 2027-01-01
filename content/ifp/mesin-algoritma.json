@@ -4,73 +4,32 @@
   "title": "Baca algoritma",
   "summary": "Tebak keluaran dari percabangan, perulangan, dan fungsi.",
   "subject": "kka",
-  "grades": [
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-INF-K7-08",
-    "SIGRAK-SMP-2026-R1-INF-K8-06",
-    "SIGRAK-SMP-2026-R1-KKA-K8-01",
-    "SIGRAK-SMP-2026-R1-INF-K9-04"
-  ],
+  "grades": [5, 6, 7, 8, 9],
+  "topics": ["SIGRAK-SMP-2026-R1-INF-K7-08", "SIGRAK-SMP-2026-R1-INF-K8-06", "SIGRAK-SMP-2026-R1-KKA-K8-01", "SIGRAK-SMP-2026-R1-INF-K9-04"],
   "questions": [
     {
       "q": "x = 3. Jika x > 5 cetak \"besar\", jika tidak cetak \"kecil\"",
-      "options": [
-        "kecil",
-        "besar",
-        "3",
-        "5"
-      ]
+      "options": ["kecil", "besar", "3", "5"]
     },
     {
       "q": "Ulangi 4 kali: cetak \"la\"",
-      "options": [
-        "lalalala",
-        "la",
-        "lala",
-        "4la"
-      ]
+      "options": ["lalalala", "la", "lala", "4la"]
     },
     {
       "q": "total = 0. Untuk i dari 1 sampai 4: total = total + i",
-      "options": [
-        "10",
-        "4",
-        "6",
-        "24"
-      ]
+      "options": ["10", "4", "6", "24"]
     },
     {
       "q": "a = 2, b = 5. Tukar a dan b. Nilai a sekarang",
-      "options": [
-        "5",
-        "2",
-        "7",
-        "3"
-      ]
+      "options": ["5", "2", "7", "3"]
     },
     {
       "q": "Selama n > 0: n = n − 2. Mulai n = 6. Banyak putaran",
-      "options": [
-        "3",
-        "6",
-        "2",
-        "4"
-      ]
+      "options": ["3", "6", "2", "4"]
     },
     {
       "q": "fungsi dobel(x) = x × 2. dobel(dobel(3))",
-      "options": [
-        "12",
-        "6",
-        "9",
-        "36"
-      ]
+      "options": ["12", "6", "9", "36"]
     }
   ],
   "terms": [

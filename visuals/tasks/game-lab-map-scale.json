@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A folded paper map with a river and two red pins. A short paper strip lies between the pins, and a long copy of the same strip rolls out of the map over the edge.",
-  "show": [
-    "Exactly two pins",
-    "The long strip has the same colours as the short one"
-  ],
-  "avoid": [
-    "Place names",
-    "A phone"
-  ],
+  "show": ["Exactly two pins", "The long strip has the same colours as the short one"],
+  "avoid": ["Place names", "A phone"],
   "alt": "Peta dengan dua pin dan pita pengukur jarak"
 }

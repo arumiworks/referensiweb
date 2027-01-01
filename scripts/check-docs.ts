@@ -1,14 +1,18 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 
-const fail = (msg: string) => { console.error(msg); process.exitCode = 1 }
+const fail = (msg: string) => {
+  console.error(msg)
+  process.exitCode = 1
+}
 const agents = readFileSync('AGENTS.md', 'utf8').split('\n')
 if (agents.length > 80) fail(`AGENTS.md has ${agents.length} lines, at most 80.`)
 
-const files = (dir: string): string[] => readdirSync(dir).flatMap((name) => {
-  const path = join(dir, name)
-  return statSync(path).isDirectory() ? files(path) : [path]
-})
+const files = (dir: string): string[] =>
+  readdirSync(dir).flatMap((name) => {
+    const path = join(dir, name)
+    return statSync(path).isDirectory() ? files(path) : [path]
+  })
 for (const file of ['README.md', 'AGENTS.md', 'DESIGN.md', ...files('docs'), ...files('.claude')]) {
   if (!file.endsWith('.md')) continue
   const text = readFileSync(file, 'utf8')

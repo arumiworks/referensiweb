@@ -4,15 +4,7 @@
   "title": "Perjalanan haji",
   "summary": "Ikuti urutan ibadah haji dari ihram sampai tawaf wada.",
   "subject": "pai",
-  "grades": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
+  "grades": [3, 4, 5, 6, 7, 8, 9],
   "topics": [
     "SIGRAK-SMP-2026-R1-PAI-K9-06",
     "SIGRAK-MI-2026-R1-FIK-K6-01",
@@ -68,21 +60,11 @@
   "groups": [
     {
       "name": "Rukun haji",
-      "items": [
-        "ihram",
-        "wukuf",
-        "tawaf ifadah",
-        "sai",
-        "tahalul"
-      ]
+      "items": ["ihram", "wukuf", "tawaf ifadah", "sai", "tahalul"]
     },
     {
       "name": "Bukan rukun",
-      "items": [
-        "mabit di Mina",
-        "melontar jumrah",
-        "tawaf wada"
-      ]
+      "items": ["mabit di Mina", "melontar jumrah", "tawaf wada"]
     }
   ],
   "status": "draft"

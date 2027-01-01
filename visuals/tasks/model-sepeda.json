@@ -5,14 +5,8 @@
   "ifp": "gaya",
   "priority": 2,
   "scene": "A simple city bicycle from the side, standing on its stand: two wheels with spokes and rubber tyres with clear tread, steel frame, pedals with chain and chain wheel, handlebar with brake levers, brake blocks at both rims.",
-  "show": [
-    "Brake blocks sit at the rim of both wheels",
-    "The chain runs from the chain wheel to the rear wheel"
-  ],
-  "avoid": [
-    "Brand marks",
-    "A rider"
-  ],
+  "show": ["Brake blocks sit at the rim of both wheels", "The chain runs from the chain wheel to the rear wheel"],
+  "avoid": ["Brand marks", "A rider"],
   "alt": "Sepeda dengan rem, rantai, dan pedal",
   "parts": [
     {

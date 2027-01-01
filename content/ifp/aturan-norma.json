@@ -4,15 +4,7 @@
   "title": "Aturan dan norma",
   "summary": "Pilah aturan di rumah, sekolah, dan jalan.",
   "subject": "pancasila",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-  ],
+  "grades": [1, 2, 3, 4, 5, 6, 7],
   "topics": [
     "SIGRAK-SD-2026-R1-PP-K1-02",
     "SIGRAK-SD-2026-R1-PP-K2-01",
@@ -24,65 +16,35 @@
   "groups": [
     {
       "name": "Di rumah",
-      "items": [
-        "merapikan tempat tidur",
-        "membantu mencuci piring",
-        "pamit sebelum pergi"
-      ]
+      "items": ["merapikan tempat tidur", "membantu mencuci piring", "pamit sebelum pergi"]
     },
     {
       "name": "Di sekolah",
-      "items": [
-        "datang tepat waktu",
-        "memakai seragam",
-        "mengerjakan piket"
-      ]
+      "items": ["datang tepat waktu", "memakai seragam", "mengerjakan piket"]
     },
     {
       "name": "Di jalan",
-      "items": [
-        "menyeberang di zebra cross",
-        "memakai helm",
-        "berhenti saat lampu merah"
-      ]
+      "items": ["menyeberang di zebra cross", "memakai helm", "berhenti saat lampu merah"]
     },
     {
       "set": 2,
       "name": "Hak anak",
-      "items": [
-        "mendapat pendidikan",
-        "bermain",
-        "dilindungi"
-      ]
+      "items": ["mendapat pendidikan", "bermain", "dilindungi"]
     },
     {
       "set": 2,
       "name": "Kewajiban anak",
-      "items": [
-        "belajar",
-        "menghormati guru",
-        "menjaga kebersihan"
-      ]
+      "items": ["belajar", "menghormati guru", "menjaga kebersihan"]
     }
   ],
   "questions": [
     {
       "q": "Norma yang sanksinya tegas dan tertulis",
-      "options": [
-        "norma hukum",
-        "norma kesopanan",
-        "norma kesusilaan",
-        "kebiasaan"
-      ]
+      "options": ["norma hukum", "norma kesopanan", "norma kesusilaan", "kebiasaan"]
     },
     {
       "q": "Norma yang bersumber dari hati nurani",
-      "options": [
-        "norma kesusilaan",
-        "norma hukum",
-        "norma adat",
-        "peraturan sekolah"
-      ]
+      "options": ["norma kesusilaan", "norma hukum", "norma adat", "peraturan sekolah"]
     }
   ],
   "status": "draft"

@@ -5,15 +5,8 @@
   "ifp": "masa-praaksara",
   "priority": 2,
   "scene": "A bronze kettledrum of the Dong Son type as found in Indonesia: flat round top with a raised star in the middle and fine rings around it, a bulging shoulder, a narrower waist, a wide open foot and four small handles at the sides. Greenish old bronze.",
-  "show": [
-    "The star is in the middle of the flat top",
-    "The waist is narrower than shoulder and foot",
-    "Four handles"
-  ],
-  "avoid": [
-    "Readable writing",
-    "People"
-  ],
+  "show": ["The star is in the middle of the flat top", "The waist is narrower than shoulder and foot", "Four handles"],
+  "avoid": ["Readable writing", "People"],
   "alt": "Genderang perunggu kuno dengan hiasan bintang",
   "parts": [
     {

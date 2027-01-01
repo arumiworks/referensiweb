@@ -4,80 +4,36 @@
   "title": "Tumbuh menjadi remaja",
   "summary": "Kenali perubahan tubuh saat pubertas dan cara merawat diri.",
   "subject": "ipas",
-  "grades": [
-    4,
-    5,
-    6,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K5-06",
-    "SIGRAK-SMP-2026-R1-IPA-K9-02",
-    "SIGRAK-SD-2026-R1-PAI-K4-09"
-  ],
+  "grades": [4, 5, 6, 9],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K5-06", "SIGRAK-SMP-2026-R1-IPA-K9-02", "SIGRAK-SD-2026-R1-PAI-K4-09"],
   "questions": [
     {
       "q": "Masa ketika tubuh anak mulai berubah menjadi dewasa disebut",
-      "options": [
-        "pubertas",
-        "balita",
-        "lansia",
-        "metamorfosis"
-      ]
+      "options": ["pubertas", "balita", "lansia", "metamorfosis"]
     },
     {
       "q": "Zat dalam tubuh yang memicu perubahan saat pubertas",
-      "options": [
-        "hormon",
-        "vitamin",
-        "mineral",
-        "enzim pencernaan"
-      ]
+      "options": ["hormon", "vitamin", "mineral", "enzim pencernaan"]
     },
     {
       "q": "Perubahan yang wajar pada remaja",
-      "options": [
-        "tinggi badan bertambah cepat",
-        "gigi susu tumbuh lagi",
-        "tubuh mengecil",
-        "rambut berhenti tumbuh"
-      ]
+      "options": ["tinggi badan bertambah cepat", "gigi susu tumbuh lagi", "tubuh mengecil", "rambut berhenti tumbuh"]
     },
     {
       "q": "Saat bagian tubuh pribadi hendak disentuh orang lain, sikap yang tepat",
-      "options": [
-        "menolak, menjauh, dan melapor kepada orang tepercaya",
-        "diam saja",
-        "menyimpannya sebagai rahasia",
-        "mengikuti kemauannya"
-      ]
+      "options": ["menolak, menjauh, dan melapor kepada orang tepercaya", "diam saja", "menyimpannya sebagai rahasia", "mengikuti kemauannya"]
     },
     {
       "q": "Kebiasaan yang membantu mengurangi bau badan",
-      "options": [
-        "mandi dan mengganti pakaian setelah berkeringat",
-        "mengurangi minum",
-        "tidak berolahraga",
-        "memakai baju basah"
-      ]
+      "options": ["mandi dan mengganti pakaian setelah berkeringat", "mengurangi minum", "tidak berolahraga", "memakai baju basah"]
     },
     {
       "q": "Perubahan suara menjadi lebih berat biasanya dialami",
-      "options": [
-        "anak laki-laki",
-        "bayi",
-        "semua lansia",
-        "balita"
-      ]
+      "options": ["anak laki-laki", "bayi", "semua lansia", "balita"]
     },
     {
       "q": "Perasaan yang mudah berubah saat pubertas itu",
-      "options": [
-        "wajar, dan bisa dibicarakan dengan orang tepercaya",
-        "tanda penyakit berat",
-        "harus disembunyikan",
-        "hanya dialami satu orang"
-      ]
+      "options": ["wajar, dan bisa dibicarakan dengan orang tepercaya", "tanda penyakit berat", "harus disembunyikan", "hanya dialami satu orang"]
     }
   ],
   "note": "Pakai bahasa ilmiah yang tenang. Beri murid cara bertanya tanpa menyebut nama, misalnya lewat kertas.",

@@ -4,93 +4,44 @@
   "title": "Mengenal diri dan pilihan karier",
   "summary": "Bantu murid menghubungkan minat, kekuatan, dan rencana belajar.",
   "subject": "umum",
-  "grades": [
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIN-K6-03",
-    "SIGRAK-SD-2026-R1-BIN-K6-04",
-    "SIGRAK-SMP-2026-R1-BIG-K9-02"
-  ],
+  "grades": [6, 7, 8, 9, 10, 11, 12],
+  "topics": ["SIGRAK-SD-2026-R1-BIN-K6-03", "SIGRAK-SD-2026-R1-BIN-K6-04", "SIGRAK-SMP-2026-R1-BIG-K9-02"],
   "groups": [
     {
       "name": "Suka bekerja dengan data",
-      "items": [
-        "akuntan",
-        "analis data",
-        "ahli statistik"
-      ]
+      "items": ["akuntan", "analis data", "ahli statistik"]
     },
     {
       "name": "Suka membantu orang",
-      "items": [
-        "perawat",
-        "guru",
-        "konselor"
-      ]
+      "items": ["perawat", "guru", "konselor"]
     },
     {
       "name": "Suka membuat karya",
-      "items": [
-        "desainer",
-        "penulis",
-        "pengrajin"
-      ]
+      "items": ["desainer", "penulis", "pengrajin"]
     },
     {
       "name": "Suka alam",
-      "items": [
-        "petani",
-        "ahli kehutanan",
-        "ahli gizi tanaman"
-      ]
+      "items": ["petani", "ahli kehutanan", "ahli gizi tanaman"]
     }
   ],
   "questions": [
     {
       "q": "Langkah awal memilih jurusan",
-      "options": [
-        "mengenali minat dan kemampuan",
-        "ikut pilihan teman",
-        "memilih yang paling ramai",
-        "menunggu ditentukan"
-      ]
+      "options": ["mengenali minat dan kemampuan", "ikut pilihan teman", "memilih yang paling ramai", "menunggu ditentukan"]
     },
     {
       "q": "Orang yang tepat untuk berdiskusi soal pilihan sekolah",
-      "options": [
-        "guru BK dan keluarga",
-        "akun tak dikenal",
-        "penjual pulsa",
-        "siapa saja di jalan"
-      ]
+      "options": ["guru BK dan keluarga", "akun tak dikenal", "penjual pulsa", "siapa saja di jalan"]
     },
     {
       "q": "Saat merasa kewalahan dengan tugas, langkah yang membantu",
-      "options": [
-        "membagi tugas menjadi bagian kecil dan bercerita",
-        "memendamnya",
-        "begadang terus",
-        "berhenti sekolah"
-      ]
+      "options": ["membagi tugas menjadi bagian kecil dan bercerita", "memendamnya", "begadang terus", "berhenti sekolah"]
     }
   ],
   "sequences": [
     {
       "title": "Menyusun rencana belajar",
-      "steps": [
-        "tentukan tujuan",
-        "cari informasi",
-        "buat langkah kecil",
-        "lakukan",
-        "periksa kemajuan"
-      ]
+      "steps": ["tentukan tujuan", "cari informasi", "buat langkah kecil", "lakukan", "periksa kemajuan"]
     }
   ],
   "status": "draft"

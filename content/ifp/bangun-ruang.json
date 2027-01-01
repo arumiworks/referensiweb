@@ -4,20 +4,8 @@
   "title": "Mengenal bangun ruang",
   "summary": "Kenali bangun ruang dari sisi, rusuk, dan titik sudutnya.",
   "subject": "matematika",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K2-03",
-    "SIGRAK-SD-2026-R1-MTK-K6-03",
-    "SIGRAK-SMP-2026-R1-MTK-K7-07"
-  ],
+  "grades": [1, 2, 3, 4, 5, 6, 7],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K2-03", "SIGRAK-SD-2026-R1-MTK-K6-03", "SIGRAK-SMP-2026-R1-MTK-K7-07"],
   "terms": [
     {
       "term": "kubus",
@@ -51,53 +39,27 @@
   "questions": [
     {
       "q": "Banyak rusuk pada kubus",
-      "options": [
-        "12",
-        "8",
-        "6",
-        "10"
-      ]
+      "options": ["12", "8", "6", "10"]
     },
     {
       "q": "Banyak titik sudut pada balok",
-      "options": [
-        "8",
-        "12",
-        "6",
-        "4"
-      ]
+      "options": ["8", "12", "6", "4"]
     },
     {
       "q": "Kaleng susu berbentuk",
-      "options": [
-        "tabung",
-        "kubus",
-        "limas",
-        "bola"
-      ]
+      "options": ["tabung", "kubus", "limas", "bola"]
     }
   ],
   "groups": [
     {
       "name": "Punya sisi lengkung",
-      "items": [
-        "tabung",
-        "kerucut",
-        "bola"
-      ]
+      "items": ["tabung", "kerucut", "bola"]
     },
     {
       "name": "Semua sisinya datar",
-      "items": [
-        "kubus",
-        "balok",
-        "limas",
-        "prisma"
-      ]
+      "items": ["kubus", "balok", "limas", "prisma"]
     }
   ],
-  "models": [
-    "solids"
-  ],
+  "models": ["solids"],
   "status": "draft"
 }

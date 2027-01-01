@@ -4,19 +4,8 @@
   "title": "Animals",
   "summary": "Pasangkan nama hewan dalam bahasa Inggris dengan artinya.",
   "subject": "bahasa-inggris",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    6,
-    8
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIG-K2-06",
-    "SIGRAK-SD-2026-R1-BIG-K6-03",
-    "SIGRAK-SMP-2026-R1-BIG-K8-03"
-  ],
+  "grades": [1, 2, 3, 4, 6, 8],
+  "topics": ["SIGRAK-SD-2026-R1-BIG-K2-06", "SIGRAK-SD-2026-R1-BIG-K6-03", "SIGRAK-SMP-2026-R1-BIG-K8-03"],
   "terms": [
     {
       "term": "cat",
@@ -70,21 +59,11 @@
   "groups": [
     {
       "name": "Can fly",
-      "items": [
-        "bird",
-        "butterfly",
-        "bee",
-        "bat"
-      ]
+      "items": ["bird", "butterfly", "bee", "bat"]
     },
     {
       "name": "Cannot fly",
-      "items": [
-        "horse",
-        "rabbit",
-        "goat",
-        "snake"
-      ]
+      "items": ["horse", "rabbit", "goat", "snake"]
     }
   ],
   "status": "draft"

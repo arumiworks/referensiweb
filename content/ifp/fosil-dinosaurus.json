@@ -4,17 +4,8 @@
   "title": "Fosil dan kehidupan purba",
   "summary": "Susun terbentuknya fosil dan kenali hewan purba.",
   "subject": "ipa",
-  "grades": [
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPS-K7-06"
-  ],
+  "grades": [4, 5, 6, 7, 8, 9],
+  "topics": ["SIGRAK-SMP-2026-R1-IPS-K7-06"],
   "terms": [
     {
       "term": "fosil",
@@ -52,42 +43,21 @@
   "sequences": [
     {
       "title": "Terbentuknya fosil",
-      "steps": [
-        "hewan mati",
-        "tertimbun lumpur",
-        "lapisan tanah menebal",
-        "tulang tergantikan mineral",
-        "tanah terkikis",
-        "fosil ditemukan"
-      ]
+      "steps": ["hewan mati", "tertimbun lumpur", "lapisan tanah menebal", "tulang tergantikan mineral", "tanah terkikis", "fosil ditemukan"]
     },
     {
       "title": "Zaman dinosaurus",
-      "steps": [
-        "Trias",
-        "Jura",
-        "Kapur"
-      ]
+      "steps": ["Trias", "Jura", "Kapur"]
     }
   ],
   "questions": [
     {
       "q": "Situs di Jawa Tengah yang terkenal dengan fosil manusia purba",
-      "options": [
-        "Sangiran",
-        "Borobudur",
-        "Dieng",
-        "Prambanan"
-      ]
+      "options": ["Sangiran", "Borobudur", "Dieng", "Prambanan"]
     },
     {
       "q": "Dugaan kuat penyebab punahnya dinosaurus besar",
-      "options": [
-        "tumbukan asteroid",
-        "diburu manusia",
-        "kehabisan ikan",
-        "terlalu kecil"
-      ]
+      "options": ["tumbukan asteroid", "diburu manusia", "kehabisan ikan", "terlalu kecil"]
     }
   ],
   "status": "draft"

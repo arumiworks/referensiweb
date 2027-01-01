@@ -4,14 +4,8 @@
   "title": "Penjumlahan pecahan",
   "summary": "Jumlahkan pecahan dengan penyebut sama dan berbeda.",
   "subject": "matematika",
-  "grades": [
-    5,
-    6
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K5-03",
-    "SIGRAK-SD-2026-R1-MTK-K6-01"
-  ],
+  "grades": [5, 6],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K5-03", "SIGRAK-SD-2026-R1-MTK-K6-01"],
   "generator": "fraction-add",
   "status": "draft"
 }

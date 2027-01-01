@@ -4,87 +4,40 @@
   "title": "Mengenal hewan di sekitar",
   "summary": "Untuk murid kecil: tebak hewan dari makanan dan kebiasaannya.",
   "subject": "ipas",
-  "grades": [
-    0,
-    1,
-    2
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIN-K1-01",
-    "SIGRAK-SD-2026-R1-PJOK-K1-02"
-  ],
+  "grades": [0, 1, 2],
+  "topics": ["SIGRAK-SD-2026-R1-BIN-K1-01", "SIGRAK-SD-2026-R1-PJOK-K1-02"],
   "questions": [
     {
       "q": "Hewan yang berbunyi \"kukuruyuk\"",
-      "options": [
-        "ayam jantan",
-        "bebek",
-        "kambing",
-        "kucing"
-      ]
+      "options": ["ayam jantan", "bebek", "kambing", "kucing"]
     },
     {
       "q": "Hewan yang berbunyi \"embek\"",
-      "options": [
-        "kambing",
-        "sapi",
-        "ayam",
-        "kuda"
-      ]
+      "options": ["kambing", "sapi", "ayam", "kuda"]
     },
     {
       "q": "Makanan kelinci",
-      "options": [
-        "wortel",
-        "ikan",
-        "daging",
-        "tulang"
-      ]
+      "options": ["wortel", "ikan", "daging", "tulang"]
     },
     {
       "q": "Hewan yang melompat-lompat",
-      "options": [
-        "katak",
-        "ular",
-        "cacing",
-        "siput"
-      ]
+      "options": ["katak", "ular", "cacing", "siput"]
     },
     {
       "q": "Hewan yang punya belalai",
-      "options": [
-        "gajah",
-        "jerapah",
-        "harimau",
-        "monyet"
-      ]
+      "options": ["gajah", "jerapah", "harimau", "monyet"]
     },
     {
       "q": "Hewan yang bisa terbang",
-      "options": [
-        "merpati",
-        "kucing",
-        "ikan mas",
-        "kelinci"
-      ]
+      "options": ["merpati", "kucing", "ikan mas", "kelinci"]
     },
     {
       "q": "Hewan yang berjalan sangat lambat",
-      "options": [
-        "siput",
-        "kuda",
-        "cheetah",
-        "rusa"
-      ]
+      "options": ["siput", "kuda", "cheetah", "rusa"]
     },
     {
       "q": "Hewan yang menghasilkan madu",
-      "options": [
-        "lebah",
-        "lalat",
-        "nyamuk",
-        "semut"
-      ]
+      "options": ["lebah", "lalat", "nyamuk", "semut"]
     }
   ],
   "status": "draft"

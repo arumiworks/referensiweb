@@ -4,19 +4,10 @@
   "slot": "term",
   "ifp": "alat-musik",
   "priority": 1,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "A single kendang from a Javanese gamelan: a barrel drum lying on its side on a low wooden stand, both ends covered with skin, one end larger, Y-shaped leather laces along the body.",
-  "show": [
-    "Two heads of different size",
-    "Leather laces in Y shapes"
-  ],
-  "avoid": [
-    "Drumsticks",
-    "A standing drum"
-  ],
+  "show": ["Two heads of different size", "Leather laces in Y shapes"],
+  "avoid": ["Drumsticks", "A standing drum"],
   "alt": "Gendang kayu bermuka dua di atas penyangga",
   "term": "kendang"
 }

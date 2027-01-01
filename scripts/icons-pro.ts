@@ -80,9 +80,16 @@ const short = (path: string) => path.replace(/\d+\.\d{3,}(?!\.)/g, (n) => String
 /** The shapes of one file. The dark ink of the download becomes the colour of the text around the icon. */
 export function shapesOf(svg: string): Shape[] {
   const inside = svg.replace(/^[\s\S]*?<svg[^>]*>/, '')
-  return [...inside.matchAll(/<(path|circle|ellipse|rect|line|polyline|polygon)\b([^>]*?)\/?>/g)].map(([, tag, rest], key) => [tag!, Object.fromEntries([
-    ...[...rest!.matchAll(/([\w-]+)="([^"]*)"/g)].map(([, name, value]) => [camel(name!), /^#141b34$/i.test(value!) ? 'currentColor' : name === 'd' ? short(value!) : value!]), ['key', String(key)],
-  ])])
+  return [...inside.matchAll(/<(path|circle|ellipse|rect|line|polyline|polygon)\b([^>]*?)\/?>/g)].map(([, tag, rest], key) => [
+    tag!,
+    Object.fromEntries([
+      ...[...rest!.matchAll(/([\w-]+)="([^"]*)"/g)].map(([, name, value]) => [
+        camel(name!),
+        /^#141b34$/i.test(value!) ? 'currentColor' : name === 'd' ? short(value!) : value!,
+      ]),
+      ['key', String(key)],
+    ]),
+  ])
 }
 export const pack = (icons: ProIcons) => brotliCompressSync(JSON.stringify(icons)).toString('base64')
 export const unpack = (line: string) => JSON.parse(brotliDecompressSync(Buffer.from(line.trim(), 'base64')).toString()) as ProIcons
@@ -93,14 +100,23 @@ export function proIcons(line = process.env.HUGEICONS_PRO || (existsSync(LINE) ?
   const sourceOf = (style: Style) => {
     const pack = `@hugeicons-pro/core-${style}-rounded`
     if (!icons && existsSync(`node_modules/${pack}`)) return `export * from '${pack}'`
-    return ["export * from '@hugeicons/core-free-icons'", ...Object.entries(icons?.[style] ?? {}).map(([name, shapes]) => `export const ${name} = ${JSON.stringify(shapes)}`)].join('\n')
+    return [
+      "export * from '@hugeicons/core-free-icons'",
+      ...Object.entries(icons?.[style] ?? {}).map(([name, shapes]) => `export const ${name} = ${JSON.stringify(shapes)}`),
+    ].join('\n')
   }
   return {
     name: 'icons-pro',
     // The resolved id must not contain #, or the browser treats the rest as a URL fragment and the module never loads.
     resolveId: (id) => (/^#icons-(solid|stroke)$/.test(id) ? `\0icons-${id.slice(7)}` : undefined),
     load: (id) => (id.startsWith('\0icons-') ? sourceOf(id.slice(7) as Style) : undefined),
-    buildStart() { this.info(icons ? `Hugeicons Pro, ${Object.values(icons).reduce((n, set) => n + Object.keys(set).length, 0)} icons` : 'No HUGEICONS_PRO, free icons unless the Pro package is installed') },
+    buildStart() {
+      this.info(
+        icons
+          ? `Hugeicons Pro, ${Object.values(icons).reduce((n, set) => n + Object.keys(set).length, 0)} icons`
+          : 'No HUGEICONS_PRO, free icons unless the Pro package is installed',
+      )
+    },
   }
 }
 
@@ -108,7 +124,10 @@ if (import.meta.main) {
   const zip = process.argv[2]
   if (!zip) throw new Error('Say where the download is: node scripts/icons-pro.ts <hugeicons-pro.zip>')
   const icons: ProIcons = { solid: {}, stroke: {} }
-  for (const [style, folder] of [['solid', 'Solid'], ['stroke', 'Stroke']] as const)
+  for (const [style, folder] of [
+    ['solid', 'Solid'],
+    ['stroke', 'Stroke'],
+  ] as const)
     for (const [name, file] of Object.entries(PRO_FILES[style])) {
       // `unzip` reads [ and * as patterns, and no name here has them.
       const shapes = shapesOf(execFileSync('unzip', ['-p', zip, `Rounded/${folder}/${file}.svg`], { encoding: 'utf8' }))
@@ -119,5 +138,7 @@ if (import.meta.main) {
   // GitHub takes at most 48 KB for one secret.
   if (line.length > 48_000) throw new Error(`The line has ${line.length} letters, a secret holds 48 000. Take out icons that the app no longer uses`)
   writeFileSync(LINE, line)
-  console.log(`${LINE}: ${Object.keys(icons.solid).length} solid and ${Object.keys(icons.stroke).length} stroke icons, ${line.length} letters. Put the same text in the secret HUGEICONS_PRO.`)
+  console.log(
+    `${LINE}: ${Object.keys(icons.solid).length} solid and ${Object.keys(icons.stroke).length} stroke icons, ${line.length} letters. Put the same text in the secret HUGEICONS_PRO.`,
+  )
 }

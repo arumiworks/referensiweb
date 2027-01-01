@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 2,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A big round wheel with eight coloured fields on a bamboo stand with a small pointer at the top. The wheel turns: its edge has a curved ribbon beside it.",
-  "show": [
-    "Exactly eight equal fields",
-    "The pointer is at the top"
-  ],
-  "avoid": [
-    "Money, casino lights",
-    "Words in the fields"
-  ],
+  "show": ["Exactly eight equal fields", "The pointer is at the top"],
+  "avoid": ["Money, casino lights", "Words in the fields"],
   "alt": "Roda putar delapan warna"
 }

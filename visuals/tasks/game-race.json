@@ -3,22 +3,10 @@
   "kind": "image",
   "slot": "game",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
-  "cast": [
-    "togar",
-    "nona"
-  ],
+  "size": [1600, 1200],
+  "cast": ["togar", "nona"],
   "scene": "Togar and Nona hop side by side in big rice sacks, both in the air, over a field with two lanes. A string of small paper pennants hangs across the top right corner.",
-  "show": [
-    "Both feet of each child are inside the sack",
-    "Each child is in a lane of their own, both off the ground"
-  ],
-  "avoid": [
-    "Motor vehicles",
-    "A child who falls"
-  ],
+  "show": ["Both feet of each child are inside the sack", "Each child is in a lane of their own, both off the ground"],
+  "avoid": ["Motor vehicles", "A child who falls"],
   "alt": "Togar dan Nona melompat di dalam karung"
 }

@@ -8,14 +8,14 @@ Teachers of SD/MI and SMP/MTs in Indonesia open Pusat IFP on the touch panel in 
 
 ## Terms
 
-| Term | Meaning |
-|---|---|
-| PID | The panel: 65 to 86 inch, 16 by 9, touch |
-| IFP | Here: one media, one JSON file. Teachers call the panel IFP as well |
-| Way to play, mode | A game that an IFP gets from its content through `modesOf()` |
-| CP, TP, ATP | Capaian, tujuan and alur tujuan pembelajaran of the national curriculum |
-| Band | `early`, `middle`, `teen`, from the grades of the IFP |
-| Paper, real | The two looks of our visuals, see `visuals/MASTER.md` |
+| Term              | Meaning                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| PID               | The panel: 65 to 86 inch, 16 by 9, touch                                |
+| IFP               | Here: one media, one JSON file. Teachers call the panel IFP as well     |
+| Way to play, mode | A game that an IFP gets from its content through `modesOf()`            |
+| CP, TP, ATP       | Capaian, tujuan and alur tujuan pembelajaran of the national curriculum |
+| Band              | `early`, `middle`, `teen`, from the grades of the IFP                   |
+| Paper, real       | The two looks of our visuals, see `visuals/MASTER.md`                   |
 
 ## Limits
 

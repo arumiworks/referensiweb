@@ -4,12 +4,8 @@
   "title": "Rangkaian listrik",
   "summary": "Atur tegangan dan hambatan supaya lampu menyala dengan aman.",
   "subject": "ipa",
-  "grades": [
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K9-06"
-  ],
+  "grades": [9],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K9-06"],
   "lab": "circuit",
   "generator": "ohm",
   "terms": [

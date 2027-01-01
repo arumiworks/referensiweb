@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 2,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A big round wall clock without numbers, twelve short marks, a fat coral hour hand and a long teal minute hand. A mitten hand turns the minute hand, and a curved paper ribbon follows it.",
-  "show": [
-    "Twelve marks at equal distances",
-    "The hour hand is shorter and thicker than the minute hand"
-  ],
-  "avoid": [
-    "Digits",
-    "An alarm clock with bells"
-  ],
+  "show": ["Twelve marks at equal distances", "The hour hand is shorter and thicker than the minute hand"],
+  "avoid": ["Digits", "An alarm clock with bells"],
   "alt": "Jam dinding besar yang jarumnya sedang diputar"
 }

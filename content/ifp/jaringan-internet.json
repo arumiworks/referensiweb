@@ -4,13 +4,8 @@
   "title": "Jaringan dan internet",
   "summary": "Pasangkan perangkat jaringan dengan tugasnya.",
   "subject": "informatika",
-  "grades": [
-    7,
-    8
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-INF-K8-01"
-  ],
+  "grades": [7, 8],
+  "topics": ["SIGRAK-SMP-2026-R1-INF-K8-01"],
   "terms": [
     {
       "term": "router",
@@ -48,48 +43,25 @@
   "questions": [
     {
       "q": "Topologi dengan semua komputer terhubung ke satu pusat",
-      "options": [
-        "bintang",
-        "cincin",
-        "bus",
-        "jala"
-      ]
+      "options": ["bintang", "cincin", "bus", "jala"]
     },
     {
       "q": "Jaringan di satu ruang kelas termasuk",
-      "options": [
-        "LAN",
-        "WAN",
-        "MAN",
-        "satelit"
-      ]
+      "options": ["LAN", "WAN", "MAN", "satelit"]
     },
     {
       "q": "Awalan alamat situs yang lebih aman",
-      "options": [
-        "https://",
-        "http://",
-        "ftp://",
-        "file://"
-      ]
+      "options": ["https://", "http://", "ftp://", "file://"]
     }
   ],
   "groups": [
     {
       "name": "Media kabel",
-      "items": [
-        "UTP",
-        "serat optik",
-        "koaksial"
-      ]
+      "items": ["UTP", "serat optik", "koaksial"]
     },
     {
       "name": "Media nirkabel",
-      "items": [
-        "WiFi",
-        "Bluetooth",
-        "satelit"
-      ]
+      "items": ["WiFi", "Bluetooth", "satelit"]
     }
   ],
   "status": "draft"

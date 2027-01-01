@@ -5,14 +5,8 @@
   "ifp": "perangkat-keras",
   "priority": 2,
   "scene": "The inside of an open desktop computer lying flat, parts lifted a little above the case like an exploded view.",
-  "show": [
-    "The processor has a cooler beside it, not hiding it",
-    "Two memory sticks in their slots"
-  ],
-  "avoid": [
-    "Brand names",
-    "RGB lights"
-  ],
+  "show": ["The processor has a cooler beside it, not hiding it", "Two memory sticks in their slots"],
+  "avoid": ["Brand names", "RGB lights"],
   "alt": "Bagian dalam komputer yang terbuka",
   "parts": [
     {

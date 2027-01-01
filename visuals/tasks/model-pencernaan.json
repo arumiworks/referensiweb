@@ -5,13 +5,8 @@
   "ifp": "sistem-pencernaan",
   "priority": 1,
   "scene": "The human digestive tract as separate matte parts: mouth and tongue, oesophagus, stomach, liver, gall bladder, pancreas, small intestine, large intestine.",
-  "show": [
-    "Liver on the viewer's left, stomach on the viewer's right",
-    "The large intestine goes up on the viewer's left, across, and down on the right"
-  ],
-  "avoid": [
-    "Skin, face, skeleton"
-  ],
+  "show": ["Liver on the viewer's left, stomach on the viewer's right", "The large intestine goes up on the viewer's left, across, and down on the right"],
+  "avoid": ["Skin, face, skeleton"],
   "alt": "Saluran pencernaan manusia",
   "parts": [
     {

@@ -4,19 +4,10 @@
   "slot": "term",
   "ifp": "hari-besar-toleransi",
   "priority": 1,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "A Chinese temple (kelenteng) in Indonesia: red pillars, green tiled roof with upward-curving ridge ends, two round red lanterns at the door, one stone incense burner in front.",
-  "show": [
-    "Curved ridge ends",
-    "Two lanterns"
-  ],
-  "avoid": [
-    "Chinese characters",
-    "Deity statues"
-  ],
+  "show": ["Curved ridge ends", "Two lanterns"],
+  "avoid": ["Chinese characters", "Deity statues"],
   "alt": "Bangunan merah dengan ujung atap melengkung",
   "term": "kelenteng"
 }

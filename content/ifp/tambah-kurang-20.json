@@ -4,12 +4,8 @@
   "title": "Tambah kurang sampai 20",
   "summary": "Penjumlahan dan pengurangan campuran sampai 20.",
   "subject": "matematika",
-  "grades": [
-    1
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K1-06"
-  ],
+  "grades": [1],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K1-06"],
   "generator": "addsub-20",
   "status": "draft"
 }

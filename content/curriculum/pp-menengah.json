@@ -1,322 +1,285 @@
 {
- "code": "PP",
- "name": "Pendidikan Pancasila",
- "kind": "wajib",
- "levels": [
-  "smp",
-  "mts"
- ],
- "topics": [
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K7-01",
-   "subject": "PP",
-   "grade": 7,
-   "semester": 1,
-   "title": "Sejarah Kelahiran Pancasila",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan peran BPUPK dalam perumusan dasar negara.",
-    "Murid mampu membandingkan usulan dasar negara dari Mohammad Yamin, Soepomo, dan Soekarno.",
-    "Murid mampu menjelaskan proses lahirnya Piagam Jakarta hingga pengesahan Pancasila pada 18 Agustus 1945.",
-    "Murid mampu meneladani semangat musyawarah para pendiri bangsa dalam kehidupan sehari-hari."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K7-02",
-   "subject": "PP",
-   "grade": 7,
-   "semester": 1,
-   "title": "Norma dan Aturan dalam Kehidupan Bermasyarakat",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan pengertian dan macam-macam norma.",
-    "Murid mampu membedakan sanksi dari setiap jenis norma.",
-    "Murid mampu menerapkan norma dan aturan di keluarga, sekolah, dan masyarakat."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K7-03",
-   "subject": "PP",
-   "grade": 7,
-   "semester": 1,
-   "title": "Sejarah Perumusan dan Pengesahan UUD 1945",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan proses perumusan rancangan UUD 1945 dalam sidang BPUPK.",
-    "Murid mampu menjelaskan pengesahan UUD 1945 oleh PPKI.",
-    "Murid mampu menguraikan susunan UUD 1945 yang terdiri atas pembukaan dan pasal-pasal.",
-    "Murid mampu menjelaskan makna setiap alinea Pembukaan UUD 1945."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K7-04",
-   "subject": "PP",
-   "grade": 7,
-   "semester": 2,
-   "title": "Keberagaman dalam Bingkai Bhinneka Tunggal Ika",
-   "hours": 12,
-   "goals": [
-    "Murid mampu mengidentifikasi keberagaman suku bangsa, agama dan kepercayaan, ras, dan antargolongan di Indonesia.",
-    "Murid mampu menjelaskan makna semboyan Bhinneka Tunggal Ika.",
-    "Murid mampu menunjukkan sikap menerima keberagaman di lingkungan sekolah dan masyarakat."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K7-05",
-   "subject": "PP",
-   "grade": 7,
-   "semester": 2,
-   "title": "Proklamasi Kemerdekaan Republik Indonesia",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan peristiwa menjelang Proklamasi Kemerdekaan Republik Indonesia.",
-    "Murid mampu menguraikan proses perumusan dan pembacaan teks Proklamasi.",
-    "Murid mampu menjelaskan makna Proklamasi Kemerdekaan bagi bangsa Indonesia.",
-    "Murid mampu meneladani semangat para tokoh Proklamasi dalam kehidupan sehari-hari."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K7-06",
-   "subject": "PP",
-   "grade": 7,
-   "semester": 2,
-   "title": "Wilayah NKRI dalam Konteks Wawasan Nusantara",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan batas wilayah darat, laut, dan udara Negara Kesatuan Republik Indonesia.",
-    "Murid mampu menjelaskan pengertian dan tujuan wawasan nusantara.",
-    "Murid mampu menjelaskan peran Deklarasi Djuanda dalam pembentukan wilayah Indonesia sebagai negara kepulauan.",
-    "Murid mampu menunjukkan sikap bangga sebagai bagian dari wilayah Negara Kesatuan Republik Indonesia."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K8-01",
-   "subject": "PP",
-   "grade": 8,
-   "semester": 1,
-   "title": "Pancasila sebagai Dasar Negara, Pandangan Hidup Bangsa, dan Ideologi Negara",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan kedudukan Pancasila sebagai dasar negara.",
-    "Murid mampu menjelaskan Pancasila sebagai pandangan hidup bangsa.",
-    "Murid mampu menjelaskan Pancasila sebagai ideologi negara.",
-    "Murid mampu menjelaskan alasan Pancasila tetap relevan sebagai ideologi terbuka."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K8-02",
-   "subject": "PP",
-   "grade": 8,
-   "semester": 1,
-   "title": "Penerapan Nilai-Nilai Pancasila dalam Kehidupan Sehari-hari",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menguraikan nilai-nilai yang terkandung dalam setiap sila Pancasila.",
-    "Murid mampu memberi contoh penerapan nilai Pancasila di keluarga, sekolah, dan masyarakat.",
-    "Murid mampu menganalisis contoh perilaku yang sesuai dan tidak sesuai dengan nilai Pancasila.",
-    "Murid mampu menyusun rencana aksi sederhana untuk menerapkan nilai Pancasila."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K8-03",
-   "subject": "PP",
-   "grade": 8,
-   "semester": 1,
-   "title": "Fungsi dan Kedudukan UUD 1945",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan kedudukan UUD 1945 sebagai hukum dasar tertulis.",
-    "Murid mampu menjelaskan fungsi UUD 1945 dalam penyelenggaraan negara.",
-    "Murid mampu menjelaskan latar belakang dan hasil perubahan UUD 1945.",
-    "Murid mampu menunjukkan sikap taat konstitusi dalam kehidupan sehari-hari."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K8-04",
-   "subject": "PP",
-   "grade": 8,
-   "semester": 2,
-   "title": "Tata Urutan Peraturan Perundang-undangan",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan jenis dan hierarki peraturan perundang-undangan di Indonesia.",
-    "Murid mampu menjelaskan lembaga yang berwenang membentuk setiap jenis peraturan.",
-    "Murid mampu menelaah contoh peraturan daerah di lingkungan sekitar.",
-    "Murid mampu menunjukkan sikap taat pada peraturan perundang-undangan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K8-05",
-   "subject": "PP",
-   "grade": 8,
-   "semester": 2,
-   "title": "Hidup Rukun dalam Masyarakat yang Beragam",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menganalisis potensi konflik akibat perbedaan dalam masyarakat.",
-    "Murid mampu menjelaskan cara menjaga kerukunan dalam keberagaman.",
-    "Murid mampu mempraktikkan sikap toleransi dan kerja sama dengan teman yang berbeda latar belakang."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K8-06",
-   "subject": "PP",
-   "grade": 8,
-   "semester": 2,
-   "title": "Tradisi, Kearifan Lokal, dan Budaya Daerah sebagai Identitas Nasional",
-   "hours": 12,
-   "goals": [
-    "Murid mampu mengidentifikasi tradisi, kearifan lokal, dan budaya daerah di sekitar tempat tinggal.",
-    "Murid mampu menjelaskan pentingnya budaya daerah sebagai identitas nasional.",
-    "Murid mampu menjelaskan cara melestarikan tradisi dan kearifan lokal."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K9-01",
-   "subject": "PP",
-   "grade": 9,
-   "semester": 1,
-   "title": "Keterkaitan Pancasila, UUD 1945, Bhinneka Tunggal Ika, dan NKRI",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan hubungan Pancasila dengan Pembukaan UUD 1945.",
-    "Murid mampu menjelaskan makna keterkaitan Pancasila dengan Bhinneka Tunggal Ika.",
-    "Murid mampu menjelaskan makna keterkaitan Pancasila dengan Negara Kesatuan Republik Indonesia.",
-    "Murid mampu menyajikan keterkaitan Pancasila, UUD 1945, Bhinneka Tunggal Ika, dan NKRI dalam peta konsep."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K9-02",
-   "subject": "PP",
-   "grade": 9,
-   "semester": 1,
-   "title": "Hak dan Kewajiban Warga Negara",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan hak dan kewajiban warga negara menurut UUD 1945.",
-    "Murid mampu menjelaskan pentingnya keseimbangan antara hak dan kewajiban.",
-    "Murid mampu menganalisis kasus pelanggaran hak dan pengingkaran kewajiban warga negara.",
-    "Murid mampu menggunakan hak dan menjalankan kewajiban sebagai warga negara di lingkungan sekitar."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K9-03",
-   "subject": "PP",
-   "grade": 9,
-   "semester": 1,
-   "title": "Kemerdekaan Berpendapat di Era Keterbukaan Informasi",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan dasar hukum kemerdekaan berpendapat.",
-    "Murid mampu menyampaikan pendapat secara santun dan bertanggung jawab.",
-    "Murid mampu memeriksa kebenaran informasi sebelum menyebarkannya.",
-    "Murid mampu menjelaskan batasan berpendapat di media digital."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K9-04",
-   "subject": "PP",
-   "grade": 9,
-   "semester": 2,
-   "title": "Melestarikan Budaya Daerah di Tengah Masyarakat Global",
-   "hours": 14,
-   "goals": [
-    "Murid mampu menganalisis pengaruh globalisasi terhadap tradisi, kearifan lokal, dan budaya daerah.",
-    "Murid mampu menunjukkan sikap tanggung jawab dalam melestarikan budaya daerah.",
-    "Murid mampu merancang dan melaksanakan kegiatan pelestarian budaya daerah bersama teman.",
-    "Murid mampu mempromosikan budaya daerah melalui media digital."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PP-K9-05",
-   "subject": "PP",
-   "grade": 9,
-   "semester": 2,
-   "title": "Berpartisipasi Menjaga Keutuhan Wilayah NKRI",
-   "hours": 14,
-   "goals": [
-    "Murid mampu mengidentifikasi ancaman terhadap keutuhan wilayah Negara Kesatuan Republik Indonesia.",
-    "Murid mampu menjelaskan upaya menjaga keutuhan wilayah Negara Kesatuan Republik Indonesia.",
-    "Murid mampu menjelaskan peran warga negara dalam bela negara.",
-    "Murid mampu menunjukkan partisipasi aktif menjaga keutuhan NKRI di lingkungan sekitar."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PP-D-04"
-   ]
-  }
- ],
- "outcomes": [
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PP-D-01",
-   "phase": "D",
-   "element": "Pancasila",
-   "text": "Memahami sejarah kelahiran Pancasila; memahami kedudukan Pancasila sebagai dasar negara, pandangan hidup bangsa, dan ideologi negara serta penerapannya dalam kehidupan sehari-hari; memahami makna keterkaitan Pancasila dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Bhinneka Tunggal Ika, dan Negara Kesatuan Republik Indonesia."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PP-D-02",
-   "phase": "D",
-   "element": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
-   "text": "Menerapkan norma dan aturan; memahami tata urutan peraturan perundang-undangan yang berlaku di Indonesia; menggunakan hak dan menerapkan kewajiban sebagai warga negara; memahami sejarah, fungsi, dan kedudukan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; mempraktikkan kemerdekaan berpendapat sebagai warga negara dalam era keterbukaan informasi."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PP-D-03",
-   "phase": "D",
-   "element": "Bhinneka Tunggal Ika",
-   "text": "Mengidentifikasi keberagaman suku bangsa, agama dan kepercayaan, ras, dan antargolongan dalam bingkai Bhinneka Tunggal Ika dan menerima keberagaman dalam kehidupan bermasyarakat; memahami pentingnya pelestarian tradisi, kearifan lokal, dan budaya daerah sebagai identitas nasional; menumbuhkan sikap tanggung jawab dan berperan aktif melestarikan praktik tradisi, kearifan lokal, dan budaya daerah dalam masyarakat global."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PP-D-04",
-   "phase": "D",
-   "element": "Negara Kesatuan Republik Indonesia",
-   "text": "Memahami Proklamasi Kemerdekaan Republik Indonesia; memahami wilayah Negara Kesatuan Republik Indonesia dalam konteks wawasan nusantara; berpartisipasi aktif untuk menjaga keutuhan wilayah Negara Kesatuan Republik Indonesia."
-  }
- ]
+  "code": "PP",
+  "name": "Pendidikan Pancasila",
+  "kind": "wajib",
+  "levels": ["smp", "mts"],
+  "topics": [
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K7-01",
+      "subject": "PP",
+      "grade": 7,
+      "semester": 1,
+      "title": "Sejarah Kelahiran Pancasila",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan peran BPUPK dalam perumusan dasar negara.",
+        "Murid mampu membandingkan usulan dasar negara dari Mohammad Yamin, Soepomo, dan Soekarno.",
+        "Murid mampu menjelaskan proses lahirnya Piagam Jakarta hingga pengesahan Pancasila pada 18 Agustus 1945.",
+        "Murid mampu meneladani semangat musyawarah para pendiri bangsa dalam kehidupan sehari-hari."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K7-02",
+      "subject": "PP",
+      "grade": 7,
+      "semester": 1,
+      "title": "Norma dan Aturan dalam Kehidupan Bermasyarakat",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan pengertian dan macam-macam norma.",
+        "Murid mampu membedakan sanksi dari setiap jenis norma.",
+        "Murid mampu menerapkan norma dan aturan di keluarga, sekolah, dan masyarakat."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K7-03",
+      "subject": "PP",
+      "grade": 7,
+      "semester": 1,
+      "title": "Sejarah Perumusan dan Pengesahan UUD 1945",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan proses perumusan rancangan UUD 1945 dalam sidang BPUPK.",
+        "Murid mampu menjelaskan pengesahan UUD 1945 oleh PPKI.",
+        "Murid mampu menguraikan susunan UUD 1945 yang terdiri atas pembukaan dan pasal-pasal.",
+        "Murid mampu menjelaskan makna setiap alinea Pembukaan UUD 1945."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K7-04",
+      "subject": "PP",
+      "grade": 7,
+      "semester": 2,
+      "title": "Keberagaman dalam Bingkai Bhinneka Tunggal Ika",
+      "hours": 12,
+      "goals": [
+        "Murid mampu mengidentifikasi keberagaman suku bangsa, agama dan kepercayaan, ras, dan antargolongan di Indonesia.",
+        "Murid mampu menjelaskan makna semboyan Bhinneka Tunggal Ika.",
+        "Murid mampu menunjukkan sikap menerima keberagaman di lingkungan sekolah dan masyarakat."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K7-05",
+      "subject": "PP",
+      "grade": 7,
+      "semester": 2,
+      "title": "Proklamasi Kemerdekaan Republik Indonesia",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan peristiwa menjelang Proklamasi Kemerdekaan Republik Indonesia.",
+        "Murid mampu menguraikan proses perumusan dan pembacaan teks Proklamasi.",
+        "Murid mampu menjelaskan makna Proklamasi Kemerdekaan bagi bangsa Indonesia.",
+        "Murid mampu meneladani semangat para tokoh Proklamasi dalam kehidupan sehari-hari."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K7-06",
+      "subject": "PP",
+      "grade": 7,
+      "semester": 2,
+      "title": "Wilayah NKRI dalam Konteks Wawasan Nusantara",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan batas wilayah darat, laut, dan udara Negara Kesatuan Republik Indonesia.",
+        "Murid mampu menjelaskan pengertian dan tujuan wawasan nusantara.",
+        "Murid mampu menjelaskan peran Deklarasi Djuanda dalam pembentukan wilayah Indonesia sebagai negara kepulauan.",
+        "Murid mampu menunjukkan sikap bangga sebagai bagian dari wilayah Negara Kesatuan Republik Indonesia."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K8-01",
+      "subject": "PP",
+      "grade": 8,
+      "semester": 1,
+      "title": "Pancasila sebagai Dasar Negara, Pandangan Hidup Bangsa, dan Ideologi Negara",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan kedudukan Pancasila sebagai dasar negara.",
+        "Murid mampu menjelaskan Pancasila sebagai pandangan hidup bangsa.",
+        "Murid mampu menjelaskan Pancasila sebagai ideologi negara.",
+        "Murid mampu menjelaskan alasan Pancasila tetap relevan sebagai ideologi terbuka."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K8-02",
+      "subject": "PP",
+      "grade": 8,
+      "semester": 1,
+      "title": "Penerapan Nilai-Nilai Pancasila dalam Kehidupan Sehari-hari",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menguraikan nilai-nilai yang terkandung dalam setiap sila Pancasila.",
+        "Murid mampu memberi contoh penerapan nilai Pancasila di keluarga, sekolah, dan masyarakat.",
+        "Murid mampu menganalisis contoh perilaku yang sesuai dan tidak sesuai dengan nilai Pancasila.",
+        "Murid mampu menyusun rencana aksi sederhana untuk menerapkan nilai Pancasila."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K8-03",
+      "subject": "PP",
+      "grade": 8,
+      "semester": 1,
+      "title": "Fungsi dan Kedudukan UUD 1945",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan kedudukan UUD 1945 sebagai hukum dasar tertulis.",
+        "Murid mampu menjelaskan fungsi UUD 1945 dalam penyelenggaraan negara.",
+        "Murid mampu menjelaskan latar belakang dan hasil perubahan UUD 1945.",
+        "Murid mampu menunjukkan sikap taat konstitusi dalam kehidupan sehari-hari."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K8-04",
+      "subject": "PP",
+      "grade": 8,
+      "semester": 2,
+      "title": "Tata Urutan Peraturan Perundang-undangan",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan jenis dan hierarki peraturan perundang-undangan di Indonesia.",
+        "Murid mampu menjelaskan lembaga yang berwenang membentuk setiap jenis peraturan.",
+        "Murid mampu menelaah contoh peraturan daerah di lingkungan sekitar.",
+        "Murid mampu menunjukkan sikap taat pada peraturan perundang-undangan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K8-05",
+      "subject": "PP",
+      "grade": 8,
+      "semester": 2,
+      "title": "Hidup Rukun dalam Masyarakat yang Beragam",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menganalisis potensi konflik akibat perbedaan dalam masyarakat.",
+        "Murid mampu menjelaskan cara menjaga kerukunan dalam keberagaman.",
+        "Murid mampu mempraktikkan sikap toleransi dan kerja sama dengan teman yang berbeda latar belakang."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K8-06",
+      "subject": "PP",
+      "grade": 8,
+      "semester": 2,
+      "title": "Tradisi, Kearifan Lokal, dan Budaya Daerah sebagai Identitas Nasional",
+      "hours": 12,
+      "goals": [
+        "Murid mampu mengidentifikasi tradisi, kearifan lokal, dan budaya daerah di sekitar tempat tinggal.",
+        "Murid mampu menjelaskan pentingnya budaya daerah sebagai identitas nasional.",
+        "Murid mampu menjelaskan cara melestarikan tradisi dan kearifan lokal."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K9-01",
+      "subject": "PP",
+      "grade": 9,
+      "semester": 1,
+      "title": "Keterkaitan Pancasila, UUD 1945, Bhinneka Tunggal Ika, dan NKRI",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan hubungan Pancasila dengan Pembukaan UUD 1945.",
+        "Murid mampu menjelaskan makna keterkaitan Pancasila dengan Bhinneka Tunggal Ika.",
+        "Murid mampu menjelaskan makna keterkaitan Pancasila dengan Negara Kesatuan Republik Indonesia.",
+        "Murid mampu menyajikan keterkaitan Pancasila, UUD 1945, Bhinneka Tunggal Ika, dan NKRI dalam peta konsep."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K9-02",
+      "subject": "PP",
+      "grade": 9,
+      "semester": 1,
+      "title": "Hak dan Kewajiban Warga Negara",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan hak dan kewajiban warga negara menurut UUD 1945.",
+        "Murid mampu menjelaskan pentingnya keseimbangan antara hak dan kewajiban.",
+        "Murid mampu menganalisis kasus pelanggaran hak dan pengingkaran kewajiban warga negara.",
+        "Murid mampu menggunakan hak dan menjalankan kewajiban sebagai warga negara di lingkungan sekitar."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K9-03",
+      "subject": "PP",
+      "grade": 9,
+      "semester": 1,
+      "title": "Kemerdekaan Berpendapat di Era Keterbukaan Informasi",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan dasar hukum kemerdekaan berpendapat.",
+        "Murid mampu menyampaikan pendapat secara santun dan bertanggung jawab.",
+        "Murid mampu memeriksa kebenaran informasi sebelum menyebarkannya.",
+        "Murid mampu menjelaskan batasan berpendapat di media digital."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K9-04",
+      "subject": "PP",
+      "grade": 9,
+      "semester": 2,
+      "title": "Melestarikan Budaya Daerah di Tengah Masyarakat Global",
+      "hours": 14,
+      "goals": [
+        "Murid mampu menganalisis pengaruh globalisasi terhadap tradisi, kearifan lokal, dan budaya daerah.",
+        "Murid mampu menunjukkan sikap tanggung jawab dalam melestarikan budaya daerah.",
+        "Murid mampu merancang dan melaksanakan kegiatan pelestarian budaya daerah bersama teman.",
+        "Murid mampu mempromosikan budaya daerah melalui media digital."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PP-K9-05",
+      "subject": "PP",
+      "grade": 9,
+      "semester": 2,
+      "title": "Berpartisipasi Menjaga Keutuhan Wilayah NKRI",
+      "hours": 14,
+      "goals": [
+        "Murid mampu mengidentifikasi ancaman terhadap keutuhan wilayah Negara Kesatuan Republik Indonesia.",
+        "Murid mampu menjelaskan upaya menjaga keutuhan wilayah Negara Kesatuan Republik Indonesia.",
+        "Murid mampu menjelaskan peran warga negara dalam bela negara.",
+        "Murid mampu menunjukkan partisipasi aktif menjaga keutuhan NKRI di lingkungan sekitar."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PP-D-04"]
+    }
+  ],
+  "outcomes": [
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PP-D-01",
+      "phase": "D",
+      "element": "Pancasila",
+      "text": "Memahami sejarah kelahiran Pancasila; memahami kedudukan Pancasila sebagai dasar negara, pandangan hidup bangsa, dan ideologi negara serta penerapannya dalam kehidupan sehari-hari; memahami makna keterkaitan Pancasila dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Bhinneka Tunggal Ika, dan Negara Kesatuan Republik Indonesia."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PP-D-02",
+      "phase": "D",
+      "element": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+      "text": "Menerapkan norma dan aturan; memahami tata urutan peraturan perundang-undangan yang berlaku di Indonesia; menggunakan hak dan menerapkan kewajiban sebagai warga negara; memahami sejarah, fungsi, dan kedudukan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; mempraktikkan kemerdekaan berpendapat sebagai warga negara dalam era keterbukaan informasi."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PP-D-03",
+      "phase": "D",
+      "element": "Bhinneka Tunggal Ika",
+      "text": "Mengidentifikasi keberagaman suku bangsa, agama dan kepercayaan, ras, dan antargolongan dalam bingkai Bhinneka Tunggal Ika dan menerima keberagaman dalam kehidupan bermasyarakat; memahami pentingnya pelestarian tradisi, kearifan lokal, dan budaya daerah sebagai identitas nasional; menumbuhkan sikap tanggung jawab dan berperan aktif melestarikan praktik tradisi, kearifan lokal, dan budaya daerah dalam masyarakat global."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PP-D-04",
+      "phase": "D",
+      "element": "Negara Kesatuan Republik Indonesia",
+      "text": "Memahami Proklamasi Kemerdekaan Republik Indonesia; memahami wilayah Negara Kesatuan Republik Indonesia dalam konteks wawasan nusantara; berpartisipasi aktif untuk menjaga keutuhan wilayah Negara Kesatuan Republik Indonesia."
+    }
+  ]
 }

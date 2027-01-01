@@ -1,5 +1,5 @@
-import { createContext, useContext } from 'react'
 import { motion } from 'motion/react'
+import { createContext, useContext } from 'react'
 import { TeamShape } from './teams.tsx'
 
 /** True when the board may show confetti: not for teenagers, and not while motion is paused. */
@@ -21,7 +21,14 @@ export function Confetti({ show }: { show: boolean }) {
   return (
     <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
       {PIECES.map((p, i) => (
-        <motion.span key={i} className="absolute" style={{ left: `${p.x}%`, top: `${p.y}%` }} initial={{ scale: 0.4, y: 0, opacity: 1 }} animate={{ scale: 1, y: '2.4em', opacity: 0 }} transition={{ duration: 0.7, delay: p.d, ease: 'easeOut' }}>
+        <motion.span
+          key={i}
+          className="absolute"
+          style={{ left: `${p.x}%`, top: `${p.y}%` }}
+          initial={{ scale: 0.4, y: 0, opacity: 1 }}
+          animate={{ scale: 1, y: '2.4em', opacity: 0 }}
+          transition={{ duration: 0.7, delay: p.d, ease: 'easeOut' }}
+        >
           <TeamShape team={p.t} className="size-[1.3em]" />
         </motion.span>
       ))}

@@ -3,17 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A simple loop of thick paper wire with a battery at the bottom, an open switch at the left and a round bulb at the top that shines yellow. A mitten finger closes the switch.",
-  "show": [
-    "One closed loop through battery, switch and bulb"
-  ],
-  "avoid": [
-    "Household sockets",
-    "Lightning"
-  ],
+  "show": ["One closed loop through battery, switch and bulb"],
+  "avoid": ["Household sockets", "Lightning"],
   "alt": "Rangkaian baterai, sakelar, dan lampu"
 }

@@ -4,13 +4,8 @@
   "title": "Skala dan jarak di peta",
   "summary": "Ukur jarak dua kota di peta, lalu hitung jarak sebenarnya.",
   "subject": "matematika",
-  "grades": [
-    7
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K7-03",
-    "SIGRAK-SMP-2026-R1-IPS-K7-02"
-  ],
+  "grades": [7],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K7-03", "SIGRAK-SMP-2026-R1-IPS-K7-02"],
   "lab": "map-scale",
   "generator": "scale",
   "status": "draft"

@@ -3,17 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A heavy round weight on a string swings from a wooden frame. Its left and right ends are shown as two paler copies, the middle one is solid coral.",
-  "show": [
-    "One string length for all three positions"
-  ],
-  "avoid": [
-    "A clock",
-    "Hypnosis"
-  ],
+  "show": ["One string length for all three positions"],
+  "avoid": ["A clock", "Hypnosis"],
   "alt": "Bandul yang berayun di tiang kayu"
 }

@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "The double door of an old rice barn on posts, closed with four big padlocks in a row. Each lock has a shape instead of a keyhole: circle, square, triangle, diamond, in violet, orange, teal and magenta. The first lock has sprung open and warm yellow light comes through the gap of the door.",
-  "show": [
-    "Exactly four locks with these four shapes in this order",
-    "Only the first lock is open"
-  ],
-  "avoid": [
-    "Chains, a prison, a dungeon",
-    "Numbers"
-  ],
+  "show": ["Exactly four locks with these four shapes in this order", "Only the first lock is open"],
+  "avoid": ["Chains, a prison, a dungeon", "Numbers"],
   "alt": "Pintu lumbung dengan empat gembok berbentuk berbeda"
 }

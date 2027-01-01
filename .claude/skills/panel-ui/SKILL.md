@@ -1,4 +1,5 @@
 ---
+
 name: panel-ui
 description: Build or change a screen or a board for the 16 by 9 touch panel with shadcn, shadcn studio Pro and Hugeicons. Use for every change to web/.
 ---

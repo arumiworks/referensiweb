@@ -4,14 +4,8 @@
   "title": "Rasio dan perbandingan",
   "summary": "Cari jumlah benda dari perbandingan yang diketahui.",
   "subject": "matematika",
-  "grades": [
-    6,
-    7
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K6-02",
-    "SIGRAK-SMP-2026-R1-MTK-K7-03"
-  ],
+  "grades": [6, 7],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K6-02", "SIGRAK-SMP-2026-R1-MTK-K7-03"],
   "generator": "ratio",
   "status": "draft"
 }

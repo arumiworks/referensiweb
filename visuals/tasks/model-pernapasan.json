@@ -5,13 +5,8 @@
   "ifp": "sistem-pernapasan",
   "priority": 1,
   "scene": "Nose cavity in section, larynx, trachea with cartilage rings, two bronchi, two lungs, diaphragm. The viewer's-left lung is solid with three lobes, the viewer's-right lung is cut open to show branching bronchi and has two lobes, with one cluster of alveoli enlarged beside it.",
-  "show": [
-    "The body's right lung has three lobes and the left lung two",
-    "The diaphragm is a dome under both lungs"
-  ],
-  "avoid": [
-    "Skin, ribs hiding the lungs"
-  ],
+  "show": ["The body's right lung has three lobes and the left lung two", "The diaphragm is a dome under both lungs"],
+  "avoid": ["Skin, ribs hiding the lungs"],
   "alt": "Saluran pernapasan dan paru-paru",
   "parts": [
     {
@@ -45,7 +40,5 @@
       "note": "Otot yang turun saat kita menarik napas."
     }
   ],
-  "missed": [
-    "The cut-open lung was not clear enough to see the branches"
-  ]
+  "missed": ["The cut-open lung was not clear enough to see the branches"]
 }

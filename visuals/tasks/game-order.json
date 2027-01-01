@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "Four paper cards hang from a washing line with wooden pegs. They show a day from left to right: sunrise, sun high, sunset, moon and stars. The last card is just being hung by a mitten hand.",
-  "show": [
-    "Exactly four cards in this order",
-    "The fourth is still in the hand"
-  ],
-  "avoid": [
-    "Numbers on the cards",
-    "Clocks"
-  ],
+  "show": ["Exactly four cards in this order", "The fourth is still in the hand"],
+  "avoid": ["Numbers on the cards", "Clocks"],
   "alt": "Empat kartu urutan hari tergantung di tali jemuran"
 }

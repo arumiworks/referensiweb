@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A square board of three by three tiles, tilted a little. Two kinds of pieces lie on it: violet circles and orange squares. Three violet circles form a full diagonal, and a mitten hand just puts the last one down.",
-  "show": [
-    "Nine tiles",
-    "Three violet circles in one diagonal, two orange squares elsewhere"
-  ],
-  "avoid": [
-    "Crosses or noughts",
-    "Chess pieces"
-  ],
+  "show": ["Nine tiles", "Three violet circles in one diagonal, two orange squares elsewhere"],
+  "avoid": ["Crosses or noughts", "Chess pieces"],
   "alt": "Papan sembilan petak dengan tiga keping sebaris"
 }

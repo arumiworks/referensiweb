@@ -1,590 +1,469 @@
 {
- "code": "SKI",
- "name": "Sejarah Kebudayaan Islam",
- "kind": "wajib",
- "levels": [
-  "mi"
- ],
- "topics": [
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K3-01",
-   "subject": "SKI",
-   "grade": 3,
-   "semester": 1,
-   "title": "Jazirah Arab",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menunjukkan letak Jazirah Arab.",
-    "Murid mampu mendeskripsikan keadaan alam Jazirah Arab.",
-    "Murid mampu menyebutkan kota-kota penting di Jazirah Arab."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K3-02",
-   "subject": "SKI",
-   "grade": 3,
-   "semester": 1,
-   "title": "Masyarakat Arab sebelum Islam",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengidentifikasi kehidupan masyarakat Arab sebelum Islam.",
-    "Murid mampu menyebutkan kebiasaan baik dan buruk masyarakat Arab sebelum Islam.",
-    "Murid mampu menjelaskan alasan masa itu disebut masa jahiliah."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K3-03",
-   "subject": "SKI",
-   "grade": 3,
-   "semester": 1,
-   "title": "Kelahiran Nabi Muhammad saw.",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menceritakan peristiwa kelahiran Nabi Muhammad saw.",
-    "Murid mampu menjelaskan peristiwa Tahun Gajah."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K3-04",
-   "subject": "SKI",
-   "grade": 3,
-   "semester": 1,
-   "title": "Masa Kanak-kanak Nabi Muhammad saw.",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menggambarkan masa kanak-kanak Nabi Muhammad saw.",
-    "Murid mampu meneladani kepribadian Nabi sejak kecil."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K3-05",
-   "subject": "SKI",
-   "grade": 3,
-   "semester": 2,
-   "title": "Masa Remaja Nabi Muhammad saw.",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menggambarkan kehidupan Nabi Muhammad saw. pada masa remaja.",
-    "Murid mampu menceritakan Nabi menggembala dan berdagang.",
-    "Murid mampu meneladani kemandirian Nabi."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K3-06",
-   "subject": "SKI",
-   "grade": 3,
-   "semester": 2,
-   "title": "Kepribadian Nabi Muhammad saw.",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menggambarkan kepribadian Nabi Muhammad saw.",
-    "Murid mampu menceritakan peristiwa peletakan Hajar Aswad.",
-    "Murid mampu meneladani kejujuran Nabi."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K3-07",
-   "subject": "SKI",
-   "grade": 3,
-   "semester": 2,
-   "title": "Pernikahan Nabi dengan Khadijah",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menceritakan pernikahan Nabi Muhammad saw. dengan Khadijah.",
-    "Murid mampu meneladani kehidupan keluarga Nabi."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K3-08",
-   "subject": "SKI",
-   "grade": 3,
-   "semester": 2,
-   "title": "Peristiwa Kerasulan",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mendeskripsikan peristiwa kerasulan Nabi Muhammad saw.",
-    "Murid mampu menjelaskan wahyu pertama."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K4-01",
-   "subject": "SKI",
-   "grade": 4,
-   "semester": 1,
-   "title": "Dakwah secara Sembunyi-sembunyi",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menceritakan dakwah Rasulullah saw. secara sembunyi-sembunyi.",
-    "Murid mampu menyebutkan orang-orang yang pertama masuk Islam.",
-    "Murid mampu meneladani keteguhan para sahabat."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K4-02",
-   "subject": "SKI",
-   "grade": 4,
-   "semester": 1,
-   "title": "Dakwah secara Terang-terangan",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menceritakan dakwah Rasulullah saw. secara terang-terangan.",
-    "Murid mampu menjelaskan tantangan dakwah di Makkah.",
-    "Murid mampu menceritakan ketabahan Rasulullah saw."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K4-03",
-   "subject": "SKI",
-   "grade": 4,
-   "semester": 1,
-   "title": "Ketabahan Rasulullah saw. dan Para Sahabat",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menceritakan ketabahan para sahabat dalam berdakwah.",
-    "Murid mampu meneladani sikap tabah."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K4-04",
-   "subject": "SKI",
-   "grade": 4,
-   "semester": 1,
-   "title": "Tahun Kesedihan",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menceritakan peristiwa tahun kesedihan.",
-    "Murid mampu menceritakan dakwah Rasulullah saw. ke Thaif."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K4-05",
-   "subject": "SKI",
-   "grade": 4,
-   "semester": 2,
-   "title": "Peristiwa Isra Mikraj",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menceritakan peristiwa Isra Mikraj.",
-    "Murid mampu menjelaskan perintah salat lima waktu.",
-    "Murid mampu merefleksikan peristiwa Isra Mikraj dalam kehidupan sehari-hari."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K4-06",
-   "subject": "SKI",
-   "grade": 4,
-   "semester": 2,
-   "title": "Baiat Aqabah",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menceritakan peristiwa Baiat Aqabah.",
-    "Murid mampu menjelaskan sebab-sebab hijrah.",
-    "Murid mampu menyebutkan persiapan hijrah."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K4-07",
-   "subject": "SKI",
-   "grade": 4,
-   "semester": 2,
-   "title": "Kronologi Hijrah ke Madinah",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengurutkan kronologi hijrah Rasulullah saw.",
-    "Murid mampu meneladani keberanian dan pengorbanan para sahabat."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K4-08",
-   "subject": "SKI",
-   "grade": 4,
-   "semester": 2,
-   "title": "Rasulullah saw. Tiba di Madinah",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menceritakan sambutan penduduk Madinah.",
-    "Murid mampu menjelaskan makna hijrah bagi umat Islam."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K5-01",
-   "subject": "SKI",
-   "grade": 5,
-   "semester": 1,
-   "title": "Membangun Masyarakat Madinah",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menceritakan langkah Rasulullah saw. membangun masyarakat Madinah.",
-    "Murid mampu menjelaskan persaudaraan Muhajirin dan Ansar.",
-    "Murid mampu merefleksikan nilai persaudaraan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K5-02",
-   "subject": "SKI",
-   "grade": 5,
-   "semester": 1,
-   "title": "Piagam Madinah",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan isi pokok Piagam Madinah.",
-    "Murid mampu merefleksikan dakwah Rasulullah saw. kepada kelompok nonmuslim di Madinah.",
-    "Murid mampu menerapkan sikap hidup rukun dalam keberagaman."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K5-03",
-   "subject": "SKI",
-   "grade": 5,
-   "semester": 1,
-   "title": "Dakwah kepada Kelompok Nonmuslim",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menceritakan cara Rasulullah saw. berdakwah kepada kelompok nonmuslim.",
-    "Murid mampu meneladani akhlak Rasulullah saw. dalam bergaul."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K5-04",
-   "subject": "SKI",
-   "grade": 5,
-   "semester": 1,
-   "title": "Haji Wada'",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menceritakan peristiwa Haji Wada'.",
-    "Murid mampu menyebutkan isi pokok khotbah Haji Wada'."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K5-05",
-   "subject": "SKI",
-   "grade": 5,
-   "semester": 2,
-   "title": "Wafatnya Rasulullah saw.",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menceritakan peristiwa menjelang akhir hayat Rasulullah saw.",
-    "Murid mampu merefleksikan peristiwa itu dalam kehidupan sehari-hari.",
-    "Murid mampu menunjukkan rasa cinta kepada Rasulullah saw."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K5-06",
-   "subject": "SKI",
-   "grade": 5,
-   "semester": 2,
-   "title": "Abu Bakar ash-Shiddiq",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menceritakan riwayat Abu Bakar ash-Shiddiq.",
-    "Murid mampu menjelaskan jasa Abu Bakar ash-Shiddiq.",
-    "Murid mampu merefleksikan keteladanannya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K5-07",
-   "subject": "SKI",
-   "grade": 5,
-   "semester": 2,
-   "title": "Umar bin Khattab",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menceritakan riwayat Umar bin Khattab.",
-    "Murid mampu merefleksikan keteladanannya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K5-08",
-   "subject": "SKI",
-   "grade": 5,
-   "semester": 2,
-   "title": "Usman bin Affan",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menceritakan riwayat Usman bin Affan.",
-    "Murid mampu merefleksikan keteladanannya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K6-01",
-   "subject": "SKI",
-   "grade": 6,
-   "semester": 1,
-   "title": "Ali bin Abi Thalib",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menceritakan riwayat Ali bin Abi Thalib.",
-    "Murid mampu menjelaskan jasa Ali bin Abi Thalib.",
-    "Murid mampu merefleksikan keteladanannya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K6-02",
-   "subject": "SKI",
-   "grade": 6,
-   "semester": 1,
-   "title": "Meneladani Khulafaurrasyidin",
-   "hours": 10,
-   "goals": [
-    "Murid mampu membandingkan keteladanan keempat khalifah.",
-    "Murid mampu merefleksikan keteladanan khulafaurrasyidin dalam kehidupan sehari-hari.",
-    "Murid mampu menyusun rencana meneladani mereka."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K6-03",
-   "subject": "SKI",
-   "grade": 6,
-   "semester": 1,
-   "title": "Wali Sanga: Sunan Gresik dan Sunan Ampel",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menganalisis biografi Sunan Gresik dan Sunan Ampel.",
-    "Murid mampu menjelaskan cara dakwah keduanya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K6-04",
-   "subject": "SKI",
-   "grade": 6,
-   "semester": 1,
-   "title": "Wali Sanga: Sunan Giri dan Sunan Bonang",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menganalisis biografi Sunan Giri dan Sunan Bonang.",
-    "Murid mampu menjelaskan cara dakwah keduanya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K6-05",
-   "subject": "SKI",
-   "grade": 6,
-   "semester": 2,
-   "title": "Wali Sanga: Sunan Drajat dan Sunan Kalijaga",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menganalisis biografi Sunan Drajat dan Sunan Kalijaga.",
-    "Murid mampu menjelaskan cara dakwah keduanya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K6-06",
-   "subject": "SKI",
-   "grade": 6,
-   "semester": 2,
-   "title": "Wali Sanga: Sunan Kudus dan Sunan Muria",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menganalisis biografi Sunan Kudus dan Sunan Muria.",
-    "Murid mampu menjelaskan cara dakwah keduanya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K6-07",
-   "subject": "SKI",
-   "grade": 6,
-   "semester": 2,
-   "title": "Wali Sanga: Sunan Gunung Jati",
-   "hours": 6,
-   "goals": [
-    "Murid mampu menganalisis biografi Sunan Gunung Jati.",
-    "Murid mampu menjelaskan cara dakwahnya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-SKI-K6-08",
-   "subject": "SKI",
-   "grade": 6,
-   "semester": 2,
-   "title": "Meneladani Dakwah Wali Sanga",
-   "hours": 6,
-   "goals": [
-    "Murid mampu membandingkan cara dakwah para wali.",
-    "Murid mampu merefleksikan keteladanan Wali Sanga."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"
-   ]
-  }
- ],
- "outcomes": [
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01",
-   "phase": "B",
-   "element": "Pemahaman Konsep",
-   "text": "Mengidentifikasi kehidupan masyarakat Arab sebelum Islam; menggambarkan kehidupan dan kepribadian Rasulullah saw.; mendeskripsikan peristiwa kerasulan Rasulullah saw.; menceritakan ketabahan Rasulullah saw. dan para sahabat dalam berdakwah; memahami kronologi hijrah Rasulullah saw.; menceritakan dan merefleksikan peristiwa Isra Mikraj Rasulullah saw. dalam kehidupan sehari-hari."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-02",
-   "phase": "B",
-   "element": "Keterampilan Proses",
-   "text": "Mengidentifikasi sejarah perkembangan Islam yang relevan hingga saat ini."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-03",
-   "phase": "B",
-   "element": "Keterampilan Proses",
-   "text": "Merumuskan pertanyaan kritis yang dapat diteliti secara ilmiah dan membuat hipotesis sederhana dari pertanyaan tersebut."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-04",
-   "phase": "B",
-   "element": "Keterampilan Proses",
-   "text": "Menyusun rencana peyelidikan, seperti studi literatur atau wawancara untuk mengumpulkan data guna menjawab pertanyaan yang telah dirumuskan; mengumpulkan data dari sumber primer/sekunder (Al-Qur’an, Hadis, buku sejarah)."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-05",
-   "phase": "B",
-   "element": "Keterampilan Proses",
-   "text": "Mengolah data dalam bentuk peta konsep sejarah perkembangan Islam."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-06",
-   "phase": "B",
-   "element": "Keterampilan Proses",
-   "text": "Mengidentifikasi kemungkinan penjelasan alternatif dalam rangka mengevaluasi kesimpulan; merefleksikan ibrah atau pembelajaran yang diperoleh dari peristiwa yang diteliti, dihubungkan dengan konteks kehidupan kontemporer."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-07",
-   "phase": "B",
-   "element": "Keterampilan Proses",
-   "text": "Mengomunikasikan hasil penelitian secara sistematis dan utuh dalam bentuk laporan tertulis, presentasi, poster, infografik, ataupun sejenisnya."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01",
-   "phase": "C",
-   "element": "Pemahaman Konsep",
-   "text": "Merefleksikan dakwah Rasulullah saw. kepada kelompok nonmuslim di Madinah; menceritakan dan merefleksikan peristiwa menjelang akhir hayat Rasulullah saw. dalam kehidupan sehari-hari; merefleksikan kisah keteladanan Abu Bakar Ash-Shiddiq, Umar bin Khattab, Usman bin Affan, dan Ali bin Abi Thalib dalam kehidupan sehari-hari; menganalisis biografi Wali Sanga dalam mengembangkan Islam di Indonesia."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-02",
-   "phase": "C",
-   "element": "Keterampilan Proses",
-   "text": "Mengidentifikasi sejarah perkembangan Islam yang relevan hingga saat ini."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-03",
-   "phase": "C",
-   "element": "Keterampilan Proses",
-   "text": "Merumuskan pertanyaan kritis yang dapat diteliti secara ilmiah dan membuat hipotesis sederhana dari pertanyaan tersebut."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-04",
-   "phase": "C",
-   "element": "Keterampilan Proses",
-   "text": "Menyusun rencana peyelidikan seperti studi literatur atau wawancara untuk mengumpulkan data guna menjawab pertanyaan yang telah dirumuskan; mengumpulkan data dari sumber primer/sekunder (Al-Qur’an, Hadis, buku sejarah)."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-05",
-   "phase": "C",
-   "element": "Keterampilan Proses",
-   "text": "Mengolah data dalam bentuk peta konsep sejarah perkembangan Islam."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-06",
-   "phase": "C",
-   "element": "Keterampilan Proses",
-   "text": "Mengidentifikasi kemungkinan penjelasan alternatif dalam rangka mengevaluasi kesimpulan; merefleksikan ibrah atau pembelajaran yang diperoleh dari peristiwa yang diteliti, dihubungkan dengan konteks kehidupan kontemporer."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-07",
-   "phase": "C",
-   "element": "Keterampilan Proses",
-   "text": "Mengomunikasikan hasil penelitian secara sistematis dan utuh dalam bentuk laporan tertulis, presentasi, poster, infografik, ataupun sejenisnya."
-  }
- ]
+  "code": "SKI",
+  "name": "Sejarah Kebudayaan Islam",
+  "kind": "wajib",
+  "levels": ["mi"],
+  "topics": [
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K3-01",
+      "subject": "SKI",
+      "grade": 3,
+      "semester": 1,
+      "title": "Jazirah Arab",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menunjukkan letak Jazirah Arab.",
+        "Murid mampu mendeskripsikan keadaan alam Jazirah Arab.",
+        "Murid mampu menyebutkan kota-kota penting di Jazirah Arab."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K3-02",
+      "subject": "SKI",
+      "grade": 3,
+      "semester": 1,
+      "title": "Masyarakat Arab sebelum Islam",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengidentifikasi kehidupan masyarakat Arab sebelum Islam.",
+        "Murid mampu menyebutkan kebiasaan baik dan buruk masyarakat Arab sebelum Islam.",
+        "Murid mampu menjelaskan alasan masa itu disebut masa jahiliah."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K3-03",
+      "subject": "SKI",
+      "grade": 3,
+      "semester": 1,
+      "title": "Kelahiran Nabi Muhammad saw.",
+      "hours": 8,
+      "goals": ["Murid mampu menceritakan peristiwa kelahiran Nabi Muhammad saw.", "Murid mampu menjelaskan peristiwa Tahun Gajah."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K3-04",
+      "subject": "SKI",
+      "grade": 3,
+      "semester": 1,
+      "title": "Masa Kanak-kanak Nabi Muhammad saw.",
+      "hours": 8,
+      "goals": ["Murid mampu menggambarkan masa kanak-kanak Nabi Muhammad saw.", "Murid mampu meneladani kepribadian Nabi sejak kecil."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K3-05",
+      "subject": "SKI",
+      "grade": 3,
+      "semester": 2,
+      "title": "Masa Remaja Nabi Muhammad saw.",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menggambarkan kehidupan Nabi Muhammad saw. pada masa remaja.",
+        "Murid mampu menceritakan Nabi menggembala dan berdagang.",
+        "Murid mampu meneladani kemandirian Nabi."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K3-06",
+      "subject": "SKI",
+      "grade": 3,
+      "semester": 2,
+      "title": "Kepribadian Nabi Muhammad saw.",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menggambarkan kepribadian Nabi Muhammad saw.",
+        "Murid mampu menceritakan peristiwa peletakan Hajar Aswad.",
+        "Murid mampu meneladani kejujuran Nabi."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K3-07",
+      "subject": "SKI",
+      "grade": 3,
+      "semester": 2,
+      "title": "Pernikahan Nabi dengan Khadijah",
+      "hours": 8,
+      "goals": ["Murid mampu menceritakan pernikahan Nabi Muhammad saw. dengan Khadijah.", "Murid mampu meneladani kehidupan keluarga Nabi."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K3-08",
+      "subject": "SKI",
+      "grade": 3,
+      "semester": 2,
+      "title": "Peristiwa Kerasulan",
+      "hours": 8,
+      "goals": ["Murid mampu mendeskripsikan peristiwa kerasulan Nabi Muhammad saw.", "Murid mampu menjelaskan wahyu pertama."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K4-01",
+      "subject": "SKI",
+      "grade": 4,
+      "semester": 1,
+      "title": "Dakwah secara Sembunyi-sembunyi",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menceritakan dakwah Rasulullah saw. secara sembunyi-sembunyi.",
+        "Murid mampu menyebutkan orang-orang yang pertama masuk Islam.",
+        "Murid mampu meneladani keteguhan para sahabat."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K4-02",
+      "subject": "SKI",
+      "grade": 4,
+      "semester": 1,
+      "title": "Dakwah secara Terang-terangan",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menceritakan dakwah Rasulullah saw. secara terang-terangan.",
+        "Murid mampu menjelaskan tantangan dakwah di Makkah.",
+        "Murid mampu menceritakan ketabahan Rasulullah saw."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K4-03",
+      "subject": "SKI",
+      "grade": 4,
+      "semester": 1,
+      "title": "Ketabahan Rasulullah saw. dan Para Sahabat",
+      "hours": 8,
+      "goals": ["Murid mampu menceritakan ketabahan para sahabat dalam berdakwah.", "Murid mampu meneladani sikap tabah."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K4-04",
+      "subject": "SKI",
+      "grade": 4,
+      "semester": 1,
+      "title": "Tahun Kesedihan",
+      "hours": 8,
+      "goals": ["Murid mampu menceritakan peristiwa tahun kesedihan.", "Murid mampu menceritakan dakwah Rasulullah saw. ke Thaif."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K4-05",
+      "subject": "SKI",
+      "grade": 4,
+      "semester": 2,
+      "title": "Peristiwa Isra Mikraj",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menceritakan peristiwa Isra Mikraj.",
+        "Murid mampu menjelaskan perintah salat lima waktu.",
+        "Murid mampu merefleksikan peristiwa Isra Mikraj dalam kehidupan sehari-hari."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K4-06",
+      "subject": "SKI",
+      "grade": 4,
+      "semester": 2,
+      "title": "Baiat Aqabah",
+      "hours": 10,
+      "goals": ["Murid mampu menceritakan peristiwa Baiat Aqabah.", "Murid mampu menjelaskan sebab-sebab hijrah.", "Murid mampu menyebutkan persiapan hijrah."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K4-07",
+      "subject": "SKI",
+      "grade": 4,
+      "semester": 2,
+      "title": "Kronologi Hijrah ke Madinah",
+      "hours": 8,
+      "goals": ["Murid mampu mengurutkan kronologi hijrah Rasulullah saw.", "Murid mampu meneladani keberanian dan pengorbanan para sahabat."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K4-08",
+      "subject": "SKI",
+      "grade": 4,
+      "semester": 2,
+      "title": "Rasulullah saw. Tiba di Madinah",
+      "hours": 8,
+      "goals": ["Murid mampu menceritakan sambutan penduduk Madinah.", "Murid mampu menjelaskan makna hijrah bagi umat Islam."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K5-01",
+      "subject": "SKI",
+      "grade": 5,
+      "semester": 1,
+      "title": "Membangun Masyarakat Madinah",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menceritakan langkah Rasulullah saw. membangun masyarakat Madinah.",
+        "Murid mampu menjelaskan persaudaraan Muhajirin dan Ansar.",
+        "Murid mampu merefleksikan nilai persaudaraan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K5-02",
+      "subject": "SKI",
+      "grade": 5,
+      "semester": 1,
+      "title": "Piagam Madinah",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan isi pokok Piagam Madinah.",
+        "Murid mampu merefleksikan dakwah Rasulullah saw. kepada kelompok nonmuslim di Madinah.",
+        "Murid mampu menerapkan sikap hidup rukun dalam keberagaman."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K5-03",
+      "subject": "SKI",
+      "grade": 5,
+      "semester": 1,
+      "title": "Dakwah kepada Kelompok Nonmuslim",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menceritakan cara Rasulullah saw. berdakwah kepada kelompok nonmuslim.",
+        "Murid mampu meneladani akhlak Rasulullah saw. dalam bergaul."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K5-04",
+      "subject": "SKI",
+      "grade": 5,
+      "semester": 1,
+      "title": "Haji Wada'",
+      "hours": 8,
+      "goals": ["Murid mampu menceritakan peristiwa Haji Wada'.", "Murid mampu menyebutkan isi pokok khotbah Haji Wada'."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K5-05",
+      "subject": "SKI",
+      "grade": 5,
+      "semester": 2,
+      "title": "Wafatnya Rasulullah saw.",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menceritakan peristiwa menjelang akhir hayat Rasulullah saw.",
+        "Murid mampu merefleksikan peristiwa itu dalam kehidupan sehari-hari.",
+        "Murid mampu menunjukkan rasa cinta kepada Rasulullah saw."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K5-06",
+      "subject": "SKI",
+      "grade": 5,
+      "semester": 2,
+      "title": "Abu Bakar ash-Shiddiq",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menceritakan riwayat Abu Bakar ash-Shiddiq.",
+        "Murid mampu menjelaskan jasa Abu Bakar ash-Shiddiq.",
+        "Murid mampu merefleksikan keteladanannya."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K5-07",
+      "subject": "SKI",
+      "grade": 5,
+      "semester": 2,
+      "title": "Umar bin Khattab",
+      "hours": 8,
+      "goals": ["Murid mampu menceritakan riwayat Umar bin Khattab.", "Murid mampu merefleksikan keteladanannya."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K5-08",
+      "subject": "SKI",
+      "grade": 5,
+      "semester": 2,
+      "title": "Usman bin Affan",
+      "hours": 8,
+      "goals": ["Murid mampu menceritakan riwayat Usman bin Affan.", "Murid mampu merefleksikan keteladanannya."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K6-01",
+      "subject": "SKI",
+      "grade": 6,
+      "semester": 1,
+      "title": "Ali bin Abi Thalib",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menceritakan riwayat Ali bin Abi Thalib.",
+        "Murid mampu menjelaskan jasa Ali bin Abi Thalib.",
+        "Murid mampu merefleksikan keteladanannya."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K6-02",
+      "subject": "SKI",
+      "grade": 6,
+      "semester": 1,
+      "title": "Meneladani Khulafaurrasyidin",
+      "hours": 10,
+      "goals": [
+        "Murid mampu membandingkan keteladanan keempat khalifah.",
+        "Murid mampu merefleksikan keteladanan khulafaurrasyidin dalam kehidupan sehari-hari.",
+        "Murid mampu menyusun rencana meneladani mereka."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K6-03",
+      "subject": "SKI",
+      "grade": 6,
+      "semester": 1,
+      "title": "Wali Sanga: Sunan Gresik dan Sunan Ampel",
+      "hours": 8,
+      "goals": ["Murid mampu menganalisis biografi Sunan Gresik dan Sunan Ampel.", "Murid mampu menjelaskan cara dakwah keduanya."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K6-04",
+      "subject": "SKI",
+      "grade": 6,
+      "semester": 1,
+      "title": "Wali Sanga: Sunan Giri dan Sunan Bonang",
+      "hours": 8,
+      "goals": ["Murid mampu menganalisis biografi Sunan Giri dan Sunan Bonang.", "Murid mampu menjelaskan cara dakwah keduanya."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K6-05",
+      "subject": "SKI",
+      "grade": 6,
+      "semester": 2,
+      "title": "Wali Sanga: Sunan Drajat dan Sunan Kalijaga",
+      "hours": 8,
+      "goals": ["Murid mampu menganalisis biografi Sunan Drajat dan Sunan Kalijaga.", "Murid mampu menjelaskan cara dakwah keduanya."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K6-06",
+      "subject": "SKI",
+      "grade": 6,
+      "semester": 2,
+      "title": "Wali Sanga: Sunan Kudus dan Sunan Muria",
+      "hours": 8,
+      "goals": ["Murid mampu menganalisis biografi Sunan Kudus dan Sunan Muria.", "Murid mampu menjelaskan cara dakwah keduanya."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K6-07",
+      "subject": "SKI",
+      "grade": 6,
+      "semester": 2,
+      "title": "Wali Sanga: Sunan Gunung Jati",
+      "hours": 6,
+      "goals": ["Murid mampu menganalisis biografi Sunan Gunung Jati.", "Murid mampu menjelaskan cara dakwahnya."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-SKI-K6-08",
+      "subject": "SKI",
+      "grade": 6,
+      "semester": 2,
+      "title": "Meneladani Dakwah Wali Sanga",
+      "hours": 6,
+      "goals": ["Murid mampu membandingkan cara dakwah para wali.", "Murid mampu merefleksikan keteladanan Wali Sanga."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01"]
+    }
+  ],
+  "outcomes": [
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01",
+      "phase": "B",
+      "element": "Pemahaman Konsep",
+      "text": "Mengidentifikasi kehidupan masyarakat Arab sebelum Islam; menggambarkan kehidupan dan kepribadian Rasulullah saw.; mendeskripsikan peristiwa kerasulan Rasulullah saw.; menceritakan ketabahan Rasulullah saw. dan para sahabat dalam berdakwah; memahami kronologi hijrah Rasulullah saw.; menceritakan dan merefleksikan peristiwa Isra Mikraj Rasulullah saw. dalam kehidupan sehari-hari."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-02",
+      "phase": "B",
+      "element": "Keterampilan Proses",
+      "text": "Mengidentifikasi sejarah perkembangan Islam yang relevan hingga saat ini."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-03",
+      "phase": "B",
+      "element": "Keterampilan Proses",
+      "text": "Merumuskan pertanyaan kritis yang dapat diteliti secara ilmiah dan membuat hipotesis sederhana dari pertanyaan tersebut."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-04",
+      "phase": "B",
+      "element": "Keterampilan Proses",
+      "text": "Menyusun rencana peyelidikan, seperti studi literatur atau wawancara untuk mengumpulkan data guna menjawab pertanyaan yang telah dirumuskan; mengumpulkan data dari sumber primer/sekunder (Al-Qur’an, Hadis, buku sejarah)."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-05",
+      "phase": "B",
+      "element": "Keterampilan Proses",
+      "text": "Mengolah data dalam bentuk peta konsep sejarah perkembangan Islam."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-06",
+      "phase": "B",
+      "element": "Keterampilan Proses",
+      "text": "Mengidentifikasi kemungkinan penjelasan alternatif dalam rangka mengevaluasi kesimpulan; merefleksikan ibrah atau pembelajaran yang diperoleh dari peristiwa yang diteliti, dihubungkan dengan konteks kehidupan kontemporer."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-07",
+      "phase": "B",
+      "element": "Keterampilan Proses",
+      "text": "Mengomunikasikan hasil penelitian secara sistematis dan utuh dalam bentuk laporan tertulis, presentasi, poster, infografik, ataupun sejenisnya."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01",
+      "phase": "C",
+      "element": "Pemahaman Konsep",
+      "text": "Merefleksikan dakwah Rasulullah saw. kepada kelompok nonmuslim di Madinah; menceritakan dan merefleksikan peristiwa menjelang akhir hayat Rasulullah saw. dalam kehidupan sehari-hari; merefleksikan kisah keteladanan Abu Bakar Ash-Shiddiq, Umar bin Khattab, Usman bin Affan, dan Ali bin Abi Thalib dalam kehidupan sehari-hari; menganalisis biografi Wali Sanga dalam mengembangkan Islam di Indonesia."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-02",
+      "phase": "C",
+      "element": "Keterampilan Proses",
+      "text": "Mengidentifikasi sejarah perkembangan Islam yang relevan hingga saat ini."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-03",
+      "phase": "C",
+      "element": "Keterampilan Proses",
+      "text": "Merumuskan pertanyaan kritis yang dapat diteliti secara ilmiah dan membuat hipotesis sederhana dari pertanyaan tersebut."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-04",
+      "phase": "C",
+      "element": "Keterampilan Proses",
+      "text": "Menyusun rencana peyelidikan seperti studi literatur atau wawancara untuk mengumpulkan data guna menjawab pertanyaan yang telah dirumuskan; mengumpulkan data dari sumber primer/sekunder (Al-Qur’an, Hadis, buku sejarah)."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-05",
+      "phase": "C",
+      "element": "Keterampilan Proses",
+      "text": "Mengolah data dalam bentuk peta konsep sejarah perkembangan Islam."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-06",
+      "phase": "C",
+      "element": "Keterampilan Proses",
+      "text": "Mengidentifikasi kemungkinan penjelasan alternatif dalam rangka mengevaluasi kesimpulan; merefleksikan ibrah atau pembelajaran yang diperoleh dari peristiwa yang diteliti, dihubungkan dengan konteks kehidupan kontemporer."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-07",
+      "phase": "C",
+      "element": "Keterampilan Proses",
+      "text": "Mengomunikasikan hasil penelitian secara sistematis dan utuh dalam bentuk laporan tertulis, presentasi, poster, infografik, ataupun sejenisnya."
+    }
+  ]
 }

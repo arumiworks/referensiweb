@@ -3,17 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A right triangle in the middle with a paper square built on each of its three sides: sky, sunflower and, on the longest side, the biggest one in coral.",
-  "show": [
-    "The side of each square equals its side of the triangle",
-    "The right angle is exact"
-  ],
-  "avoid": [
-    "Formulas"
-  ],
+  "show": ["The side of each square equals its side of the triangle", "The right angle is exact"],
+  "avoid": ["Formulas"],
   "alt": "Segitiga siku-siku dengan tiga persegi di sisinya"
 }

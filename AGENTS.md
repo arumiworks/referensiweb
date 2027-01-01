@@ -13,17 +13,17 @@ Pusat IFP is a catalogue of our own interactive media for classroom touch panels
 
 Agents that only make visuals start at `visuals/AGENTS.md`. More: `docs/architecture.md`, `docs/api.md`, `docs/curriculum.md`, `docs/deployment.md`.
 
-| Job | Skill |
-|---|---|
-| A new or changed IFP | `add-ifp`, `map-curriculum`, `write-indonesian`, then `review-ifp` |
-| A way to play, a laboratory, a board tool | `add-engine` |
-| A screen | `panel-ui`, `simplify-screen` |
-| A 3D scene in code | `add-3d-scene` |
-| A picture, clip or model for someone else to make | `request-visual` |
-| Putting a delivered visual in place | `install-visual` |
-| From a task to a pull request | `ship-change` |
-| Looking at someone else's pull request | `review-pr` |
-| After a deploy | `check-live` |
+| Job                                               | Skill                                                              |
+| ------------------------------------------------- | ------------------------------------------------------------------ |
+| A new or changed IFP                              | `add-ifp`, `map-curriculum`, `write-indonesian`, then `review-ifp` |
+| A way to play, a laboratory, a board tool         | `add-engine`                                                       |
+| A screen                                          | `panel-ui`, `simplify-screen`                                      |
+| A 3D scene in code                                | `add-3d-scene`                                                     |
+| A picture, clip or model for someone else to make | `request-visual`                                                   |
+| Putting a delivered visual in place               | `install-visual`                                                   |
+| From a task to a pull request                     | `ship-change`                                                      |
+| Looking at someone else's pull request            | `review-pr`                                                        |
+| After a deploy                                    | `check-live`                                                       |
 
 ## Rules
 
@@ -38,19 +38,19 @@ Agents that only make visuals start at `visuals/AGENTS.md`. More: `docs/architec
 
 ## Commands
 
-| Command | Use |
-|---|---|
-| `pnpm install` | Install. Node 22.18 or newer, pnpm from `package.json`. |
-| `pnpm dev` | The pages, the API and a local database together. |
-| `pnpm verify` | Everything CI runs. Run it before you push. |
-| `pnpm check:content` | Fast check of all content. |
-| `pnpm content:new <id> <subject> <topic>` | Start an IFP and print the goals it must cover. |
-| `pnpm curriculum:gaps mtk 4` | Topics that no IFP covers yet. |
-| `pnpm content:schema` | Rewrite `content/schema.json` after a change in `shared/ifp.ts` or `shared/modes.ts`. |
-| `pnpm visuals` | Check visual tasks, the inbox and deliveries, and print their state. |
-| `pnpm visuals:install [id]` | Put results from `visuals/inbox/` in place. |
-| `pnpm visuals:sheet <id>` | Make one picture to judge a delivery with. |
-| `pnpm visuals:index` | Rewrite `visuals/INDEX.md` and `visuals/briefs/` after a change in `visuals/tasks/` or `style.json`. |
+| Command                                   | Use                                                                                                  |
+| ----------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| `pnpm install`                            | Install. Node 22.18 or newer, pnpm from `package.json`.                                              |
+| `pnpm dev`                                | The pages, the API and a local database together.                                                    |
+| `pnpm verify`                             | Everything CI runs, including Biome. Run it before you push.                                         |
+| `pnpm check:content`                      | Fast check of all content.                                                                           |
+| `pnpm content:new <id> <subject> <topic>` | Start an IFP and print the goals it must cover.                                                      |
+| `pnpm curriculum:gaps mtk 4`              | Topics that no IFP covers yet.                                                                       |
+| `pnpm content:schema`                     | Rewrite `content/schema.json` after a change in `shared/ifp.ts` or `shared/modes.ts`.                |
+| `pnpm visuals`                            | Check visual tasks, the inbox and deliveries, and print their state.                                 |
+| `pnpm visuals:install [id]`               | Put results from `visuals/inbox/` in place.                                                          |
+| `pnpm visuals:sheet <id>`                 | Make one picture to judge a delivery with.                                                           |
+| `pnpm visuals:index`                      | Rewrite `visuals/INDEX.md` and `visuals/briefs/` after a change in `visuals/tasks/` or `style.json`. |
 
 ## Before you push
 

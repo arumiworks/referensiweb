@@ -1,5 +1,5 @@
-import { lazy } from 'react'
 import type { ComponentType } from 'react'
+import { lazy } from 'react'
 import type { Mode } from '../../shared/modes.ts'
 import type { PlayProps } from './types.ts'
 

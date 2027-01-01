@@ -3,17 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "The Sun at the left and three planets on three curved paper tracks: a small grey one, a blue one with green land, a big one with a wide ring.",
-  "show": [
-    "Three tracks, one planet on each",
-    "The ringed planet is the farthest"
-  ],
-  "avoid": [
-    "A rocket"
-  ],
+  "show": ["Three tracks, one planet on each", "The ringed planet is the farthest"],
+  "avoid": ["A rocket"],
   "alt": "Matahari dan tiga planet di lintasannya"
 }

@@ -5,14 +5,8 @@
   "ifp": "fosil-dinosaurus",
   "priority": 2,
   "scene": "A complete skeleton of a Stegodon on a low plain base, standing. Warm brown fossil bone. Very long, slightly curved tusks that run close together, a high skull, sturdy pillar legs.",
-  "show": [
-    "Two tusks, long and close to each other",
-    "Four pillar legs, a short tail"
-  ],
-  "avoid": [
-    "Skin, fur",
-    "Dinosaurs, people"
-  ],
+  "show": ["Two tusks, long and close to each other", "Four pillar legs, a short tail"],
+  "avoid": ["Skin, fur", "Dinosaurs, people"],
   "alt": "Rangka hewan purba bergading panjang",
   "parts": [
     {

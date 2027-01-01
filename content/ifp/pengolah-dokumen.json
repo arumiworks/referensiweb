@@ -4,14 +4,7 @@
   "title": "Dokumen, salindia, dan gambar",
   "summary": "Kenali perintah umum pengolah kata, presentasi, dan gambar.",
   "subject": "informatika",
-  "grades": [
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
+  "grades": [4, 5, 6, 7, 8, 9],
   "topics": [
     "SIGRAK-SMP-2026-R1-INF-K7-04",
     "SIGRAK-SMP-2026-R1-INF-K8-05",
@@ -22,27 +15,15 @@
   "groups": [
     {
       "name": "Pengolah kata",
-      "items": [
-        "daftar isi",
-        "kepala dan kaki halaman",
-        "spasi baris"
-      ]
+      "items": ["daftar isi", "kepala dan kaki halaman", "spasi baris"]
     },
     {
       "name": "Presentasi",
-      "items": [
-        "transisi",
-        "tata letak salindia",
-        "catatan pembicara"
-      ]
+      "items": ["transisi", "tata letak salindia", "catatan pembicara"]
     },
     {
       "name": "Penyunting gambar",
-      "items": [
-        "potong gambar",
-        "lapisan",
-        "kecerahan"
-      ]
+      "items": ["potong gambar", "lapisan", "kecerahan"]
     }
   ],
   "terms": [
@@ -78,21 +59,11 @@
   "questions": [
     {
       "q": "Salindia yang mudah dibaca",
-      "options": [
-        "satu gagasan dan huruf besar",
-        "penuh paragraf",
-        "sepuluh warna",
-        "huruf sangat kecil"
-      ]
+      "options": ["satu gagasan dan huruf besar", "penuh paragraf", "sepuluh warna", "huruf sangat kecil"]
     },
     {
       "q": "Memakai gambar orang lain sebaiknya",
-      "options": [
-        "mencantumkan sumber dan memeriksa izinnya",
-        "menghapus namanya",
-        "mengaku milik sendiri",
-        "mengubah warnanya saja"
-      ]
+      "options": ["mencantumkan sumber dan memeriksa izinnya", "menghapus namanya", "mengaku milik sendiri", "mengubah warnanya saja"]
     }
   ],
   "status": "draft"

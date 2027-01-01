@@ -10,10 +10,7 @@
     "72 small stupas on the round terraces, in rings of 32, 24 and 16",
     "One large closed stupa in the middle"
   ],
-  "avoid": [
-    "People, statues with faces",
-    "Trees on the temple"
-  ],
+  "avoid": ["People, statues with faces", "Trees on the temple"],
   "alt": "Candi berundak dari batu dengan banyak stupa",
   "parts": [
     {

@@ -3,21 +3,10 @@
   "kind": "image",
   "slot": "game",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
-  "cast": [
-    "nona"
-  ],
+  "size": [1600, 1200],
+  "cast": ["nona"],
   "scene": "One tall bare trunk seen a little from below. Nona climbs with both arms and legs around it. At the top a bamboo ring holds four wrapped prizes on strings: a kite, a ball, a book and a bag.",
-  "show": [
-    "One trunk, one climber, one ring with exactly four prizes",
-    "The climber is close to the top, one hand reaching"
-  ],
-  "avoid": [
-    "Leaves on the trunk",
-    "People standing on each other"
-  ],
+  "show": ["One trunk, one climber, one ring with exactly four prizes", "The climber is close to the top, one hand reaching"],
+  "avoid": ["Leaves on the trunk", "People standing on each other"],
   "alt": "Nona memanjat batang pinang menuju hadiah"
 }

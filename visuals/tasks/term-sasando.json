@@ -4,19 +4,10 @@
   "slot": "term",
   "ifp": "alat-musik",
   "priority": 1,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "A single sasando from Rote: a long vertical bamboo tube wrapped with thin strings over small bridges, standing in front of a large half-round resonator folded from one dried lontar palm leaf like an open basket.",
-  "show": [
-    "Strings run along the tube, all around it",
-    "The pleated leaf resonator is wide and scooped"
-  ],
-  "avoid": [
-    "A harp frame",
-    "A guitar neck"
-  ],
+  "show": ["Strings run along the tube, all around it", "The pleated leaf resonator is wide and scooped"],
+  "avoid": ["A harp frame", "A guitar neck"],
   "alt": "Alat musik petik dengan wadah daun lontar",
   "term": "sasando"
 }

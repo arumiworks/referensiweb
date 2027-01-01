@@ -4,18 +4,8 @@
   "title": "Alirkan air",
   "summary": "Putar pipa sampai air mengalir ke kebun.",
   "subject": "umum",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-KKA-K5-01",
-    "SIGRAK-SD-2026-R1-IPAS-K5-04"
-  ],
+  "grades": [1, 2, 3, 4, 5, 6],
+  "topics": ["SIGRAK-SD-2026-R1-KKA-K5-01", "SIGRAK-SD-2026-R1-IPAS-K5-04"],
   "tool": "pipes",
   "status": "draft"
 }

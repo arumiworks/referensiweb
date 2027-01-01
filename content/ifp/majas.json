@@ -4,15 +4,8 @@
   "title": "Majas",
   "summary": "Kenali gaya bahasa dari contoh kalimat.",
   "subject": "bahasa-indonesia",
-  "grades": [
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-BIN-K7-05",
-    "SIGRAK-SMP-2026-R1-BIN-K9-03"
-  ],
+  "grades": [7, 8, 9],
+  "topics": ["SIGRAK-SMP-2026-R1-BIN-K7-05", "SIGRAK-SMP-2026-R1-BIN-K9-03"],
   "terms": [
     {
       "term": "personifikasi",
@@ -46,48 +39,23 @@
   "questions": [
     {
       "q": "\"Angin berbisik di telingaku.\"",
-      "options": [
-        "personifikasi",
-        "hiperbola",
-        "litotes",
-        "ironi"
-      ]
+      "options": ["personifikasi", "hiperbola", "litotes", "ironi"]
     },
     {
       "q": "\"Suaranya menggelegar membelah bumi.\"",
-      "options": [
-        "hiperbola",
-        "personifikasi",
-        "simile",
-        "litotes"
-      ]
+      "options": ["hiperbola", "personifikasi", "simile", "litotes"]
     },
     {
       "q": "\"Wajahnya bagai bulan purnama.\"",
-      "options": [
-        "simile",
-        "metafora",
-        "ironi",
-        "repetisi"
-      ]
+      "options": ["simile", "metafora", "ironi", "repetisi"]
     },
     {
       "q": "\"Silakan mampir ke gubuk kami.\" (rumahnya besar)",
-      "options": [
-        "litotes",
-        "hiperbola",
-        "metafora",
-        "simile"
-      ]
+      "options": ["litotes", "hiperbola", "metafora", "simile"]
     },
     {
       "q": "\"Perpustakaan adalah gudang ilmu.\"",
-      "options": [
-        "metafora",
-        "simile",
-        "ironi",
-        "repetisi"
-      ]
+      "options": ["metafora", "simile", "ironi", "repetisi"]
     }
   ],
   "status": "draft"

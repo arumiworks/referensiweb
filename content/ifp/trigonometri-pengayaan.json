@@ -4,10 +4,7 @@
   "title": "Lingkaran satuan",
   "summary": "Putar titik di lingkaran satuan dan baca sinus serta kosinusnya.",
   "subject": "matematika",
-  "grades": [
-    10,
-    11
-  ],
+  "grades": [10, 11],
   "topics": [],
   "lab": "trig",
   "terms": [
@@ -39,21 +36,11 @@
   "questions": [
     {
       "q": "Nilai sin 30°",
-      "options": [
-        "1/2",
-        "1",
-        "1/2 √3",
-        "0"
-      ]
+      "options": ["1/2", "1", "1/2 √3", "0"]
     },
     {
       "q": "Nilai cos 60°",
-      "options": [
-        "1/2",
-        "0",
-        "1",
-        "1/2 √2"
-      ]
+      "options": ["1/2", "0", "1", "1/2 √2"]
     }
   ],
   "status": "draft"

@@ -4,12 +4,7 @@
   "title": "Negara Kesatuan Republik Indonesia",
   "summary": "Kenali wilayah, lambang, dan cara menjaga persatuan.",
   "subject": "pancasila",
-  "grades": [
-    6,
-    7,
-    8,
-    9
-  ],
+  "grades": [6, 7, 8, 9],
   "topics": [
     "SIGRAK-SD-2026-R1-PP-K6-06",
     "SIGRAK-SMP-2026-R1-PP-K7-06",
@@ -20,75 +15,35 @@
   "questions": [
     {
       "q": "Lagu kebangsaan Indonesia",
-      "options": [
-        "Indonesia Raya",
-        "Tanah Airku",
-        "Garuda Pancasila",
-        "Padamu Negeri"
-      ]
+      "options": ["Indonesia Raya", "Tanah Airku", "Garuda Pancasila", "Padamu Negeri"]
     },
     {
       "q": "Pencipta lagu Indonesia Raya",
-      "options": [
-        "W.R. Supratman",
-        "Ibu Sud",
-        "Kusbini",
-        "Ismail Marzuki"
-      ]
+      "options": ["W.R. Supratman", "Ibu Sud", "Kusbini", "Ismail Marzuki"]
     },
     {
       "q": "Deklarasi yang menegaskan laut sebagai bagian wilayah Indonesia",
-      "options": [
-        "Deklarasi Djuanda",
-        "Deklarasi Bangkok",
-        "Piagam Jakarta",
-        "Sumpah Pemuda"
-      ]
+      "options": ["Deklarasi Djuanda", "Deklarasi Bangkok", "Piagam Jakarta", "Sumpah Pemuda"]
     },
     {
       "q": "Wawasan Nusantara memandang kepulauan Indonesia sebagai",
-      "options": [
-        "satu kesatuan",
-        "wilayah terpisah",
-        "bagian Asia saja",
-        "negara serikat"
-      ]
+      "options": ["satu kesatuan", "wilayah terpisah", "bagian Asia saja", "negara serikat"]
     },
     {
       "q": "Contoh menjaga keutuhan NKRI di sekolah",
-      "options": [
-        "tidak membeda-bedakan teman",
-        "memusuhi kelas lain",
-        "menolak upacara",
-        "menyebar kabar bohong"
-      ]
+      "options": ["tidak membeda-bedakan teman", "memusuhi kelas lain", "menolak upacara", "menyebar kabar bohong"]
     },
     {
       "q": "Bahasa persatuan Indonesia",
-      "options": [
-        "bahasa Indonesia",
-        "bahasa Jawa",
-        "bahasa Melayu Kuno",
-        "bahasa Inggris"
-      ]
+      "options": ["bahasa Indonesia", "bahasa Jawa", "bahasa Melayu Kuno", "bahasa Inggris"]
     },
     {
       "q": "Politik luar negeri Indonesia bersifat",
-      "options": [
-        "bebas dan aktif",
-        "tertutup",
-        "memihak satu blok",
-        "pasif"
-      ]
+      "options": ["bebas dan aktif", "tertutup", "memihak satu blok", "pasif"]
     },
     {
       "q": "Pulau paling barat Indonesia berada di provinsi",
-      "options": [
-        "Aceh",
-        "Riau",
-        "Papua",
-        "Bali"
-      ]
+      "options": ["Aceh", "Riau", "Papua", "Bali"]
     }
   ],
   "status": "draft"

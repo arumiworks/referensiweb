@@ -4,14 +4,8 @@
   "title": "Sistem pencernaan",
   "summary": "Ikuti perjalanan makanan dari mulut sampai usus besar.",
   "subject": "ipas",
-  "grades": [
-    6,
-    8
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K6-01",
-    "SIGRAK-SMP-2026-R1-IPA-K8-04"
-  ],
+  "grades": [6, 8],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K6-01", "SIGRAK-SMP-2026-R1-IPA-K8-04"],
   "terms": [
     {
       "term": "mulut",
@@ -53,43 +47,21 @@
   "sequences": [
     {
       "title": "Perjalanan makanan",
-      "steps": [
-        "mulut",
-        "kerongkongan",
-        "lambung",
-        "usus halus",
-        "usus besar",
-        "anus"
-      ]
+      "steps": ["mulut", "kerongkongan", "lambung", "usus halus", "usus besar", "anus"]
     }
   ],
   "groups": [
     {
       "name": "Karbohidrat",
-      "items": [
-        "nasi",
-        "singkong",
-        "jagung",
-        "roti"
-      ]
+      "items": ["nasi", "singkong", "jagung", "roti"]
     },
     {
       "name": "Protein",
-      "items": [
-        "telur",
-        "tempe",
-        "ikan",
-        "tahu"
-      ]
+      "items": ["telur", "tempe", "ikan", "tahu"]
     },
     {
       "name": "Vitamin dan mineral",
-      "items": [
-        "bayam",
-        "jeruk",
-        "wortel",
-        "pepaya"
-      ]
+      "items": ["bayam", "jeruk", "wortel", "pepaya"]
     }
   ],
   "status": "draft"

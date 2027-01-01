@@ -4,7 +4,6 @@
  * one file under /assets/, and every media and game picture. Prints what failed and exits 1.
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
-import { join } from 'node:path'
 
 const [origin, commit] = process.argv.slice(2)
 if (!origin || !commit) {
@@ -26,11 +25,13 @@ while (Date.now() < until) {
   try {
     const r = await get('/api/v1/meta')
     if (r.status === 200 && r.type.includes('json')) {
-      const body = await r.body.json() as { commit?: string }
+      const body = (await r.body.json()) as { commit?: string }
       live = body.commit ?? ''
       if (live === commit) break
     }
-  } catch { /* still switching */ }
+  } catch {
+    /* still switching */
+  }
   await wait(2000)
 }
 if (live !== commit) failed.push(`/api/v1/meta commit is ${live || 'missing'}, expected ${commit}`)
@@ -60,7 +61,9 @@ else {
   try {
     const r = await get(asset)
     if (r.status !== 200 || r.type.includes('text/html')) failed.push(`${asset} ${r.status} ${r.type}`)
-  } catch (e) { failed.push(`${asset} ${(e as Error).message}`) }
+  } catch (e) {
+    failed.push(`${asset} ${(e as Error).message}`)
+  }
 }
 
 const folders = ['dist/media', 'web/public/media', 'dist/stills', 'web/public/stills'].filter((d) => existsSync(d))
@@ -76,7 +79,9 @@ for (const dir of folders) {
       const r = await get(path)
       const ok = r.status === 200 && !r.type.includes('text/html')
       if (!ok) failed.push(`${path} ${r.status} ${r.type}`)
-    } catch (e) { failed.push(`${path} ${(e as Error).message}`) }
+    } catch (e) {
+      failed.push(`${path} ${(e as Error).message}`)
+    }
   }
 }
 if (![...seen].some((p) => p.startsWith('/media/'))) failed.push('no media files found to check')

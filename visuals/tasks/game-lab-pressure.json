@@ -3,17 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "Two equal bricks on soft sand: one lies flat and sinks a little, the other stands on its end and sinks deep.",
-  "show": [
-    "The bricks have the same size",
-    "The standing one sinks deeper"
-  ],
-  "avoid": [
-    "Nails, knives"
-  ],
+  "show": ["The bricks have the same size", "The standing one sinks deeper"],
+  "avoid": ["Nails, knives"],
   "alt": "Dua bata di pasir, yang berdiri tenggelam lebih dalam"
 }

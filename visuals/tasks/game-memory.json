@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "Six paper cards in two rows of three. Two of them are face up and show the same red hibiscus flower, and they lift toward each other. The other four are face down with a plain teal back and a diamond.",
-  "show": [
-    "Exactly six cards, two face up",
-    "The two face-up cards show the same flower"
-  ],
-  "avoid": [
-    "A brain",
-    "More than one pair face up"
-  ],
+  "show": ["Exactly six cards, two face up", "The two face-up cards show the same flower"],
+  "avoid": ["A brain", "More than one pair face up"],
   "alt": "Enam kartu, dua yang terbuka bergambar bunga yang sama"
 }

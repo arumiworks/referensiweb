@@ -4,14 +4,8 @@
   "title": "Laboratorium bunyi",
   "summary": "Ubah frekuensi dan simpangan gelombang, lalu dengarkan bunyinya.",
   "subject": "ipas",
-  "grades": [
-    5,
-    8
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K5-08",
-    "SIGRAK-SMP-2026-R1-IPA-K8-09"
-  ],
+  "grades": [5, 8],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K5-08", "SIGRAK-SMP-2026-R1-IPA-K8-09"],
   "lab": "sound",
   "terms": [
     {
@@ -46,30 +40,15 @@
   "questions": [
     {
       "q": "Bunyi tidak dapat merambat di",
-      "options": [
-        "ruang hampa",
-        "air",
-        "besi",
-        "udara"
-      ]
+      "options": ["ruang hampa", "air", "besi", "udara"]
     },
     {
       "q": "Bunyi merambat paling cepat di",
-      "options": [
-        "zat padat",
-        "gas",
-        "ruang hampa",
-        "zat cair"
-      ]
+      "options": ["zat padat", "gas", "ruang hampa", "zat cair"]
     },
     {
       "q": "Nada makin tinggi jika",
-      "options": [
-        "frekuensi makin besar",
-        "amplitudo makin besar",
-        "gelombang makin panjang",
-        "bunyi makin pelan"
-      ]
+      "options": ["frekuensi makin besar", "amplitudo makin besar", "gelombang makin panjang", "bunyi makin pelan"]
     }
   ],
   "status": "draft"

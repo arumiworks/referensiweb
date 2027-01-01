@@ -4,12 +4,8 @@
   "title": "Teorema Pythagoras",
   "summary": "Bandingkan luas persegi pada tiga sisi segitiga siku-siku.",
   "subject": "matematika",
-  "grades": [
-    8
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K8-06"
-  ],
+  "grades": [8],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K8-06"],
   "lab": "pythagoras",
   "generator": "triples",
   "status": "draft"

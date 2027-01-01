@@ -4,14 +4,8 @@
   "title": "Colours and numbers",
   "summary": "Kenali warna dan bilangan dalam bahasa Inggris.",
   "subject": "bahasa-inggris",
-  "grades": [
-    1,
-    2,
-    3
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIG-K1-04"
-  ],
+  "grades": [1, 2, 3],
+  "topics": ["SIGRAK-SD-2026-R1-BIG-K1-04"],
   "terms": [
     {
       "term": "red",
@@ -57,21 +51,11 @@
   "groups": [
     {
       "name": "Colours",
-      "items": [
-        "red",
-        "blue",
-        "white",
-        "black"
-      ]
+      "items": ["red", "blue", "white", "black"]
     },
     {
       "name": "Numbers",
-      "items": [
-        "seven",
-        "eleven",
-        "forty",
-        "ninety"
-      ]
+      "items": ["seven", "eleven", "forty", "ninety"]
     }
   ],
   "note": "Bahasa Inggris kelas 1 dan 2 belum punya CP nasional. Topiknya pilihan sekolah.",

@@ -4,16 +4,8 @@
   "title": "Membuat halaman web",
   "summary": "Kenali bagian halaman web dan kode dasarnya.",
   "subject": "informatika",
-  "grades": [
-    7,
-    8,
-    9,
-    10
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-INF-K9-02",
-    "SIGRAK-SMP-2026-R1-INF-K9-03"
-  ],
+  "grades": [7, 8, 9, 10],
+  "topics": ["SIGRAK-SMP-2026-R1-INF-K9-02", "SIGRAK-SMP-2026-R1-INF-K9-03"],
   "terms": [
     {
       "term": "HTML",
@@ -43,34 +35,17 @@
   "questions": [
     {
       "q": "Tanda untuk paragraf dalam HTML",
-      "options": [
-        "p",
-        "img",
-        "a",
-        "table"
-      ]
+      "options": ["p", "img", "a", "table"]
     },
     {
       "q": "Tanda untuk gambar dalam HTML",
-      "options": [
-        "img",
-        "p",
-        "h1",
-        "ul"
-      ]
+      "options": ["img", "p", "h1", "ul"]
     }
   ],
   "sequences": [
     {
       "title": "Membuat situs kelas",
-      "steps": [
-        "tentukan tujuan",
-        "gambar rancangan",
-        "tulis isi",
-        "susun halaman",
-        "uji",
-        "terbitkan"
-      ]
+      "steps": ["tentukan tujuan", "gambar rancangan", "tulis isi", "susun halaman", "uji", "terbitkan"]
     }
   ],
   "status": "draft"

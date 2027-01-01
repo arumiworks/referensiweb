@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 2,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "The counter of a small Indonesian food stall with a striped awning. On the counter a bunch of bananas, a bottle of cooking oil, three eggs and a paper bag. A mitten hand puts two blank banknotes down.",
-  "show": [
-    "Exactly three eggs",
-    "The banknotes are blank paper in two colours"
-  ],
-  "avoid": [
-    "Brand names on goods",
-    "Real banknote designs"
-  ],
+  "show": ["Exactly three eggs", "The banknotes are blank paper in two colours"],
+  "avoid": ["Brand names on goods", "Real banknote designs"],
   "alt": "Warung kecil dengan pisang, minyak, dan telur"
 }

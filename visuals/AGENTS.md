@@ -34,11 +34,11 @@ Give the owner the files and the text of `notes.json`. The owner then does this 
 
 The installer cuts at most 20 percent off to reach the exact shape, always from the middle unless told otherwise.
 
-| The task asks for | Good enough | Not good enough |
-|---|---|---|
+| The task asks for                           | Good enough                 | Not good enough                |
+| ------------------------------------------- | --------------------------- | ------------------------------ |
 | 1600 x 1200 (game, cover, still of a model) | 4:3, 5:4, 3:2 (1536 x 1024) | 16:9, square, anything upright |
-| 1200 x 1200 (term) | 1:1, 5:4 | 3:2, 16:9 |
-| 2400 x 1200 | 2:1, 16:9 | 3:2, square |
+| 1200 x 1200 (term)                          | 1:1, 5:4                    | 3:2, 16:9                      |
+| 2400 x 1200                                 | 2:1, 16:9                   | 3:2, square                    |
 
 ## What you may not do
 

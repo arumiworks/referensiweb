@@ -4,78 +4,38 @@
   "title": "Huruf vokal",
   "summary": "Kenali a, i, u, e, o dari awal nama benda.",
   "subject": "bahasa-indonesia",
-  "grades": [
-    0,
-    1
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIN-K1-01"
-  ],
+  "grades": [0, 1],
+  "topics": ["SIGRAK-SD-2026-R1-BIN-K1-01"],
   "groups": [
     {
       "name": "Diawali a",
-      "items": [
-        "ayam",
-        "apel",
-        "anak",
-        "angsa"
-      ]
+      "items": ["ayam", "apel", "anak", "angsa"]
     },
     {
       "name": "Diawali i",
-      "items": [
-        "ikan",
-        "itik",
-        "ibu",
-        "intan"
-      ]
+      "items": ["ikan", "itik", "ibu", "intan"]
     },
     {
       "name": "Diawali u",
-      "items": [
-        "ular",
-        "udang",
-        "unta",
-        "uang"
-      ]
+      "items": ["ular", "udang", "unta", "uang"]
     },
     {
       "name": "Diawali e",
-      "items": [
-        "elang",
-        "ember",
-        "es",
-        "emas"
-      ]
+      "items": ["elang", "ember", "es", "emas"]
     },
     {
       "name": "Diawali o",
-      "items": [
-        "obor",
-        "ombak",
-        "otak",
-        "obat"
-      ]
+      "items": ["obor", "ombak", "otak", "obat"]
     }
   ],
   "questions": [
     {
       "q": "Huruf pertama kata \"apel\"",
-      "options": [
-        "a",
-        "i",
-        "u",
-        "e"
-      ]
+      "options": ["a", "i", "u", "e"]
     },
     {
       "q": "Huruf vokal pada kata \"buku\"",
-      "options": [
-        "u",
-        "a",
-        "i",
-        "o"
-      ]
+      "options": ["u", "a", "i", "o"]
     }
   ],
   "status": "draft"

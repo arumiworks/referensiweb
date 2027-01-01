@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "Two pieces of a big paper puzzle fly together in the middle. The left piece shows a mother hen, the right piece shows her chick. The tab and the gap fit exactly.",
-  "show": [
-    "The shapes fit",
-    "Hen at the left, chick at the right"
-  ],
-  "avoid": [
-    "More than two pieces",
-    "Lines or strings between the pieces"
-  ],
+  "show": ["The shapes fit", "Hen at the left, chick at the right"],
+  "avoid": ["More than two pieces", "Lines or strings between the pieces"],
   "alt": "Dua keping gambar induk ayam dan anaknya yang pas"
 }

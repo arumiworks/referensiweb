@@ -4,13 +4,8 @@
   "title": "Klasifikasi makhluk hidup",
   "summary": "Kelompokkan makhluk hidup dari cirinya.",
   "subject": "ipa",
-  "grades": [
-    7,
-    10
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K7-06"
-  ],
+  "grades": [7, 10],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K7-06"],
   "terms": [
     {
       "term": "monera",
@@ -44,57 +39,27 @@
   "groups": [
     {
       "name": "Vertebrata",
-      "items": [
-        "ikan",
-        "katak",
-        "burung",
-        "sapi",
-        "ular"
-      ]
+      "items": ["ikan", "katak", "burung", "sapi", "ular"]
     },
     {
       "name": "Invertebrata",
-      "items": [
-        "cacing",
-        "kupu-kupu",
-        "siput",
-        "ubur-ubur",
-        "udang"
-      ]
+      "items": ["cacing", "kupu-kupu", "siput", "ubur-ubur", "udang"]
     }
   ],
   "sequences": [
     {
       "title": "Tingkatan klasifikasi hewan dari yang terluas",
-      "steps": [
-        "kingdom",
-        "filum",
-        "kelas",
-        "ordo",
-        "famili",
-        "genus",
-        "spesies"
-      ]
+      "steps": ["kingdom", "filum", "kelas", "ordo", "famili", "genus", "spesies"]
     }
   ],
   "questions": [
     {
       "q": "Nama ilmiah ditulis dengan sistem",
-      "options": [
-        "binomial",
-        "desimal",
-        "kronologis",
-        "alfabet"
-      ]
+      "options": ["binomial", "desimal", "kronologis", "alfabet"]
     },
     {
       "q": "Paus termasuk kelompok",
-      "options": [
-        "mamalia",
-        "ikan",
-        "reptil",
-        "amfibi"
-      ]
+      "options": ["mamalia", "ikan", "reptil", "amfibi"]
     }
   ],
   "status": "draft"

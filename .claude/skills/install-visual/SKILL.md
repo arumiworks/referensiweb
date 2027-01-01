@@ -1,4 +1,5 @@
 ---
+
 name: install-visual
 description: Put a picture, clip or 3D model from another agent or the owner into the app. Use when a pull request says "waiting for the installer", when files arrive outside the repo, or when `pnpm visuals` complains.
 ---

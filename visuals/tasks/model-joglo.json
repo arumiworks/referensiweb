@@ -5,15 +5,8 @@
   "ifp": "budaya-daerah",
   "priority": 2,
   "scene": "A Javanese joglo house with one corner of the roof taken away so that the inside shows: high tiled roof in the middle with lower slopes around it, four thick main posts with layered beams above them, outer posts, each on a stone foot.",
-  "show": [
-    "Exactly four main posts in the middle",
-    "The beams above them step inward in layers",
-    "Every post stands on a stone"
-  ],
-  "avoid": [
-    "Walls that hide the posts",
-    "People"
-  ],
+  "show": ["Exactly four main posts in the middle", "The beams above them step inward in layers", "Every post stands on a stone"],
+  "avoid": ["Walls that hide the posts", "People"],
   "alt": "Rumah adat Jawa dengan atap yang dibuka sebagian",
   "parts": [
     {

@@ -4,17 +4,7 @@
   "title": "Robot pengantar",
   "summary": "Susun perintah maju dan belok supaya robot sampai di tujuan.",
   "subject": "kka",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
+  "grades": [1, 2, 3, 4, 5, 6, 7, 8, 9],
   "topics": [
     "SIGRAK-SD-2026-R1-KKA-K6-02",
     "SIGRAK-SD-2026-R1-KKA-K6-03",

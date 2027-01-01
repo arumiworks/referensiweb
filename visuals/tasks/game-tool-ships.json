@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 2,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A paper sea with a fine grid of squares. Three small fishing boats of different length lie on the grid lines, half hidden by paper clouds. A red pin stands on a crossing of two lines.",
-  "show": [
-    "Exactly three boats",
-    "The pin is on a crossing, not in a square"
-  ],
-  "avoid": [
-    "Warships, guns, explosions",
-    "Letters or numbers"
-  ],
+  "show": ["Exactly three boats", "The pin is on a crossing, not in a square"],
+  "avoid": ["Warships, guns, explosions", "Letters or numbers"],
   "alt": "Tiga perahu di laut berpetak dan sebuah pin merah"
 }

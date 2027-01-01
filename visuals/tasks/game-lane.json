@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A road of three lanes seen from behind and above. A small paper pedicab rides in the middle lane and steers to the right lane. Ahead, three bamboo gates stand side by side, one over each lane, each with a blank cream board of a different colour edge.",
-  "show": [
-    "Exactly three lanes and three gates",
-    "The pedicab is between the middle and the right lane"
-  ],
-  "avoid": [
-    "Racing cars",
-    "Obstacles that hurt"
-  ],
+  "show": ["Exactly three lanes and three gates", "The pedicab is between the middle and the right lane"],
+  "avoid": ["Racing cars", "Obstacles that hurt"],
   "alt": "Becak kertas memilih satu dari tiga gerbang"
 }

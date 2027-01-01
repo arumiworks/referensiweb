@@ -4,18 +4,9 @@
   "slot": "cover",
   "ifp": "tata-surya",
   "priority": 2,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "The Sun at the far left and the eight planets in one curved row in the right order, sizes stepped so that all are visible.",
-  "show": [
-    "Eight planets in order",
-    "Saturn has rings, Jupiter is the largest"
-  ],
-  "avoid": [
-    "Pluto",
-    "Faces"
-  ],
+  "show": ["Eight planets in order", "Saturn has rings, Jupiter is the largest"],
+  "avoid": ["Pluto", "Faces"],
   "alt": "Matahari dan delapan planet berurutan"
 }

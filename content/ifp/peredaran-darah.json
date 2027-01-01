@@ -4,12 +4,8 @@
   "title": "Sistem peredaran darah",
   "summary": "Ikuti darah melewati jantung, paru-paru, dan seluruh tubuh.",
   "subject": "ipa",
-  "grades": [
-    8
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K8-07"
-  ],
+  "grades": [8],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K8-07"],
   "terms": [
     {
       "term": "arteri",
@@ -51,23 +47,11 @@
   "sequences": [
     {
       "title": "Peredaran darah kecil",
-      "steps": [
-        "bilik kanan",
-        "arteri pulmonalis",
-        "paru-paru",
-        "vena pulmonalis",
-        "serambi kiri"
-      ]
+      "steps": ["bilik kanan", "arteri pulmonalis", "paru-paru", "vena pulmonalis", "serambi kiri"]
     },
     {
       "title": "Peredaran darah besar",
-      "steps": [
-        "bilik kiri",
-        "aorta",
-        "seluruh tubuh",
-        "vena kava",
-        "serambi kanan"
-      ]
+      "steps": ["bilik kiri", "aorta", "seluruh tubuh", "vena kava", "serambi kanan"]
     }
   ],
   "status": "draft"

@@ -5,13 +5,8 @@
   "ifp": "cahaya-cermin",
   "priority": 2,
   "scene": "A human eyeball cut in half from the side: cornea, iris with pupil, lens, vitreous body as a clear hollow, retina as a thin orange lining, optic nerve at the back.",
-  "show": [
-    "The lens sits right behind the iris",
-    "The optic nerve leaves a little below the middle"
-  ],
-  "avoid": [
-    "Eyelids, a face"
-  ],
+  "show": ["The lens sits right behind the iris", "The optic nerve leaves a little below the middle"],
+  "avoid": ["Eyelids, a face"],
   "alt": "Bola mata yang dibelah dari samping",
   "parts": [
     {

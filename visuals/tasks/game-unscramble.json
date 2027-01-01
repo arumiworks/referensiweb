@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "Four square wooden letter tiles in a row that is not straight, letters B, U, K and U in capitals. The last tile is still in the air and turns into its place above an open paper book.",
-  "show": [
-    "Exactly four tiles that spell BUKU from left to right",
-    "The last tile is in the air"
-  ],
-  "avoid": [
-    "Any other letter",
-    "A keyboard"
-  ],
+  "show": ["Exactly four tiles that spell BUKU from left to right", "The last tile is in the air"],
+  "avoid": ["Any other letter", "A keyboard"],
   "alt": "Ubin huruf yang sedang disusun di atas buku"
 }

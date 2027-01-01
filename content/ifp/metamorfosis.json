@@ -4,127 +4,62 @@
   "title": "Siklus hidup hewan",
   "summary": "Urutkan tahap hidup dan pilah jenis metamorfosisnya.",
   "subject": "ipas",
-  "grades": [
-    3
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K3-04"
-  ],
+  "grades": [3],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K3-04"],
   "sequences": [
     {
       "title": "Siklus hidup kupu-kupu",
-      "steps": [
-        "telur",
-        "ulat",
-        "kepompong",
-        "kupu-kupu"
-      ]
+      "steps": ["telur", "ulat", "kepompong", "kupu-kupu"]
     },
     {
       "title": "Siklus hidup katak",
-      "steps": [
-        "telur",
-        "berudu",
-        "katak berekor",
-        "katak dewasa"
-      ]
+      "steps": ["telur", "berudu", "katak berekor", "katak dewasa"]
     },
     {
       "title": "Siklus hidup nyamuk",
-      "steps": [
-        "telur",
-        "jentik",
-        "pupa",
-        "nyamuk dewasa"
-      ]
+      "steps": ["telur", "jentik", "pupa", "nyamuk dewasa"]
     },
     {
       "title": "Siklus hidup belalang",
-      "steps": [
-        "telur",
-        "nimfa",
-        "belalang dewasa"
-      ]
+      "steps": ["telur", "nimfa", "belalang dewasa"]
     }
   ],
   "groups": [
     {
       "name": "Metamorfosis sempurna",
-      "items": [
-        "kupu-kupu",
-        "nyamuk",
-        "lalat",
-        "kumbang"
-      ]
+      "items": ["kupu-kupu", "nyamuk", "lalat", "kumbang"]
     },
     {
       "name": "Metamorfosis tidak sempurna",
-      "items": [
-        "belalang",
-        "kecoak",
-        "capung",
-        "jangkrik"
-      ]
+      "items": ["belalang", "kecoak", "capung", "jangkrik"]
     }
   ],
   "questions": [
     {
       "q": "Berudu bernapas dengan",
-      "options": [
-        "insang",
-        "paru-paru",
-        "trakea",
-        "kulit saja"
-      ]
+      "options": ["insang", "paru-paru", "trakea", "kulit saja"]
     },
     {
       "q": "Tahap ulat berhenti makan dan berubah bentuk",
-      "options": [
-        "kepompong",
-        "telur",
-        "nimfa",
-        "berudu"
-      ]
+      "options": ["kepompong", "telur", "nimfa", "berudu"]
     },
     {
       "q": "Menguras bak mandi memutus siklus nyamuk di tahap",
-      "options": [
-        "jentik",
-        "nyamuk dewasa",
-        "kepompong kupu-kupu",
-        "nimfa"
-      ]
+      "options": ["jentik", "nyamuk dewasa", "kepompong kupu-kupu", "nimfa"]
     },
     {
       "q": "Hewan yang tidak mengalami metamorfosis",
-      "options": [
-        "ayam",
-        "kupu-kupu",
-        "katak",
-        "belalang"
-      ]
+      "options": ["ayam", "kupu-kupu", "katak", "belalang"]
     },
     {
       "q": "Anak belalang yang mirip induknya disebut",
-      "options": [
-        "nimfa",
-        "larva",
-        "pupa",
-        "berudu"
-      ]
+      "options": ["nimfa", "larva", "pupa", "berudu"]
     },
     {
       "q": "Tahap pertama siklus hidup kupu-kupu",
-      "options": [
-        "telur",
-        "ulat",
-        "kepompong",
-        "nimfa"
-      ]
+      "options": ["telur", "ulat", "kepompong", "nimfa"]
     }
   ],
-  "models": [
-    "butterfly"
-  ],
+  "models": ["butterfly"],
   "status": "draft"
 }

@@ -4,12 +4,8 @@
   "title": "Menyederhanakan bentuk aljabar",
   "summary": "Gabungkan suku yang sejenis.",
   "subject": "matematika",
-  "grades": [
-    7
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K7-04"
-  ],
+  "grades": [7],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K7-04"],
   "generator": "algebra-simplify",
   "terms": [
     {

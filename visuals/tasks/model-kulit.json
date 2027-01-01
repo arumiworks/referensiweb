@@ -5,15 +5,8 @@
   "ifp": "sistem-ekskresi",
   "priority": 2,
   "scene": "A cube cut out of human skin, like a slice of layered cake: a thin outer layer, a thick middle layer and a soft yellow fat layer. One hair in its follicle and one coiled sweat gland with a duct that winds up to a pore.",
-  "show": [
-    "The outer layer is the thinnest",
-    "The sweat duct ends in a pore at the surface",
-    "The gland coil lies deep in the middle layer"
-  ],
-  "avoid": [
-    "Wounds",
-    "More than three hairs"
-  ],
+  "show": ["The outer layer is the thinnest", "The sweat duct ends in a pore at the surface", "The gland coil lies deep in the middle layer"],
+  "avoid": ["Wounds", "More than three hairs"],
   "alt": "Potongan kulit dengan lapisan, rambut, dan kelenjar keringat",
   "parts": [
     {

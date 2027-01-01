@@ -4,12 +4,8 @@
   "title": "Sistem ekskresi",
   "summary": "Cocokkan organ dengan zat sisa yang dikeluarkannya.",
   "subject": "ipa",
-  "grades": [
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K9-01"
-  ],
+  "grades": [9],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K9-01"],
   "terms": [
     {
       "term": "ginjal",
@@ -47,23 +43,13 @@
   "sequences": [
     {
       "title": "Pembentukan urine",
-      "steps": [
-        "filtrasi",
-        "reabsorpsi",
-        "augmentasi",
-        "urine ke kandung kemih"
-      ]
+      "steps": ["filtrasi", "reabsorpsi", "augmentasi", "urine ke kandung kemih"]
     }
   ],
   "questions": [
     {
       "q": "Gas sisa yang dikeluarkan paru-paru",
-      "options": [
-        "karbon dioksida",
-        "oksigen",
-        "nitrogen murni",
-        "hidrogen"
-      ]
+      "options": ["karbon dioksida", "oksigen", "nitrogen murni", "hidrogen"]
     }
   ],
   "status": "draft"

@@ -4,20 +4,10 @@
   "slot": "term",
   "ifp": "budaya-daerah",
   "priority": 2,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "A honai from the highlands of Papua: a small round house with a low wall of upright wooden planks and a thick dome roof of dry grass that comes far down, one low door, no windows.",
-  "show": [
-    "Perfectly round plan",
-    "Dome-like thatch"
-  ],
-  "avoid": [
-    "Posts under the house",
-    "Windows",
-    "People"
-  ],
+  "show": ["Perfectly round plan", "Dome-like thatch"],
+  "avoid": ["Posts under the house", "Windows", "People"],
   "alt": "Rumah bulat beratap jerami tebal",
   "term": "Honai"
 }

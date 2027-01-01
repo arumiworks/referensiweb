@@ -4,20 +4,8 @@
   "title": "Musyawarah kelas",
   "summary": "Susun tahap musyawarah dan pilih sikap yang membangun.",
   "subject": "pancasila",
-  "grades": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-PP-K6-04",
-    "SIGRAK-SMP-2026-R1-PP-K9-03",
-    "SIGRAK-SD-2026-R1-PP-K4-03"
-  ],
+  "grades": [3, 4, 5, 6, 7, 8, 9],
+  "topics": ["SIGRAK-SD-2026-R1-PP-K6-04", "SIGRAK-SMP-2026-R1-PP-K9-03", "SIGRAK-SD-2026-R1-PP-K4-03"],
   "sequences": [
     {
       "title": "Tahap musyawarah",
@@ -34,39 +22,21 @@
   "groups": [
     {
       "name": "Membangun",
-      "items": [
-        "mendengarkan sampai selesai",
-        "memberi alasan",
-        "menerima keputusan"
-      ]
+      "items": ["mendengarkan sampai selesai", "memberi alasan", "menerima keputusan"]
     },
     {
       "name": "Menghambat",
-      "items": [
-        "memotong pembicaraan",
-        "memaksakan kehendak",
-        "mengejek usul"
-      ]
+      "items": ["memotong pembicaraan", "memaksakan kehendak", "mengejek usul"]
     }
   ],
   "questions": [
     {
       "q": "Pendapatmu tidak terpilih. Kamu sebaiknya",
-      "options": [
-        "tetap menjalankan hasilnya",
-        "keluar dari kelompok",
-        "marah",
-        "membuat aturan sendiri"
-      ]
+      "options": ["tetap menjalankan hasilnya", "keluar dari kelompok", "marah", "membuat aturan sendiri"]
     },
     {
       "q": "Jika mufakat tidak tercapai, bisa dilakukan",
-      "options": [
-        "pemungutan suara",
-        "adu kuat",
-        "undian paksa",
-        "pembatalan kelas"
-      ]
+      "options": ["pemungutan suara", "adu kuat", "undian paksa", "pembatalan kelas"]
     }
   ],
   "status": "draft"

@@ -4,17 +4,8 @@
   "title": "Satu garis",
   "summary": "Lewati semua garis satu kali tanpa mengangkat jari.",
   "subject": "matematika",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-KKA-K5-01"
-  ],
+  "grades": [1, 2, 3, 4, 5, 6],
+  "topics": ["SIGRAK-SD-2026-R1-KKA-K5-01"],
   "tool": "one-stroke",
   "status": "draft"
 }

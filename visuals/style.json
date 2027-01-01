@@ -41,10 +41,7 @@
         "teen": "For ages 12 to 15. Semi-realistic 3D exhibit: precise models, clean cutaways and exploded views, deep backdrop (#1B2A49, #12403C or #1F1D47) with one bright accent. Cinematic side light, mature and elegant. No smiling objects, no toy faces, no cartoon mascots."
       },
       "cast": "As semi-realistic 3D children and adults with real proportions.",
-      "never": [
-        "Clay, cut paper, toy plastic, chrome",
-        "Faces on fruit, tools or other things"
-      ]
+      "never": ["Clay, cut paper, toy plastic, chrome", "Faces on fruit, tools or other things"]
     }
   },
   "tints": {

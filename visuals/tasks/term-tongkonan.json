@@ -4,18 +4,10 @@
   "slot": "term",
   "ifp": "budaya-daerah",
   "priority": 2,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "A tongkonan of the Toraja: a tall wooden house on square posts with a huge boat-shaped roof whose front and back ends rise high and overhang, a front pole with a vertical row of buffalo horns, walls with red, black, white and yellow geometric panels.",
-  "show": [
-    "The roof is longer than the house",
-    "The front end is supported by a free-standing pole"
-  ],
-  "avoid": [
-    "Minangkabau multiple gables"
-  ],
+  "show": ["The roof is longer than the house", "The front end is supported by a free-standing pole"],
+  "avoid": ["Minangkabau multiple gables"],
   "alt": "Rumah adat dengan atap seperti perahu",
   "term": "Tongkonan"
 }

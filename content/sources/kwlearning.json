@@ -1,27 +1,27 @@
 {
- "site": "KW Learning",
- "url": "https://smpnkonsel.github.io/kwlearning/index.html",
- "checked": "2026-12-26",
- "items": [
-  {
-   "title": "Ruang belajar Matematika",
-   "subject": "Matematika",
-   "fit": "topic",
-   "ifp": "data-diagram"
-  },
-  {
-   "title": "Kuis singkat Matematika dan Informatika",
-   "subject": "Matematika",
-   "fit": "same",
-   "ifp": "berpikir-komputasional",
-   "mode": "quiz"
-  },
-  {
-   "title": "Ruang belajar Informatika",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "berpikir-komputasional",
-   "mode": "cards"
-  }
- ]
+  "site": "KW Learning",
+  "url": "https://smpnkonsel.github.io/kwlearning/index.html",
+  "checked": "2026-12-26",
+  "items": [
+    {
+      "title": "Ruang belajar Matematika",
+      "subject": "Matematika",
+      "fit": "topic",
+      "ifp": "data-diagram"
+    },
+    {
+      "title": "Kuis singkat Matematika dan Informatika",
+      "subject": "Matematika",
+      "fit": "same",
+      "ifp": "berpikir-komputasional",
+      "mode": "quiz"
+    },
+    {
+      "title": "Ruang belajar Informatika",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "berpikir-komputasional",
+      "mode": "cards"
+    }
+  ]
 }

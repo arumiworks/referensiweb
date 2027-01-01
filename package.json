@@ -14,6 +14,7 @@
     "types": "wrangler types && tsc -p tsconfig.api.json && tsc -p tsconfig.web.json && tsc -p tsconfig.scripts.json",
     "check:content": "node scripts/check-content.ts",
     "check:docs": "node scripts/check-docs.ts",
+    "check:biome": "biome check",
     "content:new": "node scripts/new-ifp.ts",
     "curriculum:gaps": "node scripts/curriculum-gaps.ts",
     "curriculum:sync": "node scripts/sync-curriculum.ts",
@@ -23,7 +24,7 @@
     "visuals:install": "node scripts/visuals-cli.ts install",
     "visuals:sheet": "node scripts/visuals-cli.ts sheet",
     "test": "vitest run",
-    "verify": "pnpm types && pnpm check:content && pnpm check:docs && pnpm visuals && pnpm test && pnpm build",
+    "verify": "pnpm check:biome && pnpm types && pnpm check:content && pnpm check:docs && pnpm visuals && pnpm test && pnpm build",
     "db:sql": "node scripts/build-sql.ts",
     "db:local": "wrangler d1 migrations apply DB --local --force && pnpm db:sql && wrangler d1 execute DB --local --yes --file=.sync.sql",
     "content:schema": "node scripts/build-schema.ts"
@@ -46,6 +47,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
     "@cloudflare/vite-plugin": "^2.2.3",
     "@cloudflare/vitest-plugin": "^1.13.2",
     "@tailwindcss/vite": "^4.3.5",

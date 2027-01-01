@@ -4,16 +4,7 @@
   "title": "Studio musik kelas",
   "summary": "Susun pola ketukan dan mainkan nada bersama.",
   "subject": "seni",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-  ],
+  "grades": [1, 2, 3, 4, 5, 6, 7, 8],
   "topics": [
     "SIGRAK-SD-2026-R1-MUS-K1-03",
     "SIGRAK-SD-2026-R1-SM-K4-02",
@@ -63,19 +54,11 @@
   "groups": [
     {
       "name": "Tempo lambat",
-      "items": [
-        "largo",
-        "adagio",
-        "lento"
-      ]
+      "items": ["largo", "adagio", "lento"]
     },
     {
       "name": "Tempo cepat",
-      "items": [
-        "allegro",
-        "presto",
-        "vivace"
-      ]
+      "items": ["allegro", "presto", "vivace"]
     }
   ],
   "status": "draft"

@@ -5,15 +5,8 @@
   "ifp": "klasifikasi-makhluk",
   "priority": 3,
   "scene": "A green grasshopper on a plain base, standing, seen from the side. Clear body in three parts, two short antennae, six legs with long jumping hind legs, wings folded on the back.",
-  "show": [
-    "Exactly six legs, all joined to the middle part of the body",
-    "Two antennae",
-    "Head, thorax and abdomen can be told apart"
-  ],
-  "avoid": [
-    "Leaves that hide the legs",
-    "A smiling face"
-  ],
+  "show": ["Exactly six legs, all joined to the middle part of the body", "Two antennae", "Head, thorax and abdomen can be told apart"],
+  "avoid": ["Leaves that hide the legs", "A smiling face"],
   "alt": "Serangga hijau berkaki panjang",
   "parts": [
     {

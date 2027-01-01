@@ -12,5 +12,7 @@ export default defineConfig({
   // Read by web/lib/game-art.ts. `publish` has already put the files in web/public/media.
   define: { __GAME_ART__: JSON.stringify(gameArt(readTasks(readContent().ifps).tasks)) },
   // Media is published into web/public after Vite may already be watching, so the Worker serves those files.
-  server: { proxy: { '/api': 'http://127.0.0.1:8787', '/llms.txt': 'http://127.0.0.1:8787', '/mcp': 'http://127.0.0.1:8787', '/media': 'http://127.0.0.1:8787' } },
+  server: {
+    proxy: { '/api': 'http://127.0.0.1:8787', '/llms.txt': 'http://127.0.0.1:8787', '/mcp': 'http://127.0.0.1:8787', '/media': 'http://127.0.0.1:8787' },
+  },
 })

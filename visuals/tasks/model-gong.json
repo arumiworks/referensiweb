@@ -5,15 +5,8 @@
   "ifp": "alat-musik",
   "priority": 2,
   "scene": "A large bronze gong with a raised boss in the middle, hanging on two thick cords in a carved dark wooden frame. A mallet with a round padded head leans on the frame.",
-  "show": [
-    "The boss is in the middle of the gong",
-    "The rim is bent backward",
-    "The gong hangs free"
-  ],
-  "avoid": [
-    "Dragon heads with faces",
-    "Writing"
-  ],
+  "show": ["The boss is in the middle of the gong", "The rim is bent backward", "The gong hangs free"],
+  "avoid": ["Dragon heads with faces", "Writing"],
   "alt": "Alat musik perunggu yang digantung di rangka kayu",
   "parts": [
     {

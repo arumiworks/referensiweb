@@ -13,50 +13,50 @@ One family for the whole app: a friendly paper world for pupils of SD/MI and SMP
 
 They live in `web/styles.css`. The names are shadcn's, so its components pick them up. No other colour, font or corner in a component.
 
-| Token | Value | Use |
-|---|---|---|
-| `background` | #FFF7EA | The page, cream paper |
-| `foreground` | #2B1D1A | Text, warm ink |
-| `card`, `popover`, `secondary` | #FFFFFF | Cards, sheets, quiet buttons |
-| `muted` | #FBEFDC | A calm area on the page |
-| `muted-foreground` | #6B564E | Second text, 6.4 to 1 on cream |
-| `border` | #E6D8C3 | Edge of a card, and its lower edge |
-| `input` | #94806C | Edge of something you can touch, 3.5 to 1 on cream |
-| `primary`, `primary-foreground`, `primary-edge` | #1F63D6, #FFFFFF, #174AA3 | The one action of a view, a picked choice |
-| `accent` | #FFEFC2 | A hint, a marked word |
-| `ring` | #1F63D6 | Keyboard focus, 4 px |
-| `right`, `right-edge` | #1B7F3B, #12592A | The right answer |
-| `wrong`, `wrong-soft`, `wrong-ink` | #C62F3B, #FFE9EA, #A8232E | A wrong answer |
-| `team-1` to `team-4` | #6929C4, #BA4E00, #007D79, #D02670 | Only for a team, always with its shape and name |
-| `tint-jelajah` to `tint-susun`, and `-ink` | see MASTER.md, section 4 | The ground of a game picture, and icons on it |
-| `radius` | 24 px card and button, 20 px tile, 28 px big card | A full circle only for round things |
+| Token                                           | Value                                             | Use                                                |
+| ----------------------------------------------- | ------------------------------------------------- | -------------------------------------------------- |
+| `background`                                    | #FFF7EA                                           | The page, cream paper                              |
+| `foreground`                                    | #2B1D1A                                           | Text, warm ink                                     |
+| `card`, `popover`, `secondary`                  | #FFFFFF                                           | Cards, sheets, quiet buttons                       |
+| `muted`                                         | #FBEFDC                                           | A calm area on the page                            |
+| `muted-foreground`                              | #6B564E                                           | Second text, 6.4 to 1 on cream                     |
+| `border`                                        | #E6D8C3                                           | Edge of a card, and its lower edge                 |
+| `input`                                         | #94806C                                           | Edge of something you can touch, 3.5 to 1 on cream |
+| `primary`, `primary-foreground`, `primary-edge` | #1F63D6, #FFFFFF, #174AA3                         | The one action of a view, a picked choice          |
+| `accent`                                        | #FFEFC2                                           | A hint, a marked word                              |
+| `ring`                                          | #1F63D6                                           | Keyboard focus, 4 px                               |
+| `right`, `right-edge`                           | #1B7F3B, #12592A                                  | The right answer                                   |
+| `wrong`, `wrong-soft`, `wrong-ink`              | #C62F3B, #FFE9EA, #A8232E                         | A wrong answer                                     |
+| `team-1` to `team-4`                            | #6929C4, #BA4E00, #007D79, #D02670                | Only for a team, always with its shape and name    |
+| `tint-jelajah` to `tint-susun`, and `-ink`      | see MASTER.md, section 4                          | The ground of a game picture, and icons on it      |
+| `radius`                                        | 24 px card and button, 20 px tile, 28 px big card | A full circle only for round things                |
 
 Do not name a Tailwind colour plain `right` or `left` in a class that starts with `bg-`: `bg-right` already means a background position. Use `bg-correct` and `bg-error` as today, with the values above.
 
 ## 3. Type
 
-| | Font | Where |
-|---|---|---|
+|         | Font                     | Where                                                  |
+| ------- | ------------------------ | ------------------------------------------------------ |
 | Display | **Baloo 2**, 700 and 800 | Titles, names of games, buttons, scores, class numbers |
-| Text | **Nunito**, 600 and 700 | Questions, answers, explanations, labels |
+| Text    | **Nunito**, 600 and 700  | Questions, answers, explanations, labels               |
 
 Both are open fonts under the SIL Open Font License 1.1 and come from Fontsource (`@fontsource-variable/baloo-2`, `@fontsource-variable/nunito`). In Nunito a small l has a tail, so pupils can tell l, I and 1 apart. Baloo 2 does not show that difference, so never set a question or an answer in it. Neither has arrows or Arabic letters: arrows are icons, Arabic falls back to the system font (`system-ui`).
 
-| Text, at 1920 by 1080 | Size | On the board, in `em` |
-|---|---|---|
-| Question, whole class | 58 px | 2.45 |
-| Question, whole class, over 45 letters | 46 px | 1.95 |
-| Answer, whole class | 44 px | 1.85 |
-| Question, two teams | 46 px | 1.95 |
-| Answer, two teams | 42 px | 1.75 |
-| Long answer (over 18 letters), two teams | 34 px | 1.45 |
-| Question, three teams | 36 px | 1.5 |
-| Answer, three teams | 34 px | 1.45 |
-| Question and answer, four teams | 28 px | 1.15 |
-| Page title | 52 px | |
-| Title of a card, name of a game | 30 to 34 px | |
-| Text for the teacher at the panel | 28 to 30 px | |
-| Smallest text anywhere | 20 px | |
+| Text, at 1920 by 1080                    | Size        | On the board, in `em` |
+| ---------------------------------------- | ----------- | --------------------- |
+| Question, whole class                    | 58 px       | 2.45                  |
+| Question, whole class, over 45 letters   | 46 px       | 1.95                  |
+| Answer, whole class                      | 44 px       | 1.85                  |
+| Question, two teams                      | 46 px       | 1.95                  |
+| Answer, two teams                        | 42 px       | 1.75                  |
+| Long answer (over 18 letters), two teams | 34 px       | 1.45                  |
+| Question, three teams                    | 36 px       | 1.5                   |
+| Answer, three teams                      | 34 px       | 1.45                  |
+| Question and answer, four teams          | 28 px       | 1.15                  |
+| Page title                               | 52 px       |                       |
+| Title of a card, name of a game          | 30 to 34 px |                       |
+| Text for the teacher at the panel        | 28 to 30 px |                       |
+| Smallest text anywhere                   | 20 px       |                       |
 
 A text goes down one step when it does not fit, never two. Titles are plain phrases without a full stop.
 
@@ -69,14 +69,14 @@ A text goes down one step when it does not fit, never two. Titles are plain phra
 
 **The button.** Round corners (24 px), a solid lower edge of 8 px in a darker tone. Pressed: it moves down 6 px and the edge shrinks to 2 px, at once, without waiting for an animation. Label in Baloo 2, icon 40 px before the label.
 
-| Look | Fill, edge, text | Use |
-|---|---|---|
-| Main | `primary`, `primary-edge`, white | One in a view: Mainkan, Mulai, Lanjut |
-| Quiet | white with a 3 px `input` border, `border` edge, ink | Everything else |
-| Answer | As quiet, text in Nunito 700, at the left when it has a letter mark, else in the middle | Answers |
-| Right | `right`, `right-edge`, white, tick icon | After an answer |
-| Wrong | `wrong-soft` with a 3 px `wrong` border, `wrong` edge, `wrong-ink`, cross icon | After an answer |
-| Dim | As quiet at 45 percent | The other answers after an answer |
+| Look   | Fill, edge, text                                                                        | Use                                   |
+| ------ | --------------------------------------------------------------------------------------- | ------------------------------------- |
+| Main   | `primary`, `primary-edge`, white                                                        | One in a view: Mainkan, Mulai, Lanjut |
+| Quiet  | white with a 3 px `input` border, `border` edge, ink                                    | Everything else                       |
+| Answer | As quiet, text in Nunito 700, at the left when it has a letter mark, else in the middle | Answers                               |
+| Right  | `right`, `right-edge`, white, tick icon                                                 | After an answer                       |
+| Wrong  | `wrong-soft` with a 3 px `wrong` border, `wrong` edge, `wrong-ink`, cross icon          | After an answer                       |
+| Dim    | As quiet at 45 percent                                                                  | The other answers after an answer     |
 
 ## 5. Feedback
 
@@ -110,12 +110,12 @@ Everything inside `.play` is in `em`. One rule on `.play` scales it. shadcn comp
 
 ## 8. Components
 
-| Need | Take |
-|---|---|
-| Side rail, card grid, pages, search, sheet, tiles, topics, messages | `web/components/blocks/`, made from shadcn studio Pro and changed to our tokens and sizes |
-| Small parts: `Button`, `Sheet`, `ToggleGroup`, `RadioGroup`, `Accordion` | `web/components/ui/`, in the way of shadcn/ui |
-| Everything on the board | Our own, `web/play/` |
-| Icons | `web/components/icon.tsx`, the only file that imports Hugeicons |
+| Need                                                                     | Take                                                                                      |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- |
+| Side rail, card grid, pages, search, sheet, tiles, topics, messages      | `web/components/blocks/`, made from shadcn studio Pro and changed to our tokens and sizes |
+| Small parts: `Button`, `Sheet`, `ToggleGroup`, `RadioGroup`, `Accordion` | `web/components/ui/`, in the way of shadcn/ui                                             |
+| Everything on the board                                                  | Our own, `web/play/`                                                                      |
+| Icons                                                                    | `web/components/icon.tsx`, the only file that imports Hugeicons                           |
 
 - Add a component only when a screen uses it: first from shadcn/ui, or from a shadcn studio Pro file that the owner gives. Take out its hover effects, tooltips and demo text.
 - Give every built-in English label an Indonesian one.

@@ -1,1275 +1,1275 @@
 {
- "site": "Goodedia",
- "url": "https://ifp.goodedia.com/index.php",
- "checked": "2026-12-26",
- "items": [
-  {
-   "title": "Word Search Puzzle: Everyday Life",
-   "subject": "Bahasa Inggris",
-   "fit": "same",
-   "ifp": "school-words",
-   "mode": "wordsearch"
-  },
-  {
-   "title": "Animals and Fruits",
-   "subject": "Bahasa Inggris",
-   "fit": "same",
-   "ifp": "kosakata-hewan",
-   "mode": "sort"
-  },
-  {
-   "title": "Spelling (Ejaan Bahasa Inggris Dasar)",
-   "subject": "Bahasa Inggris",
-   "fit": "same",
-   "ifp": "alphabet-spelling",
-   "mode": "quiz"
-  },
-  {
-   "title": "Days and Months",
-   "subject": "Bahasa Inggris",
-   "fit": "same",
-   "ifp": "days-months",
-   "mode": "order"
-  },
-  {
-   "title": "Mengenal Warna dan Bentuk (Colors and Shapes)",
-   "subject": "Bahasa Inggris",
-   "fit": "same",
-   "ifp": "colours-numbers",
-   "mode": "sort"
-  },
-  {
-   "title": "Preposition Explorer",
-   "subject": "Bahasa Inggris",
-   "fit": "same",
-   "ifp": "prepositions",
-   "mode": "quiz"
-  },
-  {
-   "title": "Sentence Structure: Subject, Verb, Object",
-   "subject": "Bahasa Inggris",
-   "fit": "same",
-   "ifp": "sentence-builder",
-   "mode": "sort"
-  },
-  {
-   "title": "Word Builder: My School Day",
-   "subject": "Bahasa Inggris",
-   "fit": "same",
-   "ifp": "school-words",
-   "mode": "unscramble"
-  },
-  {
-   "title": "Describing People and Things",
-   "subject": "Bahasa Inggris",
-   "fit": "same",
-   "ifp": "describing-people",
-   "mode": "match"
-  },
-  {
-   "title": "Prosedure Text",
-   "subject": "Bahasa Inggris",
-   "fit": "same",
-   "ifp": "procedure-text",
-   "mode": "order"
-  },
-  {
-   "title": "Procedure Text",
-   "subject": "Bahasa Inggris",
-   "fit": "same",
-   "ifp": "procedure-text",
-   "mode": "order"
-  },
-  {
-   "title": "Belajar Pecahan Yuk!",
-   "subject": "Matematika",
-   "fit": "same",
-   "ifp": "pecahan-martabak",
-   "mode": "lab"
-  },
-  {
-   "title": "Mengenal Bangun Datar",
-   "subject": "Matematika",
-   "fit": "same",
-   "ifp": "bangun-datar",
-   "mode": "cards"
-  },
-  {
-   "title": "Tarik tambang matematika fundamentals",
-   "subject": "Matematika",
-   "fit": "same",
-   "ifp": "tambah-kurang-20",
-   "mode": "tug"
-  },
-  {
-   "title": "Berhitung 1 sampai 10 dasar",
-   "subject": "Matematika",
-   "fit": "same",
-   "ifp": "membilang-sampai-10",
-   "mode": "quiz"
-  },
-  {
-   "title": "Petualangan Sudut",
-   "subject": "Matematika",
-   "fit": "same",
-   "ifp": "besar-sudut",
-   "mode": "lab"
-  },
-  {
-   "title": "Algebraic Cypher Block",
-   "subject": "Matematika",
-   "fit": "same",
-   "ifp": "sederhanakan-aljabar",
-   "mode": "quiz"
-  },
-  {
-   "title": "Geometri Interaktif 2D dan 3D",
-   "subject": "Matematika",
-   "fit": "same",
-   "ifp": "bangun-ruang",
-   "mode": "cards"
-  },
-  {
-   "title": "Belajar Persentase Itu Asyik!",
-   "subject": "Matematika",
-   "fit": "same",
-   "ifp": "persen",
-   "mode": "lab"
-  },
-  {
-   "title": "Belajar Desimal Itu Seru!",
-   "subject": "Matematika",
-   "fit": "same",
-   "ifp": "pecahan-desimal",
-   "mode": "quiz"
-  },
-  {
-   "title": "Belajar Membaca Jam",
-   "subject": "Matematika",
-   "fit": "same",
-   "ifp": "membaca-jam",
-   "mode": "tool"
-  },
-  {
-   "title": "Matematika Keuangan",
-   "subject": "Matematika",
-   "fit": "same",
-   "ifp": "bunga-tabungan",
-   "mode": "quiz"
-  },
-  {
-   "title": "Trigonometri Dasar",
-   "subject": "Matematika",
-   "fit": "same",
-   "ifp": "trigonometri-pengayaan",
-   "mode": "lab"
-  },
-  {
-   "title": "Sistem Pernapasan",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "sistem-pernapasan",
-   "mode": "cards"
-  },
-  {
-   "title": "Sistem Pencernaan",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "sistem-pencernaan",
-   "mode": "cards"
-  },
-  {
-   "title": "Puzzle Organ Tubuh Manusia",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "organ-tubuh",
-   "mode": "match"
-  },
-  {
-   "title": "Bagian Tubuh dan Panca Indera",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "panca-indra",
-   "mode": "cards"
-  },
-  {
-   "title": "Pewarisan Sifat (Genetika)",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "pewarisan-sifat",
-   "mode": "cards"
-  },
-  {
-   "title": "Pencemaran Lingkungan",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "pencemaran",
-   "mode": "cards"
-  },
-  {
-   "title": "Cahaya dan Alat Optik",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "cahaya-cermin",
-   "mode": "cards"
-  },
-  {
-   "title": "Sistem Peredaran Darah",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "peredaran-darah",
-   "mode": "cards"
-  },
-  {
-   "title": "Tekanan Zat",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "tekanan-zat",
-   "mode": "lab"
-  },
-  {
-   "title": "Klasifikasi Makhluk Hidup",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "klasifikasi-makhluk",
-   "mode": "cards"
-  },
-  {
-   "title": "Zat dan Perubahannya",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "wujud-zat",
-   "mode": "cards"
-  },
-  {
-   "title": "Kalor dan Perpindahannya",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "kalor",
-   "mode": "cards"
-  },
-  {
-   "title": "Energi dan Sumber Energi",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "energi",
-   "mode": "cards"
-  },
-  {
-   "title": "Pengukuran dan Besaran",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "besaran-satuan",
-   "mode": "cards"
-  },
-  {
-   "title": "Ekosistem dan Interaksi",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "interaksi-makhluk",
-   "mode": "cards"
-  },
-  {
-   "title": "Bioteknologi",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "bioteknologi",
-   "mode": "cards"
-  },
-  {
-   "title": "Listrik Dinamis",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "listrik-dinamis",
-   "mode": "cards"
-  },
-  {
-   "title": "Listrik Statis",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "listrik-statis",
-   "mode": "cards"
-  },
-  {
-   "title": "Getaran, Gelombang, dan Bunyi",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "bunyi",
-   "mode": "cards"
-  },
-  {
-   "title": "Kemagnetan dan Induksi Elektromagnetik",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "kemagnetan",
-   "mode": "cards"
-  },
-  {
-   "title": "Barang Sesuai Cuaca",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "cuaca-barang",
-   "mode": "sort"
-  },
-  {
-   "title": "Pahlawan Pemilah Sampah",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "pilah-sampah",
-   "mode": "sort"
-  },
-  {
-   "title": "Pahlawan memilah sampah",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "pilah-sampah",
-   "mode": "sort"
-  },
-  {
-   "title": "Belajar Suhu: Termometer Interaktif",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "suhu-termometer",
-   "mode": "lab"
-  },
-  {
-   "title": "Gerak Parabola dalam Permainan Bola Basket",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "meriam-parabola",
-   "mode": "lab"
-  },
-  {
-   "title": "Geometri Molekul",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "molekul-pengayaan",
-   "mode": "cards"
-  },
-  {
-   "title": "Struktur dan Perkembangan pada Tumbuhan",
-   "subject": "IPA",
-   "fit": "same",
-   "ifp": "bagian-tumbuhan",
-   "mode": "cards"
-  },
-  {
-   "title": "Membaca Suku Kata Sederhana",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "same",
-   "ifp": "suku-kata",
-   "mode": "quiz"
-  },
-  {
-   "title": "Belajar Huruf Vokal (A, I, U, E, O)",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "same",
-   "ifp": "huruf-vokal",
-   "mode": "sort"
-  },
-  {
-   "title": "Susun kata kelas dasar",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "same",
-   "ifp": "susun-kata-benda",
-   "mode": "unscramble"
-  },
-  {
-   "title": "Huruf Konsonan K, L, M (Seri 2)",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "same",
-   "ifp": "huruf-konsonan",
-   "mode": "sort"
-  },
-  {
-   "title": "Huruf Konsonan B, D, G (Seri 1)",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "same",
-   "ifp": "huruf-konsonan",
-   "mode": "sort"
-  },
-  {
-   "title": "Huruf Konsonan S dan Kuis Gabungan (Seri 3)",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "same",
-   "ifp": "huruf-konsonan",
-   "mode": "sort"
-  },
-  {
-   "title": "Teks Deskripsi",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "same",
-   "ifp": "teks-deskripsi",
-   "mode": "sort"
-  },
-  {
-   "title": "Sinonim dan Antonim",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "same",
-   "ifp": "sinonim",
-   "mode": "match"
-  },
-  {
-   "title": "Huruf Kapital dan Tanda Baca",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "same",
-   "ifp": "huruf-kapital",
-   "mode": "quiz"
-  },
-  {
-   "title": "Majas",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "same",
-   "ifp": "majas",
-   "mode": "cards"
-  },
-  {
-   "title": "Musikalisasi Puisi",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "topic",
-   "ifp": "puisi-pantun"
-  },
-  {
-   "title": "Aksara Jawa Kelas X",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "topic",
-   "ifp": "aksara-nusantara"
-  },
-  {
-   "title": "pergi kemana",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "topic",
-   "ifp": "profesi"
-  },
-  {
-   "title": "sortir buah dan sayur",
-   "subject": "Bahasa Indonesia dan daerah",
-   "fit": "same",
-   "ifp": "tebak-buah",
-   "mode": "sort"
-  },
-  {
-   "title": "Shalat",
-   "subject": "PAI",
-   "fit": "same",
-   "ifp": "salat",
-   "mode": "cards"
-  },
-  {
-   "title": "Rukun Iman",
-   "subject": "PAI",
-   "fit": "same",
-   "ifp": "rukun-iman",
-   "mode": "order"
-  },
-  {
-   "title": "Mengenal Huruf Hijaiyah",
-   "subject": "PAI",
-   "fit": "same",
-   "ifp": "hijaiyah",
-   "mode": "cards"
-  },
-  {
-   "title": "Rukun Islam",
-   "subject": "PAI",
-   "fit": "same",
-   "ifp": "rukun-islam",
-   "mode": "cards"
-  },
-  {
-   "title": "Sirah Nabawi",
-   "subject": "PAI",
-   "fit": "same",
-   "ifp": "sirah-nabawi",
-   "mode": "cards"
-  },
-  {
-   "title": "Mengenal 25 Nabi dan Rasul",
-   "subject": "PAI",
-   "fit": "same",
-   "ifp": "nabi-rasul",
-   "mode": "cards"
-  },
-  {
-   "title": "Bersuci (Thaharah)",
-   "subject": "PAI",
-   "fit": "same",
-   "ifp": "bersuci",
-   "mode": "cards"
-  },
-  {
-   "title": "Do'a Harian Anak",
-   "subject": "PAI",
-   "fit": "same",
-   "ifp": "doa-harian",
-   "mode": "cards"
-  },
-  {
-   "title": "Memahami Zakat",
-   "subject": "PAI",
-   "fit": "same",
-   "ifp": "zakat",
-   "mode": "cards"
-  },
-  {
-   "title": "Memahami Puasa",
-   "subject": "PAI",
-   "fit": "same",
-   "ifp": "puasa",
-   "mode": "cards"
-  },
-  {
-   "title": "Sholat Jamak",
-   "subject": "PAI",
-   "fit": "same",
-   "ifp": "salat-jamak",
-   "mode": "quiz"
-  },
-  {
-   "title": "Qur'an Learning Center: Sambung Ayat",
-   "subject": "PAI",
-   "fit": "none",
-   "why": "Butuh teks ayat dan peninjauan ahli Al-Qur'an sebelum ditampilkan."
-  },
-  {
-   "title": "Letak Geografis Indonesia",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "letak-indonesia",
-   "mode": "quiz"
-  },
-  {
-   "title": "Petualangan Peta dan Arah",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "peta-arah",
-   "mode": "cards"
-  },
-  {
-   "title": "Aturan di Rumah dan di Sekolah",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "aturan-norma",
-   "mode": "sort"
-  },
-  {
-   "title": "Kegiatan Ekonomi",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "kegiatan-ekonomi",
-   "mode": "sort"
-  },
-  {
-   "title": "Sejarah Kolonialisme di Indonesia",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "jalur-rempah",
-   "mode": "cards"
-  },
-  {
-   "title": "Keberagaman Budaya Indonesia",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "budaya-daerah",
-   "mode": "cards"
-  },
-  {
-   "title": "Undang-Undang Dasar 1945",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "uud-1945",
-   "mode": "cards"
-  },
-  {
-   "title": "Pancasila sebagai Dasar Negara",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "sila-pancasila",
-   "mode": "cards"
-  },
-  {
-   "title": "Negara Kesatuan Republik Indonesia",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "nkri",
-   "mode": "quiz"
-  },
-  {
-   "title": "Bhinneka Tunggal Ika",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "hari-besar-toleransi",
-   "mode": "quiz"
-  },
-  {
-   "title": "Pentingnya Harmony dalam keberagaman",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "hari-besar-toleransi",
-   "mode": "quiz"
-  },
-  {
-   "title": "Indeks Harga dan Inflasi Kelas 11",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "inflasi-pengayaan",
-   "mode": "cards"
-  },
-  {
-   "title": "Negara Maju dan Negara Berkembang",
-   "subject": "IPS dan Pancasila",
-   "fit": "topic",
-   "ifp": "perdagangan-dunia"
-  },
-  {
-   "title": "Kerajaan Hindu Budha di Nusantara",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "kerajaan-nusantara",
-   "mode": "cards"
-  },
-  {
-   "title": "Konflik Sosial",
-   "subject": "IPS dan Pancasila",
-   "fit": "same",
-   "ifp": "interaksi-sosial",
-   "mode": "cards"
-  },
-  {
-   "title": "Menentukan Pilihan Karier dan Pendidikan Lanjutan",
-   "subject": "Bimbingan dan seni",
-   "fit": "same",
-   "ifp": "karier",
-   "mode": "sort"
-  },
-  {
-   "title": "Ruang Jeda: Layanan Bimbingan dan Konseling SMA",
-   "subject": "Bimbingan dan seni",
-   "fit": "topic",
-   "ifp": "karier"
-  },
-  {
-   "title": "Seni Rupa Murni dan Desain Kelas X",
-   "subject": "Bimbingan dan seni",
-   "fit": "same",
-   "ifp": "unsur-rupa",
-   "mode": "cards"
-  },
-  {
-   "title": "Hardware Komputer",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "perangkat-keras",
-   "mode": "cards"
-  },
-  {
-   "title": "Computational Thinking",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "berpikir-komputasional",
-   "mode": "cards"
-  },
-  {
-   "title": "Flowchart: Pengertian, Simbol, dan Cara Membuat",
-   "subject": "Informatika",
-   "fit": "topic",
-   "ifp": "mesin-algoritma"
-  },
-  {
-   "title": "Spreadsheet (Pengolah Angka)",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "lembar-kerja",
-   "mode": "cards"
-  },
-  {
-   "title": "Software Komputer",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "perangkat-lunak",
-   "mode": "cards"
-  },
-  {
-   "title": "Pengelolaan File dan Cloud",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "berkas-awan",
-   "mode": "cards"
-  },
-  {
-   "title": "Sistem Operasi Dasar",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "perangkat-lunak",
-   "mode": "cards"
-  },
-  {
-   "title": "Internet of Things (IoT)",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "internet-benda",
-   "mode": "cards"
-  },
-  {
-   "title": "Internet dan Jaringan Dasar",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "jaringan-internet",
-   "mode": "cards"
-  },
-  {
-   "title": "Understanding Computer Input Devices",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "perangkat-keras",
-   "mode": "sort"
-  },
-  {
-   "title": "Coding Intro For Primary",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "robot-pengantar",
-   "mode": "tool"
-  },
-  {
-   "title": "Pengolahan Data",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "lembar-kerja",
-   "mode": "quiz"
-  },
-  {
-   "title": "Analisis dan Visualisasi Data",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "data-diagram",
-   "mode": "cards"
-  },
-  {
-   "title": "Basis Data",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "basis-data",
-   "mode": "cards"
-  },
-  {
-   "title": "Query dan Pengolahan Data",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "basis-data",
-   "mode": "quiz"
-  },
-  {
-   "title": "Computational Thinking: Think Like a Problem Solver!",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "berpikir-komputasional",
-   "mode": "sort"
-  },
-  {
-   "title": "Code Explorers: Belajar Komputer dan Coding Dasar",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "robot-pengantar",
-   "mode": "tool"
-  },
-  {
-   "title": "Keamanan Digital",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "keamanan-digital",
-   "mode": "cards"
-  },
-  {
-   "title": "Code Quest: Petualangan Belajar Coding",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "robot-pengantar",
-   "mode": "tool"
-  },
-  {
-   "title": "Coding With Color",
-   "subject": "Informatika",
-   "fit": "topic",
-   "ifp": "robot-pengantar"
-  },
-  {
-   "title": "Code and Feed!",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "robot-pengantar",
-   "mode": "tool"
-  },
-  {
-   "title": "ICT Learn",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "perangkat-keras",
-   "mode": "cards"
-  },
-  {
-   "title": "Internet-Connected Devices",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "internet-benda",
-   "mode": "cards"
-  },
-  {
-   "title": "Working With Text",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "pengolah-dokumen",
-   "mode": "cards"
-  },
-  {
-   "title": "Algorithm: Steps That Solve a Problem!",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "berpikir-komputasional",
-   "mode": "order"
-  },
-  {
-   "title": "Binary Place Values",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "bilangan-biner",
-   "mode": "lab"
-  },
-  {
-   "title": "Abstraction: Focus on What Matters!",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "berpikir-komputasional",
-   "mode": "sort"
-  },
-  {
-   "title": "ICT Quiz: Personalizing Desktop and Working With Text",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "pengolah-dokumen",
-   "mode": "quiz"
-  },
-  {
-   "title": "Python Basics",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "python-dasar",
-   "mode": "cards"
-  },
-  {
-   "title": "Pattern Recognition: Spot It, Predict It!",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "berpikir-komputasional",
-   "mode": "sort"
-  },
-  {
-   "title": "Learning Loops",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "robot-pengantar",
-   "mode": "tool"
-  },
-  {
-   "title": "ICT Quiz",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "perangkat-keras",
-   "mode": "quiz"
-  },
-  {
-   "title": "ICT",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "perangkat-keras",
-   "mode": "cards"
-  },
-  {
-   "title": "Programming Environments",
-   "subject": "Informatika",
-   "fit": "topic",
-   "ifp": "python-dasar"
-  },
-  {
-   "title": "Programming Environments Quiz",
-   "subject": "Informatika",
-   "fit": "topic",
-   "ifp": "python-dasar"
-  },
-  {
-   "title": "Storage Devices",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "perangkat-keras",
-   "mode": "sort"
-  },
-  {
-   "title": "Byte and Bit Quiz",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "satuan-data",
-   "mode": "quiz"
-  },
-  {
-   "title": "Python Mastery Check",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "python-dasar",
-   "mode": "quiz"
-  },
-  {
-   "title": "Internet-Connected Devices Quiz",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "internet-benda",
-   "mode": "quiz"
-  },
-  {
-   "title": "Decomposition: Break It Down to Solve It!",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "berpikir-komputasional",
-   "mode": "sort"
-  },
-  {
-   "title": "Computer Basics Quiz",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "berkas-awan",
-   "mode": "quiz"
-  },
-  {
-   "title": "Binary Place Values Quiz",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "bilangan-biner",
-   "mode": "quiz"
-  },
-  {
-   "title": "Pattern Lab: Which One Comes Next?",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "pola-bilangan",
-   "mode": "quiz"
-  },
-  {
-   "title": "ICT Fundamentals Diagnostic Quiz",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "perangkat-keras",
-   "mode": "quiz"
-  },
-  {
-   "title": "Computational Thinking Quiz: Everyday Edition",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "berpikir-komputasional",
-   "mode": "quiz"
-  },
-  {
-   "title": "Inside the Machine: Operating Systems and Utility Software",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "perangkat-lunak",
-   "mode": "sort"
-  },
-  {
-   "title": "Debug Quest",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "robot-pengantar",
-   "mode": "tool"
-  },
-  {
-   "title": "Loop Adventure",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "robot-pengantar",
-   "mode": "tool"
-  },
-  {
-   "title": "Data Detective Academy",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "satuan-data",
-   "mode": "cards"
-  },
-  {
-   "title": "Address of Digital Data",
-   "subject": "Informatika",
-   "fit": "topic",
-   "ifp": "satuan-data"
-  },
-  {
-   "title": "Python Lab: Operators, Conditionals, Loops, Functions",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "python-dasar",
-   "mode": "quiz"
-  },
-  {
-   "title": "Computational Thinking Quest: Kuis HOTS",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "berpikir-komputasional",
-   "mode": "ladder"
-  },
-  {
-   "title": "Data Representation",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "satuan-data",
-   "mode": "cards"
-  },
-  {
-   "title": "Network World",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "jaringan-internet",
-   "mode": "cards"
-  },
-  {
-   "title": "Software Engineering Explorer",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "rekayasa-perangkat-lunak",
-   "mode": "order"
-  },
-  {
-   "title": "Maze Adventure: Step-by-Step Coding",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "robot-pengantar",
-   "mode": "tool"
-  },
-  {
-   "title": "Maze Game: Learning Pattern Recognition",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "robot-pengantar",
-   "mode": "tool"
-  },
-  {
-   "title": "Computer Systems Evaluation",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "satuan-data",
-   "mode": "quiz"
-  },
-  {
-   "title": "Let's Learn About Audio Files!",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "media-digital",
-   "mode": "cards"
-  },
-  {
-   "title": "Data Detectives: Keep Your Data Safe",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "keamanan-digital",
-   "mode": "sort"
-  },
-  {
-   "title": "Abstraction: See What Matters",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "berpikir-komputasional",
-   "mode": "sort"
-  },
-  {
-   "title": "Digital Skills and Technology Quiz Primary 5",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "keamanan-digital",
-   "mode": "quiz"
-  },
-  {
-   "title": "Code Hero: Learn Coding with a Robot",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "robot-pengantar",
-   "mode": "tool"
-  },
-  {
-   "title": "Superhero Tourism Poster: Photo Editing",
-   "subject": "Informatika",
-   "fit": "topic",
-   "ifp": "pengolah-dokumen"
-  },
-  {
-   "title": "Introduction to the Internet of Things",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "internet-benda",
-   "mode": "cards"
-  },
-  {
-   "title": "Design A Webpage",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "situs-web",
-   "mode": "cards"
-  },
-  {
-   "title": "Picture Magic: Learn Image Editing",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "pengolah-dokumen",
-   "mode": "sort"
-  },
-  {
-   "title": "Coding Quiz: Commands, Loops, Functions, Debugging",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "mesin-algoritma",
-   "mode": "quiz"
-  },
-  {
-   "title": "Python: Lists",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "python-dasar",
-   "mode": "quiz"
-  },
-  {
-   "title": "Python Programming for Beginners",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "python-dasar",
-   "mode": "cards"
-  },
-  {
-   "title": "OS Explorer",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "perangkat-lunak",
-   "mode": "cards"
-  },
-  {
-   "title": "Introduction to Databases",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "basis-data",
-   "mode": "cards"
-  },
-  {
-   "title": "Operating Systems Explained",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "perangkat-lunak",
-   "mode": "cards"
-  },
-  {
-   "title": "Code Quest: Bug Hunters",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "mesin-algoritma",
-   "mode": "quiz"
-  },
-  {
-   "title": "Let's Learn About Videos!",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "media-digital",
-   "mode": "cards"
-  },
-  {
-   "title": "File Management Basics",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "berkas-awan",
-   "mode": "sort"
-  },
-  {
-   "title": "Chat Safe!",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "keamanan-digital",
-   "mode": "quiz"
-  },
-  {
-   "title": "IoT Plan and Reflection",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "internet-benda",
-   "mode": "order"
-  },
-  {
-   "title": "Being Safe Online: Stop Cyberbullying",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "keamanan-digital",
-   "mode": "quiz"
-  },
-  {
-   "title": "Python Simple UI Application Development Guide",
-   "subject": "Informatika",
-   "fit": "topic",
-   "ifp": "python-dasar"
-  },
-  {
-   "title": "P4 End-of-Term Test: Digital Presentation and Multimedia",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "pengolah-dokumen",
-   "mode": "quiz"
-  },
-  {
-   "title": "Safe Online Heroes: Privacy Settings",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "keamanan-digital",
-   "mode": "sort"
-  },
-  {
-   "title": "P3 End-of-Term Test: Introduction to Ms. Excel",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "lembar-kerja",
-   "mode": "quiz"
-  },
-  {
-   "title": "End-of-Term Test: Ms. Excel and Webpage Design",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "lembar-kerja",
-   "mode": "quiz"
-  },
-  {
-   "title": "End-of-Term Test: Computer Hardware and Operating Systems",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "perangkat-keras",
-   "mode": "quiz"
-  },
-  {
-   "title": "End-of-Term Test: Database Concepts and SQL Basics",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "basis-data",
-   "mode": "quiz"
-  },
-  {
-   "title": "End-of-Term Test: MS Word and Being Safe Online",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "pengolah-dokumen",
-   "mode": "quiz"
-  },
-  {
-   "title": "KKA Learning Lab 3D",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "kecerdasan-artifisial",
-   "mode": "cards"
-  },
-  {
-   "title": "Arduino Uno",
-   "subject": "Informatika",
-   "fit": "same",
-   "ifp": "internet-benda",
-   "mode": "cards"
-  }
- ]
+  "site": "Goodedia",
+  "url": "https://ifp.goodedia.com/index.php",
+  "checked": "2026-12-26",
+  "items": [
+    {
+      "title": "Word Search Puzzle: Everyday Life",
+      "subject": "Bahasa Inggris",
+      "fit": "same",
+      "ifp": "school-words",
+      "mode": "wordsearch"
+    },
+    {
+      "title": "Animals and Fruits",
+      "subject": "Bahasa Inggris",
+      "fit": "same",
+      "ifp": "kosakata-hewan",
+      "mode": "sort"
+    },
+    {
+      "title": "Spelling (Ejaan Bahasa Inggris Dasar)",
+      "subject": "Bahasa Inggris",
+      "fit": "same",
+      "ifp": "alphabet-spelling",
+      "mode": "quiz"
+    },
+    {
+      "title": "Days and Months",
+      "subject": "Bahasa Inggris",
+      "fit": "same",
+      "ifp": "days-months",
+      "mode": "order"
+    },
+    {
+      "title": "Mengenal Warna dan Bentuk (Colors and Shapes)",
+      "subject": "Bahasa Inggris",
+      "fit": "same",
+      "ifp": "colours-numbers",
+      "mode": "sort"
+    },
+    {
+      "title": "Preposition Explorer",
+      "subject": "Bahasa Inggris",
+      "fit": "same",
+      "ifp": "prepositions",
+      "mode": "quiz"
+    },
+    {
+      "title": "Sentence Structure: Subject, Verb, Object",
+      "subject": "Bahasa Inggris",
+      "fit": "same",
+      "ifp": "sentence-builder",
+      "mode": "sort"
+    },
+    {
+      "title": "Word Builder: My School Day",
+      "subject": "Bahasa Inggris",
+      "fit": "same",
+      "ifp": "school-words",
+      "mode": "unscramble"
+    },
+    {
+      "title": "Describing People and Things",
+      "subject": "Bahasa Inggris",
+      "fit": "same",
+      "ifp": "describing-people",
+      "mode": "match"
+    },
+    {
+      "title": "Prosedure Text",
+      "subject": "Bahasa Inggris",
+      "fit": "same",
+      "ifp": "procedure-text",
+      "mode": "order"
+    },
+    {
+      "title": "Procedure Text",
+      "subject": "Bahasa Inggris",
+      "fit": "same",
+      "ifp": "procedure-text",
+      "mode": "order"
+    },
+    {
+      "title": "Belajar Pecahan Yuk!",
+      "subject": "Matematika",
+      "fit": "same",
+      "ifp": "pecahan-martabak",
+      "mode": "lab"
+    },
+    {
+      "title": "Mengenal Bangun Datar",
+      "subject": "Matematika",
+      "fit": "same",
+      "ifp": "bangun-datar",
+      "mode": "cards"
+    },
+    {
+      "title": "Tarik tambang matematika fundamentals",
+      "subject": "Matematika",
+      "fit": "same",
+      "ifp": "tambah-kurang-20",
+      "mode": "tug"
+    },
+    {
+      "title": "Berhitung 1 sampai 10 dasar",
+      "subject": "Matematika",
+      "fit": "same",
+      "ifp": "membilang-sampai-10",
+      "mode": "quiz"
+    },
+    {
+      "title": "Petualangan Sudut",
+      "subject": "Matematika",
+      "fit": "same",
+      "ifp": "besar-sudut",
+      "mode": "lab"
+    },
+    {
+      "title": "Algebraic Cypher Block",
+      "subject": "Matematika",
+      "fit": "same",
+      "ifp": "sederhanakan-aljabar",
+      "mode": "quiz"
+    },
+    {
+      "title": "Geometri Interaktif 2D dan 3D",
+      "subject": "Matematika",
+      "fit": "same",
+      "ifp": "bangun-ruang",
+      "mode": "cards"
+    },
+    {
+      "title": "Belajar Persentase Itu Asyik!",
+      "subject": "Matematika",
+      "fit": "same",
+      "ifp": "persen",
+      "mode": "lab"
+    },
+    {
+      "title": "Belajar Desimal Itu Seru!",
+      "subject": "Matematika",
+      "fit": "same",
+      "ifp": "pecahan-desimal",
+      "mode": "quiz"
+    },
+    {
+      "title": "Belajar Membaca Jam",
+      "subject": "Matematika",
+      "fit": "same",
+      "ifp": "membaca-jam",
+      "mode": "tool"
+    },
+    {
+      "title": "Matematika Keuangan",
+      "subject": "Matematika",
+      "fit": "same",
+      "ifp": "bunga-tabungan",
+      "mode": "quiz"
+    },
+    {
+      "title": "Trigonometri Dasar",
+      "subject": "Matematika",
+      "fit": "same",
+      "ifp": "trigonometri-pengayaan",
+      "mode": "lab"
+    },
+    {
+      "title": "Sistem Pernapasan",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "sistem-pernapasan",
+      "mode": "cards"
+    },
+    {
+      "title": "Sistem Pencernaan",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "sistem-pencernaan",
+      "mode": "cards"
+    },
+    {
+      "title": "Puzzle Organ Tubuh Manusia",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "organ-tubuh",
+      "mode": "match"
+    },
+    {
+      "title": "Bagian Tubuh dan Panca Indera",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "panca-indra",
+      "mode": "cards"
+    },
+    {
+      "title": "Pewarisan Sifat (Genetika)",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "pewarisan-sifat",
+      "mode": "cards"
+    },
+    {
+      "title": "Pencemaran Lingkungan",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "pencemaran",
+      "mode": "cards"
+    },
+    {
+      "title": "Cahaya dan Alat Optik",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "cahaya-cermin",
+      "mode": "cards"
+    },
+    {
+      "title": "Sistem Peredaran Darah",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "peredaran-darah",
+      "mode": "cards"
+    },
+    {
+      "title": "Tekanan Zat",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "tekanan-zat",
+      "mode": "lab"
+    },
+    {
+      "title": "Klasifikasi Makhluk Hidup",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "klasifikasi-makhluk",
+      "mode": "cards"
+    },
+    {
+      "title": "Zat dan Perubahannya",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "wujud-zat",
+      "mode": "cards"
+    },
+    {
+      "title": "Kalor dan Perpindahannya",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "kalor",
+      "mode": "cards"
+    },
+    {
+      "title": "Energi dan Sumber Energi",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "energi",
+      "mode": "cards"
+    },
+    {
+      "title": "Pengukuran dan Besaran",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "besaran-satuan",
+      "mode": "cards"
+    },
+    {
+      "title": "Ekosistem dan Interaksi",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "interaksi-makhluk",
+      "mode": "cards"
+    },
+    {
+      "title": "Bioteknologi",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "bioteknologi",
+      "mode": "cards"
+    },
+    {
+      "title": "Listrik Dinamis",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "listrik-dinamis",
+      "mode": "cards"
+    },
+    {
+      "title": "Listrik Statis",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "listrik-statis",
+      "mode": "cards"
+    },
+    {
+      "title": "Getaran, Gelombang, dan Bunyi",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "bunyi",
+      "mode": "cards"
+    },
+    {
+      "title": "Kemagnetan dan Induksi Elektromagnetik",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "kemagnetan",
+      "mode": "cards"
+    },
+    {
+      "title": "Barang Sesuai Cuaca",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "cuaca-barang",
+      "mode": "sort"
+    },
+    {
+      "title": "Pahlawan Pemilah Sampah",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "pilah-sampah",
+      "mode": "sort"
+    },
+    {
+      "title": "Pahlawan memilah sampah",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "pilah-sampah",
+      "mode": "sort"
+    },
+    {
+      "title": "Belajar Suhu: Termometer Interaktif",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "suhu-termometer",
+      "mode": "lab"
+    },
+    {
+      "title": "Gerak Parabola dalam Permainan Bola Basket",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "meriam-parabola",
+      "mode": "lab"
+    },
+    {
+      "title": "Geometri Molekul",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "molekul-pengayaan",
+      "mode": "cards"
+    },
+    {
+      "title": "Struktur dan Perkembangan pada Tumbuhan",
+      "subject": "IPA",
+      "fit": "same",
+      "ifp": "bagian-tumbuhan",
+      "mode": "cards"
+    },
+    {
+      "title": "Membaca Suku Kata Sederhana",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "same",
+      "ifp": "suku-kata",
+      "mode": "quiz"
+    },
+    {
+      "title": "Belajar Huruf Vokal (A, I, U, E, O)",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "same",
+      "ifp": "huruf-vokal",
+      "mode": "sort"
+    },
+    {
+      "title": "Susun kata kelas dasar",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "same",
+      "ifp": "susun-kata-benda",
+      "mode": "unscramble"
+    },
+    {
+      "title": "Huruf Konsonan K, L, M (Seri 2)",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "same",
+      "ifp": "huruf-konsonan",
+      "mode": "sort"
+    },
+    {
+      "title": "Huruf Konsonan B, D, G (Seri 1)",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "same",
+      "ifp": "huruf-konsonan",
+      "mode": "sort"
+    },
+    {
+      "title": "Huruf Konsonan S dan Kuis Gabungan (Seri 3)",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "same",
+      "ifp": "huruf-konsonan",
+      "mode": "sort"
+    },
+    {
+      "title": "Teks Deskripsi",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "same",
+      "ifp": "teks-deskripsi",
+      "mode": "sort"
+    },
+    {
+      "title": "Sinonim dan Antonim",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "same",
+      "ifp": "sinonim",
+      "mode": "match"
+    },
+    {
+      "title": "Huruf Kapital dan Tanda Baca",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "same",
+      "ifp": "huruf-kapital",
+      "mode": "quiz"
+    },
+    {
+      "title": "Majas",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "same",
+      "ifp": "majas",
+      "mode": "cards"
+    },
+    {
+      "title": "Musikalisasi Puisi",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "topic",
+      "ifp": "puisi-pantun"
+    },
+    {
+      "title": "Aksara Jawa Kelas X",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "topic",
+      "ifp": "aksara-nusantara"
+    },
+    {
+      "title": "pergi kemana",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "topic",
+      "ifp": "profesi"
+    },
+    {
+      "title": "sortir buah dan sayur",
+      "subject": "Bahasa Indonesia dan daerah",
+      "fit": "same",
+      "ifp": "tebak-buah",
+      "mode": "sort"
+    },
+    {
+      "title": "Shalat",
+      "subject": "PAI",
+      "fit": "same",
+      "ifp": "salat",
+      "mode": "cards"
+    },
+    {
+      "title": "Rukun Iman",
+      "subject": "PAI",
+      "fit": "same",
+      "ifp": "rukun-iman",
+      "mode": "order"
+    },
+    {
+      "title": "Mengenal Huruf Hijaiyah",
+      "subject": "PAI",
+      "fit": "same",
+      "ifp": "hijaiyah",
+      "mode": "cards"
+    },
+    {
+      "title": "Rukun Islam",
+      "subject": "PAI",
+      "fit": "same",
+      "ifp": "rukun-islam",
+      "mode": "cards"
+    },
+    {
+      "title": "Sirah Nabawi",
+      "subject": "PAI",
+      "fit": "same",
+      "ifp": "sirah-nabawi",
+      "mode": "cards"
+    },
+    {
+      "title": "Mengenal 25 Nabi dan Rasul",
+      "subject": "PAI",
+      "fit": "same",
+      "ifp": "nabi-rasul",
+      "mode": "cards"
+    },
+    {
+      "title": "Bersuci (Thaharah)",
+      "subject": "PAI",
+      "fit": "same",
+      "ifp": "bersuci",
+      "mode": "cards"
+    },
+    {
+      "title": "Do'a Harian Anak",
+      "subject": "PAI",
+      "fit": "same",
+      "ifp": "doa-harian",
+      "mode": "cards"
+    },
+    {
+      "title": "Memahami Zakat",
+      "subject": "PAI",
+      "fit": "same",
+      "ifp": "zakat",
+      "mode": "cards"
+    },
+    {
+      "title": "Memahami Puasa",
+      "subject": "PAI",
+      "fit": "same",
+      "ifp": "puasa",
+      "mode": "cards"
+    },
+    {
+      "title": "Sholat Jamak",
+      "subject": "PAI",
+      "fit": "same",
+      "ifp": "salat-jamak",
+      "mode": "quiz"
+    },
+    {
+      "title": "Qur'an Learning Center: Sambung Ayat",
+      "subject": "PAI",
+      "fit": "none",
+      "why": "Butuh teks ayat dan peninjauan ahli Al-Qur'an sebelum ditampilkan."
+    },
+    {
+      "title": "Letak Geografis Indonesia",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "letak-indonesia",
+      "mode": "quiz"
+    },
+    {
+      "title": "Petualangan Peta dan Arah",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "peta-arah",
+      "mode": "cards"
+    },
+    {
+      "title": "Aturan di Rumah dan di Sekolah",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "aturan-norma",
+      "mode": "sort"
+    },
+    {
+      "title": "Kegiatan Ekonomi",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "kegiatan-ekonomi",
+      "mode": "sort"
+    },
+    {
+      "title": "Sejarah Kolonialisme di Indonesia",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "jalur-rempah",
+      "mode": "cards"
+    },
+    {
+      "title": "Keberagaman Budaya Indonesia",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "budaya-daerah",
+      "mode": "cards"
+    },
+    {
+      "title": "Undang-Undang Dasar 1945",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "uud-1945",
+      "mode": "cards"
+    },
+    {
+      "title": "Pancasila sebagai Dasar Negara",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "sila-pancasila",
+      "mode": "cards"
+    },
+    {
+      "title": "Negara Kesatuan Republik Indonesia",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "nkri",
+      "mode": "quiz"
+    },
+    {
+      "title": "Bhinneka Tunggal Ika",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "hari-besar-toleransi",
+      "mode": "quiz"
+    },
+    {
+      "title": "Pentingnya Harmony dalam keberagaman",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "hari-besar-toleransi",
+      "mode": "quiz"
+    },
+    {
+      "title": "Indeks Harga dan Inflasi Kelas 11",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "inflasi-pengayaan",
+      "mode": "cards"
+    },
+    {
+      "title": "Negara Maju dan Negara Berkembang",
+      "subject": "IPS dan Pancasila",
+      "fit": "topic",
+      "ifp": "perdagangan-dunia"
+    },
+    {
+      "title": "Kerajaan Hindu Budha di Nusantara",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "kerajaan-nusantara",
+      "mode": "cards"
+    },
+    {
+      "title": "Konflik Sosial",
+      "subject": "IPS dan Pancasila",
+      "fit": "same",
+      "ifp": "interaksi-sosial",
+      "mode": "cards"
+    },
+    {
+      "title": "Menentukan Pilihan Karier dan Pendidikan Lanjutan",
+      "subject": "Bimbingan dan seni",
+      "fit": "same",
+      "ifp": "karier",
+      "mode": "sort"
+    },
+    {
+      "title": "Ruang Jeda: Layanan Bimbingan dan Konseling SMA",
+      "subject": "Bimbingan dan seni",
+      "fit": "topic",
+      "ifp": "karier"
+    },
+    {
+      "title": "Seni Rupa Murni dan Desain Kelas X",
+      "subject": "Bimbingan dan seni",
+      "fit": "same",
+      "ifp": "unsur-rupa",
+      "mode": "cards"
+    },
+    {
+      "title": "Hardware Komputer",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "perangkat-keras",
+      "mode": "cards"
+    },
+    {
+      "title": "Computational Thinking",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "berpikir-komputasional",
+      "mode": "cards"
+    },
+    {
+      "title": "Flowchart: Pengertian, Simbol, dan Cara Membuat",
+      "subject": "Informatika",
+      "fit": "topic",
+      "ifp": "mesin-algoritma"
+    },
+    {
+      "title": "Spreadsheet (Pengolah Angka)",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "lembar-kerja",
+      "mode": "cards"
+    },
+    {
+      "title": "Software Komputer",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "perangkat-lunak",
+      "mode": "cards"
+    },
+    {
+      "title": "Pengelolaan File dan Cloud",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "berkas-awan",
+      "mode": "cards"
+    },
+    {
+      "title": "Sistem Operasi Dasar",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "perangkat-lunak",
+      "mode": "cards"
+    },
+    {
+      "title": "Internet of Things (IoT)",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "internet-benda",
+      "mode": "cards"
+    },
+    {
+      "title": "Internet dan Jaringan Dasar",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "jaringan-internet",
+      "mode": "cards"
+    },
+    {
+      "title": "Understanding Computer Input Devices",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "perangkat-keras",
+      "mode": "sort"
+    },
+    {
+      "title": "Coding Intro For Primary",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "robot-pengantar",
+      "mode": "tool"
+    },
+    {
+      "title": "Pengolahan Data",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "lembar-kerja",
+      "mode": "quiz"
+    },
+    {
+      "title": "Analisis dan Visualisasi Data",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "data-diagram",
+      "mode": "cards"
+    },
+    {
+      "title": "Basis Data",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "basis-data",
+      "mode": "cards"
+    },
+    {
+      "title": "Query dan Pengolahan Data",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "basis-data",
+      "mode": "quiz"
+    },
+    {
+      "title": "Computational Thinking: Think Like a Problem Solver!",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "berpikir-komputasional",
+      "mode": "sort"
+    },
+    {
+      "title": "Code Explorers: Belajar Komputer dan Coding Dasar",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "robot-pengantar",
+      "mode": "tool"
+    },
+    {
+      "title": "Keamanan Digital",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "keamanan-digital",
+      "mode": "cards"
+    },
+    {
+      "title": "Code Quest: Petualangan Belajar Coding",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "robot-pengantar",
+      "mode": "tool"
+    },
+    {
+      "title": "Coding With Color",
+      "subject": "Informatika",
+      "fit": "topic",
+      "ifp": "robot-pengantar"
+    },
+    {
+      "title": "Code and Feed!",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "robot-pengantar",
+      "mode": "tool"
+    },
+    {
+      "title": "ICT Learn",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "perangkat-keras",
+      "mode": "cards"
+    },
+    {
+      "title": "Internet-Connected Devices",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "internet-benda",
+      "mode": "cards"
+    },
+    {
+      "title": "Working With Text",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "pengolah-dokumen",
+      "mode": "cards"
+    },
+    {
+      "title": "Algorithm: Steps That Solve a Problem!",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "berpikir-komputasional",
+      "mode": "order"
+    },
+    {
+      "title": "Binary Place Values",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "bilangan-biner",
+      "mode": "lab"
+    },
+    {
+      "title": "Abstraction: Focus on What Matters!",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "berpikir-komputasional",
+      "mode": "sort"
+    },
+    {
+      "title": "ICT Quiz: Personalizing Desktop and Working With Text",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "pengolah-dokumen",
+      "mode": "quiz"
+    },
+    {
+      "title": "Python Basics",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "python-dasar",
+      "mode": "cards"
+    },
+    {
+      "title": "Pattern Recognition: Spot It, Predict It!",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "berpikir-komputasional",
+      "mode": "sort"
+    },
+    {
+      "title": "Learning Loops",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "robot-pengantar",
+      "mode": "tool"
+    },
+    {
+      "title": "ICT Quiz",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "perangkat-keras",
+      "mode": "quiz"
+    },
+    {
+      "title": "ICT",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "perangkat-keras",
+      "mode": "cards"
+    },
+    {
+      "title": "Programming Environments",
+      "subject": "Informatika",
+      "fit": "topic",
+      "ifp": "python-dasar"
+    },
+    {
+      "title": "Programming Environments Quiz",
+      "subject": "Informatika",
+      "fit": "topic",
+      "ifp": "python-dasar"
+    },
+    {
+      "title": "Storage Devices",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "perangkat-keras",
+      "mode": "sort"
+    },
+    {
+      "title": "Byte and Bit Quiz",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "satuan-data",
+      "mode": "quiz"
+    },
+    {
+      "title": "Python Mastery Check",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "python-dasar",
+      "mode": "quiz"
+    },
+    {
+      "title": "Internet-Connected Devices Quiz",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "internet-benda",
+      "mode": "quiz"
+    },
+    {
+      "title": "Decomposition: Break It Down to Solve It!",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "berpikir-komputasional",
+      "mode": "sort"
+    },
+    {
+      "title": "Computer Basics Quiz",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "berkas-awan",
+      "mode": "quiz"
+    },
+    {
+      "title": "Binary Place Values Quiz",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "bilangan-biner",
+      "mode": "quiz"
+    },
+    {
+      "title": "Pattern Lab: Which One Comes Next?",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "pola-bilangan",
+      "mode": "quiz"
+    },
+    {
+      "title": "ICT Fundamentals Diagnostic Quiz",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "perangkat-keras",
+      "mode": "quiz"
+    },
+    {
+      "title": "Computational Thinking Quiz: Everyday Edition",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "berpikir-komputasional",
+      "mode": "quiz"
+    },
+    {
+      "title": "Inside the Machine: Operating Systems and Utility Software",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "perangkat-lunak",
+      "mode": "sort"
+    },
+    {
+      "title": "Debug Quest",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "robot-pengantar",
+      "mode": "tool"
+    },
+    {
+      "title": "Loop Adventure",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "robot-pengantar",
+      "mode": "tool"
+    },
+    {
+      "title": "Data Detective Academy",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "satuan-data",
+      "mode": "cards"
+    },
+    {
+      "title": "Address of Digital Data",
+      "subject": "Informatika",
+      "fit": "topic",
+      "ifp": "satuan-data"
+    },
+    {
+      "title": "Python Lab: Operators, Conditionals, Loops, Functions",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "python-dasar",
+      "mode": "quiz"
+    },
+    {
+      "title": "Computational Thinking Quest: Kuis HOTS",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "berpikir-komputasional",
+      "mode": "ladder"
+    },
+    {
+      "title": "Data Representation",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "satuan-data",
+      "mode": "cards"
+    },
+    {
+      "title": "Network World",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "jaringan-internet",
+      "mode": "cards"
+    },
+    {
+      "title": "Software Engineering Explorer",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "rekayasa-perangkat-lunak",
+      "mode": "order"
+    },
+    {
+      "title": "Maze Adventure: Step-by-Step Coding",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "robot-pengantar",
+      "mode": "tool"
+    },
+    {
+      "title": "Maze Game: Learning Pattern Recognition",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "robot-pengantar",
+      "mode": "tool"
+    },
+    {
+      "title": "Computer Systems Evaluation",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "satuan-data",
+      "mode": "quiz"
+    },
+    {
+      "title": "Let's Learn About Audio Files!",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "media-digital",
+      "mode": "cards"
+    },
+    {
+      "title": "Data Detectives: Keep Your Data Safe",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "keamanan-digital",
+      "mode": "sort"
+    },
+    {
+      "title": "Abstraction: See What Matters",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "berpikir-komputasional",
+      "mode": "sort"
+    },
+    {
+      "title": "Digital Skills and Technology Quiz Primary 5",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "keamanan-digital",
+      "mode": "quiz"
+    },
+    {
+      "title": "Code Hero: Learn Coding with a Robot",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "robot-pengantar",
+      "mode": "tool"
+    },
+    {
+      "title": "Superhero Tourism Poster: Photo Editing",
+      "subject": "Informatika",
+      "fit": "topic",
+      "ifp": "pengolah-dokumen"
+    },
+    {
+      "title": "Introduction to the Internet of Things",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "internet-benda",
+      "mode": "cards"
+    },
+    {
+      "title": "Design A Webpage",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "situs-web",
+      "mode": "cards"
+    },
+    {
+      "title": "Picture Magic: Learn Image Editing",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "pengolah-dokumen",
+      "mode": "sort"
+    },
+    {
+      "title": "Coding Quiz: Commands, Loops, Functions, Debugging",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "mesin-algoritma",
+      "mode": "quiz"
+    },
+    {
+      "title": "Python: Lists",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "python-dasar",
+      "mode": "quiz"
+    },
+    {
+      "title": "Python Programming for Beginners",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "python-dasar",
+      "mode": "cards"
+    },
+    {
+      "title": "OS Explorer",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "perangkat-lunak",
+      "mode": "cards"
+    },
+    {
+      "title": "Introduction to Databases",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "basis-data",
+      "mode": "cards"
+    },
+    {
+      "title": "Operating Systems Explained",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "perangkat-lunak",
+      "mode": "cards"
+    },
+    {
+      "title": "Code Quest: Bug Hunters",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "mesin-algoritma",
+      "mode": "quiz"
+    },
+    {
+      "title": "Let's Learn About Videos!",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "media-digital",
+      "mode": "cards"
+    },
+    {
+      "title": "File Management Basics",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "berkas-awan",
+      "mode": "sort"
+    },
+    {
+      "title": "Chat Safe!",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "keamanan-digital",
+      "mode": "quiz"
+    },
+    {
+      "title": "IoT Plan and Reflection",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "internet-benda",
+      "mode": "order"
+    },
+    {
+      "title": "Being Safe Online: Stop Cyberbullying",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "keamanan-digital",
+      "mode": "quiz"
+    },
+    {
+      "title": "Python Simple UI Application Development Guide",
+      "subject": "Informatika",
+      "fit": "topic",
+      "ifp": "python-dasar"
+    },
+    {
+      "title": "P4 End-of-Term Test: Digital Presentation and Multimedia",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "pengolah-dokumen",
+      "mode": "quiz"
+    },
+    {
+      "title": "Safe Online Heroes: Privacy Settings",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "keamanan-digital",
+      "mode": "sort"
+    },
+    {
+      "title": "P3 End-of-Term Test: Introduction to Ms. Excel",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "lembar-kerja",
+      "mode": "quiz"
+    },
+    {
+      "title": "End-of-Term Test: Ms. Excel and Webpage Design",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "lembar-kerja",
+      "mode": "quiz"
+    },
+    {
+      "title": "End-of-Term Test: Computer Hardware and Operating Systems",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "perangkat-keras",
+      "mode": "quiz"
+    },
+    {
+      "title": "End-of-Term Test: Database Concepts and SQL Basics",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "basis-data",
+      "mode": "quiz"
+    },
+    {
+      "title": "End-of-Term Test: MS Word and Being Safe Online",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "pengolah-dokumen",
+      "mode": "quiz"
+    },
+    {
+      "title": "KKA Learning Lab 3D",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "kecerdasan-artifisial",
+      "mode": "cards"
+    },
+    {
+      "title": "Arduino Uno",
+      "subject": "Informatika",
+      "fit": "same",
+      "ifp": "internet-benda",
+      "mode": "cards"
+    }
+  ]
 }

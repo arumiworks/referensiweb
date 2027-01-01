@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 2,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "An old market balance with two pans in perfect balance. In the left pan one closed cloth bag and two small cubes, in the right pan five small cubes.",
-  "show": [
-    "The beam is level",
-    "One bag and two cubes at the left, five cubes at the right"
-  ],
-  "avoid": [
-    "A digital scale",
-    "Letters such as x"
-  ],
+  "show": ["The beam is level", "One bag and two cubes at the left, five cubes at the right"],
+  "avoid": ["A digital scale", "Letters such as x"],
   "alt": "Timbangan dua lengan yang seimbang"
 }

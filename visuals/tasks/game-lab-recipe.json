@@ -3,17 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "Two bowls: a small one with one egg and one spoon of flour, a big one with three eggs and three spoons of flour. A wooden spoon lies between them.",
-  "show": [
-    "One egg and one spoon, three eggs and three spoons"
-  ],
-  "avoid": [
-    "A cook",
-    "Packaging"
-  ],
+  "show": ["One egg and one spoon, three eggs and three spoons"],
+  "avoid": ["A cook", "Packaging"],
   "alt": "Takaran kecil dan takaran tiga kali lipat"
 }

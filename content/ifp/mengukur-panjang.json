@@ -4,12 +4,8 @@
   "title": "Mengukur panjang benda",
   "summary": "Bandingkan panjang benda, perkirakan, lalu ukur dengan klip, kubus, atau jengkal.",
   "subject": "matematika",
-  "grades": [
-    1
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K1-07"
-  ],
+  "grades": [1],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K1-07"],
   "terms": [
     {
       "term": "satu jengkal",
@@ -31,88 +27,43 @@
   "questions": [
     {
       "q": "Bagaimana menyusun klip untuk mengukur pensil?",
-      "options": [
-        "rapat dan lurus, tanpa celah",
-        "berjauhan",
-        "bertumpuk"
-      ]
+      "options": ["rapat dan lurus, tanpa celah", "berjauhan", "bertumpuk"]
     },
     {
       "q": "Bagaimana membandingkan panjang dua pensil?",
-      "options": [
-        "sejajarkan salah satu ujungnya",
-        "lihat warnanya",
-        "timbang keduanya"
-      ]
+      "options": ["sejajarkan salah satu ujungnya", "lihat warnanya", "timbang keduanya"]
     },
     {
       "q": "Meja yang sama diukur dengan jengkal. Dewi 8 jengkal, Ayah 5 jengkal. Mengapa berbeda?",
-      "options": [
-        "jengkal Ayah lebih panjang",
-        "mejanya memendek",
-        "jengkal Dewi lebih panjang"
-      ]
+      "options": ["jengkal Ayah lebih panjang", "mejanya memendek", "jengkal Dewi lebih panjang"]
     },
     {
       "q": "Kita mau mengukur panjang halaman sekolah. Satuan yang paling mudah dipakai",
-      "options": [
-        "langkah",
-        "klip",
-        "kubus kecil"
-      ]
+      "options": ["langkah", "klip", "kubus kecil"]
     },
     {
       "q": "Pensil Made 6 klip. Pensil Butet 4 klip. Klipnya sama besar. Pensil Made lebih panjang berapa klip?",
-      "options": [
-        "2 klip",
-        "10 klip",
-        "1 klip"
-      ]
+      "options": ["2 klip", "10 klip", "1 klip"]
     }
   ],
   "groups": [
     {
       "name": "Lebih pendek dari satu jengkal",
-      "items": [
-        "semut",
-        "kancing baju",
-        "klip kertas",
-        "biji jagung",
-        "kacang tanah",
-        "kuku jari"
-      ]
+      "items": ["semut", "kancing baju", "klip kertas", "biji jagung", "kacang tanah", "kuku jari"]
     },
     {
       "name": "Lebih panjang dari satu jengkal",
-      "items": [
-        "papan tulis",
-        "perahu",
-        "pohon kelapa",
-        "pintu kelas",
-        "tiang bendera",
-        "bus"
-      ]
+      "items": ["papan tulis", "perahu", "pohon kelapa", "pintu kelas", "tiang bendera", "bus"]
     }
   ],
   "sequences": [
     {
       "title": "Urutkan dari yang paling pendek",
-      "steps": [
-        "butir beras",
-        "sendok makan",
-        "tikar",
-        "kereta api"
-      ]
+      "steps": ["butir beras", "sendok makan", "tikar", "kereta api"]
     },
     {
       "title": "Urutkan dari yang paling panjang",
-      "steps": [
-        "jembatan",
-        "bus",
-        "sapu",
-        "sikat gigi",
-        "kancing baju"
-      ]
+      "steps": ["jembatan", "bus", "sapu", "sikat gigi", "kancing baju"]
     },
     {
       "title": "Mengukur buku dengan klip",

@@ -4,11 +4,7 @@
   "title": "Jenis dan struktur teks",
   "summary": "Pasangkan teks dengan tujuannya dan susun bagiannya.",
   "subject": "bahasa-indonesia",
-  "grades": [
-    7,
-    8,
-    9
-  ],
+  "grades": [7, 8, 9],
   "topics": [
     "SIGRAK-SMP-2026-R1-BIN-K7-01",
     "SIGRAK-SMP-2026-R1-BIN-K7-03",
@@ -54,39 +50,21 @@
   "sequences": [
     {
       "title": "Struktur teks deskripsi",
-      "steps": [
-        "identifikasi",
-        "deskripsi bagian",
-        "simpulan atau kesan"
-      ]
+      "steps": ["identifikasi", "deskripsi bagian", "simpulan atau kesan"]
     },
     {
       "title": "Struktur teks prosedur",
-      "steps": [
-        "tujuan",
-        "alat dan bahan",
-        "langkah-langkah",
-        "penutup"
-      ]
+      "steps": ["tujuan", "alat dan bahan", "langkah-langkah", "penutup"]
     },
     {
       "title": "Struktur teks eksplanasi",
-      "steps": [
-        "pernyataan umum",
-        "urutan sebab akibat",
-        "simpulan"
-      ]
+      "steps": ["pernyataan umum", "urutan sebab akibat", "simpulan"]
     }
   ],
   "questions": [
     {
       "q": "Unsur berita yang menjawab \"di mana\"",
-      "options": [
-        "tempat",
-        "waktu",
-        "alasan",
-        "pelaku"
-      ]
+      "options": ["tempat", "waktu", "alasan", "pelaku"]
     }
   ],
   "status": "draft"

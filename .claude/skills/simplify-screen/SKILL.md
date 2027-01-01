@@ -1,4 +1,5 @@
 ---
+
 name: simplify-screen
 description: Build, change or review a page of the site so that it stays plain. Use with DESIGN.md.
 ---

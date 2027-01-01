@@ -1,790 +1,677 @@
 {
- "code": "BAR",
- "name": "Bahasa Arab",
- "kind": "wajib",
- "levels": [
-  "mi"
- ],
- "topics": [
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K1-01",
-   "subject": "BAR",
-   "grade": 1,
-   "semester": 1,
-   "title": "Salam dan Perkenalan",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang perkenalan.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang perkenalan dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang perkenalan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K1-02",
-   "subject": "BAR",
-   "grade": 1,
-   "semester": 1,
-   "title": "Keluargaku",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang keluarga.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang keluarga dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang keluarga."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K1-03",
-   "subject": "BAR",
-   "grade": 1,
-   "semester": 1,
-   "title": "Rumahku",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang rumah.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang rumah dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K1-04",
-   "subject": "BAR",
-   "grade": 1,
-   "semester": 1,
-   "title": "Madrasahku",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang madrasah.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang madrasah dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K1-05",
-   "subject": "BAR",
-   "grade": 1,
-   "semester": 2,
-   "title": "Teman Baruku",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang perkenalan dengan teman.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang perkenalan dengan teman dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang perkenalan dengan teman."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K1-06",
-   "subject": "BAR",
-   "grade": 1,
-   "semester": 2,
-   "title": "Anggota Keluarga Besar",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang keluarga besar.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang keluarga besar dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang keluarga besar."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K1-07",
-   "subject": "BAR",
-   "grade": 1,
-   "semester": 2,
-   "title": "Ruangan di Rumahku",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang ruangan di rumah.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang ruangan di rumah dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K1-08",
-   "subject": "BAR",
-   "grade": 1,
-   "semester": 2,
-   "title": "Kelasku",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang kelas.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang kelas dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K2-01",
-   "subject": "BAR",
-   "grade": 2,
-   "semester": 1,
-   "title": "Hobiku",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang hobi.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang hobi dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang hobi."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K2-02",
-   "subject": "BAR",
-   "grade": 2,
-   "semester": 1,
-   "title": "Nama-nama Buah",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang nama-nama buah.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang nama-nama buah dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang nama-nama buah."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K2-03",
-   "subject": "BAR",
-   "grade": 2,
-   "semester": 1,
-   "title": "Warna-warna",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang warna.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang warna dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K2-04",
-   "subject": "BAR",
-   "grade": 2,
-   "semester": 1,
-   "title": "Benda dan Warnanya",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang benda dan warnanya.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang benda dan warnanya dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K2-05",
-   "subject": "BAR",
-   "grade": 2,
-   "semester": 2,
-   "title": "Alat Transportasi",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang alat transportasi.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang alat transportasi dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang alat transportasi."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K2-06",
-   "subject": "BAR",
-   "grade": 2,
-   "semester": 2,
-   "title": "Kendaraan ke Madrasah",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang kendaraan ke madrasah.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang kendaraan ke madrasah dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang kendaraan ke madrasah."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K2-07",
-   "subject": "BAR",
-   "grade": 2,
-   "semester": 2,
-   "title": "Pemandangan Alam",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang pemandangan alam.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang pemandangan alam dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K2-08",
-   "subject": "BAR",
-   "grade": 2,
-   "semester": 2,
-   "title": "Keindahan Alam di Sekitarku",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang keindahan alam.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang keindahan alam dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K3-01",
-   "subject": "BAR",
-   "grade": 3,
-   "semester": 1,
-   "title": "Materi Pelajaran",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang materi pelajaran.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang materi pelajaran dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang materi pelajaran."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K3-02",
-   "subject": "BAR",
-   "grade": 3,
-   "semester": 1,
-   "title": "Nama-nama Binatang",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang nama-nama binatang.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang nama-nama binatang dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang nama-nama binatang."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K3-03",
-   "subject": "BAR",
-   "grade": 3,
-   "semester": 1,
-   "title": "Penyakit",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang penyakit.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang penyakit dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K3-04",
-   "subject": "BAR",
-   "grade": 3,
-   "semester": 1,
-   "title": "Olahraga",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang olahraga.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang olahraga dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K3-05",
-   "subject": "BAR",
-   "grade": 3,
-   "semester": 2,
-   "title": "Teman-temanku",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang teman.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang teman dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang teman."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K3-06",
-   "subject": "BAR",
-   "grade": 3,
-   "semester": 2,
-   "title": "Taman",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang taman.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang taman dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang taman."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K3-07",
-   "subject": "BAR",
-   "grade": 3,
-   "semester": 2,
-   "title": "Bermain di Taman",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang kegiatan di taman.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang kegiatan di taman dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K3-08",
-   "subject": "BAR",
-   "grade": 3,
-   "semester": 2,
-   "title": "Teman dan Kegiatanku",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang teman dan kegiatan.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang teman dan kegiatan dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K4-01",
-   "subject": "BAR",
-   "grade": 4,
-   "semester": 1,
-   "title": "Alamat",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang alamat.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang alamat dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang alamat."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K4-02",
-   "subject": "BAR",
-   "grade": 4,
-   "semester": 1,
-   "title": "Profesi",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang profesi.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang profesi dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang profesi."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K4-03",
-   "subject": "BAR",
-   "grade": 4,
-   "semester": 1,
-   "title": "Cita-citaku",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang cita-cita.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang cita-cita dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K4-04",
-   "subject": "BAR",
-   "grade": 4,
-   "semester": 1,
-   "title": "Di Rumah",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang keadaan rumah.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang keadaan rumah dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K4-05",
-   "subject": "BAR",
-   "grade": 4,
-   "semester": 2,
-   "title": "Anggota Keluarga dan Pekerjaannya",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang anggota keluarga dan pekerjaannya.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang anggota keluarga dan pekerjaannya dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang anggota keluarga dan pekerjaannya."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K4-06",
-   "subject": "BAR",
-   "grade": 4,
-   "semester": 2,
-   "title": "Cinta Indonesia",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang Indonesia.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang Indonesia dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang Indonesia."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K4-07",
-   "subject": "BAR",
-   "grade": 4,
-   "semester": 2,
-   "title": "Keluargaku Tercinta",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang keluarga.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang keluarga dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K4-08",
-   "subject": "BAR",
-   "grade": 4,
-   "semester": 2,
-   "title": "Indonesia Negeriku",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang tanah air.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang tanah air dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K5-01",
-   "subject": "BAR",
-   "grade": 5,
-   "semester": 1,
-   "title": "Anggota Tubuh",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang anggota tubuh.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang anggota tubuh dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang anggota tubuh."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K5-02",
-   "subject": "BAR",
-   "grade": 5,
-   "semester": 1,
-   "title": "Kebun Binatang",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang kebun binatang.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang kebun binatang dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang kebun binatang."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K5-03",
-   "subject": "BAR",
-   "grade": 5,
-   "semester": 1,
-   "title": "Panca Indra",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang panca indra.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang panca indra dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K5-04",
-   "subject": "BAR",
-   "grade": 5,
-   "semester": 1,
-   "title": "Berkunjung ke Kebun Binatang",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang kunjungan ke kebun binatang.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang kunjungan ke kebun binatang dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K5-05",
-   "subject": "BAR",
-   "grade": 5,
-   "semester": 2,
-   "title": "Di Ruang Tamu",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang ruang tamu.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang ruang tamu dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang ruang tamu."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K5-06",
-   "subject": "BAR",
-   "grade": 5,
-   "semester": 2,
-   "title": "Di Ruang Belajar",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang ruang belajar.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang ruang belajar dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang ruang belajar."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K5-07",
-   "subject": "BAR",
-   "grade": 5,
-   "semester": 2,
-   "title": "Di Perpustakaan",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang perpustakaan.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang perpustakaan dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K5-08",
-   "subject": "BAR",
-   "grade": 5,
-   "semester": 2,
-   "title": "Di Kantin",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang kantin.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang kantin dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K6-01",
-   "subject": "BAR",
-   "grade": 6,
-   "semester": 1,
-   "title": "Jam",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang jam.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang jam dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang jam."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K6-02",
-   "subject": "BAR",
-   "grade": 6,
-   "semester": 1,
-   "title": "Kegiatan Harianku",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang kegiatan harian.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang kegiatan harian dalam percakapan.",
-    "Murid mampu membaca dan menulis kosakata tentang kegiatan harian."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K6-03",
-   "subject": "BAR",
-   "grade": 6,
-   "semester": 1,
-   "title": "Aku Suka Bahasa Arab",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang belajar bahasa Arab.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang belajar bahasa Arab dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K6-04",
-   "subject": "BAR",
-   "grade": 6,
-   "semester": 1,
-   "title": "Belajar Bahasa Arab",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang kegiatan belajar bahasa Arab.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang kegiatan belajar bahasa Arab dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K6-05",
-   "subject": "BAR",
-   "grade": 6,
-   "semester": 2,
-   "title": "Kegiatan Liburan",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang kegiatan liburan.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang kegiatan liburan dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K6-06",
-   "subject": "BAR",
-   "grade": 6,
-   "semester": 2,
-   "title": "Piknik",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang piknik.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang piknik dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K6-07",
-   "subject": "BAR",
-   "grade": 6,
-   "semester": 2,
-   "title": "Rencana Liburanku",
-   "hours": 6,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang rencana liburan.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang rencana liburan dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-MI-2026-R1-BAR-K6-08",
-   "subject": "BAR",
-   "grade": 6,
-   "semester": 2,
-   "title": "Bercerita tentang Piknik",
-   "hours": 6,
-   "goals": [
-    "Murid mampu mengenali bunyi dan kosakata tentang pengalaman piknik.",
-    "Murid mampu menggunakan pola kalimat sederhana tentang pengalaman piknik dalam percakapan."
-   ],
-   "outcomes": [
-    "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"
-   ]
-  }
- ],
- "outcomes": [
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01",
-   "phase": "A",
-   "element": "Komponen Bahasa",
-   "text": "Mengenali bunyi dan kosakata tentang perkenalan, keluargaku, rumahku, madrasahku, dengan pola kalimat di antaranya: مَا اسْمُكَ؟، مَا اسْمُكِ؟، اِسْمِيْ...، مَنْ هُوَ؟، مَنْ هِيَ؟، هُوَ أَبِيْ، هِيَ أُمِّيْ، هٰذَا بَيْتٌ، هٰذِهِ مَدْرَسَةٌ serta mengenali bunyi dan kosakata tentang hobiku, nama-nama buah, warna-warna, alat transportasi, pemandangan alam, dengan pola kalimat di antaranya: مَا هِوَايَتُكَ؟; مَا هِوَايَتُكِ؟; هِوَايَتِيْ...; مَا ذٰلِكَ؟; مَا تِلْكَ؟ مَا لَوْنُ...؟; تِلْكَ سَيَّارَةٌ; ذٰلِكَ قِطَارٌ; تِلْكَ حَدِيْقَةٌ; ذٰلِكَ بَحْرٌ"
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-02",
-   "phase": "A",
-   "element": "Keterampilan Bahasa",
-   "text": "Menerapkan keterampilan berbahasa yang meliputi kegiatan menyimak, berbicara, membaca, memirsa, menulis, dan mempresentasikan."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01",
-   "phase": "B",
-   "element": "Komponen Bahasa",
-   "text": "Mengidentifikasi kalimat sapaan dan pertanyaan tentang materi pelajaran, nama-nama binatang, penyakit, olahraga, teman-temanku, taman, dengan pola kalimat di antaranya: مَا دَرْسُنَا الْآنَ؟; هٰذَا دَرْسُ اللُّغَةِ الْعَرَبِيَّةِ; مَا ذٰلِكَ؟ ذٰلِكَ جَامُوْسٌ; مَا تِلْكَ؟ تِلْكَ دَجَاجَةٌ; مَا أَصَابَكَ؟ أَصَابَنِيْ اَلصُّدَاعُ; مَا أَصَابَكِ؟ أَصَابَنِيْ اَلسُّعَالُ; أَحْمَدُ يُحِبُّ السِّبَاحَةَ; مَاذَا تُحِبُّ عَائِشَةُ؟; مَنْ هُوَ؟; هٰذَا أَحْمَدُ، هُوَ ذَكِيٌّ; هَلْ تِلْكَ تُفَّاحَةٌ؟ نَعَمْ، تِلْكَ تُفَّاحَةٌ; ذٰلِكَ أَنَانَاسٌ وَتِلْكَ زَهْرَةُ الْوَرْدَةِ serta mengidentifikasi kalimat sapaan dan pertanyaan tentang alamat, profesi, cita-citaku, di rumah, anggota keluarga, cinta Indonesia, dengan pola kalimat di antaranya: مِنْ أَيْنَ أَنْتِ؟ أَنَا مِنْ...; مَا عُنْوَانُكَ؟ عُنْوَانِيْ فِي الشَّارِعِ...; مَا مِهْنَتُكِ؟ مِهْنَتِيْ...; هَلْ أَنْتَ مُدَرِّسٌ؟ لَا، أَنَا مُوَظَّفٌ; مَا أَمَلُكَ؟ أُرِيْدُ أَنْ أَكُوْنَ...; ذٰلِكَ بَيْتِيْ، هُوَ جَمِيْلٌ وَنَظِيْفٌ; مَنْ هِيَ؟ هِيَ أُمِّيْ، هِيَ مُدَرِّسَةٌ; سَيِّدُ عُمَرُ أَخُ أَبِيْ، هُوَ خَالِيْ; هَلْ أَنْتَ إِنْدُوْنِيْسِيٌّ؟"
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-02",
-   "phase": "B",
-   "element": "Keterampilan Bahasa",
-   "text": "Menerapkan keterampilan berbahasa yang meliputi kegiatan menyimak, berbicara, membaca, memirsa, menulis, mempresentasikan."
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01",
-   "phase": "C",
-   "element": "Komponen Bahasa",
-   "text": "Mengidentifikasi informasi dan bacaan sederhana tentang anggota tubuh, kebun binatang, di ruang tamu dan di ruang belajar, di perpustakaan, di kantin, dengan pola kalimat di antaranya: هٰذَا أُذُنٌ، أَنَا أَسْمَعُ بِالْأُذُنِ; تِلْكَ فَرَاشَةٌ جَمِيْلَةٌ; مَاذَا فِي غُرْفَةِ الْاِسْتِقْبَالِ؟; الْجَدْوَلُ الدِّرَاسِيُّ فِي غُرْفَةِ الْمُذَاكَرَةِ; فِي الْمَدْرَسَةِ مَكْتَبَةٌ كَبِيْرَةٌ وَنَظِيْفَةٌ; هَلْ أَنْتَ جَوْعَانُ؟ نَعَمْ، أَنَا جَوْعَانُ serta mengidentifikasi informasi dan bacaan sederhana tentang jam, saya suka bahasa Arab, saya suka kegiatan liburan, piknik, dengan pola kalimat di antaranya: كَمْ السَّاعَةُ الْآن؟; أَنَا أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي السَّاعَةِ السَادِسَةِ وَالرُّبُعِ صَبَاحًا; هَلْ أَنْتَ تُحِبُّ اللُّغَةِ الْعَرَبِيَّةِ؟ نَعَمْ، أُحِبُّهَا; هُوَ يَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ فِي الْمَدْرَسَةِ; كَيْفَ قَضَيْتِ الْعُطْلَةَ يَا أُخْتِي؟ قَضَيْتُ الْعُطْلَةَ بِزِيَارَةِ بَيْتِ جَدِّيْ; إِلَى أَيْنَ ذَهَبْتِ؟ ذَهَبْتُ إِلَى شَاطِئِ الْبَحْرِ"
-  },
-  {
-   "code": "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-02",
-   "phase": "C",
-   "element": "Keterampilan Bahasa",
-   "text": "Menerapkan keterampilan berbahasa yang meliputi kegiatan menyimak, berbicara, membaca, memirsa, menulis, dan mempresentasikan."
-  }
- ]
+  "code": "BAR",
+  "name": "Bahasa Arab",
+  "kind": "wajib",
+  "levels": ["mi"],
+  "topics": [
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K1-01",
+      "subject": "BAR",
+      "grade": 1,
+      "semester": 1,
+      "title": "Salam dan Perkenalan",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang perkenalan.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang perkenalan dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang perkenalan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K1-02",
+      "subject": "BAR",
+      "grade": 1,
+      "semester": 1,
+      "title": "Keluargaku",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang keluarga.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang keluarga dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang keluarga."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K1-03",
+      "subject": "BAR",
+      "grade": 1,
+      "semester": 1,
+      "title": "Rumahku",
+      "hours": 8,
+      "goals": ["Murid mampu mengenali bunyi dan kosakata tentang rumah.", "Murid mampu menggunakan pola kalimat sederhana tentang rumah dalam percakapan."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K1-04",
+      "subject": "BAR",
+      "grade": 1,
+      "semester": 1,
+      "title": "Madrasahku",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang madrasah.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang madrasah dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K1-05",
+      "subject": "BAR",
+      "grade": 1,
+      "semester": 2,
+      "title": "Teman Baruku",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang perkenalan dengan teman.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang perkenalan dengan teman dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang perkenalan dengan teman."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K1-06",
+      "subject": "BAR",
+      "grade": 1,
+      "semester": 2,
+      "title": "Anggota Keluarga Besar",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang keluarga besar.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang keluarga besar dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang keluarga besar."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K1-07",
+      "subject": "BAR",
+      "grade": 1,
+      "semester": 2,
+      "title": "Ruangan di Rumahku",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang ruangan di rumah.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang ruangan di rumah dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K1-08",
+      "subject": "BAR",
+      "grade": 1,
+      "semester": 2,
+      "title": "Kelasku",
+      "hours": 8,
+      "goals": ["Murid mampu mengenali bunyi dan kosakata tentang kelas.", "Murid mampu menggunakan pola kalimat sederhana tentang kelas dalam percakapan."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K2-01",
+      "subject": "BAR",
+      "grade": 2,
+      "semester": 1,
+      "title": "Hobiku",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang hobi.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang hobi dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang hobi."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K2-02",
+      "subject": "BAR",
+      "grade": 2,
+      "semester": 1,
+      "title": "Nama-nama Buah",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang nama-nama buah.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang nama-nama buah dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang nama-nama buah."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K2-03",
+      "subject": "BAR",
+      "grade": 2,
+      "semester": 1,
+      "title": "Warna-warna",
+      "hours": 8,
+      "goals": ["Murid mampu mengenali bunyi dan kosakata tentang warna.", "Murid mampu menggunakan pola kalimat sederhana tentang warna dalam percakapan."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K2-04",
+      "subject": "BAR",
+      "grade": 2,
+      "semester": 1,
+      "title": "Benda dan Warnanya",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang benda dan warnanya.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang benda dan warnanya dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K2-05",
+      "subject": "BAR",
+      "grade": 2,
+      "semester": 2,
+      "title": "Alat Transportasi",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang alat transportasi.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang alat transportasi dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang alat transportasi."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K2-06",
+      "subject": "BAR",
+      "grade": 2,
+      "semester": 2,
+      "title": "Kendaraan ke Madrasah",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang kendaraan ke madrasah.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang kendaraan ke madrasah dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang kendaraan ke madrasah."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K2-07",
+      "subject": "BAR",
+      "grade": 2,
+      "semester": 2,
+      "title": "Pemandangan Alam",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang pemandangan alam.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang pemandangan alam dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K2-08",
+      "subject": "BAR",
+      "grade": 2,
+      "semester": 2,
+      "title": "Keindahan Alam di Sekitarku",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang keindahan alam.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang keindahan alam dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K3-01",
+      "subject": "BAR",
+      "grade": 3,
+      "semester": 1,
+      "title": "Materi Pelajaran",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang materi pelajaran.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang materi pelajaran dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang materi pelajaran."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K3-02",
+      "subject": "BAR",
+      "grade": 3,
+      "semester": 1,
+      "title": "Nama-nama Binatang",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang nama-nama binatang.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang nama-nama binatang dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang nama-nama binatang."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K3-03",
+      "subject": "BAR",
+      "grade": 3,
+      "semester": 1,
+      "title": "Penyakit",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang penyakit.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang penyakit dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K3-04",
+      "subject": "BAR",
+      "grade": 3,
+      "semester": 1,
+      "title": "Olahraga",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang olahraga.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang olahraga dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K3-05",
+      "subject": "BAR",
+      "grade": 3,
+      "semester": 2,
+      "title": "Teman-temanku",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang teman.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang teman dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang teman."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K3-06",
+      "subject": "BAR",
+      "grade": 3,
+      "semester": 2,
+      "title": "Taman",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang taman.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang taman dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang taman."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K3-07",
+      "subject": "BAR",
+      "grade": 3,
+      "semester": 2,
+      "title": "Bermain di Taman",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang kegiatan di taman.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang kegiatan di taman dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K3-08",
+      "subject": "BAR",
+      "grade": 3,
+      "semester": 2,
+      "title": "Teman dan Kegiatanku",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang teman dan kegiatan.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang teman dan kegiatan dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K4-01",
+      "subject": "BAR",
+      "grade": 4,
+      "semester": 1,
+      "title": "Alamat",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang alamat.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang alamat dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang alamat."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K4-02",
+      "subject": "BAR",
+      "grade": 4,
+      "semester": 1,
+      "title": "Profesi",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang profesi.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang profesi dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang profesi."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K4-03",
+      "subject": "BAR",
+      "grade": 4,
+      "semester": 1,
+      "title": "Cita-citaku",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang cita-cita.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang cita-cita dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K4-04",
+      "subject": "BAR",
+      "grade": 4,
+      "semester": 1,
+      "title": "Di Rumah",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang keadaan rumah.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang keadaan rumah dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K4-05",
+      "subject": "BAR",
+      "grade": 4,
+      "semester": 2,
+      "title": "Anggota Keluarga dan Pekerjaannya",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang anggota keluarga dan pekerjaannya.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang anggota keluarga dan pekerjaannya dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang anggota keluarga dan pekerjaannya."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K4-06",
+      "subject": "BAR",
+      "grade": 4,
+      "semester": 2,
+      "title": "Cinta Indonesia",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang Indonesia.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang Indonesia dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang Indonesia."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K4-07",
+      "subject": "BAR",
+      "grade": 4,
+      "semester": 2,
+      "title": "Keluargaku Tercinta",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang keluarga.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang keluarga dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K4-08",
+      "subject": "BAR",
+      "grade": 4,
+      "semester": 2,
+      "title": "Indonesia Negeriku",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang tanah air.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang tanah air dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K5-01",
+      "subject": "BAR",
+      "grade": 5,
+      "semester": 1,
+      "title": "Anggota Tubuh",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang anggota tubuh.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang anggota tubuh dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang anggota tubuh."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K5-02",
+      "subject": "BAR",
+      "grade": 5,
+      "semester": 1,
+      "title": "Kebun Binatang",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang kebun binatang.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang kebun binatang dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang kebun binatang."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K5-03",
+      "subject": "BAR",
+      "grade": 5,
+      "semester": 1,
+      "title": "Panca Indra",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang panca indra.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang panca indra dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K5-04",
+      "subject": "BAR",
+      "grade": 5,
+      "semester": 1,
+      "title": "Berkunjung ke Kebun Binatang",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang kunjungan ke kebun binatang.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang kunjungan ke kebun binatang dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K5-05",
+      "subject": "BAR",
+      "grade": 5,
+      "semester": 2,
+      "title": "Di Ruang Tamu",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang ruang tamu.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang ruang tamu dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang ruang tamu."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K5-06",
+      "subject": "BAR",
+      "grade": 5,
+      "semester": 2,
+      "title": "Di Ruang Belajar",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang ruang belajar.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang ruang belajar dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang ruang belajar."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K5-07",
+      "subject": "BAR",
+      "grade": 5,
+      "semester": 2,
+      "title": "Di Perpustakaan",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang perpustakaan.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang perpustakaan dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K5-08",
+      "subject": "BAR",
+      "grade": 5,
+      "semester": 2,
+      "title": "Di Kantin",
+      "hours": 8,
+      "goals": ["Murid mampu mengenali bunyi dan kosakata tentang kantin.", "Murid mampu menggunakan pola kalimat sederhana tentang kantin dalam percakapan."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K6-01",
+      "subject": "BAR",
+      "grade": 6,
+      "semester": 1,
+      "title": "Jam",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang jam.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang jam dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang jam."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K6-02",
+      "subject": "BAR",
+      "grade": 6,
+      "semester": 1,
+      "title": "Kegiatan Harianku",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang kegiatan harian.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang kegiatan harian dalam percakapan.",
+        "Murid mampu membaca dan menulis kosakata tentang kegiatan harian."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K6-03",
+      "subject": "BAR",
+      "grade": 6,
+      "semester": 1,
+      "title": "Aku Suka Bahasa Arab",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang belajar bahasa Arab.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang belajar bahasa Arab dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K6-04",
+      "subject": "BAR",
+      "grade": 6,
+      "semester": 1,
+      "title": "Belajar Bahasa Arab",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang kegiatan belajar bahasa Arab.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang kegiatan belajar bahasa Arab dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K6-05",
+      "subject": "BAR",
+      "grade": 6,
+      "semester": 2,
+      "title": "Kegiatan Liburan",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang kegiatan liburan.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang kegiatan liburan dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K6-06",
+      "subject": "BAR",
+      "grade": 6,
+      "semester": 2,
+      "title": "Piknik",
+      "hours": 8,
+      "goals": ["Murid mampu mengenali bunyi dan kosakata tentang piknik.", "Murid mampu menggunakan pola kalimat sederhana tentang piknik dalam percakapan."],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K6-07",
+      "subject": "BAR",
+      "grade": 6,
+      "semester": 2,
+      "title": "Rencana Liburanku",
+      "hours": 6,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang rencana liburan.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang rencana liburan dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    },
+    {
+      "code": "SIGRAK-MI-2026-R1-BAR-K6-08",
+      "subject": "BAR",
+      "grade": 6,
+      "semester": 2,
+      "title": "Bercerita tentang Piknik",
+      "hours": 6,
+      "goals": [
+        "Murid mampu mengenali bunyi dan kosakata tentang pengalaman piknik.",
+        "Murid mampu menggunakan pola kalimat sederhana tentang pengalaman piknik dalam percakapan."
+      ],
+      "outcomes": ["CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01"]
+    }
+  ],
+  "outcomes": [
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-01",
+      "phase": "A",
+      "element": "Komponen Bahasa",
+      "text": "Mengenali bunyi dan kosakata tentang perkenalan, keluargaku, rumahku, madrasahku, dengan pola kalimat di antaranya: مَا اسْمُكَ؟، مَا اسْمُكِ؟، اِسْمِيْ...، مَنْ هُوَ؟، مَنْ هِيَ؟، هُوَ أَبِيْ، هِيَ أُمِّيْ، هٰذَا بَيْتٌ، هٰذِهِ مَدْرَسَةٌ serta mengenali bunyi dan kosakata tentang hobiku, nama-nama buah, warna-warna, alat transportasi, pemandangan alam, dengan pola kalimat di antaranya: مَا هِوَايَتُكَ؟; مَا هِوَايَتُكِ؟; هِوَايَتِيْ...; مَا ذٰلِكَ؟; مَا تِلْكَ؟ مَا لَوْنُ...؟; تِلْكَ سَيَّارَةٌ; ذٰلِكَ قِطَارٌ; تِلْكَ حَدِيْقَةٌ; ذٰلِكَ بَحْرٌ"
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-BAR-A-02",
+      "phase": "A",
+      "element": "Keterampilan Bahasa",
+      "text": "Menerapkan keterampilan berbahasa yang meliputi kegiatan menyimak, berbicara, membaca, memirsa, menulis, dan mempresentasikan."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-01",
+      "phase": "B",
+      "element": "Komponen Bahasa",
+      "text": "Mengidentifikasi kalimat sapaan dan pertanyaan tentang materi pelajaran, nama-nama binatang, penyakit, olahraga, teman-temanku, taman, dengan pola kalimat di antaranya: مَا دَرْسُنَا الْآنَ؟; هٰذَا دَرْسُ اللُّغَةِ الْعَرَبِيَّةِ; مَا ذٰلِكَ؟ ذٰلِكَ جَامُوْسٌ; مَا تِلْكَ؟ تِلْكَ دَجَاجَةٌ; مَا أَصَابَكَ؟ أَصَابَنِيْ اَلصُّدَاعُ; مَا أَصَابَكِ؟ أَصَابَنِيْ اَلسُّعَالُ; أَحْمَدُ يُحِبُّ السِّبَاحَةَ; مَاذَا تُحِبُّ عَائِشَةُ؟; مَنْ هُوَ؟; هٰذَا أَحْمَدُ، هُوَ ذَكِيٌّ; هَلْ تِلْكَ تُفَّاحَةٌ؟ نَعَمْ، تِلْكَ تُفَّاحَةٌ; ذٰلِكَ أَنَانَاسٌ وَتِلْكَ زَهْرَةُ الْوَرْدَةِ serta mengidentifikasi kalimat sapaan dan pertanyaan tentang alamat, profesi, cita-citaku, di rumah, anggota keluarga, cinta Indonesia, dengan pola kalimat di antaranya: مِنْ أَيْنَ أَنْتِ؟ أَنَا مِنْ...; مَا عُنْوَانُكَ؟ عُنْوَانِيْ فِي الشَّارِعِ...; مَا مِهْنَتُكِ؟ مِهْنَتِيْ...; هَلْ أَنْتَ مُدَرِّسٌ؟ لَا، أَنَا مُوَظَّفٌ; مَا أَمَلُكَ؟ أُرِيْدُ أَنْ أَكُوْنَ...; ذٰلِكَ بَيْتِيْ، هُوَ جَمِيْلٌ وَنَظِيْفٌ; مَنْ هِيَ؟ هِيَ أُمِّيْ، هِيَ مُدَرِّسَةٌ; سَيِّدُ عُمَرُ أَخُ أَبِيْ، هُوَ خَالِيْ; هَلْ أَنْتَ إِنْدُوْنِيْسِيٌّ؟"
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-BAR-B-02",
+      "phase": "B",
+      "element": "Keterampilan Bahasa",
+      "text": "Menerapkan keterampilan berbahasa yang meliputi kegiatan menyimak, berbicara, membaca, memirsa, menulis, mempresentasikan."
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-01",
+      "phase": "C",
+      "element": "Komponen Bahasa",
+      "text": "Mengidentifikasi informasi dan bacaan sederhana tentang anggota tubuh, kebun binatang, di ruang tamu dan di ruang belajar, di perpustakaan, di kantin, dengan pola kalimat di antaranya: هٰذَا أُذُنٌ، أَنَا أَسْمَعُ بِالْأُذُنِ; تِلْكَ فَرَاشَةٌ جَمِيْلَةٌ; مَاذَا فِي غُرْفَةِ الْاِسْتِقْبَالِ؟; الْجَدْوَلُ الدِّرَاسِيُّ فِي غُرْفَةِ الْمُذَاكَرَةِ; فِي الْمَدْرَسَةِ مَكْتَبَةٌ كَبِيْرَةٌ وَنَظِيْفَةٌ; هَلْ أَنْتَ جَوْعَانُ؟ نَعَمْ، أَنَا جَوْعَانُ serta mengidentifikasi informasi dan bacaan sederhana tentang jam, saya suka bahasa Arab, saya suka kegiatan liburan, piknik, dengan pola kalimat di antaranya: كَمْ السَّاعَةُ الْآن؟; أَنَا أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي السَّاعَةِ السَادِسَةِ وَالرُّبُعِ صَبَاحًا; هَلْ أَنْتَ تُحِبُّ اللُّغَةِ الْعَرَبِيَّةِ؟ نَعَمْ، أُحِبُّهَا; هُوَ يَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ فِي الْمَدْرَسَةِ; كَيْفَ قَضَيْتِ الْعُطْلَةَ يَا أُخْتِي؟ قَضَيْتُ الْعُطْلَةَ بِزِيَارَةِ بَيْتِ جَدِّيْ; إِلَى أَيْنَ ذَهَبْتِ؟ ذَهَبْتُ إِلَى شَاطِئِ الْبَحْرِ"
+    },
+    {
+      "code": "CP-PAI-BA-MADRASAH-9941-2025-BAR-C-02",
+      "phase": "C",
+      "element": "Keterampilan Bahasa",
+      "text": "Menerapkan keterampilan berbahasa yang meliputi kegiatan menyimak, berbicara, membaca, memirsa, menulis, dan mempresentasikan."
+    }
+  ]
 }

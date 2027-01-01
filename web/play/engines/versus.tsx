@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { cn } from '../../lib/cn.ts'
 import { AnswerPad } from '../answer-pad.tsx'
 import { Confetti } from '../confetti.tsx'
@@ -11,7 +11,17 @@ import type { PlayProps } from '../types.ts'
  * Base for games where every team answers at the same time on its own part of the board.
  * `step` turns an answer into a new position, `scene` draws the race above the pads.
  */
-export function Versus({ ifp, teams, setStatus, finish, goal, step, scene, summary, winner }: PlayProps & {
+export function Versus({
+  ifp,
+  teams,
+  setStatus,
+  finish,
+  goal,
+  step,
+  scene,
+  summary,
+  winner,
+}: PlayProps & {
   goal: number
   step: (pos: number[], team: number, right: boolean) => number[]
   scene: (pos: number[], last: { team: number; right: boolean; id: number } | null) => ReactNode
@@ -33,7 +43,11 @@ export function Versus({ ifp, teams, setStatus, finish, goal, step, scene, summa
     setShown(pos.current)
     setLast({ team: t, right, id: Date.now() })
     const w = winner(pos.current)
-    if (w !== null) { over.current = true; setTimeout(() => finish({ winners: [w], summary: summary(pos.current, w), review: missed.list() }), 1100); return }
+    if (w !== null) {
+      over.current = true
+      setTimeout(() => finish({ winners: [w], summary: summary(pos.current, w), review: missed.list() }), 1100)
+      return
+    }
     setQs((x) => x.map((q, i) => (i === t ? next() : q)))
   }
   const sceneShare = teams === 2 ? '42%' : teams === 3 ? '32%' : '28%'
@@ -43,9 +57,15 @@ export function Versus({ ifp, teams, setStatus, finish, goal, step, scene, summa
       <div className="relative min-h-0 scenery overflow-hidden">{scene(shown, last)}</div>
       <div className={cn('grid min-h-0', teams === 2 ? 'grid-cols-2' : teams === 3 ? 'grid-cols-3' : 'grid-cols-4')}>
         {qs.map((q, t) => (
-          <section key={t} aria-label={TEAMS[t]!.name} className={cn('flex min-h-0 min-w-0 flex-col gap-[0.3em] px-[0.5em] py-[0.35em]', t > 0 && 'border-l border-border', teams === 4 && 'four')}>
+          <section
+            key={t}
+            aria-label={TEAMS[t]!.name}
+            className={cn('flex min-h-0 min-w-0 flex-col gap-[0.3em] px-[0.5em] py-[0.35em]', t > 0 && 'border-l border-border', teams === 4 && 'four')}
+          >
             <TeamName team={t} score={shown[t]!} />
-            <div className="min-h-0 flex-1 overflow-hidden"><AnswerPad question={q} onDone={(r) => done(t, r)} compact columns={teams > 2 ? 1 : 2} side /></div>
+            <div className="min-h-0 flex-1 overflow-hidden">
+              <AnswerPad question={q} onDone={(r) => done(t, r)} compact columns={teams > 2 ? 1 : 2} side />
+            </div>
           </section>
         ))}
       </div>

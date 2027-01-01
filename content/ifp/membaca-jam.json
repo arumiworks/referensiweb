@@ -4,14 +4,8 @@
   "title": "Membaca jam",
   "summary": "Putar jarum jam, lalu baca waktunya.",
   "subject": "matematika",
-  "grades": [
-    1,
-    2,
-    3
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K2-06"
-  ],
+  "grades": [1, 2, 3],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K2-06"],
   "tool": "clock",
   "generator": "time",
   "note": "Topik ini tidak merinci jam analog. Guru perlu menyesuaikannya dengan kegiatan membandingkan durasi.",

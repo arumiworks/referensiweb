@@ -4,14 +4,7 @@
   "title": "Permainan bola besar",
   "summary": "Kenali teknik, aturan, dan taktik permainan invasi serta net.",
   "subject": "pjok",
-  "grades": [
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
+  "grades": [4, 5, 6, 7, 8, 9],
   "topics": [
     "SIGRAK-SMP-2026-R1-PJOK-K7-01",
     "SIGRAK-SMP-2026-R1-PJOK-K8-01",
@@ -56,50 +49,25 @@
   "groups": [
     {
       "name": "Permainan invasi",
-      "items": [
-        "sepak bola",
-        "bola basket",
-        "futsal",
-        "bola tangan"
-      ]
+      "items": ["sepak bola", "bola basket", "futsal", "bola tangan"]
     },
     {
       "name": "Permainan net",
-      "items": [
-        "bola voli",
-        "bulu tangkis",
-        "tenis meja",
-        "sepak takraw"
-      ]
+      "items": ["bola voli", "bulu tangkis", "tenis meja", "sepak takraw"]
     }
   ],
   "questions": [
     {
       "q": "Pemain sepak bola satu tim di lapangan",
-      "options": [
-        "11",
-        "5",
-        "6",
-        "9"
-      ]
+      "options": ["11", "5", "6", "9"]
     },
     {
       "q": "Pemain bola basket satu tim di lapangan",
-      "options": [
-        "5",
-        "6",
-        "11",
-        "7"
-      ]
+      "options": ["5", "6", "11", "7"]
     },
     {
       "q": "Pemain bola voli satu tim di lapangan",
-      "options": [
-        "6",
-        "5",
-        "11",
-        "9"
-      ]
+      "options": ["6", "5", "11", "9"]
     }
   ],
   "status": "draft"

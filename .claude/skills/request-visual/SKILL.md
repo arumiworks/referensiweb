@@ -1,7 +1,9 @@
 ---
+
 name: request-visual
 description: Write a task for an image, video or 3D agent when an IFP needs a visual that code cannot draw well. Use before you leave a gap or settle for a weak drawing.
 ---
+
 1. Read `visuals/MASTER.md`. Decide first whether the visual teaches. If it only decorates, stop.
 2. It needs a place that shows it: see the slots in `visuals/README.md`. No place, no task.
 3. Choose the slot, and with it the look: `game` and `cover` are paper, `term`, `clip` and `model` are real. A `model` only when turning it teaches something, see `visuals/MASTER.md`, section 3.

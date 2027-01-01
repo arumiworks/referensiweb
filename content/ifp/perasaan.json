@@ -4,17 +4,8 @@
   "title": "Mengenal perasaan",
   "summary": "Cocokkan perasaan dengan kejadian.",
   "subject": "bahasa-indonesia",
-  "grades": [
-    0,
-    1,
-    2,
-    3
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIN-K2-01",
-    "SIGRAK-SD-2026-R1-BIG-K2-01",
-    "SIGRAK-SD-2026-R1-PP-K1-01"
-  ],
+  "grades": [0, 1, 2, 3],
+  "topics": ["SIGRAK-SD-2026-R1-BIN-K2-01", "SIGRAK-SD-2026-R1-BIG-K2-01", "SIGRAK-SD-2026-R1-PP-K1-01"],
   "terms": [
     {
       "term": "senang",
@@ -48,21 +39,11 @@
   "questions": [
     {
       "q": "Saat marah, langkah yang baik",
-      "options": [
-        "tarik napas dan bicara pelan",
-        "melempar barang",
-        "memukul",
-        "berteriak"
-      ]
+      "options": ["tarik napas dan bicara pelan", "melempar barang", "memukul", "berteriak"]
     },
     {
       "q": "Temanmu sedih. Kamu bisa",
-      "options": [
-        "menemaninya",
-        "menertawakannya",
-        "menjauhinya",
-        "mengejeknya"
-      ]
+      "options": ["menemaninya", "menertawakannya", "menjauhinya", "mengejeknya"]
     }
   ],
   "status": "draft"

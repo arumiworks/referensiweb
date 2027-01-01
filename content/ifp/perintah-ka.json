@@ -4,81 +4,40 @@
   "title": "Menulis perintah untuk KA",
   "summary": "Perbaiki perintah supaya hasilnya lebih tepat.",
   "subject": "kka",
-  "grades": [
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-KKA-K6-08",
-    "SIGRAK-SMP-2026-R1-KKA-K8-05"
-  ],
+  "grades": [6, 7, 8, 9],
+  "topics": ["SIGRAK-SD-2026-R1-KKA-K6-08", "SIGRAK-SMP-2026-R1-KKA-K8-05"],
   "sequences": [
     {
       "title": "Memperbaiki perintah",
-      "steps": [
-        "tulis tujuan",
-        "beri konteks",
-        "sebut bentuk hasil",
-        "periksa jawaban",
-        "perbaiki perintah"
-      ]
+      "steps": ["tulis tujuan", "beri konteks", "sebut bentuk hasil", "periksa jawaban", "perbaiki perintah"]
     }
   ],
   "groups": [
     {
       "name": "Perintah jelas",
-      "items": [
-        "ringkas teks ini menjadi tiga kalimat",
-        "buat lima soal pecahan untuk kelas 5"
-      ]
+      "items": ["ringkas teks ini menjadi tiga kalimat", "buat lima soal pecahan untuk kelas 5"]
     },
     {
       "name": "Perintah kurang jelas",
-      "items": [
-        "buat yang bagus",
-        "bantu aku",
-        "tulis sesuatu"
-      ]
+      "items": ["buat yang bagus", "bantu aku", "tulis sesuatu"]
     }
   ],
   "questions": [
     {
       "q": "Yang tidak boleh ditulis dalam perintah ke KA",
-      "options": [
-        "data pribadi teman",
-        "topik pelajaran",
-        "jumlah kalimat",
-        "bahasa yang diinginkan"
-      ]
+      "options": ["data pribadi teman", "topik pelajaran", "jumlah kalimat", "bahasa yang diinginkan"]
     },
     {
       "q": "Hasil KA terlalu sulit untuk kelas 4. Perbaiki dengan",
-      "options": [
-        "menyebut tingkat kelas pembacanya",
-        "mengulang perintah sama",
-        "memakai huruf besar",
-        "menghapus topik"
-      ]
+      "options": ["menyebut tingkat kelas pembacanya", "mengulang perintah sama", "memakai huruf besar", "menghapus topik"]
     },
     {
       "q": "Contoh konteks yang membantu",
-      "options": [
-        "\"untuk mading sekolah tentang banjir\"",
-        "\"cepat\"",
-        "\"yang bagus\"",
-        "\"terserah\""
-      ]
+      "options": ["\"untuk mading sekolah tentang banjir\"", "\"cepat\"", "\"yang bagus\"", "\"terserah\""]
     },
     {
       "q": "Setelah mendapat jawaban, langkah berikutnya",
-      "options": [
-        "memeriksa kebenarannya",
-        "mencetak",
-        "menutup layar",
-        "menghapus sumber"
-      ]
+      "options": ["memeriksa kebenarannya", "mencetak", "menutup layar", "menghapus sumber"]
     }
   ],
   "status": "draft"

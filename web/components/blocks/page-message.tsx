@@ -11,5 +11,8 @@ export const PageMessage = ({ title, body, action }: { title: string; body: stri
 )
 /** From shadcn studio Pro: `alert-01`, one line with an icon. For "Belum diperiksa guru." */
 export const NoticeLine = ({ children }: { children: ReactNode }) => (
-  <p role="note" className="flex items-center gap-4 rounded-lg bg-accent px-6 py-4 text-[1.5rem] leading-snug font-semibold text-accent-foreground"><Icon name="notice" size="2.25rem" className="shrink-0" />{children}</p>
+  <p role="note" className="flex items-center gap-4 rounded-lg bg-accent px-6 py-4 text-[1.5rem] leading-snug font-semibold text-accent-foreground">
+    <Icon name="notice" size="2.25rem" className="shrink-0" />
+    {children}
+  </p>
 )

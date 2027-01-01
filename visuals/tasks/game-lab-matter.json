@@ -3,17 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "Three jars side by side with small balls: in the first they stand in tidy rows, in the second they lie loose at the bottom, in the third only a few fly far apart.",
-  "show": [
-    "Tidy, loose, far apart, in this order",
-    "The balls have the same size"
-  ],
-  "avoid": [
-    "Flames"
-  ],
+  "show": ["Tidy, loose, far apart, in this order", "The balls have the same size"],
+  "avoid": ["Flames"],
   "alt": "Tiga stoples partikel padat, cair, dan gas"
 }

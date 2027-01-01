@@ -4,20 +4,11 @@
   "slot": "clip",
   "ifp": "bagian-tumbuhan",
   "priority": 1,
-  "size": [
-    1920,
-    1080
-  ],
+  "size": [1920, 1080],
   "seconds": 14,
   "scene": "Side view through a glass wall of soil. A bean seed swells, the root grows down first, then the bent stem pushes up, straightens, and two leaves open.",
-  "show": [
-    "The root appears before the stem",
-    "The root grows down, the stem grows up"
-  ],
-  "avoid": [
-    "Roots growing up",
-    "A full-grown plant"
-  ],
+  "show": ["The root appears before the stem", "The root grows down, the stem grows up"],
+  "avoid": ["Roots growing up", "A full-grown plant"],
   "alt": "Biji kacang tumbuh menjadi kecambah",
   "ask": "Bagian mana yang tumbuh lebih dulu? Mengapa itu berguna?"
 }

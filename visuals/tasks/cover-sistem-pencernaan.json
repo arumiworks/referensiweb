@@ -4,19 +4,10 @@
   "slot": "cover",
   "ifp": "sistem-pencernaan",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A clean anatomical model of the human digestive tract without a body: mouth cavity, oesophagus, stomach, liver, small intestine framed by the large intestine.",
-  "show": [
-    "Stomach on the viewer's right, liver on the viewer's left",
-    "The large intestine frames the small intestine"
-  ],
-  "avoid": [
-    "Gore, wet tissue",
-    "Skin and genitals"
-  ],
+  "show": ["Stomach on the viewer's right, liver on the viewer's left", "The large intestine frames the small intestine"],
+  "avoid": ["Gore, wet tissue", "Skin and genitals"],
   "alt": "Model saluran pencernaan dari mulut sampai usus",
   "redo": true
 }

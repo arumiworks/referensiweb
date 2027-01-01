@@ -4,18 +4,10 @@
   "slot": "term",
   "ifp": "batik",
   "priority": 2,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "A flat square piece of cotton with the kawung motif: rows of four ovals that meet at a point like a cross, two small dots or lines inside each oval, brown on cream.",
-  "show": [
-    "Ovals in groups of four, evenly repeated"
-  ],
-  "avoid": [
-    "Flowers with stems",
-    "A person wearing the cloth"
-  ],
+  "show": ["Ovals in groups of four, evenly repeated"],
+  "avoid": ["Flowers with stems", "A person wearing the cloth"],
   "alt": "Kain dengan motif empat oval bersilang",
   "term": "kawung"
 }

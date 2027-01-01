@@ -4,12 +4,8 @@
   "title": "Siklus air",
   "summary": "Ikuti perjalanan air dari laut sampai kembali ke laut.",
   "subject": "ipas",
-  "grades": [
-    5
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K5-04"
-  ],
+  "grades": [5],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K5-04"],
   "terms": [
     {
       "term": "evaporasi",
@@ -39,29 +35,15 @@
   "sequences": [
     {
       "title": "Urutan siklus air dari laut",
-      "steps": [
-        "Air laut menguap",
-        "Uap air naik",
-        "Uap mengembun jadi awan",
-        "Hujan turun",
-        "Air mengalir ke sungai",
-        "Air kembali ke laut"
-      ]
+      "steps": ["Air laut menguap", "Uap air naik", "Uap mengembun jadi awan", "Hujan turun", "Air mengalir ke sungai", "Air kembali ke laut"]
     }
   ],
   "questions": [
     {
       "q": "Kegiatan yang membantu air meresap",
-      "options": [
-        "membuat lubang biopori",
-        "menutup tanah dengan semen",
-        "menebang pohon",
-        "membuang sampah ke sungai"
-      ]
+      "options": ["membuat lubang biopori", "menutup tanah dengan semen", "menebang pohon", "membuang sampah ke sungai"]
     }
   ],
-  "models": [
-    "water-cycle"
-  ],
+  "models": ["water-cycle"],
   "status": "draft"
 }

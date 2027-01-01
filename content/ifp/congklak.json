@@ -4,18 +4,8 @@
   "title": "Congklak hitung",
   "summary": "Mainkan congklak berdua dan rencanakan langkahnya.",
   "subject": "matematika",
-  "grades": [
-    2,
-    3,
-    4,
-    5,
-    6
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K2-04",
-    "SIGRAK-SD-2026-R1-IPAS-K4-07",
-    "SIGRAK-SD-2026-R1-PP-K6-05"
-  ],
+  "grades": [2, 3, 4, 5, 6],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K2-04", "SIGRAK-SD-2026-R1-IPAS-K4-07", "SIGRAK-SD-2026-R1-PP-K6-05"],
   "tool": "congklak",
   "status": "draft"
 }

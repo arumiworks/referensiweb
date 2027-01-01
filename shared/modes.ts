@@ -1,12 +1,69 @@
 /** Kept free of zod, so the pages can import it without the validator. */
 import { bandOf } from './age.ts'
 import type { Ifp } from './ifp.ts'
-import { coverOf } from './media.ts'
 import type { Media } from './media.ts'
+import { coverOf } from './media.ts'
 import { countQuestions } from './questions.ts'
 
-export const LABS = ['circuit', 'projectile', 'ph', 'density', 'moon', 'planets', 'pendulum', 'sound', 'mirror', 'pressure', 'thermometer', 'dice', 'stats', 'pythagoras', 'line-graph', 'transform', 'area', 'cuboid', 'angle', 'number-line', 'fraction', 'binary', 'logic', 'sorting', 'lever', 'spring', 'force', 'color-mix', 'matter', 'food-web', 'weight', 'map-scale', 'cipher', 'percent', 'riemann', 'trig', 'recipe', 'zakat', 'fractal', 'eclipse'] as const
-export const TOOLS = ['clock', 'balance', 'robot', 'shop', 'slide', 'one-stroke', 'pipes', 'congklak', 'ships', 'trace', 'music', 'wheel', 'odd-one', 'doodle', 'chain'] as const
+export const LABS = [
+  'circuit',
+  'projectile',
+  'ph',
+  'density',
+  'moon',
+  'planets',
+  'pendulum',
+  'sound',
+  'mirror',
+  'pressure',
+  'thermometer',
+  'dice',
+  'stats',
+  'pythagoras',
+  'line-graph',
+  'transform',
+  'area',
+  'cuboid',
+  'angle',
+  'number-line',
+  'fraction',
+  'binary',
+  'logic',
+  'sorting',
+  'lever',
+  'spring',
+  'force',
+  'color-mix',
+  'matter',
+  'food-web',
+  'weight',
+  'map-scale',
+  'cipher',
+  'percent',
+  'riemann',
+  'trig',
+  'recipe',
+  'zakat',
+  'fractal',
+  'eclipse',
+] as const
+export const TOOLS = [
+  'clock',
+  'balance',
+  'robot',
+  'shop',
+  'slide',
+  'one-stroke',
+  'pipes',
+  'congklak',
+  'ships',
+  'trace',
+  'music',
+  'wheel',
+  'odd-one',
+  'doodle',
+  'chain',
+] as const
 
 export type Mode = keyof typeof MODES
 export const MODES = {
@@ -40,7 +97,35 @@ export const MODES = {
 } as const satisfies Record<string, { name: string; about: string; kind: string; teams: readonly [number, number]; minutes: number }>
 
 /** Team games first. Early classes meet the looking games before the races. */
-export const MODE_ORDER: readonly Mode[] = ['tug', 'race', 'climb', 'boss', 'escape', 'reveal', 'boxes', 'snakes', 'grid', 'spot', 'memory', 'sort', 'model', 'lab', 'tool', 'clip', 'cards', 'quiz', 'balloon', 'lane', 'ladder', 'match', 'unscramble', 'wordsearch', 'crossword', 'secret', 'order']
+export const MODE_ORDER: readonly Mode[] = [
+  'tug',
+  'race',
+  'climb',
+  'boss',
+  'escape',
+  'reveal',
+  'boxes',
+  'snakes',
+  'grid',
+  'spot',
+  'memory',
+  'sort',
+  'model',
+  'lab',
+  'tool',
+  'clip',
+  'cards',
+  'quiz',
+  'balloon',
+  'lane',
+  'ladder',
+  'match',
+  'unscramble',
+  'wordsearch',
+  'crossword',
+  'secret',
+  'order',
+]
 const EARLY_FIRST: readonly Mode[] = ['model', 'cards', 'clip', 'tool']
 export function orderModes(modes: readonly Mode[], grades: readonly number[] = []): Mode[] {
   const rank = bandOf(grades) === 'early' ? [...EARLY_FIRST, ...MODE_ORDER.filter((m) => !EARLY_FIRST.includes(m))] : MODE_ORDER
@@ -61,7 +146,16 @@ export const wordOf = (term: string) => {
 }
 
 /** Ways to play are derived from the content, never listed by hand. */
-export function modesOf(i: Pick<Ifp, 'terms' | 'questions' | 'groups' | 'sequences'> & { generator?: string | undefined; lab?: string | undefined; tool?: string | undefined; models?: readonly string[] | undefined; media?: Media[] | undefined; grades?: readonly number[] | undefined }): Mode[] {
+export function modesOf(
+  i: Pick<Ifp, 'terms' | 'questions' | 'groups' | 'sequences'> & {
+    generator?: string | undefined
+    lab?: string | undefined
+    tool?: string | undefined
+    models?: readonly string[] | undefined
+    media?: Media[] | undefined
+    grades?: readonly number[] | undefined
+  },
+): Mode[] {
   const out: Mode[] = []
   if (i.lab) out.push('lab')
   if (i.tool) out.push('tool')
@@ -83,7 +177,9 @@ export function modesOf(i: Pick<Ifp, 'terms' | 'questions' | 'groups' | 'sequenc
 export type GameKey = Exclude<Mode, 'lab' | 'tool'> | `lab-${(typeof LABS)[number]}` | `tool-${(typeof TOOLS)[number]}`
 export const GAME_KEYS: readonly GameKey[] = [
   ...(Object.keys(MODES) as Mode[]).filter((m): m is Exclude<Mode, 'lab' | 'tool'> => m !== 'lab' && m !== 'tool'),
-  ...LABS.map((l) => `lab-${l}` as const), ...TOOLS.map((t) => `tool-${t}` as const),
+  ...LABS.map((l) => `lab-${l}` as const),
+  ...TOOLS.map((t) => `tool-${t}` as const),
 ]
 /** Which picture stands for a way to play of one IFP. */
-export const gameKeyOf = (mode: Mode, i: { lab?: string | undefined; tool?: string | undefined }): GameKey => (mode === 'lab' ? `lab-${i.lab}` : mode === 'tool' ? `tool-${i.tool}` : mode) as GameKey
+export const gameKeyOf = (mode: Mode, i: { lab?: string | undefined; tool?: string | undefined }): GameKey =>
+  (mode === 'lab' ? `lab-${i.lab}` : mode === 'tool' ? `tool-${i.tool}` : mode) as GameKey

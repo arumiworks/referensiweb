@@ -10,12 +10,12 @@ Three questions decide whether a visual may ship, in this order:
 
 ## 1. Two looks, each with its own job
 
-| | **Paper** (kertas tempel) | **Real** |
-|---|---|---|
-| What it is | A collage of cut coloured paper with a cream paper edge | Semi-realistic 3D with real proportions and real materials |
-| What it is for | The signs and the world of the app: game pictures, covers, the cast, the scenes of the board, empty states | The thing itself, when its real appearance is the lesson |
-| Slots | `game`, `cover`, drawings on the board | `term`, `clip`, `model`, scenes in `web/play/models/` |
-| Test | "What can I do here?" | "What does it look like, and how is it built?" |
+|                | **Paper** (kertas tempel)                                                                                  | **Real**                                                   |
+| -------------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| What it is     | A collage of cut coloured paper with a cream paper edge                                                    | Semi-realistic 3D with real proportions and real materials |
+| What it is for | The signs and the world of the app: game pictures, covers, the cast, the scenes of the board, empty states | The thing itself, when its real appearance is the lesson   |
+| Slots          | `game`, `cover`, drawings on the board                                                                     | `term`, `clip`, `model`, scenes in `web/play/models/`      |
+| Test           | "What can I do here?"                                                                                      | "What does it look like, and how is it built?"             |
 
 **One picture has one look.** Never put a 3D object in a paper scene or a paper figure in a real one. The slot decides the look, nobody chooses it per task.
 
@@ -25,19 +25,19 @@ The first 12 covers were made in the real look. The owner wants them again in th
 
 ## 2. The paper look
 
-| Rule | Value |
-|---|---|
-| Shape language | Chunky, rounded, a little larger than life. Two to four paper layers for each object. Scissor edges, clean, never torn |
-| Outline | No ink line. Shape comes from colour. Around the whole group runs **one even edge of cream paper** (#FFF7EA), about 2 percent of the picture wide |
-| Shading | Two or three flat tones of one colour. No gradient, no gloss. Each layer drops a short soft warm shadow to the lower right |
-| Texture | A very fine paper grain over everything |
-| Light | From the upper left, always |
-| Composition | One hero object at 55 to 65 percent, two to five helpers. 10 percent empty at every edge of a game picture, 6 percent of a cover |
-| The moment | One action, caught in the middle of the move |
-| Our sign | The action is marked by three to six **confetti pieces in our four shapes**: circle, square, triangle, diamond. They are the shapes of the four teams. Nothing else floats |
-| Backdrop | One pale colour with one big, barely visible paper shape. For a game the colour says what kind of game it is, see section 4 |
-| Text | None. Words are grey bars on cream paper. A letter or digit only where the task asks for it, as a game piece |
-| Readable | Still clear at 200 pixels wide and without colour |
+| Rule           | Value                                                                                                                                                                      |
+| -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Shape language | Chunky, rounded, a little larger than life. Two to four paper layers for each object. Scissor edges, clean, never torn                                                     |
+| Outline        | No ink line. Shape comes from colour. Around the whole group runs **one even edge of cream paper** (#FFF7EA), about 2 percent of the picture wide                          |
+| Shading        | Two or three flat tones of one colour. No gradient, no gloss. Each layer drops a short soft warm shadow to the lower right                                                 |
+| Texture        | A very fine paper grain over everything                                                                                                                                    |
+| Light          | From the upper left, always                                                                                                                                                |
+| Composition    | One hero object at 55 to 65 percent, two to five helpers. 10 percent empty at every edge of a game picture, 6 percent of a cover                                           |
+| The moment     | One action, caught in the middle of the move                                                                                                                               |
+| Our sign       | The action is marked by three to six **confetti pieces in our four shapes**: circle, square, triangle, diamond. They are the shapes of the four teams. Nothing else floats |
+| Backdrop       | One pale colour with one big, barely visible paper shape. For a game the colour says what kind of game it is, see section 4                                                |
+| Text           | None. Words are grey bars on cream paper. A letter or digit only where the task asks for it, as a game piece                                                               |
+| Readable       | Still clear at 200 pixels wide and without colour                                                                                                                          |
 
 What keeps it ours: cut paper in layers with a cream edge, the four shapes, our cast, and things pupils in Indonesia know: rattan baskets, pedicabs, congklak, martabak, rice barns, tiled roofs, hibiscus. We do not draw dragons, castles, rockets or burgers because other games do.
 
@@ -51,29 +51,29 @@ Semi-realistic 3D: real proportions, real materials (skin, cloth, wood, leaf, st
 
 ## 4. Colour
 
-| Name | Value | Use |
-|---|---|---|
-| coral | #FF7A59 | Warm accent |
-| sunflower | #FFC233 | Light, sun, highlight |
-| teal | #2BB3A3 | Calm accent |
-| sky | #4AA8FF | Sky, water |
-| violet | #8B6CF0 | Night, inner parts |
-| pink | #FF8FB1 | Petals, tissue |
-| leaf | #7AC74F | Plants |
-| cream | #FFF7EA | Paper edge, light cloth |
-| ink | #2B1D1A | Hair, darkest detail. Never pure black |
+| Name      | Value   | Use                                    |
+| --------- | ------- | -------------------------------------- |
+| coral     | #FF7A59 | Warm accent                            |
+| sunflower | #FFC233 | Light, sun, highlight                  |
+| teal      | #2BB3A3 | Calm accent                            |
+| sky       | #4AA8FF | Sky, water                             |
+| violet    | #8B6CF0 | Night, inner parts                     |
+| pink      | #FF8FB1 | Petals, tissue                         |
+| leaf      | #7AC74F | Plants                                 |
+| cream     | #FFF7EA | Paper edge, light cloth                |
+| ink       | #2B1D1A | Hair, darkest detail. Never pure black |
 
 Three or four of these in one picture. Real things keep their real colour. Warm darker tones of the same colour for the second paper layer.
 
 **Backdrop of a game picture, by kind** (`kind` in `shared/modes.ts`, `tints` in `style.json`):
 
-| Kind | Backdrop | Dark partner, for icons and words on it |
-|---|---|---|
-| Menjelajah (`jelajah`) | #CFE8FF | #1B58BF |
-| Menjawab soal (`soal`) | #FFE0D4 | #A83C25 |
-| Mengenal istilah (`istilah`) | #D7F0E3 | #12705F |
-| Bermain kata (`kata`) | #FFEFC2 | #855A00 |
-| Memilah dan mengurutkan (`susun`) | #E4E0FF | #5B3FC4 |
+| Kind                              | Backdrop | Dark partner, for icons and words on it |
+| --------------------------------- | -------- | --------------------------------------- |
+| Menjelajah (`jelajah`)            | #CFE8FF  | #1B58BF                                 |
+| Menjawab soal (`soal`)            | #FFE0D4  | #A83C25                                 |
+| Mengenal istilah (`istilah`)      | #D7F0E3  | #12705F                                 |
+| Bermain kata (`kata`)             | #FFEFC2  | #855A00                                 |
+| Memilah dan mengurutkan (`susun`) | #E4E0FF  | #5B3FC4                                 |
 
 - Fixed meanings in every visual: oxygen-rich blood red #D94B45, oxygen-poor blood blue #4A7BD0, water sky, heat coral, cold sky, soil #8A5A3B.
 - The app uses blue for buttons, green for right and red for wrong. A picture never shows a tick, a cross or a button.
@@ -84,14 +84,14 @@ Three or four of these in one picture. Real things keep their real colour. Warm 
 
 The band comes from the grades of the IFP (`shared/age.ts`). Nobody sets it by hand. A game picture belongs to every age and has no band.
 
-| | early: PAUD to kelas 2 | middle: kelas 3 to 6 | teen: SMP/MTs and up |
-|---|---|---|---|
-| Feeling | Clear and friendly | A place to explore | A well-made exhibit |
-| Objects | 1 to 3 | 3 to 6, in two or three depths | One thing, exact, opened or exploded |
-| Backdrop | #FFF3D6, #FFE3EA, #D7F0E3 | #CFE8FF, #D7F0E3, #E4E0FF | #1B2A49, #12403C, #1F1D47 |
-| Characters | Yes, as heroes | Yes, doing the thing being learned | Rarely. Ning only, small, for scale or daily life |
-| Faces on things | Never | Never | Never |
-| Board | Cream, larger type, cast and confetti | Cream, cast and confetti | Cream, no cast on the start screen, no confetti |
+|                 | early: PAUD to kelas 2                | middle: kelas 3 to 6               | teen: SMP/MTs and up                              |
+| --------------- | ------------------------------------- | ---------------------------------- | ------------------------------------------------- |
+| Feeling         | Clear and friendly                    | A place to explore                 | A well-made exhibit                               |
+| Objects         | 1 to 3                                | 3 to 6, in two or three depths     | One thing, exact, opened or exploded              |
+| Backdrop        | #FFF3D6, #FFE3EA, #D7F0E3             | #CFE8FF, #D7F0E3, #E4E0FF          | #1B2A49, #12403C, #1F1D47                         |
+| Characters      | Yes, as heroes                        | Yes, doing the thing being learned | Rarely. Ning only, small, for scale or daily life |
+| Faces on things | Never                                 | Never                              | Never                                             |
+| Board           | Cream, larger type, cast and confetti | Cream, cast and confetti           | Cream, no cast on the start screen, no confetti   |
 
 When beginning readers saw only pictures that matched the text, comprehension was clearly higher than with extra decoration ([npj Science of Learning, 2020](https://www.nature.com/articles/s41539-020-00073-5)). So leave out the cute extra.
 
@@ -99,15 +99,15 @@ When beginning readers saw only pictures that matched the text, comprehension wa
 
 The same four children stand for the four teams in every game and act in covers. Do not invent new regular characters. Extras (a farmer, a doctor) are allowed when the lesson needs them, and stay unnamed.
 
-| | Bima | Zahra | Togar | Nona |
-|---|---|---|---|---|
-| Team | Ungu, circle | Oranye, square | Toska, triangle | Magenta, diamond |
-| Age | 9 | 9 | 10 | 10 |
-| Skin | #A86B43 | #E0AC7E | #C98A5B | #7D4A30 |
-| Head | Short dark curls | Light blue #A9D5FF hijab over hair, neck and shoulders | Straight fringe, round thin glasses | Two round curly puffs |
-| Top | Violet T-shirt | Orange long-sleeved tunic | Teal T-shirt | Magenta T-shirt |
-| Below | Dark grey trousers, white sneakers | Same | Same | Same |
-| Manner | Tries first, then thinks | Notices details | Counts and measures | Asks why |
+|        | Bima                               | Zahra                                                  | Togar                               | Nona                  |
+| ------ | ---------------------------------- | ------------------------------------------------------ | ----------------------------------- | --------------------- |
+| Team   | Ungu, circle                       | Oranye, square                                         | Toska, triangle                     | Magenta, diamond      |
+| Age    | 9                                  | 9                                                      | 10                                  | 10                    |
+| Skin   | #A86B43                            | #E0AC7E                                                | #C98A5B                             | #7D4A30               |
+| Head   | Short dark curls                   | Light blue #A9D5FF hijab over hair, neck and shoulders | Straight fringe, round thin glasses | Two round curly puffs |
+| Top    | Violet T-shirt                     | Orange long-sleeved tunic                              | Teal T-shirt                        | Magenta T-shirt       |
+| Below  | Dark grey trousers, white sneakers | Same                                                   | Same                                | Same                  |
+| Manner | Tries first, then thinks           | Notices details                                        | Counts and measures                 | Asks why              |
 
 - **In paper:** about three heads tall, round head, mitten hands, two dots for eyes, a short curved mouth, soft coral cheeks. Reference: `out/ref-cast-paper/`.
 - **In real scenes (clips):** real child proportions. Reference: `out/ref-cast/`.
@@ -121,17 +121,17 @@ The same four children stand for the four teams in every game and act in covers.
 
 ## 7. Animation
 
-| Rule | Value |
-|---|---|
-| One idea | One thing changes at a time. Everything else holds still |
-| Order | Rest, change, rest. Hold the end for at least one second |
-| Ease | In and out for living things and hands. Constant speed for orbits, rotation and time |
-| Speed | A part travels its own length in 0.4 to 1 second. Steps of a process take 1.5 to 3 seconds |
-| Paper moves like paper | Pieces slide, turn, flip, drop and land with one small bounce. They do not stretch like rubber |
-| Camera | Still, or one slow move |
-| Loop | Ends on the frame it started with |
-| Safety | No flashing, no shaking, at most three brightness changes a second |
-| Paused | Every animation in the app has a still state that already explains the idea. `prefers-reduced-motion` and the pause button show it |
+| Rule                   | Value                                                                                                                              |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| One idea               | One thing changes at a time. Everything else holds still                                                                           |
+| Order                  | Rest, change, rest. Hold the end for at least one second                                                                           |
+| Ease                   | In and out for living things and hands. Constant speed for orbits, rotation and time                                               |
+| Speed                  | A part travels its own length in 0.4 to 1 second. Steps of a process take 1.5 to 3 seconds                                         |
+| Paper moves like paper | Pieces slide, turn, flip, drop and land with one small bounce. They do not stretch like rubber                                     |
+| Camera                 | Still, or one slow move                                                                                                            |
+| Loop                   | Ends on the frame it started with                                                                                                  |
+| Safety                 | No flashing, no shaking, at most three brightness changes a second                                                                 |
+| Paused                 | Every animation in the app has a still state that already explains the idea. `prefers-reduced-motion` and the pause button show it |
 
 In code, drive a scene from one clock (`update(t)` in `web/play/models/`), never from random numbers or frame counts.
 

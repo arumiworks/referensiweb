@@ -4,17 +4,8 @@
   "title": "Pola fraktal",
   "summary": "Tambah tingkat percabangan dan temukan pola jumlahnya.",
   "subject": "matematika",
-  "grades": [
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K7-04"
-  ],
+  "grades": [7, 8, 9, 10, 11, 12],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K7-04"],
   "lab": "fractal",
   "status": "draft"
 }

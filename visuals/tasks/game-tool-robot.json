@@ -3,18 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 2,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A small boxy delivery robot with wheels and a basket of vegetables on its head drives along a path of square tiles that turns once to the right. Behind it lie three command cards with simple bent and straight paper strips.",
-  "show": [
-    "The path turns once",
-    "Exactly three cards"
-  ],
-  "avoid": [
-    "A human-like robot",
-    "Code on a screen"
-  ],
+  "show": ["The path turns once", "Exactly three cards"],
+  "avoid": ["A human-like robot", "Code on a screen"],
   "alt": "Robot pengantar sayur di jalur petak"
 }

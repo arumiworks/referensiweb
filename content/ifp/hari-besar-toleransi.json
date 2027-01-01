@@ -4,17 +4,7 @@
   "title": "Hidup rukun",
   "summary": "Kenali rumah ibadah dan pilih sikap yang menghargai perbedaan.",
   "subject": "pancasila",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
+  "grades": [1, 2, 3, 4, 5, 6, 7, 8, 9],
   "topics": [
     "SIGRAK-SD-2026-R1-PP-K3-03",
     "SIGRAK-SMP-2026-R1-PP-K7-04",
@@ -47,48 +37,23 @@
   "questions": [
     {
       "q": "Temanmu sedang beribadah. Kamu sebaiknya",
-      "options": [
-        "menunggu dengan tenang",
-        "mengajaknya bermain",
-        "bernyanyi keras",
-        "menertawakannya"
-      ]
+      "options": ["menunggu dengan tenang", "mengajaknya bermain", "bernyanyi keras", "menertawakannya"]
     },
     {
       "q": "Arti Bhinneka Tunggal Ika",
-      "options": [
-        "berbeda-beda tetapi tetap satu",
-        "bersatu kita teguh",
-        "maju terus",
-        "adil dan makmur"
-      ]
+      "options": ["berbeda-beda tetapi tetap satu", "bersatu kita teguh", "maju terus", "adil dan makmur"]
     },
     {
       "q": "Semboyan itu diambil dari kitab",
-      "options": [
-        "Sutasoma",
-        "Negarakertagama",
-        "Pararaton",
-        "Ramayana"
-      ]
+      "options": ["Sutasoma", "Negarakertagama", "Pararaton", "Ramayana"]
     },
     {
       "q": "Temanmu berlogat berbeda. Sikap yang tepat",
-      "options": [
-        "menghargainya",
-        "menirukan untuk mengejek",
-        "menjauhinya",
-        "menyuruhnya diam"
-      ]
+      "options": ["menghargainya", "menirukan untuk mengejek", "menjauhinya", "menyuruhnya diam"]
     },
     {
       "q": "Kerja bakti di lingkungan sebaiknya diikuti",
-      "options": [
-        "semua warga sesuai kemampuannya",
-        "satu suku saja",
-        "satu agama saja",
-        "orang tua saja"
-      ]
+      "options": ["semua warga sesuai kemampuannya", "satu suku saja", "satu agama saja", "orang tua saja"]
     }
   ],
   "status": "draft"

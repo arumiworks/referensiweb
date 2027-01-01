@@ -3,20 +3,10 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
-  "cast": [
-    "zahra"
-  ],
+  "size": [1600, 1200],
+  "cast": ["zahra"],
   "scene": "A seesaw on a stone. At the short side a heavy rice sack, at the long side little Zahra, and the plank is level.",
-  "show": [
-    "The stone is closer to the sack",
-    "The plank is level"
-  ],
-  "avoid": [
-    "A playground around it"
-  ],
+  "show": ["The stone is closer to the sack", "The plank is level"],
+  "avoid": ["A playground around it"],
   "alt": "Zahra mengimbangi karung beras di atas papan ungkit"
 }

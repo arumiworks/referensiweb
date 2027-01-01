@@ -17,5 +17,24 @@ import Slide from './slide.tsx'
 import Trace from './trace.tsx'
 import Wheel from './wheel.tsx'
 
-const MAP: Record<(typeof TOOLS)[number], ComponentType<PlayProps>> = { clock: Clock, balance: Balance, robot: Robot, shop: Shop, slide: Slide, 'one-stroke': OneStroke, pipes: Pipes, congklak: Congklak, ships: Ships, trace: Trace, music: Music, wheel: Wheel, 'odd-one': OddOne, doodle: Doodle, chain: Chain }
-export default function Tool(p: PlayProps) { const T = MAP[p.ifp.tool!]; return <T {...p} /> }
+const MAP: Record<(typeof TOOLS)[number], ComponentType<PlayProps>> = {
+  clock: Clock,
+  balance: Balance,
+  robot: Robot,
+  shop: Shop,
+  slide: Slide,
+  'one-stroke': OneStroke,
+  pipes: Pipes,
+  congklak: Congklak,
+  ships: Ships,
+  trace: Trace,
+  music: Music,
+  wheel: Wheel,
+  'odd-one': OddOne,
+  doodle: Doodle,
+  chain: Chain,
+}
+export default function Tool(p: PlayProps) {
+  const T = MAP[p.ifp.tool!]
+  return <T {...p} />
+}

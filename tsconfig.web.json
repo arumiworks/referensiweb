@@ -1,2 +1,12 @@
-{ "extends": "./tsconfig.json", "compilerOptions": { "lib": ["ES2024", "DOM", "DOM.Iterable"], "jsx": "react-jsx", "types": ["vite/client", "node"],
-  "paths": { "#icons-solid": ["./node_modules/@hugeicons/core-free-icons"], "#icons-stroke": ["./node_modules/@hugeicons/core-free-icons"] } }, "files": [], "references": [], "include": ["web", "shared", "tests/web.test.tsx", "tests/blocks.test.tsx", "tests/games.test.ts"] }
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "types": ["vite/client", "node"],
+    "paths": { "#icons-solid": ["./node_modules/@hugeicons/core-free-icons"], "#icons-stroke": ["./node_modules/@hugeicons/core-free-icons"] }
+  },
+  "files": [],
+  "references": [],
+  "include": ["web", "shared", "tests/web.test.tsx", "tests/blocks.test.tsx", "tests/games.test.ts"]
+}

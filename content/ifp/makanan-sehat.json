@@ -4,15 +4,7 @@
   "title": "Isi piringku",
   "summary": "Pilih menu yang beragam dan bersih.",
   "subject": "pjok",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-  ],
+  "grades": [1, 2, 3, 4, 5, 6, 7],
   "topics": [
     "SIGRAK-SD-2026-R1-PJOK-K2-04",
     "SIGRAK-SD-2026-R1-PJOK-K3-08",
@@ -23,37 +15,19 @@
   "groups": [
     {
       "name": "Makanan pokok",
-      "items": [
-        "nasi",
-        "jagung",
-        "ubi",
-        "sagu"
-      ]
+      "items": ["nasi", "jagung", "ubi", "sagu"]
     },
     {
       "name": "Lauk",
-      "items": [
-        "ikan",
-        "telur",
-        "tempe",
-        "ayam"
-      ]
+      "items": ["ikan", "telur", "tempe", "ayam"]
     },
     {
       "name": "Sayur",
-      "items": [
-        "bayam",
-        "kelor",
-        "buncis"
-      ]
+      "items": ["bayam", "kelor", "buncis"]
     },
     {
       "name": "Buah",
-      "items": [
-        "pepaya",
-        "pisang",
-        "jeruk"
-      ]
+      "items": ["pepaya", "pisang", "jeruk"]
     }
   ],
   "terms": [
@@ -85,30 +59,15 @@
   "questions": [
     {
       "q": "Minuman terbaik saat haus",
-      "options": [
-        "air putih",
-        "minuman bersoda",
-        "es sirop",
-        "minuman energi"
-      ]
+      "options": ["air putih", "minuman bersoda", "es sirop", "minuman energi"]
     },
     {
       "q": "Kalsium untuk tulang banyak terdapat pada",
-      "options": [
-        "susu dan ikan teri",
-        "permen",
-        "kerupuk",
-        "teh manis"
-      ]
+      "options": ["susu dan ikan teri", "permen", "kerupuk", "teh manis"]
     },
     {
       "q": "Sebelum makan sebaiknya",
-      "options": [
-        "mencuci tangan dengan sabun",
-        "berlari",
-        "menonton",
-        "tidur"
-      ]
+      "options": ["mencuci tangan dengan sabun", "berlari", "menonton", "tidur"]
     }
   ],
   "note": "Bahas makanan tanpa menilai berat badan atau bentuk tubuh murid.",

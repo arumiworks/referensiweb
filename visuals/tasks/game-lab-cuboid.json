@@ -3,16 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A box of wooden cubes, three long, two deep and two high. One cube is missing at the upper front corner and a mitten hand puts it in.",
-  "show": [
-    "Three by two by two cubes, one still in the hand"
-  ],
-  "avoid": [
-    "A puzzle cube with six colours"
-  ],
+  "show": ["Three by two by two cubes, one still in the hand"],
+  "avoid": ["A puzzle cube with six colours"],
   "alt": "Balok dari kubus satuan yang hampir lengkap"
 }

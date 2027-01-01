@@ -4,10 +4,7 @@
   "title": "Atom dan bentuk molekul",
   "summary": "Pengayaan: cocokkan molekul dengan bentuknya.",
   "subject": "ipa",
-  "grades": [
-    10,
-    11
-  ],
+  "grades": [10, 11],
   "topics": [],
   "terms": [
     {
@@ -38,43 +35,21 @@
   "questions": [
     {
       "q": "Ikatan karena pemakaian elektron bersama",
-      "options": [
-        "kovalen",
-        "ion",
-        "logam",
-        "hidrogen"
-      ]
+      "options": ["kovalen", "ion", "logam", "hidrogen"]
     },
     {
       "q": "Ikatan pada NaCl",
-      "options": [
-        "ion",
-        "kovalen",
-        "logam",
-        "van der Waals"
-      ]
+      "options": ["ion", "kovalen", "logam", "van der Waals"]
     },
     {
       "q": "Partikel yang mengelilingi inti atom",
-      "options": [
-        "elektron",
-        "proton",
-        "neutron",
-        "foton"
-      ]
+      "options": ["elektron", "proton", "neutron", "foton"]
     },
     {
       "q": "Nomor atom menunjukkan jumlah",
-      "options": [
-        "proton",
-        "neutron",
-        "molekul",
-        "massa"
-      ]
+      "options": ["proton", "neutron", "molekul", "massa"]
     }
   ],
-  "models": [
-    "molecules"
-  ],
+  "models": ["molecules"],
   "status": "draft"
 }

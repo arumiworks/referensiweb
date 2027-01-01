@@ -14,7 +14,11 @@ const run = (cmd: string, args: string[]) => spawn(cmd, args, { stdio: 'inherit'
 const api = run('pnpm', ['exec', 'wrangler', 'dev', '--local', '--port', '8787', '--ip', '127.0.0.1', '--show-interactive-dev-session', 'false'])
 const pages = run('pnpm', ['exec', 'vite', '--host', '127.0.0.1', '--port', '5173'])
 
-const stop = (code = 0) => { api.kill('SIGTERM'); pages.kill('SIGTERM'); process.exit(code) }
+const stop = (code = 0) => {
+  api.kill('SIGTERM')
+  pages.kill('SIGTERM')
+  process.exit(code)
+}
 process.on('SIGINT', () => stop(0))
 process.on('SIGTERM', () => stop(0))
 api.on('exit', (code) => stop(code ?? 1))

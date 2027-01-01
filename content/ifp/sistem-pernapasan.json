@@ -4,14 +4,8 @@
   "title": "Sistem pernapasan",
   "summary": "Ikuti udara dari hidung sampai alveolus.",
   "subject": "ipas",
-  "grades": [
-    6,
-    8
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K6-02",
-    "SIGRAK-SMP-2026-R1-IPA-K8-08"
-  ],
+  "grades": [6, 8],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K6-02", "SIGRAK-SMP-2026-R1-IPA-K8-08"],
   "terms": [
     {
       "term": "hidung",
@@ -49,35 +43,17 @@
   "sequences": [
     {
       "title": "Jalan udara saat menarik napas",
-      "steps": [
-        "hidung",
-        "faring",
-        "laring",
-        "trakea",
-        "bronkus",
-        "bronkiolus",
-        "alveolus"
-      ]
+      "steps": ["hidung", "faring", "laring", "trakea", "bronkus", "bronkiolus", "alveolus"]
     }
   ],
   "questions": [
     {
       "q": "Saat menarik napas, diafragma",
-      "options": [
-        "mendatar",
-        "melengkung ke atas",
-        "berhenti",
-        "membesar seperti balon"
-      ]
+      "options": ["mendatar", "melengkung ke atas", "berhenti", "membesar seperti balon"]
     },
     {
       "q": "Gas yang lebih banyak saat diembuskan daripada saat dihirup",
-      "options": [
-        "karbon dioksida",
-        "oksigen",
-        "nitrogen",
-        "helium"
-      ]
+      "options": ["karbon dioksida", "oksigen", "nitrogen", "helium"]
     }
   ],
   "status": "draft"

@@ -1,1017 +1,805 @@
 {
- "code": "PAKT",
- "name": "Pendidikan Agama Katolik dan Budi Pekerti",
- "kind": "wajib",
- "levels": [
-  "sd"
- ],
- "topics": [
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K1-01",
-   "subject": "PAKT",
-   "grade": 1,
-   "semester": 1,
-   "title": "Aku Dicintai Tuhan",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan bahwa dirinya diciptakan dan dicintai Tuhan.",
-    "Murid mampu menceritakan identitas dirinya.",
-    "Murid mampu mengungkapkan syukur karena dicintai Tuhan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K1-02",
-   "subject": "PAKT",
-   "grade": 1,
-   "semester": 1,
-   "title": "Tubuhku yang Berguna",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan anggota tubuh dan kegunaannya.",
-    "Murid mampu menjelaskan bahwa tubuh adalah anugerah Tuhan.",
-    "Murid mampu menunjukkan cara merawat tubuh."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K1-03",
-   "subject": "PAKT",
-   "grade": 1,
-   "semester": 1,
-   "title": "Tuhan Menciptakan Langit, Bumi, dan Seluruh Isinya",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah penciptaan secara sederhana.",
-    "Murid mampu menyebutkan ciptaan Tuhan di langit dan di bumi.",
-    "Murid mampu mengungkapkan syukur atas ciptaan Tuhan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K1-04",
-   "subject": "PAKT",
-   "grade": 1,
-   "semester": 1,
-   "title": "Tanda Salib dan Doa Bapa Kami",
-   "hours": 9,
-   "goals": [
-    "Murid mampu membuat tanda salib dengan benar.",
-    "Murid mampu mengucapkan doa Bapa Kami."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K1-05",
-   "subject": "PAKT",
-   "grade": 1,
-   "semester": 1,
-   "title": "Keluargaku",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan anggota keluarganya.",
-    "Murid mampu menunjukkan sikap saling menyayangi dalam keluarga."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K1-06",
-   "subject": "PAKT",
-   "grade": 1,
-   "semester": 2,
-   "title": "Nuh dan Abraham, Tokoh Iman Perjanjian Lama",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah Nuh.",
-    "Murid mampu menceritakan kisah panggilan Abraham.",
-    "Murid mampu menyebutkan teladan iman Nuh dan Abraham."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K1-07",
-   "subject": "PAKT",
-   "grade": 1,
-   "semester": 2,
-   "title": "Kelahiran Tuhan Yesus",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah kelahiran Tuhan Yesus.",
-    "Murid mampu menyebutkan tokoh-tokoh dalam kisah kelahiran Yesus.",
-    "Murid mampu mengungkapkan sukacita Natal."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K1-08",
-   "subject": "PAKT",
-   "grade": 1,
-   "semester": 2,
-   "title": "Doa Salam Maria dan Kemuliaan",
-   "hours": 12,
-   "goals": [
-    "Murid mampu mengucapkan doa Salam Maria.",
-    "Murid mampu mengucapkan doa Kemuliaan.",
-    "Murid mampu berdoa bersama dengan sikap yang baik."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K1-09",
-   "subject": "PAKT",
-   "grade": 1,
-   "semester": 2,
-   "title": "Teman-teman dan Sekolahku",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan teman-teman dan lingkungan sekolahnya.",
-    "Murid mampu menjelaskan sekolah sebagai tempat mengembangkan diri."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K1-10",
-   "subject": "PAKT",
-   "grade": 1,
-   "semester": 2,
-   "title": "Bekerja Sama dengan Keluarga dan Teman",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan contoh kerja sama dengan keluarga dan teman.",
-    "Murid mampu mempraktikkan kerja sama sederhana."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K2-01",
-   "subject": "PAKT",
-   "grade": 2,
-   "semester": 1,
-   "title": "Merawat Tubuhku",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan cara merawat tubuh.",
-    "Murid mampu menjelaskan alasan merawat tubuh sebagai anugerah Tuhan.",
-    "Murid mampu membiasakan hidup bersih dan sehat."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K2-02",
-   "subject": "PAKT",
-   "grade": 2,
-   "semester": 1,
-   "title": "Ishak dan Yakub",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah Ishak.",
-    "Murid mampu menceritakan kisah Yakub.",
-    "Murid mampu menyebutkan teladan dari Ishak dan Yakub."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K2-03",
-   "subject": "PAKT",
-   "grade": 2,
-   "semester": 1,
-   "title": "Kisah Tiga Orang Majus",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah tiga orang Majus.",
-    "Murid mampu menyebutkan persembahan orang Majus.",
-    "Murid mampu menjelaskan makna mempersembahkan yang terbaik bagi Tuhan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K2-04",
-   "subject": "PAKT",
-   "grade": 2,
-   "semester": 1,
-   "title": "Melaksanakan Perintah Allah",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan contoh perintah Allah.",
-    "Murid mampu menunjukkan ketaatan pada perintah Allah dalam hidup sehari-hari."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K2-05",
-   "subject": "PAKT",
-   "grade": 2,
-   "semester": 1,
-   "title": "Hidup Rukun dengan Tetangga",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan contoh hidup rukun dengan tetangga.",
-    "Murid mampu menunjukkan sikap ramah kepada tetangga."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K2-06",
-   "subject": "PAKT",
-   "grade": 2,
-   "semester": 2,
-   "title": "Masa Kanak-kanak Yesus di Nazaret",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kehidupan Yesus di Nazaret.",
-    "Murid mampu menyebutkan teladan Yesus kepada orang tua.",
-    "Murid mampu meneladani Yesus dalam keluarga."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K2-07",
-   "subject": "PAKT",
-   "grade": 2,
-   "semester": 2,
-   "title": "Yesus di Bait Allah",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah Yesus dipersembahkan di Bait Allah.",
-    "Murid mampu menceritakan kisah Yesus di Bait Allah pada umur 12 tahun.",
-    "Murid mampu menjelaskan pentingnya rumah Tuhan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K2-08",
-   "subject": "PAKT",
-   "grade": 2,
-   "semester": 2,
-   "title": "Doa Pujian, Syukur, dan Permohonan",
-   "hours": 12,
-   "goals": [
-    "Murid mampu membedakan doa pujian, syukur, dan permohonan.",
-    "Murid mampu menyusun doa sederhana.",
-    "Murid mampu membiasakan diri berdoa."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K2-09",
-   "subject": "PAKT",
-   "grade": 2,
-   "semester": 2,
-   "title": "Rumah dan Sekolah Tempat Aku Berkembang",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan rumah dan sekolah sebagai tempat mengembangkan potensi diri.",
-    "Murid mampu menyebutkan potensi dirinya."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K2-10",
-   "subject": "PAKT",
-   "grade": 2,
-   "semester": 2,
-   "title": "Bergotong Royong Merawat Lingkungan",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan arti gotong royong.",
-    "Murid mampu ikut bergotong royong merawat lingkungan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-A-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K3-01",
-   "subject": "PAKT",
-   "grade": 3,
-   "semester": 1,
-   "title": "Aku Tumbuh dan Berkembang",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan dirinya sebagai pribadi yang tumbuh dan berkembang.",
-    "Murid mampu menyebutkan perubahan pada dirinya.",
-    "Murid mampu mewujudkan iman dengan perbuatan baik."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K3-02",
-   "subject": "PAKT",
-   "grade": 3,
-   "semester": 1,
-   "title": "Yusuf dan Musa",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah Yusuf.",
-    "Murid mampu menceritakan kisah Musa.",
-    "Murid mampu menjelaskan karya keselamatan Allah melalui Yusuf dan Musa."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K3-03",
-   "subject": "PAKT",
-   "grade": 3,
-   "semester": 1,
-   "title": "Sepuluh Perintah Allah",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan Sepuluh Perintah Allah.",
-    "Murid mampu menjelaskan Sepuluh Perintah Allah sebagai pedoman hidup.",
-    "Murid mampu memberi contoh pelaksanaan perintah Allah."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K3-04",
-   "subject": "PAKT",
-   "grade": 3,
-   "semester": 1,
-   "title": "Sakramen Baptis",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan makna Sakramen Baptis.",
-    "Murid mampu menyebutkan tanda-tanda dalam Sakramen Baptis."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K3-05",
-   "subject": "PAKT",
-   "grade": 3,
-   "semester": 1,
-   "title": "Menghormati Pemimpin Masyarakat",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan pemimpin di masyarakat.",
-    "Murid mampu menunjukkan sikap menghormati pemimpin masyarakat."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K3-06",
-   "subject": "PAKT",
-   "grade": 3,
-   "semester": 2,
-   "title": "Aku Pribadi yang Unik",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan keunikan dirinya.",
-    "Murid mampu menyebutkan kemampuan yang ingin ia kembangkan.",
-    "Murid mampu bersyukur atas keunikan dirinya."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K3-07",
-   "subject": "PAKT",
-   "grade": 3,
-   "semester": 2,
-   "title": "Yosua Memimpin ke Tanah Terjanji",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah bangsa Israel memasuki tanah terjanji.",
-    "Murid mampu menyebutkan teladan Yosua.",
-    "Murid mampu menjelaskan kesetiaan Allah pada janji-Nya."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K3-08",
-   "subject": "PAKT",
-   "grade": 3,
-   "semester": 2,
-   "title": "Sakramen Ekaristi",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan makna Sakramen Ekaristi.",
-    "Murid mampu menyebutkan bagian-bagian Perayaan Ekaristi.",
-    "Murid mampu menunjukkan sikap hormat dalam Perayaan Ekaristi."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K3-09",
-   "subject": "PAKT",
-   "grade": 3,
-   "semester": 2,
-   "title": "Menghargai Tradisi Masyarakat",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan tradisi di masyarakat sekitarnya.",
-    "Murid mampu menunjukkan sikap menghargai tradisi masyarakat."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K3-10",
-   "subject": "PAKT",
-   "grade": 3,
-   "semester": 2,
-   "title": "Mewujudkan Iman dengan Perbuatan Baik",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan contoh perbuatan baik sebagai wujud iman.",
-    "Murid mampu melakukan perbuatan baik bersama orang lain."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K4-01",
-   "subject": "PAKT",
-   "grade": 4,
-   "semester": 1,
-   "title": "Samuel, Saul, dan Daud",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah Samuel.",
-    "Murid mampu menceritakan kisah Saul dan Daud.",
-    "Murid mampu menjelaskan bahwa Allah memberkati pemimpin Israel."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K4-02",
-   "subject": "PAKT",
-   "grade": 4,
-   "semester": 1,
-   "title": "Yesus Pemenuhan Janji Allah",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan janji Allah tentang Mesias.",
-    "Murid mampu menjelaskan Yesus sebagai pemenuhan janji Allah.",
-    "Murid mampu menceritakan pembaptisan Yesus."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K4-03",
-   "subject": "PAKT",
-   "grade": 4,
-   "semester": 1,
-   "title": "Sakramen Tobat",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan makna Sakramen Tobat.",
-    "Murid mampu menyebutkan langkah-langkah Sakramen Tobat.",
-    "Murid mampu menunjukkan sikap mau memperbaiki diri."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K4-04",
-   "subject": "PAKT",
-   "grade": 4,
-   "semester": 1,
-   "title": "Menghormati Orang Tua",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan pentingnya menghormati orang tua.",
-    "Murid mampu menunjukkan rasa hormat terhadap orang tua."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K4-05",
-   "subject": "PAKT",
-   "grade": 4,
-   "semester": 1,
-   "title": "Mengembangkan Keunikan Diri bersama Orang Lain",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan pentingnya mengembangkan diri bersama orang lain.",
-    "Murid mampu menunjukkan kesediaan mengembangkan kemampuan bersama teman."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K4-06",
-   "subject": "PAKT",
-   "grade": 4,
-   "semester": 2,
-   "title": "Yesus Mewartakan Kerajaan Allah",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan Kerajaan Allah yang diwartakan Yesus.",
-    "Murid mampu menceritakan perumpamaan dan mukjizat Yesus.",
-    "Murid mampu menyebutkan teladan Yesus dalam perkataan dan perbuatan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K4-07",
-   "subject": "PAKT",
-   "grade": 4,
-   "semester": 2,
-   "title": "Doa Pribadi dan Doa Bersama",
-   "hours": 12,
-   "goals": [
-    "Murid mampu membedakan doa pribadi dan doa bersama.",
-    "Murid mampu mengungkapkan rasa syukur dalam doa.",
-    "Murid mampu memimpin doa bersama sederhana."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K4-08",
-   "subject": "PAKT",
-   "grade": 4,
-   "semester": 2,
-   "title": "Mewujudkan Doa dalam Hidup Sehari-hari",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan hubungan doa dan tindakan.",
-    "Murid mampu mewujudkan makna doa melalui sikap dan tindakan.",
-    "Murid mampu merencanakan tindakan nyata dari doanya."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K4-09",
-   "subject": "PAKT",
-   "grade": 4,
-   "semester": 2,
-   "title": "Menghormati Hidup Pribadi dan Milik Orang Lain",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan pentingnya menghormati hidup dan milik orang lain.",
-    "Murid mampu menunjukkan sikap menghormati milik orang lain."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K4-10",
-   "subject": "PAKT",
-   "grade": 4,
-   "semester": 2,
-   "title": "Melestarikan Lingkungan Alam",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan pentingnya melestarikan lingkungan alam.",
-    "Murid mampu melakukan kegiatan sederhana melestarikan lingkungan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K5-01",
-   "subject": "PAKT",
-   "grade": 5,
-   "semester": 1,
-   "title": "Laki-laki dan Perempuan Citra Allah",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan manusia sebagai citra Allah.",
-    "Murid mampu menjelaskan laki-laki dan perempuan sederajat dan saling melengkapi.",
-    "Murid mampu menunjukkan sikap saling menghargai antara laki-laki dan perempuan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K5-02",
-   "subject": "PAKT",
-   "grade": 5,
-   "semester": 1,
-   "title": "Daud, Salomo, dan Ester",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan perjuangan Daud sebagai pemimpin yang tangguh.",
-    "Murid mampu menceritakan kebijaksanaan Salomo.",
-    "Murid mampu menceritakan keberanian Ester."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K5-03",
-   "subject": "PAKT",
-   "grade": 5,
-   "semester": 1,
-   "title": "Maria dan Elisabet",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah Maria menerima kabar gembira.",
-    "Murid mampu menceritakan kisah Maria mengunjungi Elisabet.",
-    "Murid mampu meneladani kesetiaan dan sikap berserah kepada Allah."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K5-04",
-   "subject": "PAKT",
-   "grade": 5,
-   "semester": 1,
-   "title": "Terlibat dalam Hidup Menggereja",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan bentuk keterlibatan dalam kehidupan menggereja.",
-    "Murid mampu menunjukkan keterlibatan dalam kegiatan gereja."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K5-05",
-   "subject": "PAKT",
-   "grade": 5,
-   "semester": 1,
-   "title": "Terlibat Aktif dalam Pelestarian Lingkungan",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan pentingnya terlibat aktif dalam pelestarian lingkungan.",
-    "Murid mampu merencanakan aksi pelestarian lingkungan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K5-06",
-   "subject": "PAKT",
-   "grade": 5,
-   "semester": 2,
-   "title": "Yesus Taat kepada Allah dan Mengajarkan Pengampunan",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan ketaatan Yesus kepada Allah.",
-    "Murid mampu menceritakan ajaran Yesus tentang pengampunan.",
-    "Murid mampu menceritakan Yesus memanggil orang berdosa."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K5-07",
-   "subject": "PAKT",
-   "grade": 5,
-   "semester": 2,
-   "title": "Sengsara, Wafat, dan Kebangkitan Yesus",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah sengsara dan wafat Yesus.",
-    "Murid mampu menceritakan kebangkitan Yesus.",
-    "Murid mampu menjelaskan makna Paskah bagi orang beriman."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K5-08",
-   "subject": "PAKT",
-   "grade": 5,
-   "semester": 2,
-   "title": "Roh Kudus Menjiwai Gereja",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan peristiwa Pentakosta.",
-    "Murid mampu menjelaskan kehidupan bersama yang dijiwai Roh Kudus.",
-    "Murid mampu menyebutkan karunia Roh Kudus."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K5-09",
-   "subject": "PAKT",
-   "grade": 5,
-   "semester": 2,
-   "title": "Hak dan Kewajiban sebagai Warga Negara",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan hak dan kewajibannya sebagai warga negara.",
-    "Murid mampu menunjukkan sikap melaksanakan kewajiban."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K5-10",
-   "subject": "PAKT",
-   "grade": 5,
-   "semester": 2,
-   "title": "Jujur dan Bertindak menurut Hati Nurani",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan peran hati nurani.",
-    "Murid mampu menunjukkan sikap jujur dalam hidup sehari-hari."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K6-01",
-   "subject": "PAKT",
-   "grade": 6,
-   "semester": 1,
-   "title": "Nabi Elia, Amos, dan Yesaya",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan perjuangan Nabi Elia menobatkan bangsa Israel.",
-    "Murid mampu menceritakan Nabi Amos sebagai pejuang keadilan.",
-    "Murid mampu menceritakan nubuat Nabi Yesaya tentang Juru Selamat."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K6-02",
-   "subject": "PAKT",
-   "grade": 6,
-   "semester": 1,
-   "title": "Gereja yang Satu, Kudus, Katolik, dan Apostolik",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan sifat-sifat Gereja.",
-    "Murid mampu menyebutkan contoh sifat Gereja dalam kehidupan.",
-    "Murid mampu menunjukkan sikap sebagai anggota Gereja."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K6-03",
-   "subject": "PAKT",
-   "grade": 6,
-   "semester": 1,
-   "title": "Bangga sebagai Bangsa Indonesia",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan alasan bangga sebagai bangsa Indonesia.",
-    "Murid mampu menyebutkan tokoh Katolik yang berjasa bagi bangsa.",
-    "Murid mampu menunjukkan sikap cinta tanah air."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K6-04",
-   "subject": "PAKT",
-   "grade": 6,
-   "semester": 1,
-   "title": "Menegakkan Keadilan",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan arti keadilan.",
-    "Murid mampu menunjukkan sikap adil dalam hidup sehari-hari."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K6-05",
-   "subject": "PAKT",
-   "grade": 6,
-   "semester": 1,
-   "title": "Roh Kudus Menguatkan Para Rasul",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan Yesus mengutus Roh Kudus.",
-    "Murid mampu menceritakan para rasul yang dikuatkan Roh Kudus."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K6-06",
-   "subject": "PAKT",
-   "grade": 6,
-   "semester": 2,
-   "title": "Persekutuan Para Kudus dan Pengampunan Dosa",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan persekutuan para kudus.",
-    "Murid mampu menjelaskan makna pengampunan dosa."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K6-07",
-   "subject": "PAKT",
-   "grade": 6,
-   "semester": 2,
-   "title": "Kebangkitan Badan dan Kehidupan Kekal",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan makna kebangkitan badan.",
-    "Murid mampu menjelaskan makna kehidupan kekal."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K6-08",
-   "subject": "PAKT",
-   "grade": 6,
-   "semester": 2,
-   "title": "Aku Warga Dunia",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan dirinya sebagai warga dunia.",
-    "Murid mampu menunjukkan kepedulian terhadap sesama di dunia."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K6-09",
-   "subject": "PAKT",
-   "grade": 6,
-   "semester": 2,
-   "title": "Dialog Antarumat Beragama",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan pentingnya dialog antarumat beragama.",
-    "Murid mampu menunjukkan sikap terbuka dan menghargai umat beragama lain."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAKT-K6-10",
-   "subject": "PAKT",
-   "grade": 6,
-   "semester": 2,
-   "title": "Mewartakan Kerajaan Allah dengan Perkataan dan Perbuatan",
-   "hours": 6,
-   "goals": [
-    "Murid mampu menjelaskan cara Yesus mewartakan Kerajaan Allah.",
-    "Murid mampu menyusun komitmen mewartakan Kerajaan Allah dalam hidupnya."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAKT-C-02"
-   ]
-  }
- ],
- "outcomes": [
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAKT-A-01",
-   "phase": "A",
-   "element": "Pribadi murid",
-   "text": "Murid memahami dirinya sebagai pribadi yang dicintai Tuhan, memiliki anggota tubuh yang berguna, memahami cara merawat tubuhnya; memahami teman-teman, lingkungan rumah dan sekolah sebagai tempat mengembangkan potensi diri."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAKT-A-02",
-   "phase": "A",
-   "element": "Yesus Kristus",
-   "text": "Murid memahami bahwa Tuhan menciptakan langit, bumi, dan seluruh isinya; memahami tokoh-tokoh iman di dalam Perjanjian Lama (Nuh, Abraham, Ishak dan Yakub); memahami kisah kelahiran Tuhan Yesus, kisah tiga orang Majus, masa kanak-kanak Yesus di Nazaret, Yesus dipersembahkan di Bait Allah, dan berada di Bait Allah pada umur 12 tahun."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAKT-A-03",
-   "phase": "A",
-   "element": "Gereja",
-   "text": "Murid memahami imannya dengan cara membuat tanda salib, berdoa Bapa Kami, Salam Maria, dan Kemuliaan; memahami iman dengan melaksanakan perintah Allah, dan membiasakan diri dengan berdoa pujian, syukur dan permohonan."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAKT-A-04",
-   "phase": "A",
-   "element": "Masyarakat",
-   "text": "Murid memahami lingkungan keluarga, dan teman-teman, memiliki kebiasaan bekerja sama dengan anggota keluarga dan teman-teman; memahami iman di tengah masyarakat melalui kebiasaan hidup rukun dengan tetangga dan bergotong royong merawat lingkungan."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAKT-B-01",
-   "phase": "B",
-   "element": "Pribadi murid",
-   "text": "Murid memahami dirinya sebagai pribadi yang tumbuh dan berkembang, mewujudkan iman dengan cara melakukan perbuatan baik; memahami diri sebagai pribadi yang unik, bersyukur dan bersedia mengembangkan keunikan diri bersama orang lain dan lingkungan sekitar."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAKT-B-02",
-   "phase": "B",
-   "element": "Yesus Kristus",
-   "text": "Murid memahami karya keselamatan Allah melalui tokoh-tokoh Yusuf, Musa, dan Yosua; memahami Sepuluh Perintah Allah sebagai pedoman hidup; memahami bangsa Israel memasuki tanah terjanji, Allah memberkati pemimpin Israel (Samuel, Saul, dan Daud); memahami Yesus sebagai pemenuhan janji Allah yang mewartakan Kerajaan Allah melalui perkataan, perbuatan, dan mukjizat."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAKT-B-03",
-   "phase": "B",
-   "element": "Gereja",
-   "text": "Murid memahami Sakramen Baptis, Sakramen Ekaristi, dan Sakramen Tobat; mengungkapkan rasa syukur dalam doa pribadi dan doa bersama, mewujudkan makna doa melalui sikap dan tindakan dalam kehidupan sehari-hari."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAKT-B-04",
-   "phase": "B",
-   "element": "Masyarakat",
-   "text": "Murid mewujudkan imannya di tengah masyarakat melalui kebiasaan menghormati pemimpin masyarakat, menghargai tradisi masyarakat, melestarikan lingkungan alam; mewujudkan rasa hormat terhadap orang tua, menghormati hidup pribadi, menghormati milik orang lain."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAKT-C-01",
-   "phase": "C",
-   "element": "Pribadi murid",
-   "text": "Murid memahami diri sebagai perempuan atau laki-laki sebagai citra Allah yang sederajat dan saling melengkapi; memahami hak dan kewajiban dirinya sebagai warga negara dan bangga sebagai bangsa Indonesia; memahami diri sebagai warga dunia."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAKT-C-02",
-   "phase": "C",
-   "element": "Yesus Kristus",
-   "text": "Murid memahami perjuangan tokoh-tokoh Kitab Suci: Daud sebagai pemimpin yang tangguh; Salomo yang bijaksana, dan Ester perempuan pemberani, serta tokoh Maria dan Elisabet yang setia dan berserah kepada Allah; meneladani Yesus yang taat kepada Allah; mengajarkan pengampunan, memanggil orang berdosa; menderita, wafat, dan bangkit; mengutus Roh Kudus untuk menguatkan para rasul, dan orang yang beriman kepada-Nya; memahami perjuangan Nabi Elia yang menobatkan bangsa Israel; Nabi Amos sebagai pejuang keadilan; dan Nabi Yesaya yang me-nubuat-kan kedatangan Juru Selamat; memahami Yesus yang mewartakan kerajaan Allah dengan perkataan dan perbuatan."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAKT-C-03",
-   "phase": "C",
-   "element": "Gereja",
-   "text": "Murid mewujudkan iman dalam kehidupan sehari-hari, melibatkan diri dalam kehidupan menggereja, sebagai wujud kehidupan bersama yang dijiwai oleh Roh Kudus; memahami gereja yang satu, kudus, katolik, dan apostolik; persekutuan para kudus; pengampunan dosa, kebangkitan badan dan kehidupan kekal."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAKT-C-04",
-   "phase": "C",
-   "element": "Masyarakat",
-   "text": "Murid memahami pentingnya terlibat aktif dalam pelestarian lingkungan, bersikap jujur, bertindak menurut hati nurani, menegakkan keadilan dalam hidup sehari-hari sebagai orang beriman Kristiani, melakukan dialog antarumat beragama."
-  }
- ]
+  "code": "PAKT",
+  "name": "Pendidikan Agama Katolik dan Budi Pekerti",
+  "kind": "wajib",
+  "levels": ["sd"],
+  "topics": [
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K1-01",
+      "subject": "PAKT",
+      "grade": 1,
+      "semester": 1,
+      "title": "Aku Dicintai Tuhan",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan bahwa dirinya diciptakan dan dicintai Tuhan.",
+        "Murid mampu menceritakan identitas dirinya.",
+        "Murid mampu mengungkapkan syukur karena dicintai Tuhan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K1-02",
+      "subject": "PAKT",
+      "grade": 1,
+      "semester": 1,
+      "title": "Tubuhku yang Berguna",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan anggota tubuh dan kegunaannya.",
+        "Murid mampu menjelaskan bahwa tubuh adalah anugerah Tuhan.",
+        "Murid mampu menunjukkan cara merawat tubuh."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K1-03",
+      "subject": "PAKT",
+      "grade": 1,
+      "semester": 1,
+      "title": "Tuhan Menciptakan Langit, Bumi, dan Seluruh Isinya",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah penciptaan secara sederhana.",
+        "Murid mampu menyebutkan ciptaan Tuhan di langit dan di bumi.",
+        "Murid mampu mengungkapkan syukur atas ciptaan Tuhan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K1-04",
+      "subject": "PAKT",
+      "grade": 1,
+      "semester": 1,
+      "title": "Tanda Salib dan Doa Bapa Kami",
+      "hours": 9,
+      "goals": ["Murid mampu membuat tanda salib dengan benar.", "Murid mampu mengucapkan doa Bapa Kami."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K1-05",
+      "subject": "PAKT",
+      "grade": 1,
+      "semester": 1,
+      "title": "Keluargaku",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan anggota keluarganya.", "Murid mampu menunjukkan sikap saling menyayangi dalam keluarga."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K1-06",
+      "subject": "PAKT",
+      "grade": 1,
+      "semester": 2,
+      "title": "Nuh dan Abraham, Tokoh Iman Perjanjian Lama",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah Nuh.",
+        "Murid mampu menceritakan kisah panggilan Abraham.",
+        "Murid mampu menyebutkan teladan iman Nuh dan Abraham."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K1-07",
+      "subject": "PAKT",
+      "grade": 1,
+      "semester": 2,
+      "title": "Kelahiran Tuhan Yesus",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah kelahiran Tuhan Yesus.",
+        "Murid mampu menyebutkan tokoh-tokoh dalam kisah kelahiran Yesus.",
+        "Murid mampu mengungkapkan sukacita Natal."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K1-08",
+      "subject": "PAKT",
+      "grade": 1,
+      "semester": 2,
+      "title": "Doa Salam Maria dan Kemuliaan",
+      "hours": 12,
+      "goals": ["Murid mampu mengucapkan doa Salam Maria.", "Murid mampu mengucapkan doa Kemuliaan.", "Murid mampu berdoa bersama dengan sikap yang baik."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K1-09",
+      "subject": "PAKT",
+      "grade": 1,
+      "semester": 2,
+      "title": "Teman-teman dan Sekolahku",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan teman-teman dan lingkungan sekolahnya.", "Murid mampu menjelaskan sekolah sebagai tempat mengembangkan diri."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K1-10",
+      "subject": "PAKT",
+      "grade": 1,
+      "semester": 2,
+      "title": "Bekerja Sama dengan Keluarga dan Teman",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan contoh kerja sama dengan keluarga dan teman.", "Murid mampu mempraktikkan kerja sama sederhana."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K2-01",
+      "subject": "PAKT",
+      "grade": 2,
+      "semester": 1,
+      "title": "Merawat Tubuhku",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan cara merawat tubuh.",
+        "Murid mampu menjelaskan alasan merawat tubuh sebagai anugerah Tuhan.",
+        "Murid mampu membiasakan hidup bersih dan sehat."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K2-02",
+      "subject": "PAKT",
+      "grade": 2,
+      "semester": 1,
+      "title": "Ishak dan Yakub",
+      "hours": 12,
+      "goals": ["Murid mampu menceritakan kisah Ishak.", "Murid mampu menceritakan kisah Yakub.", "Murid mampu menyebutkan teladan dari Ishak dan Yakub."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K2-03",
+      "subject": "PAKT",
+      "grade": 2,
+      "semester": 1,
+      "title": "Kisah Tiga Orang Majus",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah tiga orang Majus.",
+        "Murid mampu menyebutkan persembahan orang Majus.",
+        "Murid mampu menjelaskan makna mempersembahkan yang terbaik bagi Tuhan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K2-04",
+      "subject": "PAKT",
+      "grade": 2,
+      "semester": 1,
+      "title": "Melaksanakan Perintah Allah",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan contoh perintah Allah.", "Murid mampu menunjukkan ketaatan pada perintah Allah dalam hidup sehari-hari."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K2-05",
+      "subject": "PAKT",
+      "grade": 2,
+      "semester": 1,
+      "title": "Hidup Rukun dengan Tetangga",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan contoh hidup rukun dengan tetangga.", "Murid mampu menunjukkan sikap ramah kepada tetangga."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K2-06",
+      "subject": "PAKT",
+      "grade": 2,
+      "semester": 2,
+      "title": "Masa Kanak-kanak Yesus di Nazaret",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kehidupan Yesus di Nazaret.",
+        "Murid mampu menyebutkan teladan Yesus kepada orang tua.",
+        "Murid mampu meneladani Yesus dalam keluarga."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K2-07",
+      "subject": "PAKT",
+      "grade": 2,
+      "semester": 2,
+      "title": "Yesus di Bait Allah",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah Yesus dipersembahkan di Bait Allah.",
+        "Murid mampu menceritakan kisah Yesus di Bait Allah pada umur 12 tahun.",
+        "Murid mampu menjelaskan pentingnya rumah Tuhan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K2-08",
+      "subject": "PAKT",
+      "grade": 2,
+      "semester": 2,
+      "title": "Doa Pujian, Syukur, dan Permohonan",
+      "hours": 12,
+      "goals": ["Murid mampu membedakan doa pujian, syukur, dan permohonan.", "Murid mampu menyusun doa sederhana.", "Murid mampu membiasakan diri berdoa."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K2-09",
+      "subject": "PAKT",
+      "grade": 2,
+      "semester": 2,
+      "title": "Rumah dan Sekolah Tempat Aku Berkembang",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan rumah dan sekolah sebagai tempat mengembangkan potensi diri.", "Murid mampu menyebutkan potensi dirinya."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K2-10",
+      "subject": "PAKT",
+      "grade": 2,
+      "semester": 2,
+      "title": "Bergotong Royong Merawat Lingkungan",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan arti gotong royong.", "Murid mampu ikut bergotong royong merawat lingkungan."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-A-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K3-01",
+      "subject": "PAKT",
+      "grade": 3,
+      "semester": 1,
+      "title": "Aku Tumbuh dan Berkembang",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan dirinya sebagai pribadi yang tumbuh dan berkembang.",
+        "Murid mampu menyebutkan perubahan pada dirinya.",
+        "Murid mampu mewujudkan iman dengan perbuatan baik."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K3-02",
+      "subject": "PAKT",
+      "grade": 3,
+      "semester": 1,
+      "title": "Yusuf dan Musa",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah Yusuf.",
+        "Murid mampu menceritakan kisah Musa.",
+        "Murid mampu menjelaskan karya keselamatan Allah melalui Yusuf dan Musa."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K3-03",
+      "subject": "PAKT",
+      "grade": 3,
+      "semester": 1,
+      "title": "Sepuluh Perintah Allah",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan Sepuluh Perintah Allah.",
+        "Murid mampu menjelaskan Sepuluh Perintah Allah sebagai pedoman hidup.",
+        "Murid mampu memberi contoh pelaksanaan perintah Allah."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K3-04",
+      "subject": "PAKT",
+      "grade": 3,
+      "semester": 1,
+      "title": "Sakramen Baptis",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan makna Sakramen Baptis.", "Murid mampu menyebutkan tanda-tanda dalam Sakramen Baptis."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K3-05",
+      "subject": "PAKT",
+      "grade": 3,
+      "semester": 1,
+      "title": "Menghormati Pemimpin Masyarakat",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan pemimpin di masyarakat.", "Murid mampu menunjukkan sikap menghormati pemimpin masyarakat."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K3-06",
+      "subject": "PAKT",
+      "grade": 3,
+      "semester": 2,
+      "title": "Aku Pribadi yang Unik",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan keunikan dirinya.",
+        "Murid mampu menyebutkan kemampuan yang ingin ia kembangkan.",
+        "Murid mampu bersyukur atas keunikan dirinya."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K3-07",
+      "subject": "PAKT",
+      "grade": 3,
+      "semester": 2,
+      "title": "Yosua Memimpin ke Tanah Terjanji",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah bangsa Israel memasuki tanah terjanji.",
+        "Murid mampu menyebutkan teladan Yosua.",
+        "Murid mampu menjelaskan kesetiaan Allah pada janji-Nya."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K3-08",
+      "subject": "PAKT",
+      "grade": 3,
+      "semester": 2,
+      "title": "Sakramen Ekaristi",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan makna Sakramen Ekaristi.",
+        "Murid mampu menyebutkan bagian-bagian Perayaan Ekaristi.",
+        "Murid mampu menunjukkan sikap hormat dalam Perayaan Ekaristi."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K3-09",
+      "subject": "PAKT",
+      "grade": 3,
+      "semester": 2,
+      "title": "Menghargai Tradisi Masyarakat",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan tradisi di masyarakat sekitarnya.", "Murid mampu menunjukkan sikap menghargai tradisi masyarakat."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K3-10",
+      "subject": "PAKT",
+      "grade": 3,
+      "semester": 2,
+      "title": "Mewujudkan Iman dengan Perbuatan Baik",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan contoh perbuatan baik sebagai wujud iman.", "Murid mampu melakukan perbuatan baik bersama orang lain."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K4-01",
+      "subject": "PAKT",
+      "grade": 4,
+      "semester": 1,
+      "title": "Samuel, Saul, dan Daud",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah Samuel.",
+        "Murid mampu menceritakan kisah Saul dan Daud.",
+        "Murid mampu menjelaskan bahwa Allah memberkati pemimpin Israel."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K4-02",
+      "subject": "PAKT",
+      "grade": 4,
+      "semester": 1,
+      "title": "Yesus Pemenuhan Janji Allah",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan janji Allah tentang Mesias.",
+        "Murid mampu menjelaskan Yesus sebagai pemenuhan janji Allah.",
+        "Murid mampu menceritakan pembaptisan Yesus."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K4-03",
+      "subject": "PAKT",
+      "grade": 4,
+      "semester": 1,
+      "title": "Sakramen Tobat",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan makna Sakramen Tobat.",
+        "Murid mampu menyebutkan langkah-langkah Sakramen Tobat.",
+        "Murid mampu menunjukkan sikap mau memperbaiki diri."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K4-04",
+      "subject": "PAKT",
+      "grade": 4,
+      "semester": 1,
+      "title": "Menghormati Orang Tua",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan pentingnya menghormati orang tua.", "Murid mampu menunjukkan rasa hormat terhadap orang tua."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K4-05",
+      "subject": "PAKT",
+      "grade": 4,
+      "semester": 1,
+      "title": "Mengembangkan Keunikan Diri bersama Orang Lain",
+      "hours": 9,
+      "goals": [
+        "Murid mampu menjelaskan pentingnya mengembangkan diri bersama orang lain.",
+        "Murid mampu menunjukkan kesediaan mengembangkan kemampuan bersama teman."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K4-06",
+      "subject": "PAKT",
+      "grade": 4,
+      "semester": 2,
+      "title": "Yesus Mewartakan Kerajaan Allah",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan Kerajaan Allah yang diwartakan Yesus.",
+        "Murid mampu menceritakan perumpamaan dan mukjizat Yesus.",
+        "Murid mampu menyebutkan teladan Yesus dalam perkataan dan perbuatan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K4-07",
+      "subject": "PAKT",
+      "grade": 4,
+      "semester": 2,
+      "title": "Doa Pribadi dan Doa Bersama",
+      "hours": 12,
+      "goals": [
+        "Murid mampu membedakan doa pribadi dan doa bersama.",
+        "Murid mampu mengungkapkan rasa syukur dalam doa.",
+        "Murid mampu memimpin doa bersama sederhana."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K4-08",
+      "subject": "PAKT",
+      "grade": 4,
+      "semester": 2,
+      "title": "Mewujudkan Doa dalam Hidup Sehari-hari",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan hubungan doa dan tindakan.",
+        "Murid mampu mewujudkan makna doa melalui sikap dan tindakan.",
+        "Murid mampu merencanakan tindakan nyata dari doanya."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K4-09",
+      "subject": "PAKT",
+      "grade": 4,
+      "semester": 2,
+      "title": "Menghormati Hidup Pribadi dan Milik Orang Lain",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan pentingnya menghormati hidup dan milik orang lain.", "Murid mampu menunjukkan sikap menghormati milik orang lain."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K4-10",
+      "subject": "PAKT",
+      "grade": 4,
+      "semester": 2,
+      "title": "Melestarikan Lingkungan Alam",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan pentingnya melestarikan lingkungan alam.", "Murid mampu melakukan kegiatan sederhana melestarikan lingkungan."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K5-01",
+      "subject": "PAKT",
+      "grade": 5,
+      "semester": 1,
+      "title": "Laki-laki dan Perempuan Citra Allah",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan manusia sebagai citra Allah.",
+        "Murid mampu menjelaskan laki-laki dan perempuan sederajat dan saling melengkapi.",
+        "Murid mampu menunjukkan sikap saling menghargai antara laki-laki dan perempuan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K5-02",
+      "subject": "PAKT",
+      "grade": 5,
+      "semester": 1,
+      "title": "Daud, Salomo, dan Ester",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan perjuangan Daud sebagai pemimpin yang tangguh.",
+        "Murid mampu menceritakan kebijaksanaan Salomo.",
+        "Murid mampu menceritakan keberanian Ester."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K5-03",
+      "subject": "PAKT",
+      "grade": 5,
+      "semester": 1,
+      "title": "Maria dan Elisabet",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah Maria menerima kabar gembira.",
+        "Murid mampu menceritakan kisah Maria mengunjungi Elisabet.",
+        "Murid mampu meneladani kesetiaan dan sikap berserah kepada Allah."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K5-04",
+      "subject": "PAKT",
+      "grade": 5,
+      "semester": 1,
+      "title": "Terlibat dalam Hidup Menggereja",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan bentuk keterlibatan dalam kehidupan menggereja.", "Murid mampu menunjukkan keterlibatan dalam kegiatan gereja."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K5-05",
+      "subject": "PAKT",
+      "grade": 5,
+      "semester": 1,
+      "title": "Terlibat Aktif dalam Pelestarian Lingkungan",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan pentingnya terlibat aktif dalam pelestarian lingkungan.", "Murid mampu merencanakan aksi pelestarian lingkungan."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K5-06",
+      "subject": "PAKT",
+      "grade": 5,
+      "semester": 2,
+      "title": "Yesus Taat kepada Allah dan Mengajarkan Pengampunan",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan ketaatan Yesus kepada Allah.",
+        "Murid mampu menceritakan ajaran Yesus tentang pengampunan.",
+        "Murid mampu menceritakan Yesus memanggil orang berdosa."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K5-07",
+      "subject": "PAKT",
+      "grade": 5,
+      "semester": 2,
+      "title": "Sengsara, Wafat, dan Kebangkitan Yesus",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah sengsara dan wafat Yesus.",
+        "Murid mampu menceritakan kebangkitan Yesus.",
+        "Murid mampu menjelaskan makna Paskah bagi orang beriman."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K5-08",
+      "subject": "PAKT",
+      "grade": 5,
+      "semester": 2,
+      "title": "Roh Kudus Menjiwai Gereja",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan peristiwa Pentakosta.",
+        "Murid mampu menjelaskan kehidupan bersama yang dijiwai Roh Kudus.",
+        "Murid mampu menyebutkan karunia Roh Kudus."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K5-09",
+      "subject": "PAKT",
+      "grade": 5,
+      "semester": 2,
+      "title": "Hak dan Kewajiban sebagai Warga Negara",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan hak dan kewajibannya sebagai warga negara.", "Murid mampu menunjukkan sikap melaksanakan kewajiban."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K5-10",
+      "subject": "PAKT",
+      "grade": 5,
+      "semester": 2,
+      "title": "Jujur dan Bertindak menurut Hati Nurani",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan peran hati nurani.", "Murid mampu menunjukkan sikap jujur dalam hidup sehari-hari."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K6-01",
+      "subject": "PAKT",
+      "grade": 6,
+      "semester": 1,
+      "title": "Nabi Elia, Amos, dan Yesaya",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan perjuangan Nabi Elia menobatkan bangsa Israel.",
+        "Murid mampu menceritakan Nabi Amos sebagai pejuang keadilan.",
+        "Murid mampu menceritakan nubuat Nabi Yesaya tentang Juru Selamat."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K6-02",
+      "subject": "PAKT",
+      "grade": 6,
+      "semester": 1,
+      "title": "Gereja yang Satu, Kudus, Katolik, dan Apostolik",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan sifat-sifat Gereja.",
+        "Murid mampu menyebutkan contoh sifat Gereja dalam kehidupan.",
+        "Murid mampu menunjukkan sikap sebagai anggota Gereja."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K6-03",
+      "subject": "PAKT",
+      "grade": 6,
+      "semester": 1,
+      "title": "Bangga sebagai Bangsa Indonesia",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan alasan bangga sebagai bangsa Indonesia.",
+        "Murid mampu menyebutkan tokoh Katolik yang berjasa bagi bangsa.",
+        "Murid mampu menunjukkan sikap cinta tanah air."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K6-04",
+      "subject": "PAKT",
+      "grade": 6,
+      "semester": 1,
+      "title": "Menegakkan Keadilan",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan arti keadilan.", "Murid mampu menunjukkan sikap adil dalam hidup sehari-hari."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K6-05",
+      "subject": "PAKT",
+      "grade": 6,
+      "semester": 1,
+      "title": "Roh Kudus Menguatkan Para Rasul",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan Yesus mengutus Roh Kudus.", "Murid mampu menceritakan para rasul yang dikuatkan Roh Kudus."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K6-06",
+      "subject": "PAKT",
+      "grade": 6,
+      "semester": 2,
+      "title": "Persekutuan Para Kudus dan Pengampunan Dosa",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan persekutuan para kudus.", "Murid mampu menjelaskan makna pengampunan dosa."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K6-07",
+      "subject": "PAKT",
+      "grade": 6,
+      "semester": 2,
+      "title": "Kebangkitan Badan dan Kehidupan Kekal",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan makna kebangkitan badan.", "Murid mampu menjelaskan makna kehidupan kekal."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K6-08",
+      "subject": "PAKT",
+      "grade": 6,
+      "semester": 2,
+      "title": "Aku Warga Dunia",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan dirinya sebagai warga dunia.", "Murid mampu menunjukkan kepedulian terhadap sesama di dunia."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K6-09",
+      "subject": "PAKT",
+      "grade": 6,
+      "semester": 2,
+      "title": "Dialog Antarumat Beragama",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan pentingnya dialog antarumat beragama.", "Murid mampu menunjukkan sikap terbuka dan menghargai umat beragama lain."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAKT-K6-10",
+      "subject": "PAKT",
+      "grade": 6,
+      "semester": 2,
+      "title": "Mewartakan Kerajaan Allah dengan Perkataan dan Perbuatan",
+      "hours": 6,
+      "goals": ["Murid mampu menjelaskan cara Yesus mewartakan Kerajaan Allah.", "Murid mampu menyusun komitmen mewartakan Kerajaan Allah dalam hidupnya."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAKT-C-02"]
+    }
+  ],
+  "outcomes": [
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAKT-A-01",
+      "phase": "A",
+      "element": "Pribadi murid",
+      "text": "Murid memahami dirinya sebagai pribadi yang dicintai Tuhan, memiliki anggota tubuh yang berguna, memahami cara merawat tubuhnya; memahami teman-teman, lingkungan rumah dan sekolah sebagai tempat mengembangkan potensi diri."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAKT-A-02",
+      "phase": "A",
+      "element": "Yesus Kristus",
+      "text": "Murid memahami bahwa Tuhan menciptakan langit, bumi, dan seluruh isinya; memahami tokoh-tokoh iman di dalam Perjanjian Lama (Nuh, Abraham, Ishak dan Yakub); memahami kisah kelahiran Tuhan Yesus, kisah tiga orang Majus, masa kanak-kanak Yesus di Nazaret, Yesus dipersembahkan di Bait Allah, dan berada di Bait Allah pada umur 12 tahun."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAKT-A-03",
+      "phase": "A",
+      "element": "Gereja",
+      "text": "Murid memahami imannya dengan cara membuat tanda salib, berdoa Bapa Kami, Salam Maria, dan Kemuliaan; memahami iman dengan melaksanakan perintah Allah, dan membiasakan diri dengan berdoa pujian, syukur dan permohonan."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAKT-A-04",
+      "phase": "A",
+      "element": "Masyarakat",
+      "text": "Murid memahami lingkungan keluarga, dan teman-teman, memiliki kebiasaan bekerja sama dengan anggota keluarga dan teman-teman; memahami iman di tengah masyarakat melalui kebiasaan hidup rukun dengan tetangga dan bergotong royong merawat lingkungan."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAKT-B-01",
+      "phase": "B",
+      "element": "Pribadi murid",
+      "text": "Murid memahami dirinya sebagai pribadi yang tumbuh dan berkembang, mewujudkan iman dengan cara melakukan perbuatan baik; memahami diri sebagai pribadi yang unik, bersyukur dan bersedia mengembangkan keunikan diri bersama orang lain dan lingkungan sekitar."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAKT-B-02",
+      "phase": "B",
+      "element": "Yesus Kristus",
+      "text": "Murid memahami karya keselamatan Allah melalui tokoh-tokoh Yusuf, Musa, dan Yosua; memahami Sepuluh Perintah Allah sebagai pedoman hidup; memahami bangsa Israel memasuki tanah terjanji, Allah memberkati pemimpin Israel (Samuel, Saul, dan Daud); memahami Yesus sebagai pemenuhan janji Allah yang mewartakan Kerajaan Allah melalui perkataan, perbuatan, dan mukjizat."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAKT-B-03",
+      "phase": "B",
+      "element": "Gereja",
+      "text": "Murid memahami Sakramen Baptis, Sakramen Ekaristi, dan Sakramen Tobat; mengungkapkan rasa syukur dalam doa pribadi dan doa bersama, mewujudkan makna doa melalui sikap dan tindakan dalam kehidupan sehari-hari."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAKT-B-04",
+      "phase": "B",
+      "element": "Masyarakat",
+      "text": "Murid mewujudkan imannya di tengah masyarakat melalui kebiasaan menghormati pemimpin masyarakat, menghargai tradisi masyarakat, melestarikan lingkungan alam; mewujudkan rasa hormat terhadap orang tua, menghormati hidup pribadi, menghormati milik orang lain."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAKT-C-01",
+      "phase": "C",
+      "element": "Pribadi murid",
+      "text": "Murid memahami diri sebagai perempuan atau laki-laki sebagai citra Allah yang sederajat dan saling melengkapi; memahami hak dan kewajiban dirinya sebagai warga negara dan bangga sebagai bangsa Indonesia; memahami diri sebagai warga dunia."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAKT-C-02",
+      "phase": "C",
+      "element": "Yesus Kristus",
+      "text": "Murid memahami perjuangan tokoh-tokoh Kitab Suci: Daud sebagai pemimpin yang tangguh; Salomo yang bijaksana, dan Ester perempuan pemberani, serta tokoh Maria dan Elisabet yang setia dan berserah kepada Allah; meneladani Yesus yang taat kepada Allah; mengajarkan pengampunan, memanggil orang berdosa; menderita, wafat, dan bangkit; mengutus Roh Kudus untuk menguatkan para rasul, dan orang yang beriman kepada-Nya; memahami perjuangan Nabi Elia yang menobatkan bangsa Israel; Nabi Amos sebagai pejuang keadilan; dan Nabi Yesaya yang me-nubuat-kan kedatangan Juru Selamat; memahami Yesus yang mewartakan kerajaan Allah dengan perkataan dan perbuatan."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAKT-C-03",
+      "phase": "C",
+      "element": "Gereja",
+      "text": "Murid mewujudkan iman dalam kehidupan sehari-hari, melibatkan diri dalam kehidupan menggereja, sebagai wujud kehidupan bersama yang dijiwai oleh Roh Kudus; memahami gereja yang satu, kudus, katolik, dan apostolik; persekutuan para kudus; pengampunan dosa, kebangkitan badan dan kehidupan kekal."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAKT-C-04",
+      "phase": "C",
+      "element": "Masyarakat",
+      "text": "Murid memahami pentingnya terlibat aktif dalam pelestarian lingkungan, bersikap jujur, bertindak menurut hati nurani, menegakkan keadilan dalam hidup sehari-hari sebagai orang beriman Kristiani, melakukan dialog antarumat beragama."
+    }
+  ]
 }

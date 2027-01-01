@@ -4,16 +4,8 @@
   "title": "Bagian tubuh dan pancaindra",
   "summary": "Pasangkan indra dengan rangsang yang ditangkapnya.",
   "subject": "ipas",
-  "grades": [
-    0,
-    1,
-    2,
-    3
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K3-01",
-    "SIGRAK-SD-2026-R1-PJOK-K1-05"
-  ],
+  "grades": [0, 1, 2, 3],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K3-01", "SIGRAK-SD-2026-R1-PJOK-K1-05"],
   "terms": [
     {
       "term": "mata",
@@ -51,27 +43,15 @@
   "groups": [
     {
       "name": "Pakai mata",
-      "items": [
-        "melihat pelangi",
-        "membaca buku",
-        "mengenali warna"
-      ]
+      "items": ["melihat pelangi", "membaca buku", "mengenali warna"]
     },
     {
       "name": "Pakai telinga",
-      "items": [
-        "mendengar lagu",
-        "mendengar bel",
-        "menyimak cerita"
-      ]
+      "items": ["mendengar lagu", "mendengar bel", "menyimak cerita"]
     },
     {
       "name": "Pakai hidung",
-      "items": [
-        "mencium masakan",
-        "mencium bunga",
-        "mencium asap"
-      ]
+      "items": ["mencium masakan", "mencium bunga", "mencium asap"]
     }
   ],
   "status": "draft"

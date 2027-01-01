@@ -5,13 +5,8 @@
   "ifp": "budaya-daerah",
   "priority": 2,
   "scene": "A rumah gadang of the Minangkabau in West Sumatra with the parts below as separate meshes. Carved wall panels as simple repeated leaf curls in low relief.",
-  "show": [
-    "Long saddle roof with pointed gables",
-    "The house stands on posts and has one front stair"
-  ],
-  "avoid": [
-    "Text, flags, people"
-  ],
+  "show": ["Long saddle roof with pointed gables", "The house stands on posts and has one front stair"],
+  "avoid": ["Text, flags, people"],
   "alt": "Rumah gadang Minangkabau",
   "parts": [
     {

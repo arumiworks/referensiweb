@@ -4,18 +4,8 @@
   "title": "Doa dan adab harian",
   "summary": "Pasangkan bacaan dengan waktunya.",
   "subject": "pai",
-  "grades": [
-    0,
-    1,
-    2,
-    3,
-    4
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-PAI-K2-08",
-    "SIGRAK-SD-2026-R1-PAI-K1-08",
-    "SIGRAK-MI-2026-R1-FIK-K2-08"
-  ],
+  "grades": [0, 1, 2, 3, 4],
+  "topics": ["SIGRAK-SD-2026-R1-PAI-K2-08", "SIGRAK-SD-2026-R1-PAI-K1-08", "SIGRAK-MI-2026-R1-FIK-K2-08"],
   "terms": [
     {
       "term": "Basmalah",
@@ -45,57 +35,27 @@
   "questions": [
     {
       "q": "Saat bersin, muslim membaca",
-      "options": [
-        "Alhamdulillah",
-        "Astagfirullah",
-        "Allahu akbar",
-        "Subhanallah"
-      ]
+      "options": ["Alhamdulillah", "Astagfirullah", "Allahu akbar", "Subhanallah"]
     },
     {
       "q": "Adab makan yang baik",
-      "options": [
-        "memakai tangan kanan dan duduk",
-        "sambil berlari",
-        "menyisakan banyak",
-        "berbicara saat mengunyah"
-      ]
+      "options": ["memakai tangan kanan dan duduk", "sambil berlari", "menyisakan banyak", "berbicara saat mengunyah"]
     },
     {
       "q": "Saat bertamu, yang dilakukan pertama",
-      "options": [
-        "mengetuk dan memberi salam",
-        "langsung masuk",
-        "mengintip",
-        "berteriak"
-      ]
+      "options": ["mengetuk dan memberi salam", "langsung masuk", "mengintip", "berteriak"]
     },
     {
       "q": "Masuk kamar kecil mendahulukan kaki",
-      "options": [
-        "kiri",
-        "kanan",
-        "keduanya",
-        "bebas"
-      ]
+      "options": ["kiri", "kanan", "keduanya", "bebas"]
     },
     {
       "q": "Sikap saat mendengar azan",
-      "options": [
-        "berhenti sejenak dan menjawabnya",
-        "berteriak",
-        "menyalakan musik",
-        "berlari"
-      ]
+      "options": ["berhenti sejenak dan menjawabnya", "berteriak", "menyalakan musik", "berlari"]
     },
     {
       "q": "Kepada orang tua kita berkata dengan",
-      "options": [
-        "lembut",
-        "keras",
-        "membentak",
-        "acuh"
-      ]
+      "options": ["lembut", "keras", "membentak", "acuh"]
     }
   ],
   "status": "draft"

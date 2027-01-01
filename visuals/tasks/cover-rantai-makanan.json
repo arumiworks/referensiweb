@@ -4,18 +4,10 @@
   "slot": "cover",
   "ifp": "rantai-makanan",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A rice field in one row from left to right: rice plant, grasshopper on a stalk, frog looking at the grasshopper, snake behind the frog, eagle in the air. Mushrooms on a log in front.",
-  "show": [
-    "Five living things in this order",
-    "Decomposers in front"
-  ],
-  "avoid": [
-    "Blood, an animal being eaten"
-  ],
+  "show": ["Five living things in this order", "Decomposers in front"],
+  "avoid": ["Blood, an animal being eaten"],
   "alt": "Padi, belalang, katak, ular, dan elang di sawah",
   "redo": true
 }

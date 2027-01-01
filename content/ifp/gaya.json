@@ -4,14 +4,8 @@
   "title": "Gaya di sekitar kita",
   "summary": "Dorong gerobak, ubah massanya, dan amati percepatannya.",
   "subject": "ipas",
-  "grades": [
-    4,
-    7
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K4-02",
-    "SIGRAK-SMP-2026-R1-IPA-K7-05"
-  ],
+  "grades": [4, 7],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K4-02", "SIGRAK-SMP-2026-R1-IPA-K7-05"],
   "lab": "force",
   "terms": [
     {
@@ -42,39 +36,21 @@
   "groups": [
     {
       "name": "Tarikan",
-      "items": [
-        "menimba air",
-        "menarik gerobak",
-        "membuka laci"
-      ]
+      "items": ["menimba air", "menarik gerobak", "membuka laci"]
     },
     {
       "name": "Dorongan",
-      "items": [
-        "menendang bola",
-        "menekan bel",
-        "mendorong meja"
-      ]
+      "items": ["menendang bola", "menekan bel", "mendorong meja"]
     }
   ],
   "questions": [
     {
       "q": "Gaya gesek diperbesar dengan",
-      "options": [
-        "membuat permukaan kasar",
-        "memberi oli",
-        "memakai roda",
-        "menghaluskan permukaan"
-      ]
+      "options": ["membuat permukaan kasar", "memberi oli", "memakai roda", "menghaluskan permukaan"]
     },
     {
       "q": "Resultan gaya 20 N ke kanan dan 12 N ke kiri",
-      "options": [
-        "8 N ke kanan",
-        "32 N ke kanan",
-        "8 N ke kiri",
-        "12 N ke kiri"
-      ]
+      "options": ["8 N ke kanan", "32 N ke kanan", "8 N ke kiri", "12 N ke kiri"]
     }
   ],
   "status": "draft"

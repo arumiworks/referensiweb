@@ -4,14 +4,8 @@
   "title": "Laboratorium asam dan basa",
   "summary": "Campurkan bahan rumah dan baca pH-nya dengan indikator.",
   "subject": "ipa",
-  "grades": [
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K7-03"
-  ],
+  "grades": [7, 8, 9],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K7-03"],
   "lab": "ph",
   "terms": [
     {
@@ -42,21 +36,11 @@
   "groups": [
     {
       "name": "Asam",
-      "items": [
-        "air jeruk nipis",
-        "cuka",
-        "asam lambung",
-        "air aki"
-      ]
+      "items": ["air jeruk nipis", "cuka", "asam lambung", "air aki"]
     },
     {
       "name": "Basa",
-      "items": [
-        "air sabun",
-        "larutan soda kue",
-        "obat mag",
-        "air kapur"
-      ]
+      "items": ["air sabun", "larutan soda kue", "obat mag", "air kapur"]
     }
   ],
   "note": "Percobaan di layar memakai nilai pH rata-rata. Jangan mencampur pembersih rumah tangga sungguhan.",

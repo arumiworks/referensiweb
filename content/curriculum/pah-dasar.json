@@ -1,1035 +1,832 @@
 {
- "code": "PAH",
- "name": "Pendidikan Agama Hindu dan Budi Pekerti",
- "kind": "wajib",
- "levels": [
-  "sd"
- ],
- "topics": [
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K1-01",
-   "subject": "PAH",
-   "grade": 1,
-   "semester": 1,
-   "title": "Mengenal Kitab Rāmāyaṇa",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan Rāmāyaṇa sebagai kitab cerita suci.",
-    "Murid mampu menyebutkan tokoh-tokoh utama dalam Rāmāyaṇa.",
-    "Murid mampu menceritakan teladan bakti Sri Rama kepada orang tua."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K1-02",
-   "subject": "PAH",
-   "grade": 1,
-   "semester": 1,
-   "title": "Hyang Widhi Wasa Pencipta Alam Semesta",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan Hyang Widhi Wasa sebagai pencipta.",
-    "Murid mampu menyebutkan contoh ciptaan Hyang Widhi Wasa.",
-    "Murid mampu mengungkapkan rasa syukur kepada Hyang Widhi Wasa."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K1-03",
-   "subject": "PAH",
-   "grade": 1,
-   "semester": 1,
-   "title": "Perbuatan Baik (Subha Karma)",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti Subha Karma.",
-    "Murid mampu menyebutkan contoh Subha Karma di rumah dan di sekolah.",
-    "Murid mampu membiasakan perbuatan baik."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K1-04",
-   "subject": "PAH",
-   "grade": 1,
-   "semester": 1,
-   "title": "Sarana Persembahyangan",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan sarana persembahyangan.",
-    "Murid mampu menyiapkan sarana persembahyangan sederhana."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K1-05",
-   "subject": "PAH",
-   "grade": 1,
-   "semester": 1,
-   "title": "Kerajaan Hindu Tertua di Indonesia",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan kerajaan Hindu tertua di Indonesia.",
-    "Murid mampu menyebutkan peninggalan kerajaan Hindu."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K1-06",
-   "subject": "PAH",
-   "grade": 1,
-   "semester": 2,
-   "title": "Mengenal Kitab Mahābhārata",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan Mahābhārata sebagai kitab cerita suci.",
-    "Murid mampu menyebutkan nama-nama Pandawa.",
-    "Murid mampu menceritakan teladan tokoh Mahābhārata."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K1-07",
-   "subject": "PAH",
-   "grade": 1,
-   "semester": 2,
-   "title": "Hyang Widhi Wasa Sumber Hidup",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan Hyang Widhi Wasa sebagai sumber hidup.",
-    "Murid mampu menyebutkan anugerah Hyang Widhi untuk kehidupan.",
-    "Murid mampu membiasakan doa sebelum dan sesudah makan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K1-08",
-   "subject": "PAH",
-   "grade": 1,
-   "semester": 2,
-   "title": "Perbuatan Tidak Baik (Asubha Karma)",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti Asubha Karma.",
-    "Murid mampu menyebutkan contoh dan akibat Asubha Karma.",
-    "Murid mampu menunjukkan sikap menghindari Asubha Karma."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K1-09",
-   "subject": "PAH",
-   "grade": 1,
-   "semester": 2,
-   "title": "Dainika Upasana",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan arti Dainika Upasana.",
-    "Murid mampu mengucapkan doa sehari-hari."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K1-10",
-   "subject": "PAH",
-   "grade": 1,
-   "semester": 2,
-   "title": "Kerajaan Hindu di Jawa",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan kerajaan Hindu di Jawa.",
-    "Murid mampu menunjukkan sikap menghargai peninggalan sejarah."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K2-01",
-   "subject": "PAH",
-   "grade": 2,
-   "semester": 1,
-   "title": "Tokoh-tokoh dalam Rāmāyaṇa",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan sifat tokoh-tokoh Rāmāyaṇa.",
-    "Murid mampu membedakan sifat baik dan buruk tokoh Rāmāyaṇa.",
-    "Murid mampu meneladani sifat baik tokoh Rāmāyaṇa."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K2-02",
-   "subject": "PAH",
-   "grade": 2,
-   "semester": 1,
-   "title": "Hyang Widhi Wasa Maha Kuasa dan Maha Pengasih",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan sifat Hyang Widhi Wasa yang Maha Kuasa dan Maha Pengasih.",
-    "Murid mampu menyebutkan bukti kasih Hyang Widhi.",
-    "Murid mampu menunjukkan sikap bakti kepada Hyang Widhi."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K2-03",
-   "subject": "PAH",
-   "grade": 2,
-   "semester": 1,
-   "title": "Tri Kaya Parisudha",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti Tri Kaya Parisudha.",
-    "Murid mampu menyebutkan bagian-bagian Tri Kaya Parisudha.",
-    "Murid mampu memberi contoh Tri Kaya Parisudha."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K2-04",
-   "subject": "PAH",
-   "grade": 2,
-   "semester": 1,
-   "title": "Tata Cara Sembahyang Sederhana",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan urutan sembahyang sederhana.",
-    "Murid mampu mempraktikkan sikap sembahyang yang benar."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K2-05",
-   "subject": "PAH",
-   "grade": 2,
-   "semester": 1,
-   "title": "Kerajaan Hindu di Bali",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan kerajaan Hindu di Bali.",
-    "Murid mampu menyebutkan peninggalan kerajaan Hindu di Bali."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K2-06",
-   "subject": "PAH",
-   "grade": 2,
-   "semester": 2,
-   "title": "Tokoh-tokoh dalam Mahābhārata",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan sifat tokoh-tokoh Mahābhārata.",
-    "Murid mampu membedakan sifat baik dan buruk tokoh Mahābhārata.",
-    "Murid mampu meneladani sifat baik tokoh Mahābhārata."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K2-07",
-   "subject": "PAH",
-   "grade": 2,
-   "semester": 2,
-   "title": "Bersyukur kepada Hyang Widhi Wasa",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan cara bersyukur kepada Hyang Widhi Wasa.",
-    "Murid mampu menunjukkan rasa syukur dalam kehidupan sehari-hari.",
-    "Murid mampu menjelaskan alasan bersyukur kepada Hyang Widhi."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K2-08",
-   "subject": "PAH",
-   "grade": 2,
-   "semester": 2,
-   "title": "Menerapkan Tri Kaya Parisudha",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menerapkan Tri Kaya Parisudha di rumah.",
-    "Murid mampu menerapkan Tri Kaya Parisudha di sekolah.",
-    "Murid mampu membiasakan Tri Kaya Parisudha dalam pergaulan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K2-09",
-   "subject": "PAH",
-   "grade": 2,
-   "semester": 2,
-   "title": "Doa Sehari-hari dan Sarananya",
-   "hours": 9,
-   "goals": [
-    "Murid mampu mengucapkan doa-doa sehari-hari.",
-    "Murid mampu menyebutkan sarana yang menyertai doa."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K2-10",
-   "subject": "PAH",
-   "grade": 2,
-   "semester": 2,
-   "title": "Kerajaan Majapahit",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menceritakan Majapahit sebagai kerajaan Hindu besar.",
-    "Murid mampu menyebutkan tokoh dan peninggalan Majapahit."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-A-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K3-01",
-   "subject": "PAH",
-   "grade": 3,
-   "semester": 1,
-   "title": "Mengenal Kitab Purāṇa",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti kitab Purāṇa.",
-    "Murid mampu menyebutkan isi kitab Purāṇa.",
-    "Murid mampu menunjukkan sikap menghormati kitab suci."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K3-02",
-   "subject": "PAH",
-   "grade": 3,
-   "semester": 1,
-   "title": "Tri Murti",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti Tri Murti.",
-    "Murid mampu menyebutkan bagian-bagian Tri Murti dan fungsinya.",
-    "Murid mampu menunjukkan sikap bakti kepada Hyang Widhi sebagai Tri Murti."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K3-03",
-   "subject": "PAH",
-   "grade": 3,
-   "semester": 1,
-   "title": "Tri Parartha",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti Tri Parartha.",
-    "Murid mampu menyebutkan bagian-bagian Tri Parartha.",
-    "Murid mampu memberi contoh penerapan Tri Parartha."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K3-04",
-   "subject": "PAH",
-   "grade": 3,
-   "semester": 1,
-   "title": "Hari Suci Agama Hindu",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan arti hari suci.",
-    "Murid mampu menyebutkan hari suci agama Hindu."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K3-05",
-   "subject": "PAH",
-   "grade": 3,
-   "semester": 1,
-   "title": "Maharsi Agastya Penyebar Agama Hindu",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menceritakan riwayat Maharsi Agastya.",
-    "Murid mampu menyebutkan teladan Maharsi Agastya."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K3-06",
-   "subject": "PAH",
-   "grade": 3,
-   "semester": 2,
-   "title": "Cerita-cerita dalam Purāṇa",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah dalam kitab Purāṇa.",
-    "Murid mampu menyebutkan nilai-nilai dalam cerita Purāṇa.",
-    "Murid mampu meneladani nilai-nilai cerita Purāṇa."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K3-07",
-   "subject": "PAH",
-   "grade": 3,
-   "semester": 2,
-   "title": "Cadu Sakti",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti Cadu Sakti.",
-    "Murid mampu menyebutkan bagian-bagian Cadu Sakti.",
-    "Murid mampu menjelaskan kemahakuasaan Hyang Widhi melalui Cadu Sakti."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K3-08",
-   "subject": "PAH",
-   "grade": 3,
-   "semester": 2,
-   "title": "Menerapkan Tri Parartha",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menerapkan asih kepada sesama makhluk.",
-    "Murid mampu menerapkan punia di rumah dan di sekolah.",
-    "Murid mampu menerapkan bhakti kepada orang tua dan guru."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K3-09",
-   "subject": "PAH",
-   "grade": 3,
-   "semester": 2,
-   "title": "Hari Suci Lainnya",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan hari suci lain dalam agama Hindu.",
-    "Murid mampu menjelaskan makna hari suci sesuai kearifan lokal."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K3-10",
-   "subject": "PAH",
-   "grade": 3,
-   "semester": 2,
-   "title": "Rsi Markandeya Penyebar Agama Hindu",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menceritakan riwayat Rsi Markandeya.",
-    "Murid mampu menyebutkan teladan Rsi Markandeya."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K4-01",
-   "subject": "PAH",
-   "grade": 4,
-   "semester": 1,
-   "title": "Purāṇa sebagai Sumber Ajaran",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan Purāṇa sebagai sumber ajaran agama Hindu.",
-    "Murid mampu menyebutkan ajaran yang terdapat dalam Purāṇa.",
-    "Murid mampu mengaitkan ajaran Purāṇa dengan kehidupan sehari-hari."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K4-02",
-   "subject": "PAH",
-   "grade": 4,
-   "semester": 1,
-   "title": "Tri Murti dalam Kehidupan",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan proses utpeti, sthiti, dan pralina.",
-    "Murid mampu memberi contoh utpeti, sthiti, dan pralina di alam.",
-    "Murid mampu menunjukkan sikap bakti kepada Tri Murti."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K4-03",
-   "subject": "PAH",
-   "grade": 4,
-   "semester": 1,
-   "title": "Catur Paramitha",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti Catur Paramitha.",
-    "Murid mampu menyebutkan bagian-bagian Catur Paramitha.",
-    "Murid mampu memberi contoh Catur Paramitha."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K4-04",
-   "subject": "PAH",
-   "grade": 4,
-   "semester": 1,
-   "title": "Tempat Suci Agama Hindu",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan arti tempat suci.",
-    "Murid mampu menyebutkan tempat suci agama Hindu."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K4-05",
-   "subject": "PAH",
-   "grade": 4,
-   "semester": 1,
-   "title": "Mpu Kuturan Penyebar Agama Hindu",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menceritakan riwayat Mpu Kuturan.",
-    "Murid mampu menyebutkan ajaran dan teladan Mpu Kuturan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K4-06",
-   "subject": "PAH",
-   "grade": 4,
-   "semester": 2,
-   "title": "Teladan Tokoh dalam Purāṇa",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan tokoh-tokoh dalam Purāṇa.",
-    "Murid mampu menjelaskan sifat teladan tokoh Purāṇa.",
-    "Murid mampu menerapkan teladan tokoh Purāṇa."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K4-07",
-   "subject": "PAH",
-   "grade": 4,
-   "semester": 2,
-   "title": "Cadu Sakti dalam Kehidupan",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan bukti kemahakuasaan Hyang Widhi.",
-    "Murid mampu mengaitkan Cadu Sakti dengan alam semesta.",
-    "Murid mampu menunjukkan sikap bakti kepada Hyang Widhi."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K4-08",
-   "subject": "PAH",
-   "grade": 4,
-   "semester": 2,
-   "title": "Menerapkan Catur Paramitha",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menerapkan maitri dan karuna dalam pergaulan.",
-    "Murid mampu menerapkan mudita dan upeksa dalam pergaulan.",
-    "Murid mampu membiasakan Catur Paramitha."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K4-09",
-   "subject": "PAH",
-   "grade": 4,
-   "semester": 2,
-   "title": "Tempat Suci sesuai Kearifan Lokal",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan tempat suci di daerahnya.",
-    "Murid mampu menerapkan tata tertib memasuki tempat suci."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K4-10",
-   "subject": "PAH",
-   "grade": 4,
-   "semester": 2,
-   "title": "Dang Hyang Nirartha Penyebar Agama Hindu",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menceritakan riwayat Dang Hyang Nirartha.",
-    "Murid mampu menyebutkan teladan Dang Hyang Nirartha."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-B-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K5-01",
-   "subject": "PAH",
-   "grade": 5,
-   "semester": 1,
-   "title": "Kitab Weda Śruti",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti Weda Śruti.",
-    "Murid mampu menyebutkan bagian-bagian Weda Śruti.",
-    "Murid mampu menunjukkan sikap menghormati kitab suci Weda."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K5-02",
-   "subject": "PAH",
-   "grade": 5,
-   "semester": 1,
-   "title": "Bhuana Agung",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti Bhuana Agung.",
-    "Murid mampu menyebutkan unsur-unsur Bhuana Agung.",
-    "Murid mampu menunjukkan sikap menjaga alam semesta."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K5-03",
-   "subject": "PAH",
-   "grade": 5,
-   "semester": 1,
-   "title": "Catur Guru",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti Catur Guru.",
-    "Murid mampu menyebutkan bagian-bagian Catur Guru.",
-    "Murid mampu memberi contoh bakti kepada Catur Guru."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K5-04",
-   "subject": "PAH",
-   "grade": 5,
-   "semester": 1,
-   "title": "Pañca Yajña",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan arti yajña.",
-    "Murid mampu menyebutkan bagian-bagian Pañca Yajña."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K5-05",
-   "subject": "PAH",
-   "grade": 5,
-   "semester": 1,
-   "title": "Masuknya Agama Hindu ke Indonesia",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan proses masuknya agama Hindu ke Indonesia.",
-    "Murid mampu menyebutkan bukti awal keberadaan agama Hindu di Indonesia."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K5-06",
-   "subject": "PAH",
-   "grade": 5,
-   "semester": 2,
-   "title": "Kitab Weda Smṛti",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti Weda Smṛti.",
-    "Murid mampu menyebutkan bagian-bagian Weda Smṛti.",
-    "Murid mampu membedakan Weda Śruti dan Weda Smṛti."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K5-07",
-   "subject": "PAH",
-   "grade": 5,
-   "semester": 2,
-   "title": "Bhuana Alit",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti Bhuana Alit.",
-    "Murid mampu menjelaskan hubungan Bhuana Agung dan Bhuana Alit.",
-    "Murid mampu menunjukkan sikap menjaga tubuh sebagai Bhuana Alit."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K5-08",
-   "subject": "PAH",
-   "grade": 5,
-   "semester": 2,
-   "title": "Bakti kepada Catur Guru",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menerapkan bakti kepada orang tua dan guru.",
-    "Murid mampu menerapkan bakti kepada pemerintah dan Hyang Widhi.",
-    "Murid mampu menjelaskan manfaat bakti kepada Catur Guru."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K5-09",
-   "subject": "PAH",
-   "grade": 5,
-   "semester": 2,
-   "title": "Pelaksanaan Pañca Yajña Sehari-hari",
-   "hours": 9,
-   "goals": [
-    "Murid mampu memberi contoh pelaksanaan Pañca Yajña sehari-hari.",
-    "Murid mampu melaksanakan yajña sederhana."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K5-10",
-   "subject": "PAH",
-   "grade": 5,
-   "semester": 2,
-   "title": "Perkembangan Agama Hindu pada Masa Kerajaan",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menceritakan perkembangan agama Hindu pada masa kerajaan.",
-    "Murid mampu menyebutkan peninggalan dari masa kerajaan Hindu."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K6-01",
-   "subject": "PAH",
-   "grade": 6,
-   "semester": 1,
-   "title": "Weda Śruti dan Weda Smṛti sebagai Pedoman Hidup",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan kedudukan Weda Śruti dan Weda Smṛti.",
-    "Murid mampu menyebutkan ajaran Weda yang dapat diterapkan dalam hidup.",
-    "Murid mampu menunjukkan sikap mempelajari kitab suci."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K6-02",
-   "subject": "PAH",
-   "grade": 6,
-   "semester": 1,
-   "title": "Keselarasan Bhuana Agung dan Bhuana Alit",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan keselarasan Bhuana Agung dan Bhuana Alit.",
-    "Murid mampu memberi contoh tindakan menjaga keselarasan alam dan diri.",
-    "Murid mampu mengaitkan keselarasan dengan Tri Hita Karana."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K6-03",
-   "subject": "PAH",
-   "grade": 6,
-   "semester": 1,
-   "title": "Catur Asrama",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti Catur Asrama.",
-    "Murid mampu menyebutkan tahapan Catur Asrama.",
-    "Murid mampu menerapkan kewajiban sebagai Brahmacari."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K6-04",
-   "subject": "PAH",
-   "grade": 6,
-   "semester": 1,
-   "title": "Manggalaning Yajña",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan arti Manggalaning Yajña.",
-    "Murid mampu menyebutkan pihak-pihak yang berperan dalam yajña."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K6-05",
-   "subject": "PAH",
-   "grade": 6,
-   "semester": 1,
-   "title": "Agama Hindu setelah Masa Majapahit",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menceritakan perkembangan agama Hindu setelah Majapahit.",
-    "Murid mampu menyebutkan organisasi keagamaan Hindu di Indonesia."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K6-06",
-   "subject": "PAH",
-   "grade": 6,
-   "semester": 2,
-   "title": "Ajaran Weda dalam Kehidupan Sehari-hari",
-   "hours": 9,
-   "goals": [
-    "Murid mampu memberi contoh ajaran Weda dalam kehidupan.",
-    "Murid mampu menerapkan ajaran Weda dalam perilaku."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K6-07",
-   "subject": "PAH",
-   "grade": 6,
-   "semester": 2,
-   "title": "Bhuana Agung dan Bhuana Alit dalam Persembahyangan",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan makna persembahyangan bagi keselarasan alam dan diri.",
-    "Murid mampu menunjukkan sikap bakti dalam persembahyangan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K6-08",
-   "subject": "PAH",
-   "grade": 6,
-   "semester": 2,
-   "title": "Menerapkan Catur Guru dan Catur Asrama",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menerapkan ajaran Catur Guru dalam pergaulan.",
-    "Murid mampu menyusun rencana belajar sebagai Brahmacari."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K6-09",
-   "subject": "PAH",
-   "grade": 6,
-   "semester": 2,
-   "title": "Melaksanakan Pañca Yajña dengan Tulus",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan yajña yang tulus ikhlas.",
-    "Murid mampu merencanakan pelaksanaan yajña sederhana."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAH-K6-10",
-   "subject": "PAH",
-   "grade": 6,
-   "semester": 2,
-   "title": "Melestarikan Warisan Agama Hindu",
-   "hours": 6,
-   "goals": [
-    "Murid mampu menyebutkan warisan agama Hindu di Indonesia.",
-    "Murid mampu menunjukkan sikap melestarikan warisan agama Hindu."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAH-C-05"
-   ]
-  }
- ],
- "outcomes": [
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-A-01",
-   "phase": "A",
-   "element": "Kitab Suci Weda",
-   "text": "Mengenali Kitab Rāmāyaṇa dan Kitab Mahābhārata."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-A-02",
-   "phase": "A",
-   "element": "Śraddhā dan Bhākti",
-   "text": "Memahami Hyang Widhi Wasa sebagai pencipta dan sumber hidup."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-A-03",
-   "phase": "A",
-   "element": "Susila",
-   "text": "Mengenali Subha Karma dan Asubha Karma, serta Tri Kaya Parisudha."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-A-04",
-   "phase": "A",
-   "element": "Acara",
-   "text": "Mengenali Dainika Upasana dan sarana persembahyangan."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-A-05",
-   "phase": "A",
-   "element": "Sejarah Agama Hindu",
-   "text": "Mengenali Kerajaan-kerajaan Hindu di Indonesia."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-B-01",
-   "phase": "B",
-   "element": "Kitab Suci Weda",
-   "text": "Mengenali Kitab Purāṇa"
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-B-02",
-   "phase": "B",
-   "element": "Śraddhā dan Bhākti",
-   "text": "Memahami Hyang Widhi Wasa sebagai Tri Murti dan Cadu Sakti."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-B-03",
-   "phase": "B",
-   "element": "Susila",
-   "text": "Menerapkan Ajaran Tri Parartha dan Catur Paramitha."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-B-04",
-   "phase": "B",
-   "element": "Acara",
-   "text": "Mengenali Hari Suci dan Tempat Suci Agama Hindu sesuai kearifan lokal."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-B-05",
-   "phase": "B",
-   "element": "Sejarah Agama Hindu",
-   "text": "Mengenali Tokoh Penyebar Agama Hindu di Indonesia."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-C-01",
-   "phase": "C",
-   "element": "Kitab Suci Weda",
-   "text": "Memahami Kitab Weda Śruti dan Kitab Weda Smṛti."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-C-02",
-   "phase": "C",
-   "element": "Śraddhā dan Bhākti",
-   "text": "Memahami Bhuana Agung dan Bhuana Alit."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-C-03",
-   "phase": "C",
-   "element": "Susila",
-   "text": "Menerapkan ajaran Catur Guru dan Catur Asrama."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-C-04",
-   "phase": "C",
-   "element": "Acara",
-   "text": "Menjelaskan Pañca Yajña dan Manggalaning Yajña."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAH-C-05",
-   "phase": "C",
-   "element": "Sejarah Agama Hindu",
-   "text": "Menceritakan Sejarah Perkembangan Agama Hindu di Indonesia."
-  }
- ]
+  "code": "PAH",
+  "name": "Pendidikan Agama Hindu dan Budi Pekerti",
+  "kind": "wajib",
+  "levels": ["sd"],
+  "topics": [
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K1-01",
+      "subject": "PAH",
+      "grade": 1,
+      "semester": 1,
+      "title": "Mengenal Kitab Rāmāyaṇa",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan Rāmāyaṇa sebagai kitab cerita suci.",
+        "Murid mampu menyebutkan tokoh-tokoh utama dalam Rāmāyaṇa.",
+        "Murid mampu menceritakan teladan bakti Sri Rama kepada orang tua."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K1-02",
+      "subject": "PAH",
+      "grade": 1,
+      "semester": 1,
+      "title": "Hyang Widhi Wasa Pencipta Alam Semesta",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan Hyang Widhi Wasa sebagai pencipta.",
+        "Murid mampu menyebutkan contoh ciptaan Hyang Widhi Wasa.",
+        "Murid mampu mengungkapkan rasa syukur kepada Hyang Widhi Wasa."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K1-03",
+      "subject": "PAH",
+      "grade": 1,
+      "semester": 1,
+      "title": "Perbuatan Baik (Subha Karma)",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti Subha Karma.",
+        "Murid mampu menyebutkan contoh Subha Karma di rumah dan di sekolah.",
+        "Murid mampu membiasakan perbuatan baik."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K1-04",
+      "subject": "PAH",
+      "grade": 1,
+      "semester": 1,
+      "title": "Sarana Persembahyangan",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan sarana persembahyangan.", "Murid mampu menyiapkan sarana persembahyangan sederhana."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K1-05",
+      "subject": "PAH",
+      "grade": 1,
+      "semester": 1,
+      "title": "Kerajaan Hindu Tertua di Indonesia",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan kerajaan Hindu tertua di Indonesia.", "Murid mampu menyebutkan peninggalan kerajaan Hindu."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K1-06",
+      "subject": "PAH",
+      "grade": 1,
+      "semester": 2,
+      "title": "Mengenal Kitab Mahābhārata",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan Mahābhārata sebagai kitab cerita suci.",
+        "Murid mampu menyebutkan nama-nama Pandawa.",
+        "Murid mampu menceritakan teladan tokoh Mahābhārata."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K1-07",
+      "subject": "PAH",
+      "grade": 1,
+      "semester": 2,
+      "title": "Hyang Widhi Wasa Sumber Hidup",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan Hyang Widhi Wasa sebagai sumber hidup.",
+        "Murid mampu menyebutkan anugerah Hyang Widhi untuk kehidupan.",
+        "Murid mampu membiasakan doa sebelum dan sesudah makan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K1-08",
+      "subject": "PAH",
+      "grade": 1,
+      "semester": 2,
+      "title": "Perbuatan Tidak Baik (Asubha Karma)",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti Asubha Karma.",
+        "Murid mampu menyebutkan contoh dan akibat Asubha Karma.",
+        "Murid mampu menunjukkan sikap menghindari Asubha Karma."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K1-09",
+      "subject": "PAH",
+      "grade": 1,
+      "semester": 2,
+      "title": "Dainika Upasana",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan arti Dainika Upasana.", "Murid mampu mengucapkan doa sehari-hari."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K1-10",
+      "subject": "PAH",
+      "grade": 1,
+      "semester": 2,
+      "title": "Kerajaan Hindu di Jawa",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan kerajaan Hindu di Jawa.", "Murid mampu menunjukkan sikap menghargai peninggalan sejarah."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K2-01",
+      "subject": "PAH",
+      "grade": 2,
+      "semester": 1,
+      "title": "Tokoh-tokoh dalam Rāmāyaṇa",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan sifat tokoh-tokoh Rāmāyaṇa.",
+        "Murid mampu membedakan sifat baik dan buruk tokoh Rāmāyaṇa.",
+        "Murid mampu meneladani sifat baik tokoh Rāmāyaṇa."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K2-02",
+      "subject": "PAH",
+      "grade": 2,
+      "semester": 1,
+      "title": "Hyang Widhi Wasa Maha Kuasa dan Maha Pengasih",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan sifat Hyang Widhi Wasa yang Maha Kuasa dan Maha Pengasih.",
+        "Murid mampu menyebutkan bukti kasih Hyang Widhi.",
+        "Murid mampu menunjukkan sikap bakti kepada Hyang Widhi."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K2-03",
+      "subject": "PAH",
+      "grade": 2,
+      "semester": 1,
+      "title": "Tri Kaya Parisudha",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti Tri Kaya Parisudha.",
+        "Murid mampu menyebutkan bagian-bagian Tri Kaya Parisudha.",
+        "Murid mampu memberi contoh Tri Kaya Parisudha."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K2-04",
+      "subject": "PAH",
+      "grade": 2,
+      "semester": 1,
+      "title": "Tata Cara Sembahyang Sederhana",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan urutan sembahyang sederhana.", "Murid mampu mempraktikkan sikap sembahyang yang benar."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K2-05",
+      "subject": "PAH",
+      "grade": 2,
+      "semester": 1,
+      "title": "Kerajaan Hindu di Bali",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan kerajaan Hindu di Bali.", "Murid mampu menyebutkan peninggalan kerajaan Hindu di Bali."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K2-06",
+      "subject": "PAH",
+      "grade": 2,
+      "semester": 2,
+      "title": "Tokoh-tokoh dalam Mahābhārata",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan sifat tokoh-tokoh Mahābhārata.",
+        "Murid mampu membedakan sifat baik dan buruk tokoh Mahābhārata.",
+        "Murid mampu meneladani sifat baik tokoh Mahābhārata."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K2-07",
+      "subject": "PAH",
+      "grade": 2,
+      "semester": 2,
+      "title": "Bersyukur kepada Hyang Widhi Wasa",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan cara bersyukur kepada Hyang Widhi Wasa.",
+        "Murid mampu menunjukkan rasa syukur dalam kehidupan sehari-hari.",
+        "Murid mampu menjelaskan alasan bersyukur kepada Hyang Widhi."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K2-08",
+      "subject": "PAH",
+      "grade": 2,
+      "semester": 2,
+      "title": "Menerapkan Tri Kaya Parisudha",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menerapkan Tri Kaya Parisudha di rumah.",
+        "Murid mampu menerapkan Tri Kaya Parisudha di sekolah.",
+        "Murid mampu membiasakan Tri Kaya Parisudha dalam pergaulan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K2-09",
+      "subject": "PAH",
+      "grade": 2,
+      "semester": 2,
+      "title": "Doa Sehari-hari dan Sarananya",
+      "hours": 9,
+      "goals": ["Murid mampu mengucapkan doa-doa sehari-hari.", "Murid mampu menyebutkan sarana yang menyertai doa."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K2-10",
+      "subject": "PAH",
+      "grade": 2,
+      "semester": 2,
+      "title": "Kerajaan Majapahit",
+      "hours": 9,
+      "goals": ["Murid mampu menceritakan Majapahit sebagai kerajaan Hindu besar.", "Murid mampu menyebutkan tokoh dan peninggalan Majapahit."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-A-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K3-01",
+      "subject": "PAH",
+      "grade": 3,
+      "semester": 1,
+      "title": "Mengenal Kitab Purāṇa",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti kitab Purāṇa.",
+        "Murid mampu menyebutkan isi kitab Purāṇa.",
+        "Murid mampu menunjukkan sikap menghormati kitab suci."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K3-02",
+      "subject": "PAH",
+      "grade": 3,
+      "semester": 1,
+      "title": "Tri Murti",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti Tri Murti.",
+        "Murid mampu menyebutkan bagian-bagian Tri Murti dan fungsinya.",
+        "Murid mampu menunjukkan sikap bakti kepada Hyang Widhi sebagai Tri Murti."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K3-03",
+      "subject": "PAH",
+      "grade": 3,
+      "semester": 1,
+      "title": "Tri Parartha",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti Tri Parartha.",
+        "Murid mampu menyebutkan bagian-bagian Tri Parartha.",
+        "Murid mampu memberi contoh penerapan Tri Parartha."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K3-04",
+      "subject": "PAH",
+      "grade": 3,
+      "semester": 1,
+      "title": "Hari Suci Agama Hindu",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan arti hari suci.", "Murid mampu menyebutkan hari suci agama Hindu."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K3-05",
+      "subject": "PAH",
+      "grade": 3,
+      "semester": 1,
+      "title": "Maharsi Agastya Penyebar Agama Hindu",
+      "hours": 9,
+      "goals": ["Murid mampu menceritakan riwayat Maharsi Agastya.", "Murid mampu menyebutkan teladan Maharsi Agastya."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K3-06",
+      "subject": "PAH",
+      "grade": 3,
+      "semester": 2,
+      "title": "Cerita-cerita dalam Purāṇa",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah dalam kitab Purāṇa.",
+        "Murid mampu menyebutkan nilai-nilai dalam cerita Purāṇa.",
+        "Murid mampu meneladani nilai-nilai cerita Purāṇa."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K3-07",
+      "subject": "PAH",
+      "grade": 3,
+      "semester": 2,
+      "title": "Cadu Sakti",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti Cadu Sakti.",
+        "Murid mampu menyebutkan bagian-bagian Cadu Sakti.",
+        "Murid mampu menjelaskan kemahakuasaan Hyang Widhi melalui Cadu Sakti."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K3-08",
+      "subject": "PAH",
+      "grade": 3,
+      "semester": 2,
+      "title": "Menerapkan Tri Parartha",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menerapkan asih kepada sesama makhluk.",
+        "Murid mampu menerapkan punia di rumah dan di sekolah.",
+        "Murid mampu menerapkan bhakti kepada orang tua dan guru."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K3-09",
+      "subject": "PAH",
+      "grade": 3,
+      "semester": 2,
+      "title": "Hari Suci Lainnya",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan hari suci lain dalam agama Hindu.", "Murid mampu menjelaskan makna hari suci sesuai kearifan lokal."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K3-10",
+      "subject": "PAH",
+      "grade": 3,
+      "semester": 2,
+      "title": "Rsi Markandeya Penyebar Agama Hindu",
+      "hours": 9,
+      "goals": ["Murid mampu menceritakan riwayat Rsi Markandeya.", "Murid mampu menyebutkan teladan Rsi Markandeya."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K4-01",
+      "subject": "PAH",
+      "grade": 4,
+      "semester": 1,
+      "title": "Purāṇa sebagai Sumber Ajaran",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan Purāṇa sebagai sumber ajaran agama Hindu.",
+        "Murid mampu menyebutkan ajaran yang terdapat dalam Purāṇa.",
+        "Murid mampu mengaitkan ajaran Purāṇa dengan kehidupan sehari-hari."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K4-02",
+      "subject": "PAH",
+      "grade": 4,
+      "semester": 1,
+      "title": "Tri Murti dalam Kehidupan",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan proses utpeti, sthiti, dan pralina.",
+        "Murid mampu memberi contoh utpeti, sthiti, dan pralina di alam.",
+        "Murid mampu menunjukkan sikap bakti kepada Tri Murti."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K4-03",
+      "subject": "PAH",
+      "grade": 4,
+      "semester": 1,
+      "title": "Catur Paramitha",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti Catur Paramitha.",
+        "Murid mampu menyebutkan bagian-bagian Catur Paramitha.",
+        "Murid mampu memberi contoh Catur Paramitha."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K4-04",
+      "subject": "PAH",
+      "grade": 4,
+      "semester": 1,
+      "title": "Tempat Suci Agama Hindu",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan arti tempat suci.", "Murid mampu menyebutkan tempat suci agama Hindu."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K4-05",
+      "subject": "PAH",
+      "grade": 4,
+      "semester": 1,
+      "title": "Mpu Kuturan Penyebar Agama Hindu",
+      "hours": 9,
+      "goals": ["Murid mampu menceritakan riwayat Mpu Kuturan.", "Murid mampu menyebutkan ajaran dan teladan Mpu Kuturan."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K4-06",
+      "subject": "PAH",
+      "grade": 4,
+      "semester": 2,
+      "title": "Teladan Tokoh dalam Purāṇa",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan tokoh-tokoh dalam Purāṇa.",
+        "Murid mampu menjelaskan sifat teladan tokoh Purāṇa.",
+        "Murid mampu menerapkan teladan tokoh Purāṇa."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K4-07",
+      "subject": "PAH",
+      "grade": 4,
+      "semester": 2,
+      "title": "Cadu Sakti dalam Kehidupan",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan bukti kemahakuasaan Hyang Widhi.",
+        "Murid mampu mengaitkan Cadu Sakti dengan alam semesta.",
+        "Murid mampu menunjukkan sikap bakti kepada Hyang Widhi."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K4-08",
+      "subject": "PAH",
+      "grade": 4,
+      "semester": 2,
+      "title": "Menerapkan Catur Paramitha",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menerapkan maitri dan karuna dalam pergaulan.",
+        "Murid mampu menerapkan mudita dan upeksa dalam pergaulan.",
+        "Murid mampu membiasakan Catur Paramitha."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K4-09",
+      "subject": "PAH",
+      "grade": 4,
+      "semester": 2,
+      "title": "Tempat Suci sesuai Kearifan Lokal",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan tempat suci di daerahnya.", "Murid mampu menerapkan tata tertib memasuki tempat suci."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K4-10",
+      "subject": "PAH",
+      "grade": 4,
+      "semester": 2,
+      "title": "Dang Hyang Nirartha Penyebar Agama Hindu",
+      "hours": 9,
+      "goals": ["Murid mampu menceritakan riwayat Dang Hyang Nirartha.", "Murid mampu menyebutkan teladan Dang Hyang Nirartha."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-B-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K5-01",
+      "subject": "PAH",
+      "grade": 5,
+      "semester": 1,
+      "title": "Kitab Weda Śruti",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti Weda Śruti.",
+        "Murid mampu menyebutkan bagian-bagian Weda Śruti.",
+        "Murid mampu menunjukkan sikap menghormati kitab suci Weda."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K5-02",
+      "subject": "PAH",
+      "grade": 5,
+      "semester": 1,
+      "title": "Bhuana Agung",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti Bhuana Agung.",
+        "Murid mampu menyebutkan unsur-unsur Bhuana Agung.",
+        "Murid mampu menunjukkan sikap menjaga alam semesta."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K5-03",
+      "subject": "PAH",
+      "grade": 5,
+      "semester": 1,
+      "title": "Catur Guru",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti Catur Guru.",
+        "Murid mampu menyebutkan bagian-bagian Catur Guru.",
+        "Murid mampu memberi contoh bakti kepada Catur Guru."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K5-04",
+      "subject": "PAH",
+      "grade": 5,
+      "semester": 1,
+      "title": "Pañca Yajña",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan arti yajña.", "Murid mampu menyebutkan bagian-bagian Pañca Yajña."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K5-05",
+      "subject": "PAH",
+      "grade": 5,
+      "semester": 1,
+      "title": "Masuknya Agama Hindu ke Indonesia",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan proses masuknya agama Hindu ke Indonesia.", "Murid mampu menyebutkan bukti awal keberadaan agama Hindu di Indonesia."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K5-06",
+      "subject": "PAH",
+      "grade": 5,
+      "semester": 2,
+      "title": "Kitab Weda Smṛti",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti Weda Smṛti.",
+        "Murid mampu menyebutkan bagian-bagian Weda Smṛti.",
+        "Murid mampu membedakan Weda Śruti dan Weda Smṛti."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K5-07",
+      "subject": "PAH",
+      "grade": 5,
+      "semester": 2,
+      "title": "Bhuana Alit",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti Bhuana Alit.",
+        "Murid mampu menjelaskan hubungan Bhuana Agung dan Bhuana Alit.",
+        "Murid mampu menunjukkan sikap menjaga tubuh sebagai Bhuana Alit."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K5-08",
+      "subject": "PAH",
+      "grade": 5,
+      "semester": 2,
+      "title": "Bakti kepada Catur Guru",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menerapkan bakti kepada orang tua dan guru.",
+        "Murid mampu menerapkan bakti kepada pemerintah dan Hyang Widhi.",
+        "Murid mampu menjelaskan manfaat bakti kepada Catur Guru."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K5-09",
+      "subject": "PAH",
+      "grade": 5,
+      "semester": 2,
+      "title": "Pelaksanaan Pañca Yajña Sehari-hari",
+      "hours": 9,
+      "goals": ["Murid mampu memberi contoh pelaksanaan Pañca Yajña sehari-hari.", "Murid mampu melaksanakan yajña sederhana."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K5-10",
+      "subject": "PAH",
+      "grade": 5,
+      "semester": 2,
+      "title": "Perkembangan Agama Hindu pada Masa Kerajaan",
+      "hours": 9,
+      "goals": ["Murid mampu menceritakan perkembangan agama Hindu pada masa kerajaan.", "Murid mampu menyebutkan peninggalan dari masa kerajaan Hindu."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K6-01",
+      "subject": "PAH",
+      "grade": 6,
+      "semester": 1,
+      "title": "Weda Śruti dan Weda Smṛti sebagai Pedoman Hidup",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan kedudukan Weda Śruti dan Weda Smṛti.",
+        "Murid mampu menyebutkan ajaran Weda yang dapat diterapkan dalam hidup.",
+        "Murid mampu menunjukkan sikap mempelajari kitab suci."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K6-02",
+      "subject": "PAH",
+      "grade": 6,
+      "semester": 1,
+      "title": "Keselarasan Bhuana Agung dan Bhuana Alit",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan keselarasan Bhuana Agung dan Bhuana Alit.",
+        "Murid mampu memberi contoh tindakan menjaga keselarasan alam dan diri.",
+        "Murid mampu mengaitkan keselarasan dengan Tri Hita Karana."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K6-03",
+      "subject": "PAH",
+      "grade": 6,
+      "semester": 1,
+      "title": "Catur Asrama",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti Catur Asrama.",
+        "Murid mampu menyebutkan tahapan Catur Asrama.",
+        "Murid mampu menerapkan kewajiban sebagai Brahmacari."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K6-04",
+      "subject": "PAH",
+      "grade": 6,
+      "semester": 1,
+      "title": "Manggalaning Yajña",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan arti Manggalaning Yajña.", "Murid mampu menyebutkan pihak-pihak yang berperan dalam yajña."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K6-05",
+      "subject": "PAH",
+      "grade": 6,
+      "semester": 1,
+      "title": "Agama Hindu setelah Masa Majapahit",
+      "hours": 9,
+      "goals": ["Murid mampu menceritakan perkembangan agama Hindu setelah Majapahit.", "Murid mampu menyebutkan organisasi keagamaan Hindu di Indonesia."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K6-06",
+      "subject": "PAH",
+      "grade": 6,
+      "semester": 2,
+      "title": "Ajaran Weda dalam Kehidupan Sehari-hari",
+      "hours": 9,
+      "goals": ["Murid mampu memberi contoh ajaran Weda dalam kehidupan.", "Murid mampu menerapkan ajaran Weda dalam perilaku."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K6-07",
+      "subject": "PAH",
+      "grade": 6,
+      "semester": 2,
+      "title": "Bhuana Agung dan Bhuana Alit dalam Persembahyangan",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan makna persembahyangan bagi keselarasan alam dan diri.", "Murid mampu menunjukkan sikap bakti dalam persembahyangan."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K6-08",
+      "subject": "PAH",
+      "grade": 6,
+      "semester": 2,
+      "title": "Menerapkan Catur Guru dan Catur Asrama",
+      "hours": 9,
+      "goals": ["Murid mampu menerapkan ajaran Catur Guru dalam pergaulan.", "Murid mampu menyusun rencana belajar sebagai Brahmacari."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K6-09",
+      "subject": "PAH",
+      "grade": 6,
+      "semester": 2,
+      "title": "Melaksanakan Pañca Yajña dengan Tulus",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan yajña yang tulus ikhlas.", "Murid mampu merencanakan pelaksanaan yajña sederhana."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAH-K6-10",
+      "subject": "PAH",
+      "grade": 6,
+      "semester": 2,
+      "title": "Melestarikan Warisan Agama Hindu",
+      "hours": 6,
+      "goals": ["Murid mampu menyebutkan warisan agama Hindu di Indonesia.", "Murid mampu menunjukkan sikap melestarikan warisan agama Hindu."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAH-C-05"]
+    }
+  ],
+  "outcomes": [
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-A-01",
+      "phase": "A",
+      "element": "Kitab Suci Weda",
+      "text": "Mengenali Kitab Rāmāyaṇa dan Kitab Mahābhārata."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-A-02",
+      "phase": "A",
+      "element": "Śraddhā dan Bhākti",
+      "text": "Memahami Hyang Widhi Wasa sebagai pencipta dan sumber hidup."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-A-03",
+      "phase": "A",
+      "element": "Susila",
+      "text": "Mengenali Subha Karma dan Asubha Karma, serta Tri Kaya Parisudha."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-A-04",
+      "phase": "A",
+      "element": "Acara",
+      "text": "Mengenali Dainika Upasana dan sarana persembahyangan."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-A-05",
+      "phase": "A",
+      "element": "Sejarah Agama Hindu",
+      "text": "Mengenali Kerajaan-kerajaan Hindu di Indonesia."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-B-01",
+      "phase": "B",
+      "element": "Kitab Suci Weda",
+      "text": "Mengenali Kitab Purāṇa"
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-B-02",
+      "phase": "B",
+      "element": "Śraddhā dan Bhākti",
+      "text": "Memahami Hyang Widhi Wasa sebagai Tri Murti dan Cadu Sakti."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-B-03",
+      "phase": "B",
+      "element": "Susila",
+      "text": "Menerapkan Ajaran Tri Parartha dan Catur Paramitha."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-B-04",
+      "phase": "B",
+      "element": "Acara",
+      "text": "Mengenali Hari Suci dan Tempat Suci Agama Hindu sesuai kearifan lokal."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-B-05",
+      "phase": "B",
+      "element": "Sejarah Agama Hindu",
+      "text": "Mengenali Tokoh Penyebar Agama Hindu di Indonesia."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-C-01",
+      "phase": "C",
+      "element": "Kitab Suci Weda",
+      "text": "Memahami Kitab Weda Śruti dan Kitab Weda Smṛti."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-C-02",
+      "phase": "C",
+      "element": "Śraddhā dan Bhākti",
+      "text": "Memahami Bhuana Agung dan Bhuana Alit."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-C-03",
+      "phase": "C",
+      "element": "Susila",
+      "text": "Menerapkan ajaran Catur Guru dan Catur Asrama."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-C-04",
+      "phase": "C",
+      "element": "Acara",
+      "text": "Menjelaskan Pañca Yajña dan Manggalaning Yajña."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAH-C-05",
+      "phase": "C",
+      "element": "Sejarah Agama Hindu",
+      "text": "Menceritakan Sejarah Perkembangan Agama Hindu di Indonesia."
+    }
+  ]
 }

@@ -4,101 +4,42 @@
   "title": "Susun kalimat",
   "summary": "Susun kata acak menjadi kalimat yang padu.",
   "subject": "bahasa-indonesia",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIN-K3-01",
-    "SIGRAK-SD-2026-R1-BIN-K4-01",
-    "SIGRAK-SD-2026-R1-BIN-K2-05"
-  ],
+  "grades": [1, 2, 3, 4, 5],
+  "topics": ["SIGRAK-SD-2026-R1-BIN-K3-01", "SIGRAK-SD-2026-R1-BIN-K4-01", "SIGRAK-SD-2026-R1-BIN-K2-05"],
   "sequences": [
     {
       "title": "Kalimat tentang kegiatan pagi",
-      "steps": [
-        "Rani",
-        "menyapu",
-        "halaman",
-        "setiap",
-        "pagi"
-      ]
+      "steps": ["Rani", "menyapu", "halaman", "setiap", "pagi"]
     },
     {
       "title": "Kalimat tentang kebun",
-      "steps": [
-        "Kakek",
-        "menanam",
-        "cabai",
-        "di",
-        "kebun",
-        "belakang"
-      ]
+      "steps": ["Kakek", "menanam", "cabai", "di", "kebun", "belakang"]
     },
     {
       "title": "Kalimat tentang perjalanan",
-      "steps": [
-        "Kami",
-        "pergi",
-        "ke",
-        "pasar",
-        "naik",
-        "becak"
-      ]
+      "steps": ["Kami", "pergi", "ke", "pasar", "naik", "becak"]
     },
     {
       "title": "Kalimat tentang hewan",
-      "steps": [
-        "Seekor",
-        "kucing",
-        "tidur",
-        "di",
-        "atas",
-        "kursi"
-      ]
+      "steps": ["Seekor", "kucing", "tidur", "di", "atas", "kursi"]
     },
     {
       "title": "Kalimat dengan keterangan waktu",
-      "steps": [
-        "Kemarin",
-        "Yosef",
-        "membaca",
-        "dua",
-        "buku",
-        "cerita"
-      ]
+      "steps": ["Kemarin", "Yosef", "membaca", "dua", "buku", "cerita"]
     }
   ],
   "groups": [
     {
       "name": "Subjek",
-      "items": [
-        "Rani",
-        "Kakek",
-        "Ibu guru",
-        "Kucing itu"
-      ]
+      "items": ["Rani", "Kakek", "Ibu guru", "Kucing itu"]
     },
     {
       "name": "Predikat",
-      "items": [
-        "menyapu",
-        "membaca",
-        "berlari",
-        "menanam"
-      ]
+      "items": ["menyapu", "membaca", "berlari", "menanam"]
     },
     {
       "name": "Keterangan",
-      "items": [
-        "di kebun",
-        "tadi pagi",
-        "dengan hati-hati",
-        "ke pasar"
-      ]
+      "items": ["di kebun", "tadi pagi", "dengan hati-hati", "ke pasar"]
     }
   ],
   "status": "draft"

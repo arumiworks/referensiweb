@@ -4,24 +4,12 @@
   "slot": "term",
   "ifp": "sepak-takraw-tradisi",
   "priority": 1,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "Seen from above at an angle: chalk hopscotch squares on grey ground, in the order one, one, one, two side by side, one, two side by side, with a round top. Nona hops on one foot in the third square. A flat stone lies in another square.",
-  "show": [
-    "Nona stands on one foot only",
-    "Eight squares and a half circle"
-  ],
-  "avoid": [
-    "Numbers in the squares"
-  ],
+  "show": ["Nona stands on one foot only", "Eight squares and a half circle"],
+  "avoid": ["Numbers in the squares"],
   "alt": "Anak melompat dengan satu kaki di petak kapur",
   "term": "engklek",
-  "cast": [
-    "nona"
-  ],
-  "missed": [
-    "The squares were not in the asked order"
-  ]
+  "cast": ["nona"],
+  "missed": ["The squares were not in the asked order"]
 }

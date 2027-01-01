@@ -4,12 +4,8 @@
   "title": "Transformasi geometri",
   "summary": "Geser, cerminkan, dan putar bangun di bidang koordinat.",
   "subject": "matematika",
-  "grades": [
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K9-05"
-  ],
+  "grades": [9],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K9-05"],
   "lab": "transform",
   "terms": [
     {
@@ -44,21 +40,11 @@
   "questions": [
     {
       "q": "Bayangan titik (3, 2) oleh pencerminan terhadap sumbu x",
-      "options": [
-        "(3, −2)",
-        "(−3, 2)",
-        "(2, 3)",
-        "(−3, −2)"
-      ]
+      "options": ["(3, −2)", "(−3, 2)", "(2, 3)", "(−3, −2)"]
     },
     {
       "q": "Bayangan titik (1, 4) oleh translasi 2 ke kanan dan 1 ke bawah",
-      "options": [
-        "(3, 3)",
-        "(3, 5)",
-        "(−1, 3)",
-        "(2, 2)"
-      ]
+      "options": ["(3, 3)", "(3, 5)", "(−1, 3)", "(2, 2)"]
     }
   ],
   "status": "draft"

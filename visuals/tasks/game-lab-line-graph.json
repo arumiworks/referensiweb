@@ -3,17 +3,9 @@
   "kind": "image",
   "slot": "game",
   "priority": 3,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A paper field of squares with two axes. A bamboo stick lies over it as a rising straight line, one end held by a mitten hand that tilts it.",
-  "show": [
-    "The stick is straight and crosses the upright axis above the middle"
-  ],
-  "avoid": [
-    "Curves",
-    "Digits"
-  ],
+  "show": ["The stick is straight and crosses the upright axis above the middle"],
+  "avoid": ["Curves", "Digits"],
   "alt": "Garis lurus di bidang berpetak yang sedang dimiringkan"
 }

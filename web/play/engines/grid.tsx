@@ -5,6 +5,7 @@ import { AnswerPad } from '../answer-pad.tsx'
 import { useAfter, useMaker, useMissed } from '../hooks.ts'
 import { TEAMS, TeamName, TeamShape } from '../teams.tsx'
 import type { PlayProps } from '../types.ts'
+import { MotionPress } from '../press.tsx'
 
 const LINES = [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]]
 export default function GridGame({ ifp, setStatus, finish }: PlayProps) {
@@ -29,7 +30,7 @@ export default function GridGame({ ifp, setStatus, finish }: PlayProps) {
   return (
     <div className="grid h-full min-h-0 grid-rows-[minmax(0,1fr)_minmax(0,1.1fr)] gap-[1.2em] p-[1.2em] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:grid-rows-1">
       <div className="grid min-h-0 grid-cols-3 grid-rows-3 gap-[0.6em]" role="group" aria-label="Papan tiga kali tiga">
-        {cells.map((c, i) => <motion.button key={i} type="button" whileTap={{ scale: 0.96 }} disabled={c !== null || line.length > 0} aria-label={`Petak ${i + 1}${c === null ? '' : `, milik ${TEAMS[c]!.name}`}`} aria-pressed={pick === i} onClick={() => setPick(i)} className={cn('grid min-h-0 place-items-center border-2 bg-surface text-[2em]', pick === i ? 'border-ink bg-muted' : 'border-line-strong', line.includes(i) && 'border-ink bg-ink')}>{c === null ? <span className="text-muted-foreground">{i + 1}</span> : <motion.span initial={{ scale: 0 }} animate={{ scale: 1 }}><TeamShape team={c} className="size-[2.2em]" {...(line.includes(i) ? { color: '#fff' } : {})} /></motion.span>}</motion.button>)}
+        {cells.map((c, i) => <MotionPress key={i} whileTap={{ scale: 0.96 }} disabled={c !== null || line.length > 0} aria-label={`Petak ${i + 1}${c === null ? '' : `, milik ${TEAMS[c]!.name}`}`} aria-pressed={pick === i} onPress={() => setPick(i)} className={cn('grid min-h-0 place-items-center border-2 bg-surface text-[2em]', pick === i ? 'border-ink bg-muted' : 'border-line-strong', line.includes(i) && 'border-ink bg-ink')}>{c === null ? <span className="text-muted-foreground">{i + 1}</span> : <motion.span initial={{ scale: 0 }} animate={{ scale: 1 }}><TeamShape team={c} className="size-[2.2em]" {...(line.includes(i) ? { color: '#fff' } : {})} /></motion.span>}</MotionPress>)}
       </div>
       <div className="flex min-h-0 flex-col gap-[0.8em]">
         <div className="flex flex-wrap gap-[0.4em]">{[0, 1].map((t) => <TeamName key={t} team={t} score={cells.filter((c) => c === t).length} active={t === turn} />)}</div>

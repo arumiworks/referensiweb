@@ -22,6 +22,8 @@ import { ENGINES } from './registry.tsx'
 import { TEAMS, TeamShape } from './teams.tsx'
 import type { Result } from './types.ts'
 import { Act } from './ui.tsx'
+import { Press } from './press.tsx'
+
 
 type Phase = 'intro' | 'play' | 'done'
 
@@ -76,14 +78,14 @@ export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; 
                     <legend className="mb-[0.5em] font-medium">Jumlah tim</legend>
                     <div className="flex flex-wrap gap-[0.5em]">
                       {Array.from({ length: max - min + 1 }, (_, i) => min + i).map((n) => (
-                        <button key={n} type="button" aria-pressed={teams === n} onClick={() => setTeams(n)} className={cn('flex min-h-[3.2em] min-w-[3.6em] items-center justify-center gap-[0.3em] border-2 px-[0.8em] font-medium', teams === n ? 'border-ink bg-picked' : 'border-line-strong')}>
+                        <Press key={n} aria-pressed={teams === n} onPress={() => setTeams(n)} className={cn('flex min-h-[3.2em] min-w-[3.6em] items-center justify-center gap-[0.3em] border-2 px-[0.8em] font-medium', teams === n ? 'border-ink bg-picked' : 'border-line-strong')}>
                           {n}<span className="flex gap-[0.15em]">{Array.from({ length: n }, (_, t) => <TeamShape key={t} team={t} className="size-[0.9em]" />)}</span>
-                        </button>
+                        </Press>
                       ))}
                     </div>
                   </fieldset>
                 )}
-                <div className="mt-[1.4em] grid"><Act wide onClick={start}>Mulai<ArrowRight size="1.2em" /></Act></div>
+                <div className="mt-[1.4em] grid"><Act wide onPress={start}>Mulai<ArrowRight size="1.2em" /></Act></div>
               </div>
             </motion.div>
           )}
@@ -97,20 +99,20 @@ export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; 
       </main>
 
       <footer className="flex items-center gap-[0.4em] border-t border-line bg-surface px-[0.8em] py-[0.4em]">
-        {!embedded && <Control icon={ArrowLeft} label="Keluar" onClick={() => go(`/ifp/${ifp.id}`)} />}
-        {phase !== 'intro' && <Control icon={Restart} label="Ulangi" onClick={() => setPhase('intro')} />}
+        {!embedded && <Control icon={ArrowLeft} label="Keluar" onPress={() => go(`/ifp/${ifp.id}`)} />}
+        {phase !== 'intro' && <Control icon={Restart} label="Ulangi" onPress={() => setPhase('intro')} />}
         <span className="ml-auto" />
-        <Control icon={still ? Play : Pause} label={still ? 'Jalankan animasi' : 'Jeda animasi'} onClick={toggle} />
-        <Control icon={full ? Minimize : Maximize} label={full ? 'Layar biasa' : 'Layar penuh'} onClick={() => { if (full) void document.exitFullscreen(); else void root.current?.requestFullscreen?.().catch(() => {}) }} />
+        <Control icon={still ? Play : Pause} label={still ? 'Jalankan animasi' : 'Jeda animasi'} onPress={toggle} />
+        <Control icon={full ? Minimize : Maximize} label={full ? 'Layar biasa' : 'Layar penuh'} onPress={() => { if (full) void document.exitFullscreen(); else void root.current?.requestFullscreen?.().catch(() => {}) }} />
       </footer>
     </div>
   )
 }
 
-const Control = ({ icon: Icon, label, onClick }: { icon: CarbonIconType; label: string; onClick: () => void }) => (
-  <button type="button" onClick={onClick} aria-label={label} className="flex min-h-[max(2.8em,44px)] min-w-[max(2.8em,44px)] items-center justify-center gap-[0.5em] px-[0.8em] font-medium hover:bg-muted">
+const Control = ({ icon: Icon, label, onPress }: { icon: CarbonIconType; label: string; onPress: () => void }) => (
+  <Press onPress={onPress} aria-label={label} className="flex min-h-[max(2.8em,44px)] min-w-[max(2.8em,44px)] items-center justify-center gap-[0.5em] px-[0.8em] font-medium hover:bg-muted">
     <Icon size="1.3em" /><span className="max-sm:hidden">{label}</span>
-  </button>
+  </Press>
 )
 
 /** The four team characters, waving from the start screen of the younger classes. */
@@ -136,7 +138,7 @@ function Done({ result, teams, onAgain, cheer }: { result: Result; teams: number
           <dl className="mt-[0.7em] divide-y divide-line">{result.review.map((r) => <div key={r.q} className="grid gap-x-[1.5em] py-[0.5em] sm:grid-cols-[1.6fr_1fr]"><dt className="text-muted-foreground">{r.q}</dt><dd className="font-medium">{r.a}</dd></div>)}</dl>
         </div>
       )}
-      <div className="flex justify-center"><Act onClick={onAgain}>Main lagi</Act></div>
+      <div className="flex justify-center"><Act onPress={onAgain}>Main lagi</Act></div>
     </motion.div>
   )
 }

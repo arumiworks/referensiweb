@@ -4,6 +4,8 @@ import { cn } from '../../lib/cn.ts'
 import { AnswerPad } from '../answer-pad.tsx'
 import { useMaker, useMissed } from '../hooks.ts'
 import type { PlayProps } from '../types.ts'
+import { Press } from '../press.tsx'
+
 
 const STEPS = 12
 const SAFE = [4, 8]
@@ -35,7 +37,7 @@ export default function Ladder({ ifp, setStatus, finish }: PlayProps) {
       <div className="flex min-h-0 flex-col gap-[0.8em]">
         <div className="min-h-0 flex-1"><AnswerPad question={q} onDone={answered} hidden={hidden} /></div>
         {vote && <p role="status" className="border border-line bg-surface p-[0.8em] text-center">Minta kelas mengangkat jari: satu untuk A, dua untuk B, tiga untuk C, empat untuk D. Bandingkan alasannya dulu.</p>}
-        <div className="flex flex-wrap justify-center gap-[0.5em]">{HELP.map((h) => <button key={h.id} type="button" disabled={used.includes(h.id) || h.off} onClick={() => help(h.id)} className="min-h-[3em] border border-line-strong bg-surface px-[1.2em] font-medium disabled:text-muted-foreground disabled:line-through">{h.name}</button>)}</div>
+        <div className="flex flex-wrap justify-center gap-[0.5em]">{HELP.map((h) => <Press key={h.id} disabled={used.includes(h.id) || h.off} onPress={() => help(h.id)} className="min-h-[3em] border border-line-strong bg-surface px-[1.2em] font-medium disabled:text-muted-foreground disabled:line-through">{h.name}</Press>)}</div>
       </div>
       <ol className="flex min-h-0 flex-row-reverse gap-[0.25em] max-lg:order-first lg:flex-col" aria-label="Tangga">
         {Array.from({ length: STEPS }, (_, i) => STEPS - i).map((s) => <li key={s} aria-current={s === n + 1 ? 'step' : undefined} className={cn('tnum flex min-h-0 flex-1 items-center justify-center border border-line px-[0.6em] py-[0.2em] lg:justify-between', s <= n && 'bg-line', s === n + 1 && 'border-ink bg-ink text-on-ink')}><b className="font-semibold">{s}</b><span className="t-small max-lg:hidden">{SAFE.includes(s) ? 'Tangga aman' : s === STEPS ? 'Puncak' : ''}</span></li>)}

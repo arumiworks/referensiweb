@@ -14,8 +14,8 @@ export default function Clip({ ifp, setStatus, finish }: PlayProps) {
       <div className="relative min-h-0 flex-1 bg-night"><video key={c.id} ref={video} src={c.url} poster={c.poster} muted playsInline autoPlay={!still} controls={still} onEnded={() => setTalk(true)} aria-label={c.alt} className="absolute inset-0 size-full object-contain" /></div>
       <div className="flex min-h-[6em] flex-wrap items-center gap-[1em] bg-surface p-[1em]">
         <p role="status" className="min-w-[14em] flex-1 text-[1.4em]">{talk || still ? c.ask ?? 'Ceritakan apa yang kamu lihat.' : c.alt}</p>
-        <Act quiet onClick={replay}>Putar lagi</Act>
-        <Act onClick={() => { if (n + 1 < clips.length) { setN(n + 1); setTalk(false) } else finish({ summary: 'Semua video sudah dibahas.', review: clips.map((x) => ({ q: x.ask ?? x.alt, a: 'Bahas bersama' })) }) }}>{n + 1 < clips.length ? 'Video berikutnya' : 'Selesai membahas'}</Act>
+        <Act quiet onPress={replay}>Putar lagi</Act>
+        <Act onPress={() => { if (n + 1 < clips.length) { setN(n + 1); setTalk(false) } else finish({ summary: 'Semua video sudah dibahas.', review: clips.map((x) => ({ q: x.ask ?? x.alt, a: 'Bahas bersama' })) }) }}>{n + 1 < clips.length ? 'Video berikutnya' : 'Selesai membahas'}</Act>
       </div>
     </div>
   )

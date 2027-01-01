@@ -5,6 +5,8 @@ import { useAfter, useMaker, useMissed } from '../hooks.ts'
 import { SHAPES, TEAMS, TeamName } from '../teams.tsx'
 import type { PlayProps } from '../types.ts'
 import { Die } from './dice.tsx'
+import { Press } from '../press.tsx'
+
 
 const SIZE = 6
 const LAST = SIZE * SIZE
@@ -55,7 +57,7 @@ export default function Snakes({ ifp, teams, setStatus, finish }: PlayProps) {
           {phase === 'ask' ? <AnswerPad question={q} onDone={answered} /> : (
             <div className="grid h-full place-content-center justify-items-center gap-[1em]">
               <Die value={die.v} spin={die.spin} className="size-[8em]" />
-              {phase === 'roll' ? <button type="button" onClick={roll} className="t-answer key bg-action hover:bg-action-hover px-[2em] text-white">Lempar dadu</button> : <p className="t-answer min-h-[3.6em]" role="status">{note || `Maju ${die.v} petak`}</p>}
+              {phase === 'roll' ? <Press onPress={roll} className="t-answer key bg-action hover:bg-action-hover px-[2em] text-white">Lempar dadu</Press> : <p className="t-answer min-h-[3.6em]" role="status">{note || `Maju ${die.v} petak`}</p>}
             </div>
           )}
         </div>

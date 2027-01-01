@@ -1,3 +1,4 @@
+import { Tap } from '../press.tsx'
 import { motion } from 'motion/react'
 import { useEffect, useState } from 'react'
 import { useAfter } from '../hooks.ts'
@@ -22,14 +23,14 @@ export default function Slide({ setStatus, finish }: PlayProps) {
     <Bench board={
       <svg viewBox="-3 -3 106 106" className="size-full" role="group" aria-label="Papan geser">
         <rect x="-2" y="-2" width="104" height="104" rx="2" fill="#161616" />
-        {t.map((v, i) => ((v !== blank || done) && <motion.g key={v} role="button" aria-label={`Keping ${v + 1}`} tabIndex={0} onKeyDown={(k) => k.key === 'Enter' && tap(i)} initial={false} animate={{ x: (i % size) * u, y: Math.floor(i / size) * u }} transition={{ duration: 0.16 }} onClick={() => tap(i)} style={{ cursor: 'pointer' }}>
-          <svg width={u - (done ? 0 : 0.6)} height={u - (done ? 0 : 0.6)} viewBox={`${(v % size) * u} ${Math.floor(v / size) * u} ${u} ${u}`}><Scene /></svg>{!done && <text x="3" y="9" fontSize="7" fontWeight="600" stroke="#fff" strokeWidth="1.6" paintOrder="stroke">{v + 1}</text>}</motion.g>))}
-        {look && <g onClick={() => setLook(false)}><Scene /></g>}
+        {t.map((v, i) => ((v !== blank || done) && <Tap as="g" key={v} onPress={() => tap(i)}><motion.g role="button" aria-label={`Keping ${v + 1}`} tabIndex={0} onKeyDown={(k) => k.key === 'Enter' && tap(i)} initial={false} animate={{ x: (i % size) * u, y: Math.floor(i / size) * u }} transition={{ duration: 0.16 }} style={{ cursor: 'pointer' }}>
+          <svg width={u - (done ? 0 : 0.6)} height={u - (done ? 0 : 0.6)} viewBox={`${(v % size) * u} ${Math.floor(v / size) * u} ${u} ${u}`}><Scene /></svg>{!done && <text x="3" y="9" fontSize="7" fontWeight="600" stroke="#fff" strokeWidth="1.6" paintOrder="stroke">{v + 1}</text>}</motion.g></Tap>))}
+        {look && <Tap as="g" onPress={() => setLook(false)}><Scene /></Tap>}
       </svg>}>
       <p className="text-[1.3em] leading-snug">Sentuh keping di sebelah kotak kosong untuk menggesernya.</p>
       <Choice label="Ukuran papan" value={size} options={[[2, '2 × 2'], [3, '3 × 3'], [4, '4 × 4']]} onChange={(s) => { setSize(s); setT(shuffled(s)); setMoves(0) }} />
-      <Act quiet onClick={() => setLook(!look)}>{look ? 'Tutup contoh' : 'Lihat gambar utuh'}</Act>
-      <Act quiet onClick={() => { setT(shuffled(size)); setMoves(0) }}>Acak lagi</Act>
+      <Act quiet onPress={() => setLook(!look)}>{look ? 'Tutup contoh' : 'Lihat gambar utuh'}</Act>
+      <Act quiet onPress={() => { setT(shuffled(size)); setMoves(0) }}>Acak lagi</Act>
     </Bench>
   )
 }

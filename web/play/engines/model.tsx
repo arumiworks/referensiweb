@@ -7,6 +7,8 @@ import { Stage, sourceInfo } from '../models/stage.tsx'
 import type { Source } from '../models/stage.tsx'
 import type { PlayProps } from '../types.ts'
 import { Act, Bench, Choice } from '../ui.tsx'
+import { Press } from '../press.tsx'
+
 
 /** Turn a 3D object, meet its parts, then find them by name. */
 export default function Model({ ifp, setStatus, finish }: PlayProps) {
@@ -36,14 +38,14 @@ export default function Model({ ifp, setStatus, finish }: PlayProps) {
         <section className="grid gap-[0.8em]" aria-label="Tebak bagian">
           <p className="text-[1.15em] text-muted-foreground">Sentuh bagian ini</p><p className="text-[2.2em] leading-tight font-semibold wrap-anywhere">{ask!.name}</p>
           <p role="status" className={cn('min-h-[3em] text-[1.15em]', quiz.miss && 'text-error')}>{quiz.hit ? `Tepat. ${part!.note}` : quiz.miss ? 'Belum tepat. Putar bendanya, lalu coba lagi.' : ''}</p>
-          {quiz.hit && <Act onClick={next}>{quiz.k + 1 < quiz.order.length ? 'Bagian berikutnya' : 'Selesai'}</Act>}
-          {!quiz.hit && <Act quiet onClick={() => setQuiz(null)}>Lihat nama lagi</Act>}
+          {quiz.hit && <Act onPress={next}>{quiz.k + 1 < quiz.order.length ? 'Bagian berikutnya' : 'Selesai'}</Act>}
+          {!quiz.hit && <Act quiet onPress={() => setQuiz(null)}>Lihat nama lagi</Act>}
         </section>
       ) : (<>
         {sources.length > 1 && <Choice label="Benda" value={n} options={sources.map((s, i) => [i, sourceInfo(s).title] as const)} onChange={(i) => { setN(i); setOpen(null) }} />}
         <div role="status" className="min-h-[6em] bg-surface p-[1em]">{part ? <><p className="text-[1.5em] font-semibold">{part.name}</p><p className="mt-[0.2em] text-[1.15em]">{part.note}</p></> : <p className="text-[1.15em]">{view === 'none' ? '' : 'Putar bendanya dengan jari. '}Sentuh satu nama untuk membaca keterangannya.</p>}</div>
-        <div className="flex flex-wrap gap-[0.4em]" role="group" aria-label="Bagian">{info.parts.map((p) => <button key={p.id} type="button" aria-pressed={open === p.id} onClick={() => setOpen(p.id)} className={cn('min-h-[max(2.6em,44px)] border px-[0.8em] font-medium', open === p.id ? 'border-ink bg-ink text-on-ink' : 'border-line-strong bg-surface')}>{p.name}</button>)}</div>
-        {view !== 'none' && <Act onClick={() => { setOpen(null); setQuiz({ order: shuffle(info.parts.map((p) => p.id), Math.random), k: 0, slips: [], hit: null, miss: null }) }}>Tebak bagian</Act>}
+        <div className="flex flex-wrap gap-[0.4em]" role="group" aria-label="Bagian">{info.parts.map((p) => <Press key={p.id} aria-pressed={open === p.id} onPress={() => setOpen(p.id)} className={cn('min-h-[max(2.6em,44px)] border px-[0.8em] font-medium', open === p.id ? 'border-ink bg-ink text-on-ink' : 'border-line-strong bg-surface')}>{p.name}</Press>)}</div>
+        {view !== 'none' && <Act onPress={() => { setOpen(null); setQuiz({ order: shuffle(info.parts.map((p) => p.id), Math.random), k: 0, slips: [], hit: null, miss: null }) }}>Tebak bagian</Act>}
         {info.note && <p className="t-small text-muted-foreground">{info.note}</p>}
       </>)}
     </Bench>

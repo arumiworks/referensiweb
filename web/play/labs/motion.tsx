@@ -35,7 +35,7 @@ export function Projectile(p: LabProps) {
       </svg>}>
       <Slider label="Kelajuan awal" value={v} min={10} max={29} unit="m/s" onChange={(n) => set(() => setV(n))} />
       <Slider label="Sudut" value={deg} min={10} max={80} step={5} unit="°" onChange={(n) => set(() => setDeg(n))} />
-      <Act quiet onClick={() => { setOld([...old, [v, deg] as [number, number]].slice(-4)); setT(still ? r.time : 0) }}>Tembakkan</Act>
+      <Act quiet onPress={() => { setOld([...old, [v, deg] as [number, number]].slice(-4)); setT(still ? r.time : 0) }}>Tembakkan</Act>
       <dl><Fact name="Jarak" value={`${say(r.range, 1)} m`} /><Fact name="Tinggi terbesar" value={`${say(r.height, 1)} m`} /><Fact name="Lama di udara" value={`${say(r.time, 1)} s`} /></dl>
     </Lab>
   )
@@ -135,7 +135,7 @@ export function Force(p: LabProps) {
       <Slider label="Dorongan ke kanan" value={a} min={0} max={60} step={5} unit="N" onChange={on(setA)} /><Slider label="Dorongan ke kiri" value={b} min={0} max={60} step={5} unit="N" onChange={on(setB)} />
       <Slider label="Massa" value={m} min={1} max={10} unit="kg" onChange={on(setM)} />
       <Choice label="Lantai" value={mu} options={[[0, 'Es'], [0.2, 'Kayu'], [0.4, 'Kasar']]} onChange={on(setMu)} />
-      <Act quiet onClick={() => reset(!run)}>{run ? 'Kembali ke tengah' : 'Lepaskan'}</Act>
+      <Act quiet onPress={() => reset(!run)}>{run ? 'Kembali ke tengah' : 'Lepaskan'}</Act>
       <dl><Fact name="Resultan gaya" value={f === 0 ? '0 N' : `${say(Math.abs(f))} N ke ${f > 0 ? 'kanan' : 'kiri'}`} />{!junior && <Fact name="Percepatan" value={`${say(Math.abs(acc))} m/s²`} />}</dl>
       <p className="t-small text-muted-foreground">Model ini memakai gravitasi 10 m/s² dan gesekan diam sama besar dengan gesekan bergerak.</p>
     </Lab>
@@ -178,7 +178,7 @@ export function Sound(p: LabProps) {
       {Array.from({ length: 90 }, (_, i) => { const x = (i / 90) * 100; return <path key={i} d={`M${x + Math.sin((x / 100) * Math.PI * 2 * waves - t * 5) * amp * 0.18} 29v7`} stroke={C.ink} strokeWidth="0.35" /> })}<text x="1" y="27.5" fontSize="3" fill="#525252">rapatan dan renggangan udara</text></svg>}>
       <Slider label="Frekuensi" value={f} min={110} max={1100} step={110} unit="Hz" onChange={setF} />
       <Slider label="Amplitudo" value={amp} min={1} max={10} onChange={setAmp} />
-      <Act quiet onClick={() => tone(f, 0.8, 'sine')}>Bunyikan nada</Act>
+      <Act quiet onPress={() => tone(f, 0.8, 'sine')}>Bunyikan nada</Act>
       <dl><Fact name="Panjang gelombang di udara" value={`${say(340 / f)} m`} /><Fact name="Periode" value={`${say(1000 / f)} ms`} /><Fact name="Jenis" value={kind} /></dl>
       <p className="t-small text-muted-foreground">Cepat rambat bunyi di udara dihitung 340 m/s. Nadanya boleh dilewati, gambarnya sudah cukup untuk misi.</p>
     </Lab>

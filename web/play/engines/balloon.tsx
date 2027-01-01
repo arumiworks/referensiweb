@@ -5,6 +5,7 @@ import { useMotion } from '../../lib/motion.tsx'
 import { QuestionText } from '../answer-pad.tsx'
 import { useAfter, useMaker, useMissed } from '../hooks.ts'
 import type { PlayProps } from '../types.ts'
+import { MotionPress } from '../press.tsx'
 
 const TOTAL = 10
 const TINT = ['#6929c4', '#ba4e00', '#007d79', '#d02670']
@@ -35,7 +36,7 @@ export default function Balloon({ ifp, setStatus, finish }: PlayProps) {
             <div key={`${n}-${o}`} className="relative">
               <AnimatePresence>
                 {!popped.includes(o) && (
-                  <motion.button type="button" onClick={() => tap(o)} aria-label={o}
+                  <MotionPress onPress={() => tap(o)} aria-label={o}
                     className="absolute inset-x-[6%] mx-auto flex h-[60%] max-w-[15em] flex-col items-center"
                     style={{ top: still ? '15%' : undefined }}
                     initial={still ? { opacity: 0 } : { top: '100%' }}
@@ -44,7 +45,7 @@ export default function Balloon({ ifp, setStatus, finish }: PlayProps) {
                     transition={still ? {} : solved ? { duration: 0.9 } : { duration: 13 + (i % 3) * 2, repeat: Infinity, ease: 'linear', delay: i * 0.9 }}>
                     <span className="t-answer grid w-full flex-1 place-items-center rounded-[50%_50%_48%_48%] px-[0.8em] text-center font-semibold text-white wrap-anywhere" style={{ background: TINT[i] }}>{o}</span>
                     <svg viewBox="0 0 20 40" className="h-[22%]" aria-hidden="true"><path d="M10 0 5 8h10zM10 8q-6 8 0 16t0 16" fill={TINT[i]} stroke={TINT[i]} strokeWidth="1.5" /></svg>
-                  </motion.button>
+                  </MotionPress>
                 )}
               </AnimatePresence>
             </div>

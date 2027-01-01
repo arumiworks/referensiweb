@@ -7,6 +7,8 @@ import { cn } from '../../lib/cn.ts'
 import { useAfter } from '../hooks.ts'
 import type { PlayProps } from '../types.ts'
 import { Act, Bench } from '../ui.tsx'
+import { Press } from '../press.tsx'
+
 
 /** S start, F finish, # wall, o parcel. The robot starts facing right. */
 export const LEVELS = [
@@ -57,9 +59,9 @@ export default function Robot({ setStatus, finish }: PlayProps) {
         <motion.g initial={false} animate={{ x: bot.x + 0.5, y: bot.y + 0.5 }}><motion.g initial={false} animate={{ rotate: bot.dir * 90 }}><rect x="-0.3" y="-0.27" width="0.6" height="0.54" rx="0.1" fill="#0f62fe" /><path d="M0.12-0.14 0.36 0 0.12 0.14z" fill="#fff" /><circle cx="-0.1" cy="0" r="0.07" fill="#fff" /></motion.g></motion.g>
       </svg>}>
       <p className="text-[1.15em]">Susun perintah supaya robot sampai ke bendera{parcels ? ' dan membawa semua paket' : ''}. Robot melihat ke arah panah putih.</p>
-      <ol className="flex min-h-[3.4em] flex-wrap content-start gap-[0.35em] border border-line-strong bg-surface p-[0.5em]" aria-label="Program">{prog.map((c, i) => <li key={i}><button type="button" disabled={run !== null} onClick={() => setProg(prog.filter((_, k) => k !== i))} aria-label={`Hapus perintah ${i + 1}: ${NAME[c]}`} className={cn('grid size-[2.5em] place-items-center', run === i ? 'bg-ink text-on-ink' : 'bg-muted')}>{sign(c)}</button></li>)}{!prog.length && <li className="p-[0.4em] text-muted-foreground">Belum ada perintah</li>}</ol>
-      <div className="grid grid-cols-2 gap-[0.5em]">{(['F', 'x2', 'L', 'R'] as const).map((c) => <button key={c} type="button" disabled={run !== null || prog.length >= 24} onClick={() => { setProg([...prog, c]); setMsg('') }} className="flex min-h-[3em] items-center justify-center gap-[0.5em] border-2 border-line-strong bg-surface font-medium">{sign(c)}{NAME[c]}</button>)}</div>
-      <div className="flex gap-[0.5em]"><Act onClick={go} disabled={run !== null || !prog.length}>Jalankan</Act><Act quiet onClick={() => { setProg([]); setBot(start); setMsg('') }} disabled={run !== null}>Kosongkan</Act></div>
+      <ol className="flex min-h-[3.4em] flex-wrap content-start gap-[0.35em] border border-line-strong bg-surface p-[0.5em]" aria-label="Program">{prog.map((c, i) => <li key={i}><Press disabled={run !== null} onPress={() => setProg(prog.filter((_, k) => k !== i))} aria-label={`Hapus perintah ${i + 1}: ${NAME[c]}`} className={cn('grid size-[2.5em] place-items-center', run === i ? 'bg-ink text-on-ink' : 'bg-muted')}>{sign(c)}</Press></li>)}{!prog.length && <li className="p-[0.4em] text-muted-foreground">Belum ada perintah</li>}</ol>
+      <div className="grid grid-cols-2 gap-[0.5em]">{(['F', 'x2', 'L', 'R'] as const).map((c) => <Press key={c} disabled={run !== null || prog.length >= 24} onPress={() => { setProg([...prog, c]); setMsg('') }} className="flex min-h-[3em] items-center justify-center gap-[0.5em] border-2 border-line-strong bg-surface font-medium">{sign(c)}{NAME[c]}</Press>)}</div>
+      <div className="flex gap-[0.5em]"><Act onPress={go} disabled={run !== null || !prog.length}>Jalankan</Act><Act quiet onPress={() => { setProg([]); setBot(start); setMsg('') }} disabled={run !== null}>Kosongkan</Act></div>
       <p role="status" className="min-h-[1.5em] font-medium">{msg}</p>
     </Bench>
   )

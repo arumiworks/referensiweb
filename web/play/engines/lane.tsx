@@ -6,6 +6,8 @@ import { QuestionText } from '../answer-pad.tsx'
 import { useAfter, useFrame, useMaker, useMissed } from '../hooks.ts'
 import type { PlayProps } from '../types.ts'
 import { Player } from './figures.tsx'
+import { Press } from '../press.tsx'
+
 
 const TOTAL = 10
 const SECONDS = 9
@@ -37,15 +39,15 @@ export default function Lane({ ifp, setStatus, finish }: PlayProps) {
       <div className="relative min-h-0 overflow-hidden">
         <div className="mx-auto grid h-full max-w-[60em]" style={{ gridTemplateColumns: `repeat(${gates.length}, 1fr)` }}>
           {gates.map((g, i) => (
-            <button key={g} type="button" aria-label={`Jalur ${i + 1}: ${g}`} aria-pressed={at === i} onClick={() => state === 'run' && setLane(i)} className={cn('relative border-x border-dashed border-line-strong', at === i ? 'bg-surface' : 'bg-transparent')}>
+            <Press key={g} aria-label={`Jalur ${i + 1}: ${g}`} aria-pressed={at === i} onPress={() => state === 'run' && setLane(i)} className={cn('relative border-x border-dashed border-line-strong', at === i ? 'bg-surface' : 'bg-transparent')}>
               <span className={cn('t-answer absolute inset-x-[4%] flex min-h-[3em] items-center justify-center border-2 border-line-strong bg-surface px-[0.5em] text-center wrap-anywhere', state !== 'run' && g === q.answer && 'border-correct bg-correct text-white', state === 'wrong' && i === at && 'border-error text-error line-through')} style={{ top: `${3 + y * 52}%` }}>{g}</span>
-            </button>
+            </Press>
           ))}
         </div>
         <motion.div className="pointer-events-none absolute bottom-[3%] left-0 h-[30%] w-full" >
           <div className="relative mx-auto h-full max-w-[60em]"><motion.div className="absolute h-full -translate-x-1/2" animate={{ left: `${((at + 0.5) / gates.length) * 100}%`, y: state === 'right' ? ['0%', '-25%', '0%'] : 0 }} transition={{ duration: 0.25 }}><Player team={0} className="h-full" /></motion.div></div>
         </motion.div>
-        {still && state === 'run' && <button type="button" onClick={pass} className="t-answer absolute right-[1em] bottom-[1em] min-h-[3em] bg-action hover:bg-action-hover px-[1.4em] text-white">Lewati gerbang</button>}
+        {still && state === 'run' && <Press onPress={pass} className="t-answer absolute right-[1em] bottom-[1em] min-h-[3em] bg-action hover:bg-action-hover px-[1.4em] text-white">Lewati gerbang</Press>}
         <p className="sr-only" aria-live="polite">{state === 'run' ? '' : state === 'right' ? 'Tepat.' : `Jawaban yang tepat: ${q.answer}.`}</p>
       </div>
     </div>

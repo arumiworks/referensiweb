@@ -5,6 +5,8 @@ import { useFrame } from '../hooks.ts'
 import { Choice, Fact, Slider, say } from '../ui.tsx'
 import { C, Lab, near } from './lab.tsx'
 import type { LabProps } from './lab.tsx'
+import { Press, Tap } from '../press.tsx'
+
 
 export function Circuit(p: LabProps) {
   const [v, setV] = useState(6), [r1, setR1] = useState(6), [r2, setR2] = useState(6), [mode, setMode] = useState<'satu' | 'seri' | 'paralel'>('satu'), [on, setOn] = useState(true)
@@ -24,7 +26,7 @@ export function Circuit(p: LabProps) {
       {wire.map((d) => <path key={d} d={d} fill="none" stroke={C.ink} strokeWidth="1.2" />)}{on && wire.map((d, i) => <path key={`a${d}`} d={d} fill="none" stroke={C.sun} strokeWidth="1.8" strokeDasharray="0.1 4.9" strokeLinecap="round" strokeDashoffset={-t * (mode === 'paralel' && i ? r1 / (r1 + r2) + 0.3 : 1)} />)}
       <rect x="-44" y="-8" width="8" height="8" fill="#fff" /><path d="M-46-6h12M-43-2h6" stroke={C.ink} strokeWidth="1.4" /><text x="-49" y="-2" fontSize="5" textAnchor="end" />
       <text x="-33" y="-2" fontSize="5">{v} V</text>
-      <g onClick={() => setOn(!on)} style={{ cursor: 'pointer' }}><rect x="-28" y="12" width="18" height="16" fill="#fff" /><circle cx="-26" cy="20" r="1.4" /><circle cx="-12" cy="20" r="1.4" /><motion.path d="M-26 20H-12" stroke={C.ink} strokeWidth="1.6" strokeLinecap="round" initial={false} animate={{ rotate: on ? 0 : -32 }} style={{ transformBox: 'fill-box', originX: 0, originY: 0.5 }} /></g>
+      <Tap as="g" onPress={() => setOn(!on)} style={{ cursor: 'pointer' }}><rect x="-28" y="12" width="18" height="16" fill="#fff" /><circle cx="-26" cy="20" r="1.4" /><circle cx="-12" cy="20" r="1.4" /><motion.path d="M-26 20H-12" stroke={C.ink} strokeWidth="1.6" strokeLinecap="round" initial={false} animate={{ rotate: on ? 0 : -32 }} style={{ transformBox: 'fill-box', originX: 0, originY: 0.5 }} /></Tap>
       {mode === 'satu' && bulb(0, -25, p1)}{mode === 'seri' && <>{bulb(-14, -25, p1)}{bulb(18, -25, p2)}</>}{mode === 'paralel' && <>{bulb(0, 1, p1)}{bulb(36, 1, p2)}</>}</svg>}>
       <Choice label="Susunan" value={mode} options={[['satu', 'Satu lampu'], ['seri', 'Seri'], ['paralel', 'Paralel']]} onChange={setMode} />
       <Choice label="Sakelar" value={on ? 'tutup' : 'buka'} options={[['tutup', 'Tertutup'], ['buka', 'Terbuka']]} onChange={(x) => setOn(x === 'tutup')} />
@@ -50,7 +52,7 @@ export function Ph(p: LabProps) {
       <motion.g key={name + String(seen)} initial={{ y: seen ? -20 : 0 }} animate={{ y: seen ? 0 : -16 }}><rect x="-3" y="-38" width="6" height="52" fill="#fff" stroke={C.grey} strokeWidth="0.5" />{seen && <rect x="-3" y="0" width="6" height="14" fill={PH[ph]} />}</motion.g>
       {PH.map((c, k) => <g key={k} transform={`translate(${-52.5 + k * 7.5} 36)`}><rect x="-3.6" width="7.2" height="6" fill={c} stroke={seen && k === ph ? C.ink : 'none'} strokeWidth="1.2" /><text y="10.5" fontSize="4" textAnchor="middle" fontWeight={seen && k === ph ? 700 : 400}>{k}</text></g>)}</svg>}>
       <Choice label="Cairan" value={i} options={LIQUIDS.map((l, k) => [k, l[0]] as const)} onChange={setI} />
-      <button type="button" disabled={seen} onClick={() => setDip([...dip, name])} className="t-answer min-h-[2.8em] border-2 border-line-strong bg-surface disabled:opacity-50">Celupkan indikator</button>
+      <Press disabled={seen} onPress={() => setDip([...dip, name])} className="t-answer min-h-[2.8em] border-2 border-line-strong bg-surface disabled:opacity-50">Celupkan indikator</Press>
       <dl><Fact name="pH" value={seen ? `sekitar ${ph}` : '?'} /><Fact name="Sifat" value={seen ? kind : '?'} /><Fact name="Lakmus merah" value={seen ? (ph > 7 ? 'menjadi biru' : 'tetap merah') : '?'} /><Fact name="Lakmus biru" value={seen ? (ph < 7 ? 'menjadi merah' : 'tetap biru') : '?'} /></dl>
       <p className="t-small text-muted-foreground">Nilai pH nyata bisa sedikit berbeda menurut merek dan kepekatannya. Jangan mencampur bahan pembersih di rumah.</p>
     </Lab>
@@ -107,7 +109,7 @@ export function ColorMix(p: LabProps) {
     <Lab {...p} missions={[
       { ask: 'Buat warna hijau.', ok: name === 'hijau', why: 'Hijau dari campuran biru dan kuning.' }, { ask: 'Buat warna jingga.', ok: name === 'jingga', why: 'Jingga dari campuran merah dan kuning.' }, { ask: 'Buat warna ungu.', ok: name === 'ungu', why: 'Ungu dari campuran merah dan biru.' },
       ...(young ? [] : [{ ask: 'Buat biru yang lebih muda.', ok: name === 'biru' && tone > 0, why: 'Menambah putih membuat warna lebih muda.' }]),
-    ]} board={<div className="grid h-full grid-rows-[1fr_auto] gap-[1em] p-[1.4em]"><motion.div className="grid place-items-center border-2 border-line-strong" animate={{ backgroundColor: hex }}><div className="size-full" style={{ background: shade }} /></motion.div><div className="grid grid-cols-3 gap-[1em]">{[['m', 'Merah'], ['k', 'Kuning'], ['b', 'Biru']].map(([k, n]) => <button key={k} type="button" aria-pressed={s.includes(k!)} onClick={() => flip(k!)} className={`flex min-h-[4em] items-center justify-center gap-[0.6em] border-2 text-[1.3em] font-medium ${s.includes(k!) ? 'border-ink bg-ink text-on-ink' : 'border-line-strong'}`}><span className="size-[1.6em] rounded-full border-2 border-white" style={{ background: MIX[k!]![0] }} />{n}</button>)}</div></div>}>
+    ]} board={<div className="grid h-full grid-rows-[1fr_auto] gap-[1em] p-[1.4em]"><motion.div className="grid place-items-center border-2 border-line-strong" animate={{ backgroundColor: hex }}><div className="size-full" style={{ background: shade }} /></motion.div><div className="grid grid-cols-3 gap-[1em]">{[['m', 'Merah'], ['k', 'Kuning'], ['b', 'Biru']].map(([k, n]) => <Press key={k} aria-pressed={s.includes(k!)} onPress={() => flip(k!)} className={`flex min-h-[4em] items-center justify-center gap-[0.6em] border-2 text-[1.3em] font-medium ${s.includes(k!) ? 'border-ink bg-ink text-on-ink' : 'border-line-strong'}`}><span className="size-[1.6em] rounded-full border-2 border-white" style={{ background: MIX[k!]![0] }} />{n}</Press>)}</div></div>}>
       <Slider label="Gelap ke terang" value={tone} min={-3} max={3} onChange={setTone} format={(v) => (v === 0 ? 'asli' : v > 0 ? `tambah putih ${v}` : `tambah hitam ${-v}`)} />
       <dl><Fact name="Hasil" value={`${name}${tone > 0 ? ' muda' : tone < 0 ? ' tua' : ''}`} /></dl>
       <p className="t-small text-muted-foreground">Ini campuran warna cat. Campuran warna cahaya di layar hasilnya berbeda.</p>

@@ -47,9 +47,9 @@ export default function Wheel({ ifp, setStatus, finish }: PlayProps) {
       {(kind === 'angka' || kind === 'kelompok') && <Slider label="Sampai" value={kind === 'angka' ? max : Math.min(max, 12)} min={2} max={kind === 'angka' ? 48 : 12} onChange={(v) => { setMax(v); setOut([]) }} />}
       {kind === 'sendiri' && <label className="grid gap-[0.3em]"><span className="font-medium">Satu pilihan tiap baris</span><textarea rows={5} value={own} onChange={(e) => { setOwn(e.target.value); setOut([]) }} className="border border-line-strong bg-surface p-[0.6em] select-text" /><span className="t-small text-muted-foreground">Tulisan ini hanya ada di layar ini dan hilang setelah halaman ditutup.</span></label>}
       <Choice label="Yang sudah keluar" value={keep ? 'ya' : 'tidak'} options={[['ya', 'Tidak muncul lagi'], ['tidak', 'Boleh muncul lagi']]} onChange={(v) => setKeep(v === 'ya')} />
-      <Act onClick={go} disabled={spin || !items.length}>Putar</Act>
+      <Act onPress={go} disabled={spin || !items.length}>Putar</Act>
       <p className={cn('text-muted-foreground')}>{items.length ? out.slice(0, spin ? -1 : undefined).slice(-12).join(', ') : all.length ? 'Semua pilihan sudah keluar.' : 'Isi rodanya dulu.'}</p>
-      {!items.length && all.length > 0 && !spin && <Act quiet onClick={() => finish({ summary: 'Semua pilihan sudah mendapat giliran.' })}>Selesai</Act>}
+      {!items.length && all.length > 0 && !spin && <Act quiet onPress={() => finish({ summary: 'Semua pilihan sudah mendapat giliran.' })}>Selesai</Act>}
     </Bench>
   )
 }

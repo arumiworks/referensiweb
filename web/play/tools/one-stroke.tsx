@@ -41,9 +41,9 @@ export default function OneStroke({ setStatus, finish }: PlayProps) {
         {g.p.map(([x, y], i) => <g key={i} role="button" tabIndex={0} aria-label={`Titik ${i + 1}`} onKeyDown={(e) => e.key === 'Enter' && visit(i)}><circle cx={x} cy={y} r="5" fill={path.at(-1) === i ? '#161616' : '#fff'} stroke="#161616" strokeWidth="1.2" />{tip && <text x={x} y={y + 2} textAnchor="middle" fontSize="5.5" fontWeight="600" fill={path.at(-1) === i ? '#fff' : '#161616'}>{g.e.filter((e) => e.includes(i)).length}</text>}</g>)}
       </svg>}>
       <p className="text-[1.3em] leading-snug">Lewati semua garis tepat satu kali tanpa mengangkat jari.</p>
-      <Act quiet onClick={() => setPath(path.slice(0, -1))} disabled={!path.length || done}>Mundur satu garis</Act>
-      <Act quiet onClick={() => setPath([])} disabled={!path.length || done}>Mulai lagi</Act>
-      <Act quiet onClick={() => setTip(!tip)}>{tip ? 'Tutup petunjuk' : 'Petunjuk'}</Act>
+      <Act quiet onPress={() => setPath(path.slice(0, -1))} disabled={!path.length || done}>Mundur satu garis</Act>
+      <Act quiet onPress={() => setPath([])} disabled={!path.length || done}>Mulai lagi</Act>
+      <Act quiet onPress={() => setTip(!tip)}>{tip ? 'Tutup petunjuk' : 'Petunjuk'}</Act>
       {tip && <p>Angka di titik adalah jumlah garis yang bertemu di sana. {odd(g).length ? 'Mulailah dari titik dengan angka ganjil.' : 'Semua angkanya genap, jadi boleh mulai dari titik mana saja.'}</p>}
       <p role="status" className="font-medium">{done ? 'Selesai dalam satu garis.' : `${used.length} dari ${g.e.length} garis`}</p>
     </Bench>

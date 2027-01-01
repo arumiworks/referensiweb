@@ -28,10 +28,10 @@ export default function Balance({ setStatus, finish }: PlayProps) {
     <Bench board={<svg viewBox="0 0 200 135" className="size-full" role="img" aria-label={show(s)}><path d="M100 46v76M76 122h48" stroke="#161616" strokeWidth="4" strokeLinecap="round" /><path d="M48 48h104" stroke="#161616" strokeWidth="4" strokeLinecap="round" /><circle cx="100" cy="46" r="5" fill="#161616" />{pan(s.a, s.b, 48)}{pan(s.c, s.d, 152)}<text x="100" y="24" textAnchor="middle" fontSize="15" fontWeight="600">{show(s)}</text></svg>}>
       <p className="text-[1.3em] leading-snug">Sisakan satu kotak x di piring kiri. Lakukan hal yang sama di kedua piring.</p>
       {solved ? <p role="status" className="text-[2.4em]">x = {s.d}</p> : <div className="grid gap-[0.6em]">
-        <Act quiet disabled={!unit} onClick={() => act({ ...s, b: s.b - 1, d: s.d - 1 }, 'Kurangi 1')}>Ambil 1 bola dari kedua sisi</Act>
-        <Act quiet disabled={unit < 2} onClick={() => act({ ...s, b: s.b - unit, d: s.d - unit }, `Kurangi ${unit}`)}>Ambil {unit || ''} bola sekaligus</Act>
-        <Act quiet disabled={!s.c} onClick={() => act({ ...s, a: s.a - 1, c: s.c - 1 }, 'Kurangi x')}>Ambil 1 kotak x dari kedua sisi</Act>
-        <Act quiet disabled={!div} onClick={() => act({ ...s, a: 1, d: s.d / s.a }, `Bagi ${s.a}`)}>Bagi rata kedua sisi</Act>
+        <Act quiet disabled={!unit} onPress={() => act({ ...s, b: s.b - 1, d: s.d - 1 }, 'Kurangi 1')}>Ambil 1 bola dari kedua sisi</Act>
+        <Act quiet disabled={unit < 2} onPress={() => act({ ...s, b: s.b - unit, d: s.d - unit }, `Kurangi ${unit}`)}>Ambil {unit || ''} bola sekaligus</Act>
+        <Act quiet disabled={!s.c} onPress={() => act({ ...s, a: s.a - 1, c: s.c - 1 }, 'Kurangi x')}>Ambil 1 kotak x dari kedua sisi</Act>
+        <Act quiet disabled={!div} onPress={() => act({ ...s, a: 1, d: s.d / s.a }, `Bagi ${s.a}`)}>Bagi rata kedua sisi</Act>
       </div>}
       <ol className="text-[1.1em]"><li>{show(e)}</li>{log.slice(-5).map((l, i) => <li key={i} className="border-t border-line py-[0.2em]">{l}</li>)}</ol>
       {solved && <p className="text-muted-foreground">Periksa: ganti x dengan {e.x}, kedua sisi menjadi {e.a * e.x + e.b}.</p>}

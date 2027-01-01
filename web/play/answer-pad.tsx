@@ -6,7 +6,7 @@ import type { CSSProperties } from 'react'
 import type { Question } from '../../shared/questions.ts'
 import { cn } from '../lib/cn.ts'
 import { QuestionFigure } from './figure.tsx'
-import { usePress } from './press.tsx'
+import { MotionPress } from './press.tsx'
 
 /** On a wide team board a tall picture stands beside the answers and a wide one gets the answers in one row. See `.pad-side` in styles.css. */
 const TALL = ['clock', 'tens', 'scale']
@@ -28,11 +28,9 @@ export function QuestionText({ question, className }: { question: Question; clas
 }
 
 export type Look = 'idle' | 'right' | 'wrong' | 'dim'
-export function AnswerButton({ label, mark, look = 'idle', onClick, disabled, className }: { label: string; mark?: string; look?: Look; onClick?: () => void; disabled?: boolean; className?: string }) {
-  const press = usePress(() => onClick?.(), disabled)
+export function AnswerButton({ label, mark, look = 'idle', onPress, disabled, className }: { label: string; mark?: string; look?: Look; onPress?: () => void; disabled?: boolean; className?: string }) {
   return (
-    <motion.button
-      type="button" {...press} disabled={disabled} whileTap={{ scale: 0.97 }}
+    <MotionPress onPress={() => onPress?.()} disabled={disabled} whileTap={{ scale: 0.97 }}
       animate={look === 'wrong' ? { x: [0, -8, 8, -5, 5, 0] } : { x: 0 }}
       className={cn(
         'key t-answer flex w-full items-center gap-[0.7em] border-2 border-line-strong bg-surface px-[0.9em] py-[0.5em] text-left transition-colors duration-150',
@@ -43,7 +41,7 @@ export function AnswerButton({ label, mark, look = 'idle', onClick, disabled, cl
     >
       {look === 'right' ? <Checkmark size="1.4em" className="shrink-0" /> : look === 'wrong' ? <Close size="1.4em" className="shrink-0" /> : mark && <span className="t-small w-[1.4em] shrink-0 text-center text-muted-foreground">{mark}</span>}
       <span className="min-w-0 wrap-anywhere">{label}</span>
-    </motion.button>
+    </MotionPress>
   )
 }
 
@@ -66,7 +64,7 @@ export function AnswerPad({ question, onDone, disabled, hidden = [], columns = 2
       <div className={cn('answers grid shrink-0 gap-[0.6em]', columns === 2 && 'sm:grid-cols-2')} role="group" aria-label="Pilihan jawaban">
         {question.options.map((o, i) => hidden.includes(o)
           ? <div key={o} className="key hidden sm:block" />
-          : <AnswerButton key={o} label={o} {...(compact ? {} : { mark: LETTERS[i]! })} look={look(o)} disabled={disabled || chosen !== null} onClick={() => setPicked({ for: question, option: o })} />)}
+          : <AnswerButton key={o} label={o} {...(compact ? {} : { mark: LETTERS[i]! })} look={look(o)} disabled={disabled || chosen !== null} onPress={() => setPicked({ for: question, option: o })} />)}
       </div>
       <p className="sr-only" aria-live="polite">{chosen === null ? '' : chosen === question.answer ? 'Jawaban tepat.' : `Jawaban yang tepat: ${question.answer}.`}</p>
     </div>

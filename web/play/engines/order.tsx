@@ -4,6 +4,7 @@ import { shuffle } from '../../../shared/questions.ts'
 import { cn } from '../../lib/cn.ts'
 import { useAfter } from '../hooks.ts'
 import type { PlayProps } from '../types.ts'
+import { MotionPress } from '../press.tsx'
 
 export default function Order({ ifp, setStatus, finish }: PlayProps) {
   const after = useAfter()
@@ -27,7 +28,7 @@ export default function Order({ ifp, setStatus, finish }: PlayProps) {
       <h2 className="t-question text-center">{s.title}</h2>
       <div className="grid min-h-0 flex-1 grid-cols-2 gap-[1.2em]">
         <div className="flex min-h-0 flex-col justify-center gap-[0.5em] overflow-y-auto" role="group" aria-label="Kartu acak">
-          <AnimatePresence>{mixed.filter((i) => i >= done).map((i) => <motion.button layout key={`${n}-${i}`} type="button" exit={{ opacity: 0, x: 40 }} onClick={() => tap(i)} animate={bad === i ? { x: [0, -10, 10, 0] } : { x: 0 }} className={cn('min-h-[3em] shrink-0 border-2 bg-surface px-[0.9em] py-[0.4em] text-left text-[1.2em] leading-snug', bad === i ? 'border-error text-error' : 'border-line-strong')}>{s.steps[i]}</motion.button>)}</AnimatePresence>
+          <AnimatePresence>{mixed.filter((i) => i >= done).map((i) => <MotionPress layout key={`${n}-${i}`} exit={{ opacity: 0, x: 40 }} onPress={() => tap(i)} animate={bad === i ? { x: [0, -10, 10, 0] } : { x: 0 }} className={cn('min-h-[3em] shrink-0 border-2 bg-surface px-[0.9em] py-[0.4em] text-left text-[1.2em] leading-snug', bad === i ? 'border-error text-error' : 'border-line-strong')}>{s.steps[i]}</MotionPress>)}</AnimatePresence>
         </div>
         <ol className="flex min-h-0 flex-col justify-center gap-[0.5em] overflow-y-auto">{s.steps.map((t, i) => <li key={i} className={cn('flex min-h-[3em] shrink-0 items-center gap-[0.8em] px-[0.8em] py-[0.4em] text-[1.2em] leading-snug', i < done ? 'bg-correct text-white' : 'border-2 border-dashed border-line-strong')}><b className="tnum font-semibold">{i + 1}</b>{i < done ? <motion.span initial={{ opacity: 0 }} animate={{ opacity: 1 }}>{t}</motion.span> : i === done ? <span className="text-muted-foreground">Kartu berikutnya di sini</span> : null}</li>)}</ol>
       </div>

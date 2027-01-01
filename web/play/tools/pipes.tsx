@@ -2,6 +2,7 @@ import { motion } from 'motion/react'
 import { useEffect, useState } from 'react'
 import { useAfter } from '../hooks.ts'
 import type { PlayProps } from '../types.ts'
+import { Tap } from '../press.tsx'
 import { Bench } from '../ui.tsx'
 
 export interface Pipe { kind: 'I' | 'L' | 'T'; turn: number }
@@ -40,7 +41,7 @@ export default function Pipes({ setStatus, finish }: PlayProps) {
     <Bench board={
       <svg viewBox={`-0.7 -0.1 ${s + 1.4} ${s + 0.2}`} className="size-full" role="group" aria-label="Papan pipa">
         <path d="M-0.7 0.5H0" stroke="#0f62fe" strokeWidth="0.24" /><path d={`M${s} ${s - 0.5}h0.7`} stroke={f.done ? '#0f62fe' : '#a8a8a8'} strokeWidth="0.24" />
-        {g.map((p, i) => { const x = i % s, y = Math.floor(i / s), c = f.wet.has(i) ? '#0f62fe' : '#a8a8a8'; return <g key={`${n}-${i}`} role="button" tabIndex={0} aria-label={`Putar pipa baris ${y + 1} kolom ${x + 1}`} onKeyDown={(e) => e.key === 'Enter' && tap(i)} onClick={() => tap(i)} style={{ cursor: 'pointer' }} transform={`translate(${x + 0.5} ${y + 0.5})`}><rect x="-0.48" y="-0.48" width="0.96" height="0.96" rx="0.06" fill="#f4f4f4" stroke="#c6c6c6" strokeWidth="0.02" /><motion.g initial={false} animate={{ rotate: p.turn * 90 }} transition={{ duration: 0.18 }}><rect x="-0.5" y="-0.5" width="1" height="1" fill="none" />{OPEN[p.kind].map((d) => <path key={d} d={`M0 0L${STEP[d]![0] * 0.48} ${STEP[d]![1] * 0.48}`} stroke={c} strokeWidth="0.24" strokeLinecap="round" />)}</motion.g></g> })}
+        {g.map((p, i) => { const x = i % s, y = Math.floor(i / s), c = f.wet.has(i) ? '#0f62fe' : '#a8a8a8'; return <Tap as="g" key={`${n}-${i}`} role="button" tabIndex={0} aria-label={`Putar pipa baris ${y + 1} kolom ${x + 1}`} onKeyDown={(e: KeyboardEvent) => e.key === 'Enter' && tap(i)} onPress={() => tap(i)} style={{ cursor: 'pointer' }} transform={`translate(${x + 0.5} ${y + 0.5})`}><rect x="-0.48" y="-0.48" width="0.96" height="0.96" rx="0.06" fill="#f4f4f4" stroke="#c6c6c6" strokeWidth="0.02" /><motion.g initial={false} animate={{ rotate: p.turn * 90 }} transition={{ duration: 0.18 }}><rect x="-0.5" y="-0.5" width="1" height="1" fill="none" />{OPEN[p.kind].map((d) => <path key={d} d={`M0 0L${STEP[d]![0] * 0.48} ${STEP[d]![1] * 0.48}`} stroke={c} strokeWidth="0.24" strokeLinecap="round" />)}</motion.g></Tap> })}
       </svg>}>
       <p className="text-[1.3em] leading-snug">Sentuh pipa untuk memutarnya seperempat putaran. Alirkan air dari kiri atas ke kanan bawah.</p>
       <p>Diskusikan: berapa kali pipa ini perlu diputar 90 derajat supaya menghadap ke arah yang kamu mau?</p>

@@ -4,6 +4,8 @@ import { shuffle } from '../../../shared/questions.ts'
 import { cn } from '../../lib/cn.ts'
 import { useAfter } from '../hooks.ts'
 import type { PlayProps } from '../types.ts'
+import { MotionPress, Press, Tap } from '../press.tsx'
+
 
 const MAX = 12
 export default function Sort({ ifp, setStatus, finish }: PlayProps) {
@@ -36,18 +38,18 @@ export default function Sort({ ifp, setStatus, finish }: PlayProps) {
     <div className="grid h-full min-h-0 grid-rows-[minmax(0,1fr)_minmax(0,1.2fr)] gap-[1em] max-sm:grid-rows-[auto_minmax(0,1fr)] p-[1.2em]">
       <div className="flex min-h-0 flex-wrap content-center justify-center gap-[0.6em]" role="group" aria-label="Kartu yang belum dipilah">
         {cards.map((c, i) => !placed.includes(i) && (
-          <motion.button key={`${n}-${c.text}`} type="button" drag dragSnapToOrigin dragMomentum={false} dragElastic={1} whileDrag={{ scale: 1.08, zIndex: 20 }}
-            onDragEnd={(e) => { const p = 'changedTouches' in e ? (e as TouchEvent).changedTouches[0]! : (e as PointerEvent); dragEnd(i, p.clientX, p.clientY) }}
-            onTap={() => setPicked(picked === i ? null : i)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setPicked(i) } }}
+          <MotionPress key={`${n}-${c.text}`} drag dragSnapToOrigin dragMomentum={false} dragElastic={1} whileDrag={{ scale: 1.08, zIndex: 20 }}
+            onDragEnd={(e: MouseEvent | TouchEvent | PointerEvent) => { const p = 'changedTouches' in e ? (e as TouchEvent).changedTouches[0]! : (e as PointerEvent); dragEnd(i, p.clientX, p.clientY) }}
+            onPress={() => setPicked(picked === i ? null : i)} onKeyDown={(e: KeyboardEvent) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setPicked(i) } }}
             aria-pressed={picked === i} animate={bad?.card === i ? { rotate: [0, -4, 4, 0] } : { rotate: 0 }}
-            className={cn('t-answer relative min-h-[2.8em] max-sm:min-h-[2.4em] max-sm:px-[0.6em] max-sm:text-[0.95em]! touch-none border-2 bg-surface px-[1em] wrap-anywhere', bad?.card === i ? 'border-error text-error' : picked === i ? 'border-ink bg-ink text-on-ink' : 'border-line-strong')}>{c.text}</motion.button>
+            className={cn('t-answer relative min-h-[2.8em] max-sm:min-h-[2.4em] max-sm:px-[0.6em] max-sm:text-[0.95em]! touch-none border-2 bg-surface px-[1em] wrap-anywhere', bad?.card === i ? 'border-error text-error' : picked === i ? 'border-ink bg-ink text-on-ink' : 'border-line-strong')}>{c.text}</MotionPress>
         ))}
       </div>
       <div className="grid min-h-0 auto-rows-fr gap-[0.7em]" style={{ gridTemplateColumns: `repeat(${names.length > 3 ? Math.ceil(names.length / 2) : names.length}, minmax(0, 1fr))` }}>
         {names.map((g, b) => (
           <section key={g} ref={(e) => { bins.current[b] = e }} className={cn('flex min-h-0 flex-col border-2 border-dashed bg-surface', bad?.bin === b ? 'border-error' : picked !== null ? 'border-ink' : 'border-line-strong')}>
-            <button type="button" onClick={() => picked !== null && drop(picked, b)} className="t-answer min-h-[2.8em] shrink-0 border-b border-line px-[0.5em]" aria-label={`Letakkan di ${g}`}>{g}</button>
-            <div onClick={() => picked !== null && drop(picked, b)} className="flex min-h-0 flex-1 flex-wrap content-start gap-[0.4em] overflow-y-auto p-[0.6em]">{placed.filter((i) => cards[i]!.g === b).map((i) => <motion.span key={i} initial={{ scale: 0.6 }} animate={{ scale: 1 }} className="bg-muted px-[0.6em] py-[0.25em] text-[1.05em] font-medium">{cards[i]!.text}</motion.span>)}</div>
+            <Press onPress={() => picked !== null && drop(picked, b)} className="t-answer min-h-[2.8em] shrink-0 border-b border-line px-[0.5em]" aria-label={`Letakkan di ${g}`}>{g}</Press>
+            <Tap onPress={() => picked !== null && drop(picked, b)} className="flex min-h-0 flex-1 flex-wrap content-start gap-[0.4em] overflow-y-auto p-[0.6em]">{placed.filter((i) => cards[i]!.g === b).map((i) => <motion.span key={i} initial={{ scale: 0.6 }} animate={{ scale: 1 }} className="bg-muted px-[0.6em] py-[0.25em] text-[1.05em] font-medium">{cards[i]!.text}</motion.span>)}</Tap>
           </section>
         ))}
       </div>

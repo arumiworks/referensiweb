@@ -1,3 +1,4 @@
+import { Tap } from '../press.tsx'
 import { useState } from 'react'
 import { useMotion } from '../../lib/motion.tsx'
 import { useFrame } from '../hooks.ts'
@@ -48,11 +49,11 @@ export function Planets(p: LabProps) {
       { ask: 'Pilih planet yang paling cepat mengelilingi Matahari.', ok: i === 0, why: 'Merkurius paling dekat dengan Matahari. Satu putarannya sekitar 88 hari.' },
       { ask: 'Pilih planet terbesar di tata surya.', ok: i === 4, why: 'Garis tengah Jupiter sekitar sebelas kali Bumi.' },
       { ask: 'Pilih planet tempat umur 12 tahun Bumi menjadi sekitar 6 tahun.', ok: i === 3, why: 'Satu tahun di Mars hampir dua kali satu tahun di Bumi.' },
-    ]} board={<svg viewBox="-100 -62 200 124" className="size-full bg-night" role="group" aria-label="Tata surya"><circle r="7" fill={C.sun} />{PLANETS.map(([name, year, , , c, r], k) => { const R = 14 + k * 11.5, a = (t * 2) / Math.sqrt(year) / Math.pow(year, 0.17) + k * 0.9, x = R * Math.cos(a), y = -R * 0.58 * Math.sin(a); return <g key={name} onClick={() => setI(k)} style={{ cursor: 'pointer' }}><ellipse rx={R} ry={R * 0.58} fill="none" stroke={k === i ? '#f4f4f4' : '#404040'} strokeWidth={k === i ? 0.6 : 0.3} /><g transform={`translate(${x} ${y})`}><circle r="7" fill="transparent" />{name === 'Saturnus' && <ellipse rx="8.5" ry="2.4" fill="none" stroke="#e5c37a" strokeWidth="1" />}<circle r={r} fill={c} />{k === i && <text y={-r - 2} fontSize="4.5" fill="#f4f4f4" textAnchor="middle">{name}</text>}</g></g> })}</svg>}>
+    ]} board={<svg viewBox="-100 -62 200 124" className="size-full bg-night" role="group" aria-label="Tata surya"><circle r="7" fill={C.sun} />{PLANETS.map(([name, year, , , c, r], k) => { const R = 14 + k * 11.5, a = (t * 2) / Math.sqrt(year) / Math.pow(year, 0.17) + k * 0.9, x = R * Math.cos(a), y = -R * 0.58 * Math.sin(a); return <Tap as="g" key={name} onPress={() => setI(k)} style={{ cursor: 'pointer' }}><ellipse rx={R} ry={R * 0.58} fill="none" stroke={k === i ? '#f4f4f4' : '#404040'} strokeWidth={k === i ? 0.6 : 0.3} /><g transform={`translate(${x} ${y})`}><circle r="7" fill="transparent" />{name === 'Saturnus' && <ellipse rx="8.5" ry="2.4" fill="none" stroke="#e5c37a" strokeWidth="1" />}<circle r={r} fill={c} />{k === i && <text y={-r - 2} fontSize="4.5" fill="#f4f4f4" textAnchor="middle">{name}</text>}</g></Tap> })}</svg>}>
       <Choice label="Planet" value={i} options={PLANETS.map((x, k) => [k, x[0]] as const)} onChange={setI} />
       <Slider label="Umur di Bumi" value={age} min={5} max={60} unit="tahun" onChange={setAge} />
       <dl><Fact name={`Umur di ${pl[0]}`} value={`${say(age / pl[1], 1)} tahun`} /><Fact name="Satu putaran" value={`${say(pl[1])} tahun Bumi`} /><Fact name="Jarak dari Matahari" value={`${say(pl[2])} kali Bumi`} /></dl>
-      <Act quiet onClick={() => setRun(!run)}>{run ? 'Hentikan putaran' : 'Putar lagi'}</Act>
+      <Act quiet onPress={() => setRun(!run)}>{run ? 'Hentikan putaran' : 'Putar lagi'}</Act>
       <p className="t-small text-muted-foreground">Jarak, ukuran, dan kecepatan digambar supaya muat di layar, bukan sesuai skala.</p>
     </Lab>
   )

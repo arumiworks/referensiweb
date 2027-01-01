@@ -4,6 +4,8 @@ import { useAfter } from '../hooks.ts'
 import { svgPoint } from '../svg.ts'
 import type { PlayProps } from '../types.ts'
 import { Act, Bench, Choice } from '../ui.tsx'
+import { Press } from '../press.tsx'
+
 
 /** Strokes in writing order, on a 100 by 100 field. */
 const LETTERS: Record<string, string[]> = {
@@ -49,8 +51,8 @@ export default function Trace({ setStatus, finish }: PlayProps) {
       </svg>}>
       <p className="text-[1.3em] leading-snug">{done ? 'Selesai. Sebutkan benda yang diawali bentuk ini.' : 'Mulai dari titik hitam, lalu ikuti garis putus-putus.'}</p>
       <Choice label="Bentuk" value={set} options={[['huruf', 'Huruf'], ['angka', 'Angka']]} onChange={(v) => { setSet(v); pick(v === 'huruf' ? 'A' : '1') }} />
-      <div className="grid grid-cols-7 gap-[0.3em]">{keys.map((k) => <button key={k} type="button" aria-pressed={c === k} onClick={() => pick(k)} className={cn('min-h-[2.4em] border text-[1.15em] font-medium', c === k ? 'border-ink bg-ink text-on-ink' : ready.includes(k) ? 'border-line bg-line' : 'border-line-strong bg-surface')}>{k}</button>)}</div>
-      <div className="flex gap-[0.5em]"><Act quiet onClick={() => pick(c)}>Ulangi</Act><Act onClick={() => pick(keys[(keys.indexOf(c) + 1) % keys.length]!)}>Berikutnya</Act></div>
+      <div className="grid grid-cols-7 gap-[0.3em]">{keys.map((k) => <Press key={k} aria-pressed={c === k} onPress={() => pick(k)} className={cn('min-h-[2.4em] border text-[1.15em] font-medium', c === k ? 'border-ink bg-ink text-on-ink' : ready.includes(k) ? 'border-line bg-line' : 'border-line-strong bg-surface')}>{k}</Press>)}</div>
+      <div className="flex gap-[0.5em]"><Act quiet onPress={() => pick(c)}>Ulangi</Act><Act onPress={() => pick(keys[(keys.indexOf(c) + 1) % keys.length]!)}>Berikutnya</Act></div>
     </Bench>
   )
 }

@@ -1,3 +1,4 @@
+import { Tap } from '../press.tsx'
 import { useEffect, useState } from 'react'
 import { cn } from '../../lib/cn.ts'
 import { useAfter } from '../hooks.ts'
@@ -23,7 +24,7 @@ export default function Ships({ setStatus, finish }: PlayProps) {
       <svg viewBox="-5.9 -5.9 11.8 11.8" className="size-full" role="group" aria-label="Bidang koordinat">
         {Array.from({ length: 11 }, (_, i) => i - 5).map((i) => <g key={i}><path d={`M${i}-5.4V5.4M-5.4 ${i}H5.4`} stroke={i === 0 ? '#161616' : '#c6c6c6'} strokeWidth={i === 0 ? 0.06 : 0.025} />{i !== 0 && <><text x={i} y="0.38" fontSize="0.3" textAnchor="middle" fill="#525252">{n(i)}</text><text x="-0.16" y={-i + 0.1} fontSize="0.3" textAnchor="end" fill="#525252">{n(i)}</text></>}</g>)}
         <text x="5.6" y="-0.15" fontSize="0.4">x</text><text x="0.15" y="-5.45" fontSize="0.4">y</text>
-        {Array.from({ length: 121 }, (_, i) => { const a = (i % 11) - 5, b = Math.floor(i / 11) - 5; return <circle key={i} cx={a} cy={-b} r="0.42" fill="transparent" onClick={() => { setX(a); setY(b) }} style={{ cursor: 'pointer' }} /> })}
+        {Array.from({ length: 121 }, (_, i) => { const a = (i % 11) - 5, b = Math.floor(i / 11) - 5; return <Tap as="circle" key={i} cx={a} cy={-b} r="0.42" fill="transparent" onPress={() => { setX(a); setY(b) }} style={{ cursor: 'pointer' }} /> })}
         {ships.filter((s) => s.every((c) => shots.includes(c))).map((s) => { const [a, b] = s[0]!.split(',').map(Number) as [number, number], [c, d] = s.at(-1)!.split(',').map(Number) as [number, number]; return <line key={s[0]} x1={a} y1={-b} x2={c} y2={-d} stroke="#0f62fe" strokeWidth="0.7" strokeLinecap="round" opacity="0.35" /> })}
         {shots.map((s) => { const [a, b] = s.split(',').map(Number) as [number, number], h = all.includes(s); return h ? <path key={s} d={`M${a - 0.2} ${-b - 0.2}l0.4 0.4m0-0.4l-0.4 0.4`} stroke="#161616" strokeWidth="0.13" strokeLinecap="round" /> : <circle key={s} cx={a} cy={-b} r="0.13" fill="#fff" stroke="#8d8d8d" strokeWidth="0.06" /> })}
         <g pointerEvents="none"><path d={`M${x} 0V${-y}H0`} fill="none" stroke="#ba4e00" strokeWidth="0.06" strokeDasharray="0.15 0.1" /><circle cx={x} cy={-y} r="0.3" fill="none" stroke="#ba4e00" strokeWidth="0.09" /></g>
@@ -32,7 +33,7 @@ export default function Ships({ setStatus, finish }: PlayProps) {
       <Slider label="Nilai x" value={x} min={-5} max={5} onChange={setX} format={n} />
       <Slider label="Nilai y" value={y} min={-5} max={5} onChange={setY} format={n} />
       <p className="tnum text-[1.8em]">({n(x)}, {n(y)}) <span className="text-[0.6em] text-muted-foreground">{quadrant(x, y)}</span></p>
-      <Act onClick={fire} disabled={shots.includes(`${x},${y}`)}>Kirim radar</Act>
+      <Act onPress={fire} disabled={shots.includes(`${x},${y}`)}>Kirim radar</Act>
       <p role="status" className={cn('font-medium')}>{last ? (all.includes(last) ? 'Kena bagian kapal.' : `Kosong. Bagian kapal terdekat berjarak ${near(last)} langkah mendatar dan tegak.`) : `${hits.length} titik kena`}</p>
     </Bench>
   )

@@ -1,3 +1,4 @@
+import { Tap, MotionPress } from '../press.tsx'
 import { motion } from 'motion/react'
 import { useMemo, useState } from 'react'
 import { cn } from '../../lib/cn.ts'
@@ -12,8 +13,8 @@ export function Binary(p: LabProps) {
       { ask: 'Nyalakan lampu supaya nilainya 13.', ok: bits === 13, why: '13 = 8 + 4 + 1, ditulis 1101.' },
       { ask: 'Buat bilangan biner 10110.', ok: bits === 22, why: '16 + 4 + 2 = 22.' },
       { ask: 'Buat nilai terbesar dengan delapan lampu.', ok: bits === 255, why: 'Semua lampu menyala: 255, satu kurang dari 2⁸.' },
-    ]} board={<div className="grid h-full content-center gap-[2em] p-[1.4em]"><div className="grid grid-cols-8 gap-[0.6em]">{W.map((w) => { const on = (bits & w) > 0; return <motion.button key={w} type="button" whileTap={{ scale: 0.95 }} aria-pressed={on} aria-label={`Lampu ${w}`} onClick={() => setBits(bits ^ w)} className={cn('grid justify-items-center gap-[0.5em] border-2 py-[1.2em]', on ? 'border-ink bg-ink text-on-ink' : 'border-line-strong')}><span className="size-[2em] rounded-full border-2 border-current" style={{ background: on ? C.sun : 'transparent' }} /><b className="text-[2em] font-semibold">{on ? 1 : 0}</b><span className="tnum">{w}</span></motion.button> })}</div><p className="tnum text-center text-[3.4em]">{bits}</p></div>}>
-      <dl><Fact name="Biner" value={bits.toString(2)} /><Fact name="Desimal" value={bits} /><Fact name="Heksadesimal" value={bits.toString(16).toUpperCase()} /></dl><p className="text-[1.1em]">{W.filter((w) => bits & w).join(' + ') || '0'} = {bits}</p><Act quiet onClick={() => setBits(0)}>Matikan semua</Act>
+    ]} board={<div className="grid h-full content-center gap-[2em] p-[1.4em]"><div className="grid grid-cols-8 gap-[0.6em]">{W.map((w) => { const on = (bits & w) > 0; return <MotionPress key={w} whileTap={{ scale: 0.95 }} aria-pressed={on} aria-label={`Lampu ${w}`} onPress={() => setBits(bits ^ w)} className={cn('grid justify-items-center gap-[0.5em] border-2 py-[1.2em]', on ? 'border-ink bg-ink text-on-ink' : 'border-line-strong')}><span className="size-[2em] rounded-full border-2 border-current" style={{ background: on ? C.sun : 'transparent' }} /><b className="text-[2em] font-semibold">{on ? 1 : 0}</b><span className="tnum">{w}</span></MotionPress> })}</div><p className="tnum text-center text-[3.4em]">{bits}</p></div>}>
+      <dl><Fact name="Biner" value={bits.toString(2)} /><Fact name="Desimal" value={bits} /><Fact name="Heksadesimal" value={bits.toString(16).toUpperCase()} /></dl><p className="text-[1.1em]">{W.filter((w) => bits & w).join(' + ') || '0'} = {bits}</p><Act quiet onPress={() => setBits(0)}>Matikan semua</Act>
     </Lab>
   )
 }
@@ -23,7 +24,7 @@ export type Gate = keyof typeof GATES
 export function Logic(p: LabProps) {
   const [a, setA] = useState(false), [b, setB] = useState(false), [g, setG] = useState<Gate>('AND')
   const out = GATES[g](a, b), on = (v: boolean) => (v ? C.sun : C.grey), rows = [[false, false], [false, true], [true, false], [true, true]] as const
-  const lamp = (y: number, v: boolean, set: () => void, n: string) => <g role="button" tabIndex={0} aria-label={`Masukan ${n}, ${v ? 1 : 0}`} onClick={set} onKeyDown={(e) => e.key === 'Enter' && set()} style={{ cursor: 'pointer' }}><path d={`M-38 ${y}H-12`} stroke={on(v)} strokeWidth="2" /><rect x="-52" y={y - 7} width="14" height="14" rx="2" fill={v ? C.ink : '#fff'} stroke={C.ink} strokeWidth="1.2" /><text x="-45" y={y + 3} fontSize="8" textAnchor="middle" fill={v ? '#fff' : C.ink} fontWeight="600">{v ? 1 : 0}</text><text x="-56" y={y + 2.5} fontSize="6" textAnchor="end">{n}</text></g>
+  const lamp = (y: number, v: boolean, set: () => void, n: string) => <Tap as="g" role="button" tabIndex={0} aria-label={`Masukan ${n}, ${v ? 1 : 0}`} onPress={set} onKeyDown={(e: KeyboardEvent) => e.key === 'Enter' && set()} style={{ cursor: 'pointer' }}><path d={`M-38 ${y}H-12`} stroke={on(v)} strokeWidth="2" /><rect x="-52" y={y - 7} width="14" height="14" rx="2" fill={v ? C.ink : '#fff'} stroke={C.ink} strokeWidth="1.2" /><text x="-45" y={y + 3} fontSize="8" textAnchor="middle" fill={v ? '#fff' : C.ink} fontWeight="600">{v ? 1 : 0}</text><text x="-56" y={y + 2.5} fontSize="6" textAnchor="end">{n}</text></Tap>
   return (
     <Lab {...p} missions={[
       { ask: 'Nyalakan lampu dengan gerbang AND.', ok: g === 'AND' && out, why: 'AND menyala hanya kalau kedua masukan 1.' },
@@ -59,7 +60,7 @@ export function Sorting(p: LabProps) {
       { ask: 'Selesaikan data hampir urut dengan perbandingan kurang dari 10.', ok: end && how === 'sisip' && data === 'hampir', why: 'Pengurutan sisip berhenti lebih cepat kalau datanya hampir urut.' },
     ]} board={<div className="flex h-full flex-col p-[1.4em]"><div className="flex min-h-0 flex-1 items-end gap-[2%]">{s.xs.map((x, i) => <motion.div layout key={x} transition={{ duration: 0.3 }} className="flex h-full flex-1 flex-col items-center justify-end"><span className={cn('flex w-full items-start justify-center pt-[0.3em] text-[1.4em] font-semibold', s.look.includes(i) ? (s.swap ? 'bg-team-2 text-white' : 'bg-ink text-on-ink') : 'bg-line')} style={{ height: `${x * 11 + 10}%` }}>{x}</span></motion.div>)}</div><p role="status" className="mt-[0.7em] text-center text-[1.4em]">{s.note}</p></div>}>
       <Choice label="Cara" value={how} options={[['gelembung', 'Gelembung'], ['pilih', 'Pilih'], ['sisip', 'Sisip']]} onChange={(v) => reset(() => setHow(v))} /><Choice label="Data" value={data} options={[['acak', 'Acak'], ['hampir', 'Hampir urut'], ['terbalik', 'Terbalik']]} onChange={(v) => reset(() => setData(v))} />
-      <div className="flex flex-wrap gap-[0.5em]"><Act quiet disabled={k === 0} onClick={() => setK(k - 1)}>Mundur</Act><Act quiet disabled={end} onClick={() => setK(k + 1)}>Langkah berikutnya</Act><Act quiet disabled={end} onClick={() => setK(f.length - 1)}>Ke akhir</Act></div>
+      <div className="flex flex-wrap gap-[0.5em]"><Act quiet disabled={k === 0} onPress={() => setK(k - 1)}>Mundur</Act><Act quiet disabled={end} onPress={() => setK(k + 1)}>Langkah berikutnya</Act><Act quiet disabled={end} onPress={() => setK(f.length - 1)}>Ke akhir</Act></div>
       <dl><Fact name="Perbandingan" value={c.compare} /><Fact name="Pertukaran" value={c.swap} /></dl>
     </Lab>
   )

@@ -1,0 +1,11 @@
+{
+  "tool": "SVG written by a coding agent with scripts/paper-games.mjs and paper-kit.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
+  "checked": [
+    "Exactly four cards: sunrise, sun high, sunset, moon and stars",
+    "The fourth card is still in the mitten hand",
+    "No numbers and no clocks",
+    "Clear at 200 pixels wide and without colour"
+  ]
+}

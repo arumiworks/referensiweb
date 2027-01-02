@@ -1,0 +1,11 @@
+{
+  "tool": "SVG written by a coding agent with scripts/paper-games.mjs and paper-kit.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
+  "checked": [
+    "The cut quarter shows four layers in four clearly different colours",
+    "The ribbon bends around the globe",
+    "Two paper dots on stalks mark two layers",
+    "Clear at 200 pixels wide and without colour"
+  ]
+}

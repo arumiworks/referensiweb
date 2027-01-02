@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { schemaText } from '../scripts/build-schema.ts'
 import { readContent } from '../scripts/content.ts'
-import { GENERATORS, seeded, terbilang } from '../shared/generators.ts'
+import { COUNT_THINGS, GENERATORS, seeded, terbilang } from '../shared/generators.ts'
 import { modesOf } from '../shared/modes.ts'
 import { previewOf } from '../shared/preview.ts'
 import { questionMaker } from '../shared/questions.ts'
@@ -47,6 +47,16 @@ describe('generators', () => {
       expect(m.wrong.length).toBeGreaterThan(0)
       expect(m.wrong).not.toContain(m.a)
       expect(`${m.q}${m.a}${m.wrong}`).not.toMatch(/NaN|undefined|Infinity/)
+    }
+  })
+  it('draws as many counting pictures as the right answer', () => {
+    const r = seeded(6)
+    for (let n = 0; n < 200; n++) {
+      const m = GENERATORS['count-10']!.make(r)
+      expect(m.figure?.kind).toBe('count')
+      if (m.figure?.kind !== 'count') continue
+      expect(m.figure.n).toBe(Number(m.a))
+      expect(COUNT_THINGS).toContain(m.figure.thing)
     }
   })
 })

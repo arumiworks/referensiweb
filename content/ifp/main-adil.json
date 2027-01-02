@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema.json",
+  "id": "main-adil",
+  "title": "Main adil dan kompak",
+  "summary": "Pilih sikap adil, kerja sama, dan aturan yang membuat semua bisa ikut.",
+  "subject": "pjok",
+  "grades": [5, 6, 8, 9],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K5-03", "SIGRAK-SD-2026-R1-PJOK-K6-02", "SIGRAK-SMP-2026-R1-PJOK-K8-07", "SIGRAK-SMP-2026-R1-PJOK-K9-05"],
+  "terms": [
+    { "term": "adil", "meaning": "semua mendapat giliran dan aturan yang sama" },
+    { "term": "giliran", "meaning": "kesempatan bermain secara bergantian" },
+    { "term": "kompak", "meaning": "bekerja bersama untuk tujuan yang sama" },
+    { "term": "wasit", "meaning": "orang yang menjaga aturan permainan" },
+    { "term": "inklusi", "meaning": "semua teman bisa ikut bermain" },
+    { "term": "kapten", "meaning": "pemimpin regu yang mengatur dan mendengar teman" },
+    { "term": "strategi", "meaning": "rencana gerak agar permainan berjalan baik" },
+    { "term": "hormat", "meaning": "menghargai teman dan lawan" }
+  ],
+  "groups": [
+    { "name": "Sikap adil", "items": ["antre giliran", "akui salah", "puji lawan"] },
+    { "name": "Sikap curang", "items": ["sembunyi bola", "dorong diam-diam", "bohong skor"] },
+    { "set": 2, "name": "Permainan tradisional", "items": ["gobak sodor", "bentengan", "engklek"] },
+    { "set": 2, "name": "Permainan bola", "items": ["kasti mini", "bola pantul", "oper tangkap"] }
+  ],
+  "questions": [
+    { "q": "Teman belum mendapat giliran. Sikap yang adil", "options": ["beri giliran berikutnya", "main terus sendiri", "sembunyikan alat", "ejek teman"] },
+    {
+      "q": "Agar teman yang sulit berlari tetap ikut, aturan bisa diubah dengan",
+      "options": ["memperbesar sasaran atau memperlambat bola", "melarang teman itu main", "mengurangi waktu istirahat saja", "menghukum yang kalah"]
+    },
+    {
+      "q": "Kapten regu yang baik",
+      "options": ["mendengar usul teman lalu memutuskan bersama", "memerintah tanpa mendengar", "main sendiri", "menyalahkan yang lemah"]
+    },
+    {
+      "q": "Setelah mencoba dua strategi, yang paling efektif adalah yang",
+      "options": ["membuat regu lebih sering berhasil", "membuat satu orang menonjol", "melanggar aturan", "membuat lawan cedera"]
+    },
+    { "q": "Fair play berarti", "options": ["bermain jujur dan menghormati aturan", "menang dengan cara apa pun", "mengejek wasit", "menyembunyikan skor"] },
+    {
+      "q": "Jika aturan baru membuat sebagian teman tidak bisa ikut, sebaiknya",
+      "options": ["ubah lagi agar semua bisa bermain", "biarkan saja", "usir yang kesulitan", "hentikan permainan selamanya"]
+    },
+    {
+      "q": "Komunikasi saat bermain berguna untuk",
+      "options": ["memberi tahu posisi dan rencana", "mengejek lawan", "menyembunyikan bola", "mengganggu wasit"]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Mencoba aturan baru",
+      "steps": [
+        "sepakati tujuan permainan",
+        "tulis aturan sederhana",
+        "mainkan sebentar",
+        "tanya siapa yang belum bisa ikut",
+        "perbaiki aturan",
+        "mainkan lagi"
+      ]
+    }
+  ],
+  "note": "Aturan permainan di kelas boleh diubah guru. Utamakan keselamatan dan kesempatan semua murid ikut.",
+  "status": "draft"
+}

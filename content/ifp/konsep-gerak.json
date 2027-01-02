@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema.json",
+  "id": "konsep-gerak",
+  "title": "Konsep dan taktik gerak",
+  "summary": "Sesuaikan gerak dengan ruang, tantangan, dan situasi permainan.",
+  "subject": "pjok",
+  "grades": [4, 5, 6],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K4-01", "SIGRAK-SD-2026-R1-PJOK-K5-01", "SIGRAK-SD-2026-R1-PJOK-K6-01"],
+  "terms": [
+    { "term": "ruang", "meaning": "tempat tubuh bergerak, sempit atau luas" },
+    { "term": "arah", "meaning": "ke mana tubuh atau bola menuju" },
+    { "term": "tinggi", "meaning": "posisi tubuh di atas, seperti saat meloncat" },
+    { "term": "usaha", "meaning": "kuat lemah dan cepat lambat gerak" },
+    { "term": "taktik", "meaning": "cara memakai gerak agar tujuan tercapai" },
+    { "term": "alih", "meaning": "memakai gerak yang sudah dikuasai di situasi baru" }
+  ],
+  "groups": [
+    { "name": "Ruang sempit", "items": ["jalan jinjit", "putar di tempat", "langkah kecil"] },
+    { "name": "Ruang luas", "items": ["lari jauh", "lompat jauh", "lempar jauh"] },
+    { "set": 2, "name": "Gerak lambat", "items": ["jalan pelan", "ayun lembut", "mendarat tenang"] },
+    { "set": 2, "name": "Gerak cepat", "items": ["sprint", "tangkap cepat", "ubah arah"] }
+  ],
+  "questions": [
+    {
+      "q": "Jika ruang bermain menyempit, gerak yang sesuai",
+      "options": ["langkah lebih kecil dan hati-hati", "lari lebih kencang", "lompat setinggi mungkin", "tutup mata"]
+    },
+    {
+      "q": "Memindahkan taktik dari kasti ke permainan baru disebut",
+      "options": ["mengalihkan strategi gerak", "menghapus aturan", "berhenti bermain", "mengganti nama permainan"]
+    },
+    {
+      "q": "Tantangan baru sebaiknya dihadapi dengan",
+      "options": ["mencoba, mengamati hasil, lalu menyesuaikan", "menyerah langsung", "menyalahkan teman", "mengulang cara yang gagal tanpa ubah"]
+    },
+    { "q": "Gerak dengan posisi tubuh tinggi contohnya", "options": ["melompat", "merangkak", "duduk", "tidur"] },
+    {
+      "q": "Investigasi gerak sederhana artinya",
+      "options": ["mencoba variasi lalu membandingkan hasilnya", "menyalin tanpa mencoba", "hanya menonton", "mengubah skor"]
+    },
+    {
+      "q": "Gotong royong dalam tantangan gerak",
+      "options": ["saling bantu agar semua bisa mencoba", "hanya yang kuat yang main", "mengejek yang lambat", "menyembunyikan alat"]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Memecahkan tantangan gerak",
+      "steps": ["baca tantangan", "coba satu cara", "amati hasil", "ubah gerak bila perlu", "coba lagi"]
+    }
+  ],
+  "note": "Tantangan gerak di kelas dipilih guru sesuai ruang dan keselamatan.",
+  "status": "draft"
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema.json",
+  "id": "main-bersama",
+  "title": "Bermain bersama",
+  "summary": "Pilih giliran yang adil, kerja sama, dan permainan yang semua teman bisa ikut.",
+  "subject": "pjok",
+  "grades": [1, 2],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K1-04", "SIGRAK-SD-2026-R1-PJOK-K2-02"],
+  "terms": [
+    { "term": "adil", "meaning": "semua mendapat giliran dan aturan yang sama" },
+    { "term": "giliran", "meaning": "kesempatan bermain secara bergantian" },
+    { "term": "kompak", "meaning": "bekerja bersama untuk tujuan yang sama" },
+    { "term": "aturan", "meaning": "kesepakatan agar permainan tertib" },
+    { "term": "jujur", "meaning": "tidak curang dan tidak menyembunyikan skor" },
+    { "term": "teman", "meaning": "orang yang bermain bersama" }
+  ],
+  "groups": [
+    { "name": "Sikap adil", "items": ["antre giliran", "akui salah", "ajak teman"] },
+    { "name": "Sikap curang", "items": ["sembunyi bola", "dorong diam-diam", "bohong skor"] },
+    { "set": 2, "name": "Permainan tradisional", "items": ["gobak sodor", "bentengan", "engklek"] },
+    { "set": 2, "name": "Permainan bola", "items": ["kasti mini", "bola pantul", "oper tangkap"] }
+  ],
+  "questions": [
+    {
+      "q": "Teman belum mendapat giliran. Sikap yang adil",
+      "options": ["beri giliran berikutnya", "main terus sendiri", "sembunyikan alat", "ejek teman"]
+    },
+    {
+      "q": "Saat bermain, kita sebaiknya",
+      "options": ["ikut aturan dan jujur", "menang dengan cara apa pun", "mengejek teman", "menyembunyikan skor"]
+    },
+    {
+      "q": "Agar semua teman bisa ikut, permainan bisa",
+      "options": ["dibuat lebih mudah bagi yang kesulitan", "hanya untuk yang paling cepat", "mengusir yang lambat", "dihentikan selamanya"]
+    },
+    {
+      "q": "Kerja sama saat bermain artinya",
+      "options": ["saling bantu dan saling melihat", "main sendiri saja", "menyalahkan teman", "menyembunyikan alat"]
+    },
+    {
+      "q": "Jika teman jatuh saat bermain, langkah pertama",
+      "options": ["panggil guru atau orang dewasa", "tinggalkan teman", "tertawa", "ajak lari lagi"]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Bermain dengan giliran",
+      "steps": ["dengar aturan", "antre giliran", "main sesuai aturan", "beri giliran teman", "akhiri dengan tertib"]
+    }
+  ],
+  "note": "Aturan permainan di kelas boleh diubah guru. Utamakan keselamatan dan kesempatan semua murid ikut.",
+  "status": "draft"
+}

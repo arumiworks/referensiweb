@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema.json",
+  "id": "otot-kuat",
+  "title": "Otot kuat dan tahan",
+  "summary": "Pilah latihan kekuatan dan daya tahan otot, lalu pilih cara yang aman.",
+  "subject": "pjok",
+  "grades": [3],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K3-07"],
+  "terms": [
+    { "term": "kuat", "meaning": "otot mampu mendorong atau menahan beban" },
+    { "term": "tahan", "meaning": "otot mampu bergerak lama tanpa cepat lelah" },
+    { "term": "lompat", "meaning": "kedua kaki menolak lalu mendarat" },
+    { "term": "jalan", "meaning": "melangkah tanpa kedua kaki lepas dari tanah" },
+    { "term": "istirahat", "meaning": "waktu tubuh pulih setelah bergerak" },
+    { "term": "napas", "meaning": "udara yang masuk dan keluar saat bergerak" }
+  ],
+  "groups": [
+    { "name": "Latihan kekuatan", "items": ["push-up di lutut", "jongkok berdiri", "lompat katak"] },
+    { "name": "Latihan daya tahan otot", "items": ["jalan jauh", "naik turun tangga", "lari pelan lama"] }
+  ],
+  "questions": [
+    {
+      "q": "Latihan kekuatan otot contohnya",
+      "options": ["push-up di lutut", "duduk menonton", "tidur siang", "main gawai"]
+    },
+    {
+      "q": "Daya tahan otot dilatih dengan",
+      "options": ["bergerak cukup lama, seperti jalan jauh", "diam satu detik", "makan permen", "menutup mata"]
+    },
+    {
+      "q": "Sebelum latihan otot, lakukan",
+      "options": ["pemanasan", "lari tanpa aturan", "minum soda", "tidur di matras"]
+    },
+    {
+      "q": "Jika otot terasa nyeri tajam, kamu sebaiknya",
+      "options": ["berhenti dan lapor guru", "tambah beban", "sembunyi", "tertawa"]
+    },
+    {
+      "q": "Setelah latihan, tubuh perlu",
+      "options": ["minum air dan istirahat", "langsung duduk seharian", "lari lagi tanpa henti", "tidak minum"]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Latihan otot yang aman",
+      "steps": ["pemanasan", "latihan kekuatan", "latihan daya tahan", "pendinginan", "minum dan istirahat"]
+    }
+  ],
+  "note": "Pilih gerak sesuai kemampuan murid. Jangan membandingkan tubuh murid.",
+  "status": "draft"
+}

@@ -11,7 +11,8 @@
     "SIGRAK-SMP-2026-R1-PJOK-K9-07",
     "SIGRAK-SMP-2026-R1-PJOK-K7-04",
     "SIGRAK-SD-2026-R1-PJOK-K5-05",
-    "SIGRAK-SD-2026-R1-PJOK-K6-03"
+    "SIGRAK-SD-2026-R1-PJOK-K6-03",
+    "SIGRAK-SMP-2026-R1-PJOK-K9-04"
   ],
   "groups": [
     {
@@ -33,6 +34,16 @@
     {
       "name": "Keseimbangan",
       "items": ["berdiri satu kaki", "sikap pesawat terbang"]
+    },
+    {
+      "set": 2,
+      "name": "Aktif",
+      "items": ["jalan kaki", "naik sepeda"]
+    },
+    {
+      "set": 2,
+      "name": "Sedenter",
+      "items": ["duduk lama", "main gawai"]
     }
   ],
   "questions": [
@@ -47,6 +58,18 @@
     {
       "q": "Tanda harus berhenti berolahraga",
       "options": ["pusing dan nyeri dada", "berkeringat", "napas sedikit cepat", "haus"]
+    },
+    {
+      "q": "Perilaku sedenter artinya",
+      "options": ["duduk atau berbaring lama saat terjaga", "lari setiap pagi", "berenang jauh", "pemanasan singkat"]
+    },
+    {
+      "q": "Cara mengurangi duduk lama di rumah",
+      "options": ["selingi berdiri, jalan, atau bantu pekerjaan rumah", "tambah jam menonton", "tidur seharian", "main gawai tanpa jeda"]
+    },
+    {
+      "q": "Catatan aktivitas harian berguna untuk",
+      "options": ["melihat apakah gerak sudah cukup", "membandingkan tubuh teman", "menghukum yang malas", "mengganti tidur"]
     }
   ],
   "sequences": [
@@ -55,6 +78,6 @@
       "steps": ["pemanasan", "latihan inti", "pendinginan", "minum dan istirahat"]
     }
   ],
-  "note": "Murid dengan kondisi kesehatan tertentu memilih gerak yang sesuai. Jangan membandingkan tubuh murid.",
+  "note": "Anjuran sekitar 60 menit adalah rata-rata harian untuk anak dan remaja. Kondisi kesehatan berbeda. Jangan membandingkan tubuh murid.",
   "status": "draft"
 }

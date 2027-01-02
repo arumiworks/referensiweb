@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema.json",
+  "id": "pencak-silat",
+  "title": "Pencak silat",
+  "summary": "Kenali sikap pasang, kuda-kuda, pola langkah, dan gerak bela.",
+  "subject": "pjok",
+  "grades": [4, 8],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K4-03", "SIGRAK-SMP-2026-R1-PJOK-K8-05"],
+  "terms": [
+    { "term": "pasang", "meaning": "sikap siap menghadapi lawan" },
+    { "term": "kuda-kuda", "meaning": "tumpuan kaki agar tubuh seimbang" },
+    { "term": "langkah", "meaning": "pindah injakan kaki ke tempat lain" },
+    { "term": "pukulan", "meaning": "serangan dengan tangan" },
+    { "term": "tendangan", "meaning": "serangan dengan kaki" },
+    { "term": "tangkisan", "meaning": "menahan atau membelokkan serangan lawan" },
+    { "term": "hormat", "meaning": "sikap tegak membuka latihan dan menutupnya" },
+    { "term": "elakan", "meaning": "menghindari serangan dengan memindah tubuh" }
+  ],
+  "groups": [
+    { "name": "Kuda-kuda", "items": ["depan", "belakang", "tengah", "samping"] },
+    { "name": "Pola langkah", "items": ["lurus", "zigzag", "segitiga", "huruf U"] },
+    { "set": 2, "name": "Serangan", "items": ["pukulan", "tendangan"] },
+    { "set": 2, "name": "Belaan", "items": ["tangkisan", "elakan", "hindaran"] }
+  ],
+  "questions": [
+    { "q": "Sikap pasang dipakai untuk", "options": ["siap menyerang atau membela", "duduk istirahat", "lari jauh", "berenang"] },
+    { "q": "Kuda-kuda depan menumpu berat badan pada", "options": ["kaki depan", "kedua tangan", "kepala", "satu jari"] },
+    { "q": "Pola langkah zigzag berbentuk", "options": ["jalur berbelok seperti gergaji", "garis lurus saja", "lingkaran diam", "lompat di tempat"] },
+    { "q": "Tangkisan berguna untuk", "options": ["menahan atau membelokkan serangan", "menambah skor lari", "memulai renang", "mengukur nadi"] },
+    { "q": "Latihan pencak silat dimulai dengan", "options": ["sikap hormat dan pemanasan", "langsung tendang teman", "lari tanpa aturan", "duduk menonton"] },
+    {
+      "q": "Rangkaian gerak silat yang baik",
+      "options": ["pasang, langkah, lalu bela atau serang dengan kendali", "gerak acak tanpa sikap", "hanya berteriak", "menutup mata"]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Membuka latihan",
+      "steps": ["sikap hormat", "pemanasan", "kuda-kuda", "pola langkah", "pukulan atau tangkisan", "sikap hormat penutup"]
+    }
+  ],
+  "note": "Nama kuda-kuda dan sikap pasang bisa berbeda antarperguruan. Ikuti arahan guru. Latihan bela diri tanpa kontak keras di kelas.",
+  "status": "draft"
+}

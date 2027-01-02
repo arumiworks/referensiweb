@@ -4,16 +4,7 @@
   "title": "Membaca data dan diagram",
   "summary": "Kenali jenis penyajian data dan pilih yang paling tepat.",
   "subject": "matematika",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-  ],
+  "grades": [1, 2, 3, 4, 5, 6, 7, 8],
   "topics": [
     "SIGRAK-SD-2026-R1-MTK-K1-08",
     "SIGRAK-SD-2026-R1-MTK-K2-08",
@@ -56,21 +47,11 @@
   "questions": [
     {
       "q": "Suhu badan pasien tiap jam paling jelas dengan",
-      "options": [
-        "diagram garis",
-        "diagram lingkaran",
-        "piktogram",
-        "turus"
-      ]
+      "options": ["diagram garis", "diagram lingkaran", "piktogram", "turus"]
     },
     {
       "q": "Satu gambar mewakili 5 buku. Ada 4 gambar, jumlah bukunya",
-      "options": [
-        "20",
-        "9",
-        "4",
-        "25"
-      ]
+      "options": ["20", "9", "4", "25"]
     }
   ],
   "status": "draft"

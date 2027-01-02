@@ -1,5 +1,5 @@
-import { lazy } from 'react'
 import type { ComponentType } from 'react'
+import { lazy } from 'react'
 import type { Mode } from '../../shared/modes.ts'
 import type { PlayProps } from './types.ts'
 
@@ -30,4 +30,8 @@ export const ENGINES: Record<Mode, ComponentType<PlayProps>> = {
   secret: load(() => import('./engines/secret.tsx')),
   sort: load(() => import('./engines/sort.tsx')),
   order: load(() => import('./engines/order.tsx')),
+  boss: load(() => import('./engines/boss.tsx')),
+  reveal: load(() => import('./engines/reveal.tsx')),
+  spot: load(() => import('./engines/spot.tsx')),
+  escape: load(() => import('./engines/escape.tsx')),
 }

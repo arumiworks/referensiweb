@@ -1,0 +1,11 @@
+{
+  "id": "game-reveal",
+  "kind": "image",
+  "slot": "game",
+  "priority": 1,
+  "size": [1600, 1200],
+  "scene": "A large framed picture of a volcano with a green rice terrace, covered by a grid of four by three paper tiles in violet, orange, teal and magenta. Five tiles are already gone, and one more peels off at its corner, so that the top of the volcano shows.",
+  "show": ["Twelve places, five open, one peeling", "The picture under the tiles fits together"],
+  "avoid": ["Puzzle tabs", "Paint drops"],
+  "alt": "Gambar gunung yang tertutup ubin kertas warna-warni"
+}

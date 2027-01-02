@@ -4,18 +4,10 @@
   "slot": "term",
   "ifp": "hari-besar-toleransi",
   "priority": 1,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "A Buddhist vihara in Indonesia: a calm hall with a layered roof, a wide stair, and a white bell-shaped stupa beside it.",
-  "show": [
-    "A bell-shaped stupa with a spire"
-  ],
-  "avoid": [
-    "A Buddha image",
-    "Dragons on the roof"
-  ],
+  "show": ["A bell-shaped stupa with a spire"],
+  "avoid": ["A Buddha image", "Dragons on the roof"],
   "alt": "Aula tenang dengan stupa putih di sampingnya",
   "term": "wihara"
 }

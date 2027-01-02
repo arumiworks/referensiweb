@@ -1,0 +1,38 @@
+{
+  "id": "model-kulit",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "sistem-ekskresi",
+  "priority": 2,
+  "scene": "A cube cut out of human skin, like a slice of layered cake: a thin outer layer, a thick middle layer and a soft yellow fat layer. One hair in its follicle and one coiled sweat gland with a duct that winds up to a pore.",
+  "show": ["The outer layer is the thinnest", "The sweat duct ends in a pore at the surface", "The gland coil lies deep in the middle layer"],
+  "avoid": ["Wounds", "More than three hairs"],
+  "alt": "Potongan kulit dengan lapisan, rambut, dan kelenjar keringat",
+  "parts": [
+    {
+      "id": "epidermis",
+      "name": "epidermis",
+      "note": "Lapisan terluar yang tipis dan terus berganti."
+    },
+    {
+      "id": "dermis",
+      "name": "dermis",
+      "note": "Lapisan tebal berisi saraf, pembuluh darah, dan kelenjar."
+    },
+    {
+      "id": "sweat-gland",
+      "name": "kelenjar keringat",
+      "note": "Mengeluarkan air, garam, dan sedikit urea."
+    },
+    {
+      "id": "follicle",
+      "name": "folikel rambut",
+      "note": "Kantong tempat rambut tumbuh."
+    },
+    {
+      "id": "fat",
+      "name": "jaringan lemak",
+      "note": "Menyimpan cadangan energi dan menahan panas tubuh."
+    }
+  ]
+}

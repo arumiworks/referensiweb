@@ -1,28 +1,4 @@
 allowBuilds:
   esbuild: true
   workerd: true
-  '@parcel/watcher': false
-  # Carbon's install scripts only send usage data to IBM.
-  '@carbon/colors': false
-  '@carbon/feature-flags': false
-  '@carbon/grid': false
-  '@carbon/icon-helpers': false
-  '@carbon/icons-react': false
-  '@carbon/layout': false
-  '@carbon/motion': false
-  '@carbon/react': false
-  '@carbon/styles': false
-  '@carbon/themes': false
-  '@carbon/type': false
-  '@carbon/utilities': false
-# We ship one IBM Plex Sans file from Fontsource, so skip 200 MB of other families.
-overrides:
-  '@ibm/plex': '-'
-  '@ibm/plex-mono': '-'
-  '@ibm/plex-sans': '-'
-  '@ibm/plex-sans-arabic': '-'
-  '@ibm/plex-sans-devanagari': '-'
-  '@ibm/plex-sans-hebrew': '-'
-  '@ibm/plex-sans-thai': '-'
-  '@ibm/plex-sans-thai-looped': '-'
-  '@ibm/plex-serif': '-'
+  "@parcel/watcher": false

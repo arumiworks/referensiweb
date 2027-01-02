@@ -1,32 +1,93 @@
-import { Breadcrumb, BreadcrumbItem, Button, Column, Grid } from '@carbon/react'
-import Launch from '@carbon/icons-react/es/Launch'
 import { Link, useParams } from 'react-router'
 import { PUSAT_MODUL } from '../../shared/curriculum.ts'
-import { Loading, Notice } from '../components/states.tsx'
-import { useApi, useTitle } from '../lib/api.ts'
+import { PageMessage } from '../components/blocks/page-message.tsx'
+import { TopicList } from '../components/blocks/topic-list.tsx'
+import { Icon } from '../components/icon.tsx'
+import { Button } from '../components/ui/button.tsx'
 import type { CurriculumPage } from '../lib/api.ts'
+import { useApi, useTitle } from '../lib/api.ts'
 
 export default function CurriculumOne() {
   const { id = '' } = useParams()
   const { data, error, retry } = useApi<CurriculumPage>(`/curriculum/${id}`)
   const d = data?.id === id ? data : null
   useTitle(d ? `${d.name} kelas ${d.grade}` : undefined)
-  if (error) return error.status === 404 ? <Notice title="Kelas ini tidak ada" body="Pilih mata pelajaran lain." action={{ label: 'Buka kurikulum', to: '/kurikulum' }} /> : <Notice title="Kurikulum belum bisa dimuat" body={error.message} action={{ label: 'Coba lagi', run: retry }} />
-  if (!d) return <Loading />
+  if (error)
+    return error.status === 404 ? (
+      <PageMessage
+        title="Kelas ini tidak ada"
+        body="Pilih mata pelajaran lain."
+        action={
+          <Button asChild>
+            <Link to="/kurikulum">Kurikulum</Link>
+          </Button>
+        }
+      />
+    ) : (
+      <PageMessage title="Kurikulum belum bisa dimuat" body={error.message} action={<Button onClick={retry}>Coba lagi</Button>} />
+    )
+  if (!d) return <p className="grid h-dvh place-items-center bg-background text-[1.75rem] text-muted-foreground">Memuat kurikulum</p>
   return (
-    <Grid className="page">
-      <Column sm={4} md={8} lg={16}><Breadcrumb noTrailingSlash><BreadcrumbItem><Link to={d.grade > 6 ? '/kurikulum?jenjang=smp' : '/kurikulum'}>Kurikulum</Link></BreadcrumbItem></Breadcrumb></Column>
-      <Column sm={4} md={8} lg={12}><h1 className="type-page mt-4">{d.name} kelas {d.grade}</h1></Column>
-      <Column sm={4} md={8} lg={16} className="mt-6"><Button kind="tertiary" href={`${PUSAT_MODUL}/peta/${d.id}`} renderIcon={Launch}>Modul ajar di Pusat Modul</Button></Column>
-      {[1, 2].map((s) => { const list = d.topics.filter((t) => t.semester === s); return list.length > 0 && (
-        <Column key={s} sm={4} md={8} lg={16} as="section" className="mt-12">
-          <h2 className="type-section">Semester {s}</h2>
-          <ol className="mt-4 border-t border-line">{list.map((t) => (
-            <li key={t.code} className="grid gap-x-8 gap-y-4 border-b border-line py-6 lg:grid-cols-[1.4fr_1fr]">
-              <div><h3 className="type-group">{t.title}</h3><ul className="type-body mt-3 grid gap-2 text-secondary">{t.goals.map((g) => <li key={g}>{g}</li>)}</ul><p className="type-help mt-3 text-tertiary">{t.hours} JP</p></div>
-              {t.ifps.length ? <ul className="content-start">{t.ifps.map((x) => <li key={x.id}><Link to={`/ifp/${x.id}`} className="cds--link cds--link--lg flex min-h-11 items-center">{x.title}</Link></li>)}</ul> : <p className="type-body text-tertiary">Belum ada media</p>}
-            </li>))}</ol>
-        </Column>) })}
-    </Grid>
+    <div className="min-h-dvh bg-background px-12 py-10 text-foreground">
+      <p>
+        <Link to="/kurikulum" className="inline-flex items-center gap-3 font-display text-[1.5rem] font-bold no-underline">
+          <Icon name="return" size="2rem" />
+          Kurikulum
+        </Link>
+      </p>
+      <div className="mt-6 flex flex-wrap items-end justify-between gap-6">
+        <h1 className="font-display text-[2.75rem] leading-none font-extrabold">
+          {d.name} kelas {d.grade}
+        </h1>
+        <Button asChild>
+          <a href={`${PUSAT_MODUL}/peta/${d.id}`}>
+            <Icon name="outside" size="2rem" />
+            Modul ajar di Pusat Modul
+          </a>
+        </Button>
+      </div>
+      {[1, 2].map((s) => {
+        const list = d.topics.filter((t) => t.semester === s)
+        return (
+          list.length > 0 && (
+            <section key={s} className="mt-10">
+              <h2 className="mb-5 font-display text-[2.25rem] font-bold">Semester {s}</h2>
+              <TopicList
+                first={list[0]?.code}
+                rows={list.map((t) => ({
+                  id: t.code,
+                  title: t.title,
+                  line: `${t.hours} JP`,
+                  content: (
+                    <div className="grid gap-5 text-[1.5rem] leading-snug">
+                      <ul className="grid gap-2">
+                        {t.goals.map((g) => (
+                          <li key={g}>{g}</li>
+                        ))}
+                      </ul>
+                      {t.ifps.length ? (
+                        <div className="flex flex-wrap gap-3">
+                          {t.ifps.map((x) => (
+                            <Link
+                              key={x.id}
+                              to={`/ifp/${x.id}`}
+                              className="inline-flex min-h-16 items-center rounded-xl border-[3px] border-input bg-card px-5 font-display text-[1.5rem] font-bold no-underline"
+                            >
+                              {x.title}
+                            </Link>
+                          ))}
+                        </div>
+                      ) : (
+                        <p className="text-muted-foreground">Belum ada media</p>
+                      )}
+                    </div>
+                  ),
+                }))}
+              />
+            </section>
+          )
+        )
+      })}
+    </div>
   )
 }

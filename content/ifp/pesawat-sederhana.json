@@ -4,12 +4,8 @@
   "title": "Pesawat sederhana",
   "summary": "Geser titik tumpu dan rasakan bedanya mengangkat beban.",
   "subject": "ipa",
-  "grades": [
-    8
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K8-03"
-  ],
+  "grades": [8],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K8-03"],
   "lab": "lever",
   "terms": [
     {
@@ -44,33 +40,17 @@
   "groups": [
     {
       "name": "Tuas",
-      "items": [
-        "gunting",
-        "jungkat-jungkit",
-        "pembuka botol",
-        "pinset"
-      ]
+      "items": ["gunting", "jungkat-jungkit", "pembuka botol", "pinset"]
     },
     {
       "name": "Bidang miring",
-      "items": [
-        "tangga",
-        "sekrup",
-        "jalan berkelok",
-        "pisau"
-      ]
+      "items": ["tangga", "sekrup", "jalan berkelok", "pisau"]
     },
     {
       "name": "Katrol",
-      "items": [
-        "timba sumur",
-        "tiang bendera",
-        "derek"
-      ]
+      "items": ["timba sumur", "tiang bendera", "derek"]
     }
   ],
-  "models": [
-    "machines"
-  ],
+  "models": ["machines"],
   "status": "draft"
 }

@@ -4,17 +4,8 @@
   "title": "Buah dan sayur",
   "summary": "Tebak nama dari ciri-cirinya, lalu pilah buah dan sayur.",
   "subject": "bahasa-indonesia",
-  "grades": [
-    0,
-    1,
-    2,
-    3
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIN-K2-02",
-    "SIGRAK-SD-2026-R1-PJOK-K2-04",
-    "SIGRAK-MI-2026-R1-BAR-K2-02"
-  ],
+  "grades": [0, 1, 2, 3],
+  "topics": ["SIGRAK-SD-2026-R1-BIN-K2-02", "SIGRAK-SD-2026-R1-PJOK-K2-04", "SIGRAK-MI-2026-R1-BAR-K2-02"],
   "terms": [
     {
       "term": "pisang",
@@ -60,23 +51,11 @@
   "groups": [
     {
       "name": "Buah",
-      "items": [
-        "pisang",
-        "mangga",
-        "salak",
-        "pepaya",
-        "jambu"
-      ]
+      "items": ["pisang", "mangga", "salak", "pepaya", "jambu"]
     },
     {
       "name": "Sayur",
-      "items": [
-        "bayam",
-        "kangkung",
-        "wortel",
-        "kol",
-        "buncis"
-      ]
+      "items": ["bayam", "kangkung", "wortel", "kol", "buncis"]
     }
   ],
   "status": "draft"

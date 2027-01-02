@@ -1,0 +1,11 @@
+{
+  "id": "game-boxes",
+  "kind": "image",
+  "slot": "game",
+  "priority": 1,
+  "size": [1600, 1200],
+  "scene": "Four lidded boxes woven from pandan leaves, two by two, each with another colour of ribbon. The box at the lower left is open: its lid flies up and a big sunflower star made of paper comes out.",
+  "show": ["Exactly four boxes, one open", "Woven texture on the boxes"],
+  "avoid": ["Treasure chests with coins", "Question marks"],
+  "alt": "Empat kotak anyaman, satu terbuka dan berisi bintang"
+}

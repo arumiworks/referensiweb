@@ -4,12 +4,8 @@
   "title": "Lingkaran",
   "summary": "Hitung keliling dan luas lingkaran, kenali unsur-unsurnya.",
   "subject": "matematika",
-  "grades": [
-    8
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K8-07"
-  ],
+  "grades": [8],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K8-07"],
   "generator": "circle",
   "terms": [
     {

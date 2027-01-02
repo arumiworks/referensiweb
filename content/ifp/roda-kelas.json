@@ -4,77 +4,33 @@
   "title": "Roda kelas",
   "summary": "Pilih nama kelompok atau tantangan pembuka secara acak.",
   "subject": "umum",
-  "grades": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-  ],
+  "grades": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
   "topics": [],
   "tool": "wheel",
   "questions": [
     {
       "q": "Sebutkan tiga benda berwarna biru di kelas, lalu",
-      "options": [
-        "tepuk tangan bersama",
-        "diam",
-        "keluar",
-        "tidur"
-      ]
+      "options": ["tepuk tangan bersama", "diam", "keluar", "tidur"]
     },
     {
       "q": "Ice breaking berguna untuk",
-      "options": [
-        "menyegarkan suasana belajar",
-        "mengganti pelajaran",
-        "menilai murid",
-        "memulangkan kelas"
-      ]
+      "options": ["menyegarkan suasana belajar", "mengganti pelajaran", "menilai murid", "memulangkan kelas"]
     },
     {
       "q": "Lama pemanasan suasana yang wajar",
-      "options": [
-        "3 sampai 5 menit",
-        "1 jam",
-        "2 jam",
-        "seharian"
-      ]
+      "options": ["3 sampai 5 menit", "1 jam", "2 jam", "seharian"]
     },
     {
       "q": "Tantangan kelompok sebaiknya",
-      "options": [
-        "bisa diikuti semua murid",
-        "mempermalukan satu murid",
-        "berbahaya",
-        "sangat lama"
-      ]
+      "options": ["bisa diikuti semua murid", "mempermalukan satu murid", "berbahaya", "sangat lama"]
     },
     {
       "q": "Jika ada murid yang tidak nyaman ikut, guru",
-      "options": [
-        "memberi pilihan peran lain",
-        "memaksanya",
-        "menertawakannya",
-        "menghukumnya"
-      ]
+      "options": ["memberi pilihan peran lain", "memaksanya", "menertawakannya", "menghukumnya"]
     },
     {
       "q": "Setelah permainan pembuka, kegiatan berikutnya",
-      "options": [
-        "mengaitkannya dengan pelajaran",
-        "mengulang terus",
-        "pulang",
-        "membagi hadiah uang"
-      ]
+      "options": ["mengaitkannya dengan pelajaran", "mengulang terus", "pulang", "membagi hadiah uang"]
     }
   ],
   "status": "draft"

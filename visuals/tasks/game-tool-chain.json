@@ -1,0 +1,11 @@
+{
+  "id": "game-tool-chain",
+  "kind": "image",
+  "slot": "game",
+  "priority": 2,
+  "size": [1600, 1200],
+  "scene": "A chain of five big paper rings that hang in each other, in turn violet and orange. The last ring is open and just about to hook into the next one, which a mitten hand holds.",
+  "show": ["Exactly five rings, colours in turn", "The last ring is open"],
+  "avoid": ["Metal chains", "Numbers"],
+  "alt": "Rantai cincin kertas ungu dan oranye yang sedang disambung"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "game-tool-slide",
+  "kind": "image",
+  "slot": "game",
+  "priority": 2,
+  "size": [1600, 1200],
+  "scene": "A square tray of three by three places with eight tiles that together show one big sunflower. One tile is out of place beside the empty corner and slides toward it.",
+  "show": ["Eight tiles and one empty place", "The flower can be recognised"],
+  "avoid": ["Numbers", "Puzzle tabs"],
+  "alt": "Puzzle geser bergambar bunga matahari"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "game-lab-density",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [1600, 1200],
+  "scene": "A water tank seen from the side with three things: a wooden ball floats half out of the water, an egg hangs in the middle, a stone lies on the floor.",
+  "show": ["One floats, one hangs in the middle, one lies on the floor"],
+  "avoid": ["Boats", "Fish"],
+  "alt": "Bola kayu, telur, dan batu di dalam air"
+}

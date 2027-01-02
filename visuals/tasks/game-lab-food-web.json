@@ -1,0 +1,11 @@
+{
+  "id": "game-lab-food-web",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [1600, 1200],
+  "scene": "A rice plant, a grasshopper, a frog and a snake in one curved row, tied together by one wide paper ribbon that ends at an eagle above.",
+  "show": ["Five living things in this order"],
+  "avoid": ["An animal being eaten"],
+  "alt": "Padi, belalang, katak, ular, dan elang dalam satu rantai"
+}

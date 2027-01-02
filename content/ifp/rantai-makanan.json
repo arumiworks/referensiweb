@@ -4,14 +4,8 @@
   "title": "Rantai makanan dan ekosistem",
   "summary": "Ubah jumlah satu makhluk dan amati pengaruhnya pada yang lain.",
   "subject": "ipas",
-  "grades": [
-    5,
-    7
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K5-03",
-    "SIGRAK-SMP-2026-R1-IPA-K7-07"
-  ],
+  "grades": [5, 7],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K5-03", "SIGRAK-SMP-2026-R1-IPA-K7-07"],
   "lab": "food-web",
   "terms": [
     {
@@ -50,52 +44,25 @@
   "groups": [
     {
       "name": "Herbivor",
-      "items": [
-        "sapi",
-        "kambing",
-        "belalang",
-        "kelinci"
-      ]
+      "items": ["sapi", "kambing", "belalang", "kelinci"]
     },
     {
       "name": "Karnivor",
-      "items": [
-        "elang",
-        "ular",
-        "harimau",
-        "buaya"
-      ]
+      "items": ["elang", "ular", "harimau", "buaya"]
     },
     {
       "name": "Omnivor",
-      "items": [
-        "ayam",
-        "tikus",
-        "manusia",
-        "beruang madu"
-      ]
+      "items": ["ayam", "tikus", "manusia", "beruang madu"]
     }
   ],
   "sequences": [
     {
       "title": "Rantai makanan di sawah",
-      "steps": [
-        "padi",
-        "belalang",
-        "katak",
-        "ular",
-        "elang"
-      ]
+      "steps": ["padi", "belalang", "katak", "ular", "elang"]
     },
     {
       "title": "Rantai makanan di laut",
-      "steps": [
-        "fitoplankton",
-        "zooplankton",
-        "ikan kecil",
-        "ikan besar",
-        "hiu"
-      ]
+      "steps": ["fitoplankton", "zooplankton", "ikan kecil", "ikan besar", "hiu"]
     }
   ],
   "status": "draft"

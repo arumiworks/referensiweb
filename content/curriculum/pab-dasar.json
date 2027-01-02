@@ -1,999 +1,807 @@
 {
- "code": "PAB",
- "name": "Pendidikan Agama Buddha dan Budi Pekerti",
- "kind": "wajib",
- "levels": [
-  "sd"
- ],
- "topics": [
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K1-01",
-   "subject": "PAB",
-   "grade": 1,
-   "semester": 1,
-   "title": "Aku, Keluargaku, dan Temanku",
-   "hours": 12,
-   "goals": [
-    "Murid mampu mengenalkan identitas diri dan keluarganya.",
-    "Murid mampu menyebutkan perbedaan identitas dan budaya teman-temannya.",
-    "Murid mampu menunjukkan sikap menghargai teman yang berbeda."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K1-02",
-   "subject": "PAB",
-   "grade": 1,
-   "semester": 1,
-   "title": "Agamaku Agama Buddha",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan identitas dirinya sebagai umat Buddha.",
-    "Murid mampu menyebutkan agama dan kepercayaan lain di sekitarnya.",
-    "Murid mampu menunjukkan sikap menghormati teman yang berbeda agama."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K1-03",
-   "subject": "PAB",
-   "grade": 1,
-   "semester": 1,
-   "title": "Aturan dan Sopan Santun di Rumah",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan aturan di rumah.",
-    "Murid mampu mempraktikkan sopan santun kepada anggota keluarga.",
-    "Murid mampu menjelaskan manfaat aturan bagi keluarga."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K1-04",
-   "subject": "PAB",
-   "grade": 1,
-   "semester": 1,
-   "title": "Kisah Jataka: Kelinci yang Rela Berkorban",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menceritakan kembali kisah Jataka tentang kelinci.",
-    "Murid mampu menyebutkan nilai kebaikan dari kisah tersebut."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K1-05",
-   "subject": "PAB",
-   "grade": 1,
-   "semester": 1,
-   "title": "Cinta Kasih (Metta)",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan arti cinta kasih.",
-    "Murid mampu menunjukkan cinta kasih kepada sesama dan makhluk lain."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K1-06",
-   "subject": "PAB",
-   "grade": 1,
-   "semester": 2,
-   "title": "Menghargai Teman yang Berbeda",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan keragaman identitas dan budaya di sekolah.",
-    "Murid mampu menceritakan pengalaman bermain dengan teman yang berbeda.",
-    "Murid mampu menunjukkan sikap inklusif kepada teman."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K1-07",
-   "subject": "PAB",
-   "grade": 1,
-   "semester": 2,
-   "title": "Simbol-simbol Agama Buddha",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan simbol-simbol agama Buddha.",
-    "Murid mampu menjelaskan makna sederhana simbol agama Buddha.",
-    "Murid mampu menunjukkan sikap menghormati simbol keagamaan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K1-08",
-   "subject": "PAB",
-   "grade": 1,
-   "semester": 2,
-   "title": "Aturan dan Sopan Santun di Sekolah",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan aturan di sekolah.",
-    "Murid mampu mempraktikkan sopan santun kepada guru dan teman.",
-    "Murid mampu menjelaskan pentingnya aturan di sekolah."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K1-09",
-   "subject": "PAB",
-   "grade": 1,
-   "semester": 2,
-   "title": "Pangeran Siddhattha Menyayangi Makhluk Hidup",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menceritakan kisah Pangeran Siddhattha menolong angsa.",
-    "Murid mampu menyebutkan sifat welas asih Pangeran Siddhattha."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K1-10",
-   "subject": "PAB",
-   "grade": 1,
-   "semester": 2,
-   "title": "Belas Kasih (Karuna)",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan arti belas kasih.",
-    "Murid mampu memberi contoh perbuatan belas kasih."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K2-01",
-   "subject": "PAB",
-   "grade": 2,
-   "semester": 1,
-   "title": "Teladan Para Bodhisattva",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti bodhisattva secara sederhana.",
-    "Murid mampu menceritakan kisah teladan bodhisattva.",
-    "Murid mampu menyebutkan sifat baik bodhisattva yang dapat diteladani."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K2-02",
-   "subject": "PAB",
-   "grade": 2,
-   "semester": 1,
-   "title": "Simbol Agama dan Kepercayaan di Sekitarku",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan simbol agama dan kepercayaan lain di lingkungannya.",
-    "Murid mampu membandingkan simbol agama Buddha dengan simbol agama lain secara hormat.",
-    "Murid mampu menunjukkan sikap menghargai keragaman simbol keagamaan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K2-03",
-   "subject": "PAB",
-   "grade": 2,
-   "semester": 1,
-   "title": "Hukum Karma Sederhana",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan hukum karma secara sederhana.",
-    "Murid mampu menyebutkan contoh akibat perbuatan baik dan buruk.",
-    "Murid mampu memilih perbuatan baik dalam kehidupan sehari-hari."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K2-04",
-   "subject": "PAB",
-   "grade": 2,
-   "semester": 1,
-   "title": "Murid-murid Buddha yang Patut Diteladani",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan murid-murid Buddha.",
-    "Murid mampu menceritakan teladan murid Buddha."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K2-05",
-   "subject": "PAB",
-   "grade": 2,
-   "semester": 1,
-   "title": "Turut Berbahagia (Mudita)",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan arti turut berbahagia.",
-    "Murid mampu menunjukkan sikap turut berbahagia atas keberhasilan teman."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K2-06",
-   "subject": "PAB",
-   "grade": 2,
-   "semester": 2,
-   "title": "Menyayangi Diri Sendiri",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan cara menyayangi diri sendiri.",
-    "Murid mampu menyebutkan cara menjaga kesehatan fisik dan batin.",
-    "Murid mampu membiasakan pola hidup sehat."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K2-07",
-   "subject": "PAB",
-   "grade": 2,
-   "semester": 2,
-   "title": "Kisah Jataka: Berkomunikasi dengan Bijaksana",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah Jataka tentang cara berbicara.",
-    "Murid mampu menyebutkan cara berkomunikasi yang hormat dan bijaksana.",
-    "Murid mampu menerapkan komunikasi yang baik di lingkungannya."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K2-08",
-   "subject": "PAB",
-   "grade": 2,
-   "semester": 2,
-   "title": "Musyawarah Sederhana di Sekolah",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti musyawarah untuk mufakat.",
-    "Murid mampu mengikuti musyawarah sederhana di kelas.",
-    "Murid mampu menerima hasil musyawarah."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K2-09",
-   "subject": "PAB",
-   "grade": 2,
-   "semester": 2,
-   "title": "Menghargai Keragaman di Rumah dan Sekolah",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan bahwa keragaman agama adalah bagian dari kehidupan.",
-    "Murid mampu menunjukkan sikap menghormati ibadah teman yang berbeda agama."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K2-10",
-   "subject": "PAB",
-   "grade": 2,
-   "semester": 2,
-   "title": "Keseimbangan Batin (Upekkha) dan Pancasila",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan keseimbangan batin secara sederhana.",
-    "Murid mampu mengaitkan empat sifat luhur dengan nilai Pancasila dasar negara."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K3-01",
-   "subject": "PAB",
-   "grade": 3,
-   "semester": 1,
-   "title": "Identitas Buddha Sakyamuni",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kelahiran dan keluarga Pangeran Siddhattha.",
-    "Murid mampu menjelaskan identitas Buddha Sakyamuni.",
-    "Murid mampu menjelaskan Buddha Sakyamuni sebagai dasar keyakinan umat Buddha."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K3-02",
-   "subject": "PAB",
-   "grade": 3,
-   "semester": 1,
-   "title": "Doa Buddhis dalam Kegiatan Sehari-hari",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan doa Buddhis sehari-hari.",
-    "Murid mampu mengelompokkan doa sesuai kegiatannya.",
-    "Murid mampu mempraktikkan doa Buddhis dalam kegiatan sehari-hari."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K3-03",
-   "subject": "PAB",
-   "grade": 3,
-   "semester": 1,
-   "title": "Pancasila Buddhis",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan lima sila dalam Pancasila Buddhis.",
-    "Murid mampu menjelaskan makna setiap sila.",
-    "Murid mampu memberi contoh pelaksanaan Pancasila Buddhis."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K3-04",
-   "subject": "PAB",
-   "grade": 3,
-   "semester": 1,
-   "title": "Budaya dan Bahasa dalam Agama Buddha",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan bahasa yang digunakan dalam agama Buddha.",
-    "Murid mampu membandingkan budaya dalam agama Buddha secara hormat."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K3-05",
-   "subject": "PAB",
-   "grade": 3,
-   "semester": 1,
-   "title": "Hukum Sebab Akibat yang Saling Bergantungan",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan hukum sebab akibat secara sederhana.",
-    "Murid mampu memberi contoh hubungan sebab akibat dalam kehidupan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K3-06",
-   "subject": "PAB",
-   "grade": 3,
-   "semester": 2,
-   "title": "Keteladanan Buddha Sakyamuni Menghargai Sesama",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah Buddha menghargai sesama manusia.",
-    "Murid mampu menyebutkan sikap Buddha terhadap semua orang.",
-    "Murid mampu menerapkan teladan Buddha dalam pergaulan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K3-07",
-   "subject": "PAB",
-   "grade": 3,
-   "semester": 2,
-   "title": "Ketuhanan Yang Maha Esa dan Triratna",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan keyakinan kepada Ketuhanan Yang Maha Esa dalam agama Buddha.",
-    "Murid mampu menyebutkan Triratna.",
-    "Murid mampu mengaitkan doa Buddhis dengan keyakinan kepada Triratna."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K3-08",
-   "subject": "PAB",
-   "grade": 3,
-   "semester": 2,
-   "title": "Aturan dan Sopan Santun yang Konsisten",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan pentingnya melaksanakan aturan secara konsisten.",
-    "Murid mampu menerapkan sopan santun di rumah, sekolah, dan rumah ibadah.",
-    "Murid mampu mengaitkan sopan santun dengan Pancasila Buddhis."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K3-09",
-   "subject": "PAB",
-   "grade": 3,
-   "semester": 2,
-   "title": "Menghargai Perbedaan Identitas dan Budaya",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan perbedaan identitas dan budaya di lingkungan tempat tinggalnya.",
-    "Murid mampu menunjukkan keterbukaan terhadap perbedaan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K3-10",
-   "subject": "PAB",
-   "grade": 3,
-   "semester": 2,
-   "title": "Tolong-menolong Antarsesama",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan pentingnya tolong-menolong.",
-    "Murid mampu menunjukkan sikap tolong-menolong."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K4-01",
-   "subject": "PAB",
-   "grade": 4,
-   "semester": 1,
-   "title": "Aliran dan Tradisi dalam Agama Buddha",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyebutkan aliran atau tradisi dalam agama Buddha.",
-    "Murid mampu membandingkan keunikan setiap tradisi.",
-    "Murid mampu menyebutkan persamaan nilai dalam semua tradisi."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K4-02",
-   "subject": "PAB",
-   "grade": 4,
-   "semester": 1,
-   "title": "Menyelesaikan Masalah Pergaulan seperti Buddha",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan cara Buddha menyelesaikan masalah pergaulan.",
-    "Murid mampu menganalisis masalah pergaulan di lingkungannya.",
-    "Murid mampu merancang cara menyelesaikan masalah pergaulan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K4-03",
-   "subject": "PAB",
-   "grade": 4,
-   "semester": 1,
-   "title": "Kesempurnaan (Pāramī)",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti pāramī.",
-    "Murid mampu menyebutkan contoh pāramī.",
-    "Murid mampu menerapkan pāramī dalam kehidupan sehari-hari."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K4-04",
-   "subject": "PAB",
-   "grade": 4,
-   "semester": 1,
-   "title": "Satu Kesatuan dalam Keragaman Tradisi",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan bahwa semua tradisi berlindung kepada Triratna.",
-    "Murid mampu menunjukkan sikap menghargai tradisi yang berbeda."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K4-05",
-   "subject": "PAB",
-   "grade": 4,
-   "semester": 1,
-   "title": "Menjaga Kebersihan dan Kelestarian Lingkungan",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan pentingnya kebersihan dan kelestarian lingkungan.",
-    "Murid mampu melakukan kegiatan menjaga lingkungan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K4-06",
-   "subject": "PAB",
-   "grade": 4,
-   "semester": 2,
-   "title": "Bersatu dalam Perbedaan",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan sikap bersatu dalam perbedaan.",
-    "Murid mampu merancang kegiatan bersama dalam komunitas yang beragam.",
-    "Murid mampu menunjukkan sikap bersatu dalam perbedaan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K4-07",
-   "subject": "PAB",
-   "grade": 4,
-   "semester": 2,
-   "title": "Buddha Mendamaikan Perselisihan",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan kisah Buddha mendamaikan perselisihan.",
-    "Murid mampu mengevaluasi cara Buddha mendamaikan perselisihan.",
-    "Murid mampu menerapkan cara damai dalam menyelesaikan masalah."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K4-08",
-   "subject": "PAB",
-   "grade": 4,
-   "semester": 2,
-   "title": "Musyawarah Mufakat di Rumah, Sekolah, dan Rumah Ibadah",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan langkah musyawarah mufakat.",
-    "Murid mampu menyelesaikan masalah sosial secara musyawarah.",
-    "Murid mampu menghargai keputusan bersama."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K4-09",
-   "subject": "PAB",
-   "grade": 4,
-   "semester": 2,
-   "title": "Hidup Moderat dan Ramah Anak",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan arti hidup moderat.",
-    "Murid mampu menunjukkan sikap ramah dan tidak memaksakan kehendak."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K4-10",
-   "subject": "PAB",
-   "grade": 4,
-   "semester": 2,
-   "title": "Rumah Ibadah dan Lingkungan Terdekatku",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan kegiatan di vihara.",
-    "Murid mampu menunjukkan peran dalam menjaga kerukunan di lingkungan vihara."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-B-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K5-01",
-   "subject": "PAB",
-   "grade": 5,
-   "semester": 1,
-   "title": "Perjuangan Pertapa Siddhattha",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan perjuangan Pertapa Siddhattha mencapai pencerahan.",
-    "Murid mampu menganalisis hambatan yang dihadapi Pertapa Siddhattha.",
-    "Murid mampu menjelaskan strategi Pertapa Siddhattha menghadapi hambatan."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K5-02",
-   "subject": "PAB",
-   "grade": 5,
-   "semester": 1,
-   "title": "Upacara Puja dalam Berbagai Tradisi",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti puja.",
-    "Murid mampu menyebutkan perlengkapan puja.",
-    "Murid mampu membandingkan upacara puja dari berbagai tradisi."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K5-03",
-   "subject": "PAB",
-   "grade": 5,
-   "semester": 1,
-   "title": "Nilai-nilai Buddhadharma",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan nilai-nilai Buddhadharma.",
-    "Murid mampu menganalisis nilai Buddhadharma dalam kehidupan.",
-    "Murid mampu menerapkan nilai Buddhadharma."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K5-04",
-   "subject": "PAB",
-   "grade": 5,
-   "semester": 1,
-   "title": "Mengatasi Tantangan Pribadi",
-   "hours": 9,
-   "goals": [
-    "Murid mampu mengidentifikasi tantangan pribadinya.",
-    "Murid mampu menerapkan teladan Buddha untuk mengatasi tantangan pribadi."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K5-05",
-   "subject": "PAB",
-   "grade": 5,
-   "semester": 1,
-   "title": "Pancasila Buddhis dan Pancasila Dasar Negara",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan hubungan Pancasila Buddhis dan Pancasila dasar negara.",
-    "Murid mampu memberi contoh penerapan keduanya."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K5-06",
-   "subject": "PAB",
-   "grade": 5,
-   "semester": 2,
-   "title": "Meditasi Ketenangan",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti meditasi ketenangan.",
-    "Murid mampu menyebutkan manfaat meditasi.",
-    "Murid mampu mempraktikkan meditasi ketenangan sederhana."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K5-07",
-   "subject": "PAB",
-   "grade": 5,
-   "semester": 2,
-   "title": "Buddha Menyelesaikan Masalah Individu dan Sosial",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan cara Buddha menyelesaikan masalah individu dan sosial.",
-    "Murid mampu mengevaluasi efektivitas cara Buddha.",
-    "Murid mampu menyusun solusi masalah masa kini berdasarkan kebijaksanaan Buddha."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K5-08",
-   "subject": "PAB",
-   "grade": 5,
-   "semester": 2,
-   "title": "Hak dan Kewajiban",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan hak dan kewajiban di rumah, sekolah, dan rumah ibadah.",
-    "Murid mampu menganalisis permasalahan terkait hak dan kewajiban.",
-    "Murid mampu menerapkan hak dan kewajiban secara seimbang."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K5-09",
-   "subject": "PAB",
-   "grade": 5,
-   "semester": 2,
-   "title": "Hari Raya Agama Buddha",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menyebutkan hari raya agama Buddha.",
-    "Murid mampu menjelaskan makna hari raya agama Buddha."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K5-10",
-   "subject": "PAB",
-   "grade": 5,
-   "semester": 2,
-   "title": "Hukum Sebab Akibat dalam Kehidupan",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menganalisis contoh hukum sebab akibat dalam kehidupan.",
-    "Murid mampu mengambil keputusan dengan mempertimbangkan akibatnya."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K6-01",
-   "subject": "PAB",
-   "grade": 6,
-   "semester": 1,
-   "title": "Musyawarah Mufakat dalam Kehidupan Buddha",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menceritakan musyawarah dalam kehidupan Buddha dan Sangha.",
-    "Murid mampu menjelaskan konsep dasar musyawarah mufakat.",
-    "Murid mampu mengaitkan musyawarah dalam kehidupan Buddha dengan kehidupan masa kini."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K6-02",
-   "subject": "PAB",
-   "grade": 6,
-   "semester": 1,
-   "title": "Dialog Moderasi Beragama",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan arti moderasi beragama.",
-    "Murid mampu menyebutkan contoh dialog antarumat beragama.",
-    "Murid mampu berperan serta dalam dialog sederhana."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K6-03",
-   "subject": "PAB",
-   "grade": 6,
-   "semester": 1,
-   "title": "Permasalahan dan Solusinya",
-   "hours": 12,
-   "goals": [
-    "Murid mampu mengidentifikasi permasalahan di rumah, sekolah, dan rumah ibadah.",
-    "Murid mampu menganalisis penyebab permasalahan.",
-    "Murid mampu menyusun solusi berdasarkan nilai Buddhadharma."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K6-04",
-   "subject": "PAB",
-   "grade": 6,
-   "semester": 1,
-   "title": "Pengambilan Keputusan Demokratis",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan pengambilan keputusan yang demokratis.",
-    "Murid mampu mempraktikkan pengambilan keputusan demokratis."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K6-05",
-   "subject": "PAB",
-   "grade": 6,
-   "semester": 1,
-   "title": "Bersatu dalam Keragaman Tradisi",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan keragaman tradisi agama Buddha di Indonesia.",
-    "Murid mampu menunjukkan sikap bersatu dalam perbedaan tradisi."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K6-06",
-   "subject": "PAB",
-   "grade": 6,
-   "semester": 2,
-   "title": "Kebijaksanaan Buddha untuk Masa Kini",
-   "hours": 9,
-   "goals": [
-    "Murid mampu mengaitkan kebijaksanaan Buddha dengan masalah masa kini.",
-    "Murid mampu mengkreasi solusi sederhana berdasarkan kebijaksanaan Buddha."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K6-07",
-   "subject": "PAB",
-   "grade": 6,
-   "semester": 2,
-   "title": "Meditasi dalam Kehidupan Sehari-hari",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan manfaat meditasi dalam kehidupan sehari-hari.",
-    "Murid mampu membiasakan meditasi singkat."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K6-08",
-   "subject": "PAB",
-   "grade": 6,
-   "semester": 2,
-   "title": "Hidup Moderat dan Pembelajaran Ramah Anak",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan ciri kehidupan yang moderat.",
-    "Murid mampu menunjukkan sikap ramah anak di lingkungannya."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K6-09",
-   "subject": "PAB",
-   "grade": 6,
-   "semester": 2,
-   "title": "Keyakinan dalam Tindakan",
-   "hours": 9,
-   "goals": [
-    "Murid mampu menjelaskan keyakinan terhadap agama Buddha yang diwujudkan dalam tindakan.",
-    "Murid mampu menyusun komitmen perilaku sebagai umat Buddha."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-PAB-K6-10",
-   "subject": "PAB",
-   "grade": 6,
-   "semester": 2,
-   "title": "Puja Bersama",
-   "hours": 6,
-   "goals": [
-    "Murid mampu mempraktikkan puja bersama dengan tertib.",
-    "Murid mampu menghargai tata cara puja dari tradisi lain."
-   ],
-   "outcomes": [
-    "CP-PABP-BKPDM-020-2026-PAB-C-02"
-   ]
-  }
- ],
- "outcomes": [
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAB-A-01",
-   "phase": "A",
-   "element": "Sejarah",
-   "text": "Memadukan pemahaman identitas diri dan keluarga dengan apresiasi terhadap keragaman identitas dan budaya teman-teman di lingkungan rumah, sekolah, dan rumah ibadah untuk meninjau dan menulis ulang paradigma pluralisme yang inklusif dan harmonis dalam perbedaan identitas dan budaya teman-temannya di lingkungan rumah, sekolah, dan rumah ibadah. Merefleksikan sifat-sifat kehidupan para bodhisattva, para Buddha, murid Buddha, dan tokoh buddhis inspiratif untuk menghasilkan pola pikir dan perilaku dalam menyayangi diri sendiri melalui pemeliharaan kesehatan fisik dan batin yang holistik, serta menemukan budaya komunikasi yang hormat dan bijaksana di lingkungannya berdasarkan kebijaksanaan dari kisah jataka yang dapat diterapkan dalam konteks kehidupan kontemporer."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAB-A-02",
-   "phase": "A",
-   "element": "Ritual",
-   "text": "Menyimpulkan identitas agama Buddha dengan keberadaan beragam identitas agama dan kepercayaan lain dalam konteks kelompok sosialnya. Meninjau dan menulis ulang makna simbol-simbol keagamaan Buddha dengan simbol agama dan kepercayaan lain yang ditemui di lingkungan rumah dan sekolahnya, sehingga dapat membangun pemahaman tentang keragaman."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAB-A-03",
-   "phase": "A",
-   "element": "Etika",
-   "text": "Memadukan praktik aturan dan sopan santun dengan prinsip-prinsip pergaulan yang harmonis di lingkungan rumah, sekolah, dan tempat ibadah. Merefleksikan proses musyawarah sederhana untuk mufakat di lingkungan sekolah dengan nilai-nilai empat sifat luhur, hukum karma, dan Pancasila dasar negara, guna merefleksikan perilaku moderat yang mendukung kehidupan bersama."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAB-B-01",
-   "phase": "B",
-   "element": "Sejarah",
-   "text": "Menganalisis identitas Buddha Sakyamuni, sebagai dasar keyakinan terhadap Agama Buddha. Mengevaluasi dengan membandingkan secara hormat budaya dan bahasa dalam agama Buddha serta memiliki keterbukaan untuk menghargai perbedaan identitas dan budaya orang lain di lingkungan tempat tinggalnya. Mengadaptasi keteladanan Buddha Sakyamuni dalam menghargai sesama manusia untuk mengkreasi strategi inovatif dalam menyelesaikan masalah pergaulan di lingkungan terdekatnya, lingkungan sekolah dan rumah ibadah."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAB-B-02",
-   "phase": "B",
-   "element": "Ritual",
-   "text": "Mengklasifikasi doa Buddhis dalam kegiatan sehari-hari menganalisis keterkaitan mendasar dengan keyakinan kepada Ketuhanan Yang Maha Esa dan Triratna. Mengevaluasi identitas masing-masing aliran atau tradisi dalam agama Buddha dengan membandingkan keunikan dan persamaan nilai-nilainya, dan mensintesis pemahaman satu kesatuan untuk mengkreasi model praktis bersatu dalam perbedaan yang dapat diimplementasikan dalam komunitas yang beragam."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAB-B-03",
-   "phase": "B",
-   "element": "Etika",
-   "text": "Merefleksikan nilai-nilai Pancasila Buddhis dengan menganalisis keterkaitan fundamental berlandaskan pada nilai-nilai Hukum Sebab Akibat yang Saling Bergantungan untuk mengintegrasikan prinsip-prinsip tersebut dalam melaksanakan aturan dan sopan santun secara konsisten dan bermakna. Mengevaluasi efektivitas implementasi kesempurnaan (pāramī), sikap tolong menolong antarsesama kemudian mensintesis pendekatan holistik untuk menyelesaikan masalah sosial, kebersihan, dan kelestarian lingkungan secara musyawarah mufakat di rumah, sekolah, dan rumah ibadah yang mengkreasi model kehidupan moderat dan ramah anak di rumah, sekolah, dan rumah ibadah sebagai manifestasi autentik keyakinan terhadap agama Buddha."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAB-C-01",
-   "phase": "C",
-   "element": "Sejarah",
-   "text": "Menganalisis strategi Buddha Sakyamuni dalam menghadapi hambatan untuk meraih kesuksesan dan mengadaptasi pendekatan tersebut untuk mengatasi tantangan personal mereka. Mengevaluasi efektivitas cara Buddha Sakyamuni menyelesaikan masalah kehidupan individu dan sosial, kemudian mengkreasi solusi inovatif berdasarkan kebijaksanaan tersebut untuk konteks modern. Mengintegrasikan konsep dasar musyawarah mufakat dalam kehidupan Buddha Sakyamuni dengan mensintesis prinsip tersebut dalam praktik pengambilan keputusan demokratis di lingkungan keluarga, sekolah, dan masyarakat."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAB-C-02",
-   "phase": "C",
-   "element": "Ritual",
-   "text": "Menganalisis keragaman upacara puja dan meditasi ketenangan dari berbagai aliran atau tradisi agama Buddha. Merefleksikan sikap bersatu dalam perbedaan dengan berperan serta melakukan dialog moderasi beragama."
-  },
-  {
-   "code": "CP-PABP-BKPDM-020-2026-PAB-C-03",
-   "phase": "C",
-   "element": "Etika",
-   "text": "Menganalisis nilai-nilai Buddhadharma, Pancasila Buddhis, dan nilai-nilai Pancasila dasar negara berlandaskan pada nilai-nilai Hukum Sebab Akibat yang Saling Bergantungan. Menerapkan hak dan kewajiban, permasalahan dan solusinya di rumah, sekolah, dan rumah ibadah sebagai dasar keyakinan terhadap agama Buddha, melalui pembelajaran ramah anak serta mencerminkan kehidupan yang moderat."
-  }
- ]
+  "code": "PAB",
+  "name": "Pendidikan Agama Buddha dan Budi Pekerti",
+  "kind": "wajib",
+  "levels": ["sd"],
+  "topics": [
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K1-01",
+      "subject": "PAB",
+      "grade": 1,
+      "semester": 1,
+      "title": "Aku, Keluargaku, dan Temanku",
+      "hours": 12,
+      "goals": [
+        "Murid mampu mengenalkan identitas diri dan keluarganya.",
+        "Murid mampu menyebutkan perbedaan identitas dan budaya teman-temannya.",
+        "Murid mampu menunjukkan sikap menghargai teman yang berbeda."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K1-02",
+      "subject": "PAB",
+      "grade": 1,
+      "semester": 1,
+      "title": "Agamaku Agama Buddha",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan identitas dirinya sebagai umat Buddha.",
+        "Murid mampu menyebutkan agama dan kepercayaan lain di sekitarnya.",
+        "Murid mampu menunjukkan sikap menghormati teman yang berbeda agama."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K1-03",
+      "subject": "PAB",
+      "grade": 1,
+      "semester": 1,
+      "title": "Aturan dan Sopan Santun di Rumah",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan aturan di rumah.",
+        "Murid mampu mempraktikkan sopan santun kepada anggota keluarga.",
+        "Murid mampu menjelaskan manfaat aturan bagi keluarga."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K1-04",
+      "subject": "PAB",
+      "grade": 1,
+      "semester": 1,
+      "title": "Kisah Jataka: Kelinci yang Rela Berkorban",
+      "hours": 9,
+      "goals": ["Murid mampu menceritakan kembali kisah Jataka tentang kelinci.", "Murid mampu menyebutkan nilai kebaikan dari kisah tersebut."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K1-05",
+      "subject": "PAB",
+      "grade": 1,
+      "semester": 1,
+      "title": "Cinta Kasih (Metta)",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan arti cinta kasih.", "Murid mampu menunjukkan cinta kasih kepada sesama dan makhluk lain."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K1-06",
+      "subject": "PAB",
+      "grade": 1,
+      "semester": 2,
+      "title": "Menghargai Teman yang Berbeda",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan keragaman identitas dan budaya di sekolah.",
+        "Murid mampu menceritakan pengalaman bermain dengan teman yang berbeda.",
+        "Murid mampu menunjukkan sikap inklusif kepada teman."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K1-07",
+      "subject": "PAB",
+      "grade": 1,
+      "semester": 2,
+      "title": "Simbol-simbol Agama Buddha",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan simbol-simbol agama Buddha.",
+        "Murid mampu menjelaskan makna sederhana simbol agama Buddha.",
+        "Murid mampu menunjukkan sikap menghormati simbol keagamaan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K1-08",
+      "subject": "PAB",
+      "grade": 1,
+      "semester": 2,
+      "title": "Aturan dan Sopan Santun di Sekolah",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan aturan di sekolah.",
+        "Murid mampu mempraktikkan sopan santun kepada guru dan teman.",
+        "Murid mampu menjelaskan pentingnya aturan di sekolah."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K1-09",
+      "subject": "PAB",
+      "grade": 1,
+      "semester": 2,
+      "title": "Pangeran Siddhattha Menyayangi Makhluk Hidup",
+      "hours": 9,
+      "goals": ["Murid mampu menceritakan kisah Pangeran Siddhattha menolong angsa.", "Murid mampu menyebutkan sifat welas asih Pangeran Siddhattha."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K1-10",
+      "subject": "PAB",
+      "grade": 1,
+      "semester": 2,
+      "title": "Belas Kasih (Karuna)",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan arti belas kasih.", "Murid mampu memberi contoh perbuatan belas kasih."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K2-01",
+      "subject": "PAB",
+      "grade": 2,
+      "semester": 1,
+      "title": "Teladan Para Bodhisattva",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti bodhisattva secara sederhana.",
+        "Murid mampu menceritakan kisah teladan bodhisattva.",
+        "Murid mampu menyebutkan sifat baik bodhisattva yang dapat diteladani."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K2-02",
+      "subject": "PAB",
+      "grade": 2,
+      "semester": 1,
+      "title": "Simbol Agama dan Kepercayaan di Sekitarku",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan simbol agama dan kepercayaan lain di lingkungannya.",
+        "Murid mampu membandingkan simbol agama Buddha dengan simbol agama lain secara hormat.",
+        "Murid mampu menunjukkan sikap menghargai keragaman simbol keagamaan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K2-03",
+      "subject": "PAB",
+      "grade": 2,
+      "semester": 1,
+      "title": "Hukum Karma Sederhana",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan hukum karma secara sederhana.",
+        "Murid mampu menyebutkan contoh akibat perbuatan baik dan buruk.",
+        "Murid mampu memilih perbuatan baik dalam kehidupan sehari-hari."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K2-04",
+      "subject": "PAB",
+      "grade": 2,
+      "semester": 1,
+      "title": "Murid-murid Buddha yang Patut Diteladani",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan murid-murid Buddha.", "Murid mampu menceritakan teladan murid Buddha."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K2-05",
+      "subject": "PAB",
+      "grade": 2,
+      "semester": 1,
+      "title": "Turut Berbahagia (Mudita)",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan arti turut berbahagia.", "Murid mampu menunjukkan sikap turut berbahagia atas keberhasilan teman."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K2-06",
+      "subject": "PAB",
+      "grade": 2,
+      "semester": 2,
+      "title": "Menyayangi Diri Sendiri",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan cara menyayangi diri sendiri.",
+        "Murid mampu menyebutkan cara menjaga kesehatan fisik dan batin.",
+        "Murid mampu membiasakan pola hidup sehat."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K2-07",
+      "subject": "PAB",
+      "grade": 2,
+      "semester": 2,
+      "title": "Kisah Jataka: Berkomunikasi dengan Bijaksana",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah Jataka tentang cara berbicara.",
+        "Murid mampu menyebutkan cara berkomunikasi yang hormat dan bijaksana.",
+        "Murid mampu menerapkan komunikasi yang baik di lingkungannya."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K2-08",
+      "subject": "PAB",
+      "grade": 2,
+      "semester": 2,
+      "title": "Musyawarah Sederhana di Sekolah",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti musyawarah untuk mufakat.",
+        "Murid mampu mengikuti musyawarah sederhana di kelas.",
+        "Murid mampu menerima hasil musyawarah."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K2-09",
+      "subject": "PAB",
+      "grade": 2,
+      "semester": 2,
+      "title": "Menghargai Keragaman di Rumah dan Sekolah",
+      "hours": 9,
+      "goals": [
+        "Murid mampu menjelaskan bahwa keragaman agama adalah bagian dari kehidupan.",
+        "Murid mampu menunjukkan sikap menghormati ibadah teman yang berbeda agama."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K2-10",
+      "subject": "PAB",
+      "grade": 2,
+      "semester": 2,
+      "title": "Keseimbangan Batin (Upekkha) dan Pancasila",
+      "hours": 9,
+      "goals": [
+        "Murid mampu menjelaskan keseimbangan batin secara sederhana.",
+        "Murid mampu mengaitkan empat sifat luhur dengan nilai Pancasila dasar negara."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K3-01",
+      "subject": "PAB",
+      "grade": 3,
+      "semester": 1,
+      "title": "Identitas Buddha Sakyamuni",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kelahiran dan keluarga Pangeran Siddhattha.",
+        "Murid mampu menjelaskan identitas Buddha Sakyamuni.",
+        "Murid mampu menjelaskan Buddha Sakyamuni sebagai dasar keyakinan umat Buddha."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K3-02",
+      "subject": "PAB",
+      "grade": 3,
+      "semester": 1,
+      "title": "Doa Buddhis dalam Kegiatan Sehari-hari",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan doa Buddhis sehari-hari.",
+        "Murid mampu mengelompokkan doa sesuai kegiatannya.",
+        "Murid mampu mempraktikkan doa Buddhis dalam kegiatan sehari-hari."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K3-03",
+      "subject": "PAB",
+      "grade": 3,
+      "semester": 1,
+      "title": "Pancasila Buddhis",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan lima sila dalam Pancasila Buddhis.",
+        "Murid mampu menjelaskan makna setiap sila.",
+        "Murid mampu memberi contoh pelaksanaan Pancasila Buddhis."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K3-04",
+      "subject": "PAB",
+      "grade": 3,
+      "semester": 1,
+      "title": "Budaya dan Bahasa dalam Agama Buddha",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan bahasa yang digunakan dalam agama Buddha.", "Murid mampu membandingkan budaya dalam agama Buddha secara hormat."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K3-05",
+      "subject": "PAB",
+      "grade": 3,
+      "semester": 1,
+      "title": "Hukum Sebab Akibat yang Saling Bergantungan",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan hukum sebab akibat secara sederhana.", "Murid mampu memberi contoh hubungan sebab akibat dalam kehidupan."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K3-06",
+      "subject": "PAB",
+      "grade": 3,
+      "semester": 2,
+      "title": "Keteladanan Buddha Sakyamuni Menghargai Sesama",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah Buddha menghargai sesama manusia.",
+        "Murid mampu menyebutkan sikap Buddha terhadap semua orang.",
+        "Murid mampu menerapkan teladan Buddha dalam pergaulan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K3-07",
+      "subject": "PAB",
+      "grade": 3,
+      "semester": 2,
+      "title": "Ketuhanan Yang Maha Esa dan Triratna",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan keyakinan kepada Ketuhanan Yang Maha Esa dalam agama Buddha.",
+        "Murid mampu menyebutkan Triratna.",
+        "Murid mampu mengaitkan doa Buddhis dengan keyakinan kepada Triratna."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K3-08",
+      "subject": "PAB",
+      "grade": 3,
+      "semester": 2,
+      "title": "Aturan dan Sopan Santun yang Konsisten",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan pentingnya melaksanakan aturan secara konsisten.",
+        "Murid mampu menerapkan sopan santun di rumah, sekolah, dan rumah ibadah.",
+        "Murid mampu mengaitkan sopan santun dengan Pancasila Buddhis."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K3-09",
+      "subject": "PAB",
+      "grade": 3,
+      "semester": 2,
+      "title": "Menghargai Perbedaan Identitas dan Budaya",
+      "hours": 9,
+      "goals": [
+        "Murid mampu menyebutkan perbedaan identitas dan budaya di lingkungan tempat tinggalnya.",
+        "Murid mampu menunjukkan keterbukaan terhadap perbedaan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K3-10",
+      "subject": "PAB",
+      "grade": 3,
+      "semester": 2,
+      "title": "Tolong-menolong Antarsesama",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan pentingnya tolong-menolong.", "Murid mampu menunjukkan sikap tolong-menolong."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K4-01",
+      "subject": "PAB",
+      "grade": 4,
+      "semester": 1,
+      "title": "Aliran dan Tradisi dalam Agama Buddha",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyebutkan aliran atau tradisi dalam agama Buddha.",
+        "Murid mampu membandingkan keunikan setiap tradisi.",
+        "Murid mampu menyebutkan persamaan nilai dalam semua tradisi."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K4-02",
+      "subject": "PAB",
+      "grade": 4,
+      "semester": 1,
+      "title": "Menyelesaikan Masalah Pergaulan seperti Buddha",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan cara Buddha menyelesaikan masalah pergaulan.",
+        "Murid mampu menganalisis masalah pergaulan di lingkungannya.",
+        "Murid mampu merancang cara menyelesaikan masalah pergaulan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K4-03",
+      "subject": "PAB",
+      "grade": 4,
+      "semester": 1,
+      "title": "Kesempurnaan (Pāramī)",
+      "hours": 12,
+      "goals": ["Murid mampu menjelaskan arti pāramī.", "Murid mampu menyebutkan contoh pāramī.", "Murid mampu menerapkan pāramī dalam kehidupan sehari-hari."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K4-04",
+      "subject": "PAB",
+      "grade": 4,
+      "semester": 1,
+      "title": "Satu Kesatuan dalam Keragaman Tradisi",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan bahwa semua tradisi berlindung kepada Triratna.", "Murid mampu menunjukkan sikap menghargai tradisi yang berbeda."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K4-05",
+      "subject": "PAB",
+      "grade": 4,
+      "semester": 1,
+      "title": "Menjaga Kebersihan dan Kelestarian Lingkungan",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan pentingnya kebersihan dan kelestarian lingkungan.", "Murid mampu melakukan kegiatan menjaga lingkungan."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K4-06",
+      "subject": "PAB",
+      "grade": 4,
+      "semester": 2,
+      "title": "Bersatu dalam Perbedaan",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan sikap bersatu dalam perbedaan.",
+        "Murid mampu merancang kegiatan bersama dalam komunitas yang beragam.",
+        "Murid mampu menunjukkan sikap bersatu dalam perbedaan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K4-07",
+      "subject": "PAB",
+      "grade": 4,
+      "semester": 2,
+      "title": "Buddha Mendamaikan Perselisihan",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan kisah Buddha mendamaikan perselisihan.",
+        "Murid mampu mengevaluasi cara Buddha mendamaikan perselisihan.",
+        "Murid mampu menerapkan cara damai dalam menyelesaikan masalah."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K4-08",
+      "subject": "PAB",
+      "grade": 4,
+      "semester": 2,
+      "title": "Musyawarah Mufakat di Rumah, Sekolah, dan Rumah Ibadah",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan langkah musyawarah mufakat.",
+        "Murid mampu menyelesaikan masalah sosial secara musyawarah.",
+        "Murid mampu menghargai keputusan bersama."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K4-09",
+      "subject": "PAB",
+      "grade": 4,
+      "semester": 2,
+      "title": "Hidup Moderat dan Ramah Anak",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan arti hidup moderat.", "Murid mampu menunjukkan sikap ramah dan tidak memaksakan kehendak."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K4-10",
+      "subject": "PAB",
+      "grade": 4,
+      "semester": 2,
+      "title": "Rumah Ibadah dan Lingkungan Terdekatku",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan kegiatan di vihara.", "Murid mampu menunjukkan peran dalam menjaga kerukunan di lingkungan vihara."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-B-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K5-01",
+      "subject": "PAB",
+      "grade": 5,
+      "semester": 1,
+      "title": "Perjuangan Pertapa Siddhattha",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan perjuangan Pertapa Siddhattha mencapai pencerahan.",
+        "Murid mampu menganalisis hambatan yang dihadapi Pertapa Siddhattha.",
+        "Murid mampu menjelaskan strategi Pertapa Siddhattha menghadapi hambatan."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K5-02",
+      "subject": "PAB",
+      "grade": 5,
+      "semester": 1,
+      "title": "Upacara Puja dalam Berbagai Tradisi",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti puja.",
+        "Murid mampu menyebutkan perlengkapan puja.",
+        "Murid mampu membandingkan upacara puja dari berbagai tradisi."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K5-03",
+      "subject": "PAB",
+      "grade": 5,
+      "semester": 1,
+      "title": "Nilai-nilai Buddhadharma",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan nilai-nilai Buddhadharma.",
+        "Murid mampu menganalisis nilai Buddhadharma dalam kehidupan.",
+        "Murid mampu menerapkan nilai Buddhadharma."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K5-04",
+      "subject": "PAB",
+      "grade": 5,
+      "semester": 1,
+      "title": "Mengatasi Tantangan Pribadi",
+      "hours": 9,
+      "goals": ["Murid mampu mengidentifikasi tantangan pribadinya.", "Murid mampu menerapkan teladan Buddha untuk mengatasi tantangan pribadi."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K5-05",
+      "subject": "PAB",
+      "grade": 5,
+      "semester": 1,
+      "title": "Pancasila Buddhis dan Pancasila Dasar Negara",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan hubungan Pancasila Buddhis dan Pancasila dasar negara.", "Murid mampu memberi contoh penerapan keduanya."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K5-06",
+      "subject": "PAB",
+      "grade": 5,
+      "semester": 2,
+      "title": "Meditasi Ketenangan",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti meditasi ketenangan.",
+        "Murid mampu menyebutkan manfaat meditasi.",
+        "Murid mampu mempraktikkan meditasi ketenangan sederhana."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K5-07",
+      "subject": "PAB",
+      "grade": 5,
+      "semester": 2,
+      "title": "Buddha Menyelesaikan Masalah Individu dan Sosial",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan cara Buddha menyelesaikan masalah individu dan sosial.",
+        "Murid mampu mengevaluasi efektivitas cara Buddha.",
+        "Murid mampu menyusun solusi masalah masa kini berdasarkan kebijaksanaan Buddha."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K5-08",
+      "subject": "PAB",
+      "grade": 5,
+      "semester": 2,
+      "title": "Hak dan Kewajiban",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan hak dan kewajiban di rumah, sekolah, dan rumah ibadah.",
+        "Murid mampu menganalisis permasalahan terkait hak dan kewajiban.",
+        "Murid mampu menerapkan hak dan kewajiban secara seimbang."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K5-09",
+      "subject": "PAB",
+      "grade": 5,
+      "semester": 2,
+      "title": "Hari Raya Agama Buddha",
+      "hours": 9,
+      "goals": ["Murid mampu menyebutkan hari raya agama Buddha.", "Murid mampu menjelaskan makna hari raya agama Buddha."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K5-10",
+      "subject": "PAB",
+      "grade": 5,
+      "semester": 2,
+      "title": "Hukum Sebab Akibat dalam Kehidupan",
+      "hours": 9,
+      "goals": ["Murid mampu menganalisis contoh hukum sebab akibat dalam kehidupan.", "Murid mampu mengambil keputusan dengan mempertimbangkan akibatnya."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K6-01",
+      "subject": "PAB",
+      "grade": 6,
+      "semester": 1,
+      "title": "Musyawarah Mufakat dalam Kehidupan Buddha",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menceritakan musyawarah dalam kehidupan Buddha dan Sangha.",
+        "Murid mampu menjelaskan konsep dasar musyawarah mufakat.",
+        "Murid mampu mengaitkan musyawarah dalam kehidupan Buddha dengan kehidupan masa kini."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K6-02",
+      "subject": "PAB",
+      "grade": 6,
+      "semester": 1,
+      "title": "Dialog Moderasi Beragama",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan arti moderasi beragama.",
+        "Murid mampu menyebutkan contoh dialog antarumat beragama.",
+        "Murid mampu berperan serta dalam dialog sederhana."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K6-03",
+      "subject": "PAB",
+      "grade": 6,
+      "semester": 1,
+      "title": "Permasalahan dan Solusinya",
+      "hours": 12,
+      "goals": [
+        "Murid mampu mengidentifikasi permasalahan di rumah, sekolah, dan rumah ibadah.",
+        "Murid mampu menganalisis penyebab permasalahan.",
+        "Murid mampu menyusun solusi berdasarkan nilai Buddhadharma."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K6-04",
+      "subject": "PAB",
+      "grade": 6,
+      "semester": 1,
+      "title": "Pengambilan Keputusan Demokratis",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan pengambilan keputusan yang demokratis.", "Murid mampu mempraktikkan pengambilan keputusan demokratis."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K6-05",
+      "subject": "PAB",
+      "grade": 6,
+      "semester": 1,
+      "title": "Bersatu dalam Keragaman Tradisi",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan keragaman tradisi agama Buddha di Indonesia.", "Murid mampu menunjukkan sikap bersatu dalam perbedaan tradisi."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K6-06",
+      "subject": "PAB",
+      "grade": 6,
+      "semester": 2,
+      "title": "Kebijaksanaan Buddha untuk Masa Kini",
+      "hours": 9,
+      "goals": [
+        "Murid mampu mengaitkan kebijaksanaan Buddha dengan masalah masa kini.",
+        "Murid mampu mengkreasi solusi sederhana berdasarkan kebijaksanaan Buddha."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K6-07",
+      "subject": "PAB",
+      "grade": 6,
+      "semester": 2,
+      "title": "Meditasi dalam Kehidupan Sehari-hari",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan manfaat meditasi dalam kehidupan sehari-hari.", "Murid mampu membiasakan meditasi singkat."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K6-08",
+      "subject": "PAB",
+      "grade": 6,
+      "semester": 2,
+      "title": "Hidup Moderat dan Pembelajaran Ramah Anak",
+      "hours": 9,
+      "goals": ["Murid mampu menjelaskan ciri kehidupan yang moderat.", "Murid mampu menunjukkan sikap ramah anak di lingkungannya."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K6-09",
+      "subject": "PAB",
+      "grade": 6,
+      "semester": 2,
+      "title": "Keyakinan dalam Tindakan",
+      "hours": 9,
+      "goals": [
+        "Murid mampu menjelaskan keyakinan terhadap agama Buddha yang diwujudkan dalam tindakan.",
+        "Murid mampu menyusun komitmen perilaku sebagai umat Buddha."
+      ],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-PAB-K6-10",
+      "subject": "PAB",
+      "grade": 6,
+      "semester": 2,
+      "title": "Puja Bersama",
+      "hours": 6,
+      "goals": ["Murid mampu mempraktikkan puja bersama dengan tertib.", "Murid mampu menghargai tata cara puja dari tradisi lain."],
+      "outcomes": ["CP-PABP-BKPDM-020-2026-PAB-C-02"]
+    }
+  ],
+  "outcomes": [
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAB-A-01",
+      "phase": "A",
+      "element": "Sejarah",
+      "text": "Memadukan pemahaman identitas diri dan keluarga dengan apresiasi terhadap keragaman identitas dan budaya teman-teman di lingkungan rumah, sekolah, dan rumah ibadah untuk meninjau dan menulis ulang paradigma pluralisme yang inklusif dan harmonis dalam perbedaan identitas dan budaya teman-temannya di lingkungan rumah, sekolah, dan rumah ibadah. Merefleksikan sifat-sifat kehidupan para bodhisattva, para Buddha, murid Buddha, dan tokoh buddhis inspiratif untuk menghasilkan pola pikir dan perilaku dalam menyayangi diri sendiri melalui pemeliharaan kesehatan fisik dan batin yang holistik, serta menemukan budaya komunikasi yang hormat dan bijaksana di lingkungannya berdasarkan kebijaksanaan dari kisah jataka yang dapat diterapkan dalam konteks kehidupan kontemporer."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAB-A-02",
+      "phase": "A",
+      "element": "Ritual",
+      "text": "Menyimpulkan identitas agama Buddha dengan keberadaan beragam identitas agama dan kepercayaan lain dalam konteks kelompok sosialnya. Meninjau dan menulis ulang makna simbol-simbol keagamaan Buddha dengan simbol agama dan kepercayaan lain yang ditemui di lingkungan rumah dan sekolahnya, sehingga dapat membangun pemahaman tentang keragaman."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAB-A-03",
+      "phase": "A",
+      "element": "Etika",
+      "text": "Memadukan praktik aturan dan sopan santun dengan prinsip-prinsip pergaulan yang harmonis di lingkungan rumah, sekolah, dan tempat ibadah. Merefleksikan proses musyawarah sederhana untuk mufakat di lingkungan sekolah dengan nilai-nilai empat sifat luhur, hukum karma, dan Pancasila dasar negara, guna merefleksikan perilaku moderat yang mendukung kehidupan bersama."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAB-B-01",
+      "phase": "B",
+      "element": "Sejarah",
+      "text": "Menganalisis identitas Buddha Sakyamuni, sebagai dasar keyakinan terhadap Agama Buddha. Mengevaluasi dengan membandingkan secara hormat budaya dan bahasa dalam agama Buddha serta memiliki keterbukaan untuk menghargai perbedaan identitas dan budaya orang lain di lingkungan tempat tinggalnya. Mengadaptasi keteladanan Buddha Sakyamuni dalam menghargai sesama manusia untuk mengkreasi strategi inovatif dalam menyelesaikan masalah pergaulan di lingkungan terdekatnya, lingkungan sekolah dan rumah ibadah."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAB-B-02",
+      "phase": "B",
+      "element": "Ritual",
+      "text": "Mengklasifikasi doa Buddhis dalam kegiatan sehari-hari menganalisis keterkaitan mendasar dengan keyakinan kepada Ketuhanan Yang Maha Esa dan Triratna. Mengevaluasi identitas masing-masing aliran atau tradisi dalam agama Buddha dengan membandingkan keunikan dan persamaan nilai-nilainya, dan mensintesis pemahaman satu kesatuan untuk mengkreasi model praktis bersatu dalam perbedaan yang dapat diimplementasikan dalam komunitas yang beragam."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAB-B-03",
+      "phase": "B",
+      "element": "Etika",
+      "text": "Merefleksikan nilai-nilai Pancasila Buddhis dengan menganalisis keterkaitan fundamental berlandaskan pada nilai-nilai Hukum Sebab Akibat yang Saling Bergantungan untuk mengintegrasikan prinsip-prinsip tersebut dalam melaksanakan aturan dan sopan santun secara konsisten dan bermakna. Mengevaluasi efektivitas implementasi kesempurnaan (pāramī), sikap tolong menolong antarsesama kemudian mensintesis pendekatan holistik untuk menyelesaikan masalah sosial, kebersihan, dan kelestarian lingkungan secara musyawarah mufakat di rumah, sekolah, dan rumah ibadah yang mengkreasi model kehidupan moderat dan ramah anak di rumah, sekolah, dan rumah ibadah sebagai manifestasi autentik keyakinan terhadap agama Buddha."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAB-C-01",
+      "phase": "C",
+      "element": "Sejarah",
+      "text": "Menganalisis strategi Buddha Sakyamuni dalam menghadapi hambatan untuk meraih kesuksesan dan mengadaptasi pendekatan tersebut untuk mengatasi tantangan personal mereka. Mengevaluasi efektivitas cara Buddha Sakyamuni menyelesaikan masalah kehidupan individu dan sosial, kemudian mengkreasi solusi inovatif berdasarkan kebijaksanaan tersebut untuk konteks modern. Mengintegrasikan konsep dasar musyawarah mufakat dalam kehidupan Buddha Sakyamuni dengan mensintesis prinsip tersebut dalam praktik pengambilan keputusan demokratis di lingkungan keluarga, sekolah, dan masyarakat."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAB-C-02",
+      "phase": "C",
+      "element": "Ritual",
+      "text": "Menganalisis keragaman upacara puja dan meditasi ketenangan dari berbagai aliran atau tradisi agama Buddha. Merefleksikan sikap bersatu dalam perbedaan dengan berperan serta melakukan dialog moderasi beragama."
+    },
+    {
+      "code": "CP-PABP-BKPDM-020-2026-PAB-C-03",
+      "phase": "C",
+      "element": "Etika",
+      "text": "Menganalisis nilai-nilai Buddhadharma, Pancasila Buddhis, dan nilai-nilai Pancasila dasar negara berlandaskan pada nilai-nilai Hukum Sebab Akibat yang Saling Bergantungan. Menerapkan hak dan kewajiban, permasalahan dan solusinya di rumah, sekolah, dan rumah ibadah sebagai dasar keyakinan terhadap agama Buddha, melalui pembelajaran ramah anak serta mencerminkan kehidupan yang moderat."
+    }
+  ]
 }

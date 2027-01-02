@@ -4,20 +4,11 @@
   "slot": "clip",
   "ifp": "metamorfosis",
   "priority": 1,
-  "size": [
-    1920,
-    1080
-  ],
+  "size": [1920, 1080],
   "seconds": 14,
   "scene": "One twig, locked camera. Eggs hatch and a small caterpillar comes out, eats and grows, hangs down in a J shape and becomes a chrysalis, light passes from day to night to day, a butterfly pushes out, its small wet wings slowly unfold, then it flies off.",
-  "show": [
-    "Stages in the right order",
-    "Wings are small and crumpled at first"
-  ],
-  "avoid": [
-    "Jump cuts",
-    "Insects being eaten"
-  ],
+  "show": ["Stages in the right order", "Wings are small and crumpled at first"],
+  "avoid": ["Jump cuts", "Insects being eaten"],
   "alt": "Telur menetas dan berubah sampai menjadi kupu-kupu",
   "ask": "Tahap mana yang tampak paling diam? Apa yang terjadi di dalamnya?"
 }

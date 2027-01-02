@@ -4,15 +4,7 @@
   "title": "Hidup bersih dan sehat",
   "summary": "Biasakan cuci tangan, sikat gigi, dan 3M.",
   "subject": "pjok",
-  "grades": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-  ],
+  "grades": [0, 1, 2, 3, 4, 5, 6],
   "topics": [
     "SIGRAK-SD-2026-R1-PJOK-K1-05",
     "SIGRAK-SD-2026-R1-PJOK-K4-05",
@@ -24,70 +16,35 @@
   "sequences": [
     {
       "title": "Mencuci tangan",
-      "steps": [
-        "basahi tangan",
-        "pakai sabun",
-        "gosok sela jari",
-        "bilas",
-        "keringkan"
-      ]
+      "steps": ["basahi tangan", "pakai sabun", "gosok sela jari", "bilas", "keringkan"]
     },
     {
       "title": "Menggosok gigi",
-      "steps": [
-        "siapkan sikat",
-        "beri pasta gigi",
-        "sikat semua sisi",
-        "sikat lidah pelan",
-        "berkumur"
-      ]
+      "steps": ["siapkan sikat", "beri pasta gigi", "sikat semua sisi", "sikat lidah pelan", "berkumur"]
     }
   ],
   "groups": [
     {
       "name": "Mencegah demam berdarah",
-      "items": [
-        "menguras bak mandi",
-        "menutup tempat air",
-        "mendaur ulang barang bekas"
-      ]
+      "items": ["menguras bak mandi", "menutup tempat air", "mendaur ulang barang bekas"]
     },
     {
       "name": "Mengundang nyamuk",
-      "items": [
-        "membiarkan ban berisi air",
-        "menggantung baju kotor",
-        "tidak menguras vas"
-      ]
+      "items": ["membiarkan ban berisi air", "menggantung baju kotor", "tidak menguras vas"]
     }
   ],
   "questions": [
     {
       "q": "Nyamuk penyebar demam berdarah",
-      "options": [
-        "Aedes aegypti",
-        "Anopheles",
-        "Culex",
-        "kutu busuk"
-      ]
+      "options": ["Aedes aegypti", "Anopheles", "Culex", "kutu busuk"]
     },
     {
       "q": "Waktu menyikat gigi yang dianjurkan",
-      "options": [
-        "setelah sarapan dan sebelum tidur",
-        "sekali seminggu",
-        "saat sakit gigi",
-        "siang saja"
-      ]
+      "options": ["setelah sarapan dan sebelum tidur", "sekali seminggu", "saat sakit gigi", "siang saja"]
     },
     {
       "q": "Menutup mulut saat batuk sebaiknya dengan",
-      "options": [
-        "siku bagian dalam atau tisu",
-        "telapak tangan",
-        "buku teman",
-        "tidak perlu"
-      ]
+      "options": ["siku bagian dalam atau tisu", "telapak tangan", "buku teman", "tidak perlu"]
     }
   ],
   "status": "draft"

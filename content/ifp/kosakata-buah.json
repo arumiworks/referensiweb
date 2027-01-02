@@ -4,19 +4,8 @@
   "title": "Fruits and vegetables",
   "summary": "Belajar nama buah dan sayur untuk berbelanja.",
   "subject": "bahasa-inggris",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIG-K5-01",
-    "SIGRAK-SD-2026-R1-BIG-K6-01",
-    "SIGRAK-SD-2026-R1-BIG-K2-08"
-  ],
+  "grades": [1, 2, 3, 4, 5, 6],
+  "topics": ["SIGRAK-SD-2026-R1-BIG-K5-01", "SIGRAK-SD-2026-R1-BIG-K6-01", "SIGRAK-SD-2026-R1-BIG-K2-08"],
   "terms": [
     {
       "term": "mango",
@@ -70,32 +59,17 @@
   "groups": [
     {
       "name": "Fruits",
-      "items": [
-        "mango",
-        "papaya",
-        "pineapple",
-        "banana"
-      ]
+      "items": ["mango", "papaya", "pineapple", "banana"]
     },
     {
       "name": "Vegetables",
-      "items": [
-        "spinach",
-        "carrot",
-        "cabbage",
-        "potato"
-      ]
+      "items": ["spinach", "carrot", "cabbage", "potato"]
     }
   ],
   "questions": [
     {
       "q": "\"… is this papaya?\" \"It is ten thousand rupiahs.\"",
-      "options": [
-        "How much",
-        "How many",
-        "How old",
-        "How far"
-      ]
+      "options": ["How much", "How many", "How old", "How far"]
     }
   ],
   "status": "draft"

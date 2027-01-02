@@ -4,18 +4,10 @@
   "slot": "term",
   "ifp": "hari-besar-toleransi",
   "priority": 1,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "A neighbourhood mosque in Indonesia: white walls, one green dome, one slim minaret, an open front porch with arches.",
-  "show": [
-    "One dome and one minaret"
-  ],
-  "avoid": [
-    "Famous real mosques",
-    "Arabic lettering"
-  ],
+  "show": ["One dome and one minaret"],
+  "avoid": ["Famous real mosques", "Arabic lettering"],
   "alt": "Bangunan dengan satu kubah hijau dan satu menara",
   "term": "masjid"
 }

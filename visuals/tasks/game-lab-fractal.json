@@ -1,0 +1,11 @@
+{
+  "id": "game-lab-fractal",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [1600, 1200],
+  "scene": "A tree that forks again and again: one trunk, two branches, four, eight. Every fork looks like the whole tree, only smaller. Each level has another shade of green.",
+  "show": ["One, two, four, eight branches", "Every fork has the same angle"],
+  "avoid": ["Leaves or fruit that hide the forks"],
+  "alt": "Pohon yang bercabang dua terus-menerus"
+}

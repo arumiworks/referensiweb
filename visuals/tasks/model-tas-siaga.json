@@ -1,0 +1,43 @@
+{
+  "id": "model-tas-siaga",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "siaga-bencana",
+  "priority": 2,
+  "scene": "An emergency bag for a family, open at the front, its contents laid out on the floor in front of it: a torch, a whistle on a cord, two water bottles, a small first aid box with a plain green lid, a hand radio and documents in a clear waterproof pouch.",
+  "show": ["Every thing lies free, nothing hides another", "Exactly two water bottles", "The documents are in a clear pouch"],
+  "avoid": ["Crosses or brand marks", "Weapons, tools with blades"],
+  "alt": "Tas siaga bencana dengan isinya",
+  "parts": [
+    {
+      "id": "torch",
+      "name": "senter",
+      "note": "Penerangan saat listrik padam."
+    },
+    {
+      "id": "whistle",
+      "name": "peluit",
+      "note": "Memanggil bantuan tanpa harus berteriak."
+    },
+    {
+      "id": "water",
+      "name": "air minum",
+      "note": "Persediaan untuk hari-hari pertama."
+    },
+    {
+      "id": "first-aid",
+      "name": "kotak P3K",
+      "note": "Untuk menolong luka ringan."
+    },
+    {
+      "id": "radio",
+      "name": "radio",
+      "note": "Mendengar kabar resmi saat internet mati."
+    },
+    {
+      "id": "documents",
+      "name": "dokumen penting",
+      "note": "Disimpan dalam kantong kedap air."
+    }
+  ]
+}

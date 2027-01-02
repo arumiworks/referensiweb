@@ -4,12 +4,8 @@
   "title": "Sel sampai organisme",
   "summary": "Susun tingkatan kehidupan dan kenali bagian sel.",
   "subject": "ipa",
-  "grades": [
-    8
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K8-01"
-  ],
+  "grades": [8],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K8-01"],
   "terms": [
     {
       "term": "sel",
@@ -47,36 +43,19 @@
   "sequences": [
     {
       "title": "Tingkatan organisasi kehidupan",
-      "steps": [
-        "sel",
-        "jaringan",
-        "organ",
-        "sistem organ",
-        "organisme"
-      ]
+      "steps": ["sel", "jaringan", "organ", "sistem organ", "organisme"]
     }
   ],
   "groups": [
     {
       "name": "Ada pada sel tumbuhan saja",
-      "items": [
-        "dinding sel",
-        "kloroplas",
-        "vakuola pusat besar"
-      ]
+      "items": ["dinding sel", "kloroplas", "vakuola pusat besar"]
     },
     {
       "name": "Ada pada sel hewan dan tumbuhan",
-      "items": [
-        "nukleus",
-        "mitokondria",
-        "ribosom",
-        "membran sel"
-      ]
+      "items": ["nukleus", "mitokondria", "ribosom", "membran sel"]
     }
   ],
-  "models": [
-    "cell"
-  ],
+  "models": ["cell"],
   "status": "draft"
 }

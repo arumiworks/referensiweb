@@ -4,14 +4,8 @@
   "title": "Diskon belanja",
   "summary": "Hitung harga setelah potongan.",
   "subject": "matematika",
-  "grades": [
-    7,
-    8
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K7-03",
-    "SIGRAK-SMP-2026-R1-MTK-K8-02"
-  ],
+  "grades": [7, 8],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K7-03", "SIGRAK-SMP-2026-R1-MTK-K8-02"],
   "generator": "discount",
   "status": "draft"
 }

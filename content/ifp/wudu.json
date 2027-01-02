@@ -4,20 +4,8 @@
   "title": "Tata cara wudu",
   "summary": "Susun langkah wudu dan kenali yang membatalkannya.",
   "subject": "pai",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-PAI-K1-09",
-    "SIGRAK-MI-2026-R1-FIK-K1-04",
-    "SIGRAK-MTS-2026-R1-FIK-K7-01"
-  ],
+  "grades": [1, 2, 3, 4, 5, 6, 7],
+  "topics": ["SIGRAK-SD-2026-R1-PAI-K1-09", "SIGRAK-MI-2026-R1-FIK-K1-04", "SIGRAK-MTS-2026-R1-FIK-K7-01"],
   "sequences": [
     {
       "title": "Urutan wudu",
@@ -36,70 +24,33 @@
   "groups": [
     {
       "name": "Rukun wudu",
-      "items": [
-        "niat",
-        "membasuh wajah",
-        "membasuh tangan sampai siku",
-        "mengusap sebagian kepala",
-        "membasuh kaki",
-        "tertib"
-      ]
+      "items": ["niat", "membasuh wajah", "membasuh tangan sampai siku", "mengusap sebagian kepala", "membasuh kaki", "tertib"]
     },
     {
       "name": "Sunah wudu",
-      "items": [
-        "membaca basmalah",
-        "berkumur",
-        "mengusap telinga",
-        "berdoa setelah wudu"
-      ]
+      "items": ["membaca basmalah", "berkumur", "mengusap telinga", "berdoa setelah wudu"]
     }
   ],
   "questions": [
     {
       "q": "Pengganti wudu saat tidak ada air",
-      "options": [
-        "tayamum",
-        "mandi",
-        "istinja",
-        "sujud"
-      ]
+      "options": ["tayamum", "mandi", "istinja", "sujud"]
     },
     {
       "q": "Yang membatalkan wudu",
-      "options": [
-        "buang angin",
-        "minum air",
-        "membaca buku",
-        "tersenyum"
-      ]
+      "options": ["buang angin", "minum air", "membaca buku", "tersenyum"]
     },
     {
       "q": "Anggota wudu yang dibasuh sampai siku",
-      "options": [
-        "tangan",
-        "kaki",
-        "wajah",
-        "kepala"
-      ]
+      "options": ["tangan", "kaki", "wajah", "kepala"]
     },
     {
       "q": "Alat bersuci saat tayamum",
-      "options": [
-        "debu suci",
-        "pasir basah",
-        "tisu",
-        "minyak"
-      ]
+      "options": ["debu suci", "pasir basah", "tisu", "minyak"]
     },
     {
       "q": "Air yang suci dan menyucikan",
-      "options": [
-        "air hujan",
-        "air teh",
-        "air kopi",
-        "air susu"
-      ]
+      "options": ["air hujan", "air teh", "air kopi", "air susu"]
     }
   ],
   "note": "Rukun mengikuti penjelasan mazhab Syafi'i yang umum di buku pelajaran. Sesuaikan bila sekolahmu memakai rujukan lain.",

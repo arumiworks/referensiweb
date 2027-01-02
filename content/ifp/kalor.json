@@ -4,12 +4,8 @@
   "title": "Kalor dan perpindahannya",
   "summary": "Bedakan konduksi, konveksi, dan radiasi dari contoh di dapur.",
   "subject": "ipa",
-  "grades": [
-    7
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K7-04"
-  ],
+  "grades": [7],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K7-04"],
   "terms": [
     {
       "term": "konduksi",
@@ -39,27 +35,15 @@
   "groups": [
     {
       "name": "Konduksi",
-      "items": [
-        "sendok panas di teh",
-        "setrika menyentuh baju",
-        "wajan di atas kompor"
-      ]
+      "items": ["sendok panas di teh", "setrika menyentuh baju", "wajan di atas kompor"]
     },
     {
       "name": "Konveksi",
-      "items": [
-        "air mendidih",
-        "angin laut",
-        "asap naik di cerobong"
-      ]
+      "items": ["air mendidih", "angin laut", "asap naik di cerobong"]
     },
     {
       "name": "Radiasi",
-      "items": [
-        "hangat di dekat api unggun",
-        "panas Matahari ke Bumi",
-        "lampu menetaskan telur"
-      ]
+      "items": ["hangat di dekat api unggun", "panas Matahari ke Bumi", "lampu menetaskan telur"]
     }
   ],
   "status": "draft"

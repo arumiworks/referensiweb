@@ -4,16 +4,10 @@
   "slot": "cover",
   "ifp": "metamorfosis",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "One branch in a circle shape with four stages clockwise: small eggs on a leaf, a striped caterpillar, a chrysalis, an orange butterfly.",
-  "show": [
-    "Four stages in the right order"
-  ],
-  "avoid": [
-    "Two butterflies"
-  ],
-  "alt": "Telur, ulat, kepompong, dan kupu-kupu di satu ranting"
+  "show": ["Four stages in the right order"],
+  "avoid": ["Two butterflies"],
+  "alt": "Telur, ulat, kepompong, dan kupu-kupu di satu ranting",
+  "redo": true
 }

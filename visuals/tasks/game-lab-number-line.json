@@ -1,0 +1,11 @@
+{
+  "id": "game-lab-number-line",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [1600, 1200],
+  "scene": "A green frog jumps along a line of seven lotus leaves. Two curved jumps go to the right, the middle leaf has a small flag.",
+  "show": ["Exactly seven leaves at equal distances", "The flag is on the fourth leaf"],
+  "avoid": ["Digits"],
+  "alt": "Katak melompat di deretan daun teratai"
+}

@@ -4,12 +4,8 @@
   "title": "Bilangan ke-n",
   "summary": "Gunakan aturan pola untuk mencari suku yang jauh.",
   "subject": "matematika",
-  "grades": [
-    7
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K7-04"
-  ],
+  "grades": [7],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K7-04"],
   "generator": "nth-term",
   "status": "draft"
 }

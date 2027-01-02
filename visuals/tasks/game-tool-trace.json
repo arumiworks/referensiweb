@@ -1,0 +1,11 @@
+{
+  "id": "game-tool-trace",
+  "kind": "image",
+  "slot": "game",
+  "priority": 2,
+  "size": [1600, 1200],
+  "scene": "A big capital letter A as a wide cream groove with a row of dots inside. A mitten finger follows it and leaves a bright sunflower trail over the first half.",
+  "show": ["Only the letter A", "The left half is coloured, the right half still dotted"],
+  "avoid": ["Other letters", "A pen"],
+  "alt": "Jari yang menelusuri huruf besar"
+}

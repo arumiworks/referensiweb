@@ -4,13 +4,7 @@
   "title": "Berpikir komputasional",
   "summary": "Pilah contoh dari empat cara berpikir.",
   "subject": "kka",
-  "grades": [
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
+  "grades": [5, 6, 7, 8, 9],
   "topics": [
     "SIGRAK-SD-2026-R1-KKA-K5-01",
     "SIGRAK-SMP-2026-R1-INF-K7-01",
@@ -48,56 +42,31 @@
   "groups": [
     {
       "name": "Dekomposisi",
-      "items": [
-        "membagi tugas pentas seni",
-        "memecah proyek menjadi bagian"
-      ]
+      "items": ["membagi tugas pentas seni", "memecah proyek menjadi bagian"]
     },
     {
       "name": "Pengenalan pola",
-      "items": [
-        "melihat kantin ramai tiap Jumat",
-        "menemukan urutan 2",
-        "4",
-        "6"
-      ]
+      "items": ["melihat kantin ramai tiap Jumat", "menemukan urutan 2", "4", "6"]
     },
     {
       "name": "Abstraksi",
-      "items": [
-        "membuat denah tanpa menggambar pohon",
-        "menulis ringkasan"
-      ]
+      "items": ["membuat denah tanpa menggambar pohon", "menulis ringkasan"]
     },
     {
       "name": "Algoritma",
-      "items": [
-        "menulis resep",
-        "menyusun langkah wudu"
-      ]
+      "items": ["menulis resep", "menyusun langkah wudu"]
     }
   ],
   "sequences": [
     {
       "title": "Algoritma menyiapkan sarapan roti",
-      "steps": [
-        "ambil roti",
-        "oleskan selai",
-        "tangkupkan roti",
-        "potong menjadi dua",
-        "sajikan di piring"
-      ]
+      "steps": ["ambil roti", "oleskan selai", "tangkupkan roti", "potong menjadi dua", "sajikan di piring"]
     }
   ],
   "questions": [
     {
       "q": "Pola 3, 6, 12, 24, berikutnya",
-      "options": [
-        "48",
-        "36",
-        "30",
-        "27"
-      ]
+      "options": ["48", "36", "30", "27"]
     }
   ],
   "status": "draft"

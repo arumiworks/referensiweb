@@ -1,32 +1,77 @@
-import { Column, ContentSwitcher, Grid, Switch } from '@carbon/react'
 import { Link, useSearchParams } from 'react-router'
-import { Loading, Notice } from '../components/states.tsx'
-import { useApi, useTitle } from '../lib/api.ts'
+import { PageMessage } from '../components/blocks/page-message.tsx'
+import { Icon } from '../components/icon.tsx'
+import { Button } from '../components/ui/button.tsx'
 import type { CurriculumRow } from '../lib/api.ts'
+import { useApi, useTitle } from '../lib/api.ts'
 
 export default function Curriculum() {
   useTitle('Kurikulum')
   const { data, error, retry } = useApi<{ items: CurriculumRow[] }>('/curriculum')
-  const [params, setParams] = useSearchParams(), smp = params.get('jenjang') === 'smp'
-  if (error) return <Notice title="Kurikulum belum bisa dimuat" body={error.message} action={{ label: 'Coba lagi', run: retry }} />
-  if (!data) return <Loading />
-  const rows = data.items.filter((r) => (r.grade > 6) === smp), grades = smp ? [7, 8, 9] : [1, 2, 3, 4, 5, 6]
-  const subjects = [...new Map(rows.map((r) => [r.code, r.name])).entries()].map(([code, name]) => ({ code, name, cells: grades.map((g) => rows.find((r) => r.code === code && r.grade === g)), linked: rows.filter((r) => r.code === code).reduce((s, r) => s + r.linked, 0) })).sort((a, b) => b.linked - a.linked || a.name.localeCompare(b.name, 'id'))
-  const cols = { gridTemplateColumns: `repeat(${grades.length}, minmax(0, 1fr))` }
+  const [params, setParams] = useSearchParams()
+  if (error) return <PageMessage title="Kurikulum belum bisa dimuat" body={error.message} action={<Button onClick={retry}>Coba lagi</Button>} />
+  if (!data) return <p className="grid h-dvh place-items-center bg-background text-[1.75rem] text-muted-foreground">Memuat kurikulum</p>
+  const subjects = [...new Map(data.items.map((r) => [r.code, r.name])).entries()]
+    .map(([code, name]) => ({
+      code,
+      name,
+      rows: data.items.filter((r) => r.code === code),
+      linked: data.items.filter((r) => r.code === code).reduce((s, r) => s + r.linked, 0),
+    }))
+    .sort((a, b) => b.linked - a.linked || a.name.localeCompare(b.name, 'id'))
+  const chosen = subjects.find((s) => s.code === params.get('mapel')) ?? subjects[0]!
   return (
-    <Grid className="page">
-      <Column sm={4} md={8} lg={10}><h1 className="type-page mt-4">Kurikulum</h1><p className="type-lead mt-4 text-secondary">Pilih mata pelajaran dan kelas. Angkanya menunjukkan topik yang sudah punya media dari seluruh topik.</p></Column>
-      <Column sm={4} md={4} lg={{ span: 5, offset: 11 }} className="mt-8 self-end"><ContentSwitcher size="lg" aria-label="Jenjang" selectedIndex={smp ? 1 : 0} onChange={({ name }) => setParams(name === 'smp' ? { jenjang: 'smp' } : {}, { replace: true, preventScrollReset: true })}><Switch name="sd" text="SD/MI" /><Switch name="smp" text="SMP/MTs" /></ContentSwitcher></Column>
-      <Column sm={4} md={8} lg={16} className="mt-8">
-        <div className="grid-cols-[minmax(0,1fr)_2fr] gap-4 bg-line py-3 max-lg:hidden lg:grid" aria-hidden="true"><span className="type-item px-4">Mata pelajaran</span><div className="grid" style={cols}>{grades.map((g) => <span key={g} className="type-item px-4">Kelas {g}</span>)}</div></div>
-        <ul>{subjects.map((s) => (
-          <li key={s.code} className="items-center gap-4 border-b border-line max-lg:py-4 lg:grid lg:grid-cols-[minmax(0,1fr)_2fr]">
-            <h2 className="type-body lg:px-4">{s.name}</h2>
-            <div className="grid max-lg:mt-2" style={cols}>{s.cells.map((c, i) => c
-              ? <Link key={grades[i]} to={`/kurikulum/${c.id}`} aria-label={`${s.name} kelas ${c.grade}, ${c.linked} dari ${c.topics} topik punya media`} className="tnum flex min-h-12 flex-col justify-center text-action hover:bg-muted lg:px-4"><span className="type-help text-secondary lg:hidden">Kelas {c.grade}</span><span className="type-body underline-offset-2 hover:underline">{c.linked}/{c.topics}</span></Link>
-              : <span key={grades[i]} aria-hidden="true" />)}</div>
-          </li>))}</ul>
-      </Column>
-    </Grid>
+    <div className="flex min-h-dvh bg-background text-foreground">
+      <aside aria-label="Mata pelajaran" className="sticky top-0 flex h-dvh w-96 shrink-0 flex-col border-r-[3px] border-border bg-card px-8 py-8">
+        <Link to="/" className="font-display text-[2rem] font-extrabold no-underline">
+          Pusat IFP
+        </Link>
+        <p className="mt-8 mb-3 text-[1.625rem] text-muted-foreground">Mata pelajaran</p>
+        <nav className="grid min-h-0 flex-1 content-start gap-2 overflow-y-auto pb-3 [mask-image:linear-gradient(to_bottom,#000_calc(100%-1.5rem),transparent)]">
+          {subjects.map((s) => (
+            <button
+              key={s.code}
+              type="button"
+              className={`min-h-16 rounded-xl border-[3px] px-5 text-left font-display text-[1.35rem] leading-tight font-bold ${s.code === chosen.code ? 'border-primary bg-primary text-primary-foreground' : 'border-transparent'}`}
+              onClick={() => setParams({ mapel: s.code }, { replace: true })}
+            >
+              {s.name}
+            </button>
+          ))}
+        </nav>
+        <p className="pt-3 text-[1.25rem] leading-snug text-muted-foreground">Geser untuk mata pelajaran lain.</p>
+        <div className="pt-6">
+          <Button asChild>
+            <Link to="/">
+              <Icon name="return" size="2rem" />
+              Katalog
+            </Link>
+          </Button>
+        </div>
+      </aside>
+      <main className="min-w-0 flex-1 px-12 py-10">
+        <h1 className="font-display text-[2.75rem] leading-none font-extrabold">Kurikulum</h1>
+        <p className="mt-4 max-w-[48rem] text-[1.75rem] leading-snug text-muted-foreground">
+          Pilih mata pelajaran dan kelas. Angkanya menunjukkan topik yang sudah punya media dari seluruh topik.
+        </p>
+        <h2 className="mt-10 font-display text-[2.25rem] font-bold">{chosen.name}</h2>
+        <div className="mt-6 grid grid-cols-3 gap-5">
+          {chosen.rows
+            .sort((a, b) => a.grade - b.grade)
+            .map((c) => (
+              <Link
+                key={c.id}
+                to={`/kurikulum/${c.id}`}
+                className="flex min-h-28 flex-col justify-center rounded-2xl border-[3px] border-border bg-card px-6 no-underline shadow-[0_0.5rem_0_var(--border)]"
+              >
+                <span className="font-display text-[2rem] font-bold">Kelas {c.grade}</span>
+                <span className="text-[1.5rem] text-muted-foreground">
+                  {c.linked} dari {c.topics} topik
+                </span>
+              </Link>
+            ))}
+        </div>
+      </main>
+    </div>
   )
 }

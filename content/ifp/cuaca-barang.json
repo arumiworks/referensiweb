@@ -4,80 +4,38 @@
   "title": "Barang sesuai cuaca",
   "summary": "Pilih barang yang cocok untuk hujan dan panas.",
   "subject": "ipas",
-  "grades": [
-    0,
-    1,
-    2,
-    3,
-    4
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K4-04",
-    "SIGRAK-SD-2026-R1-BIN-K1-08"
-  ],
+  "grades": [0, 1, 2, 3, 4],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K4-04", "SIGRAK-SD-2026-R1-BIN-K1-08"],
   "groups": [
     {
       "name": "Saat hujan",
-      "items": [
-        "payung",
-        "jas hujan",
-        "sepatu bot"
-      ]
+      "items": ["payung", "jas hujan", "sepatu bot"]
     },
     {
       "name": "Saat panas terik",
-      "items": [
-        "topi",
-        "kacamata hitam",
-        "kipas",
-        "tabir surya"
-      ]
+      "items": ["topi", "kacamata hitam", "kipas", "tabir surya"]
     },
     {
       "name": "Saat dingin",
-      "items": [
-        "jaket",
-        "selimut",
-        "kaus kaki"
-      ]
+      "items": ["jaket", "selimut", "kaus kaki"]
     }
   ],
   "questions": [
     {
       "q": "Awan gelap dan tebal biasanya tanda",
-      "options": [
-        "akan hujan",
-        "hari cerah",
-        "malam tiba",
-        "musim salju"
-      ]
+      "options": ["akan hujan", "hari cerah", "malam tiba", "musim salju"]
     },
     {
       "q": "Alat untuk mengukur suhu udara",
-      "options": [
-        "termometer",
-        "barometer",
-        "mistar",
-        "timbangan"
-      ]
+      "options": ["termometer", "barometer", "mistar", "timbangan"]
     },
     {
       "q": "Pelangi muncul saat ada cahaya Matahari dan",
-      "options": [
-        "titik air",
-        "debu",
-        "asap",
-        "es"
-      ]
+      "options": ["titik air", "debu", "asap", "es"]
     },
     {
       "q": "Pakaian yang nyaman saat panas",
-      "options": [
-        "kaus tipis",
-        "jaket tebal",
-        "sarung tangan wol",
-        "jas hujan"
-      ]
+      "options": ["kaus tipis", "jaket tebal", "sarung tangan wol", "jas hujan"]
     }
   ],
   "status": "draft"

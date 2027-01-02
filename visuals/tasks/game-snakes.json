@@ -1,0 +1,11 @@
+{
+  "id": "game-snakes",
+  "kind": "image",
+  "slot": "game",
+  "priority": 1,
+  "size": [1600, 1200],
+  "scene": "A curved piece of a board path with eight big square tiles. A friendly green snake lies over the path from a high tile to a low one, a short bamboo ladder leans the other way. One large cream die with round pips tumbles in front.",
+  "show": ["The snake goes down, the ladder goes up", "The die shows one, two and three pips on its three visible sides"],
+  "avoid": ["A biting snake", "Numbers on the tiles"],
+  "alt": "Papan jalur dengan ular, tangga bambu, dan sebuah dadu"
+}

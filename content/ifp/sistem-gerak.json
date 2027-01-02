@@ -4,12 +4,8 @@
   "title": "Sistem gerak manusia",
   "summary": "Kenali tulang, sendi, dan otot yang membuat tubuh bergerak.",
   "subject": "ipa",
-  "grades": [
-    8
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K8-02"
-  ],
+  "grades": [8],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K8-02"],
   "terms": [
     {
       "term": "tengkorak",
@@ -47,29 +43,17 @@
   "groups": [
     {
       "name": "Sendi engsel",
-      "items": [
-        "siku",
-        "lutut",
-        "ruas jari"
-      ]
+      "items": ["siku", "lutut", "ruas jari"]
     },
     {
       "name": "Sendi peluru",
-      "items": [
-        "bahu",
-        "panggul"
-      ]
+      "items": ["bahu", "panggul"]
     }
   ],
   "questions": [
     {
       "q": "Otot jantung bekerja secara",
-      "options": [
-        "tidak sadar",
-        "sadar",
-        "bergantian dengan bisep",
-        "saat olahraga saja"
-      ]
+      "options": ["tidak sadar", "sadar", "bergantian dengan bisep", "saat olahraga saja"]
     }
   ],
   "status": "draft"

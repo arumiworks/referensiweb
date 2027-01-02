@@ -4,20 +4,8 @@
   "title": "Provinsi dan ibu kotanya",
   "summary": "Cocokkan provinsi dengan ibu kota dan pulaunya.",
   "subject": "ips",
-  "grades": [
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K5-01",
-    "SIGRAK-SD-2026-R1-PP-K6-06",
-    "SIGRAK-SMP-2026-R1-PP-K7-06",
-    "SIGRAK-SMP-2026-R1-IPS-K7-02"
-  ],
+  "grades": [4, 5, 6, 7, 8, 9],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K5-01", "SIGRAK-SD-2026-R1-PP-K6-06", "SIGRAK-SMP-2026-R1-PP-K7-06", "SIGRAK-SMP-2026-R1-IPS-K7-02"],
   "terms": [
     {
       "term": "Aceh",
@@ -79,47 +67,25 @@
   "groups": [
     {
       "name": "Pulau Sumatra",
-      "items": [
-        "Riau",
-        "Jambi",
-        "Bengkulu",
-        "Lampung"
-      ]
+      "items": ["Riau", "Jambi", "Bengkulu", "Lampung"]
     },
     {
       "name": "Pulau Kalimantan",
-      "items": [
-        "Kalimantan Utara",
-        "Kalimantan Selatan",
-        "Kalimantan Tengah"
-      ]
+      "items": ["Kalimantan Utara", "Kalimantan Selatan", "Kalimantan Tengah"]
     },
     {
       "name": "Pulau Sulawesi",
-      "items": [
-        "Gorontalo",
-        "Sulawesi Barat",
-        "Sulawesi Tenggara"
-      ]
+      "items": ["Gorontalo", "Sulawesi Barat", "Sulawesi Tenggara"]
     },
     {
       "name": "Pulau Papua",
-      "items": [
-        "Papua Selatan",
-        "Papua Tengah",
-        "Papua Barat Daya"
-      ]
+      "items": ["Papua Selatan", "Papua Tengah", "Papua Barat Daya"]
     }
   ],
   "questions": [
     {
       "q": "Jumlah provinsi di Indonesia sejak akhir 2022",
-      "options": [
-        "38",
-        "34",
-        "33",
-        "40"
-      ]
+      "options": ["38", "34", "33", "40"]
     }
   ],
   "status": "draft"

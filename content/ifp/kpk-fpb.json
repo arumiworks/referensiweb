@@ -4,13 +4,10 @@
   "title": "KPK dan FPB",
   "summary": "Tentukan kelipatan persekutuan terkecil dan faktor persekutuan terbesar.",
   "subject": "matematika",
-  "grades": [
-    5
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K5-02"
-  ],
+  "grades": [5],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K5-02"],
   "generator": "gcd-lcm",
+  "tool": "chain",
   "terms": [
     {
       "term": "kelipatan",
@@ -40,25 +37,11 @@
   "groups": [
     {
       "name": "Bilangan prima",
-      "items": [
-        "2",
-        "3",
-        "5",
-        "7",
-        "11",
-        "13"
-      ]
+      "items": ["2", "3", "5", "7", "11", "13"]
     },
     {
       "name": "Bukan bilangan prima",
-      "items": [
-        "1",
-        "4",
-        "6",
-        "9",
-        "12",
-        "15"
-      ]
+      "items": ["1", "4", "6", "9", "12", "15"]
     }
   ],
   "status": "draft"

@@ -4,22 +4,11 @@
   "slot": "term",
   "ifp": "alat-musik",
   "priority": 1,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "A single angklung: a light bamboo frame holding two hanging bamboo tubes of different length, the tubes cut open like tongues at the top and slotted at the base rail, tied with rattan.",
-  "show": [
-    "Two tubes, the longer one about twice the length of the shorter",
-    "Bamboo nodes on the frame"
-  ],
-  "avoid": [
-    "A whole rack of angklung",
-    "Xylophone bars"
-  ],
+  "show": ["Two tubes, the longer one about twice the length of the shorter", "Bamboo nodes on the frame"],
+  "avoid": ["A whole rack of angklung", "Xylophone bars"],
   "alt": "Alat musik dari bambu dengan dua tabung menggantung",
   "term": "angklung",
-  "missed": [
-    "The longer tube was not about twice the length of the shorter one"
-  ]
+  "missed": ["The longer tube was not about twice the length of the shorter one"]
 }

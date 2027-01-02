@@ -1,0 +1,44 @@
+{
+  "tool": "Blender 5.2, BodyParts3D lewat human-atlas",
+  "made": "2027-01-02",
+  "licence": "CC-BY-4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science, CC BY 4.0. Bentuk diolah dari human-atlas.",
+  "checked": [
+    "Rangka berdiri utuh, dari tengkorak sampai kaki.",
+    "Ada 12 pasang tulang rusuk.",
+    "Tiap sisi punya satu tulang lengan atas, dua tulang lengan bawah, satu tulang paha, dan dua tulang tungkai bawah.",
+    "Lengan sedikit menjauh dari badan. Warna krem kusam.",
+    "Berkas di bawah 4 MB dan di bawah 60000 segitiga."
+  ],
+  "sources": [
+    "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+    "https://github.com/ashemag/human-atlas"
+  ],
+  "parts": {
+    "skull": [
+      0.0,
+      1.68,
+      0.02
+    ],
+    "ribs": [
+      -0.16,
+      1.22,
+      0.12
+    ],
+    "spine": [
+      0.1,
+      1.48,
+      -0.06
+    ],
+    "pelvis": [
+      0.0,
+      0.96,
+      0.02
+    ],
+    "femur": [
+      -0.09,
+      0.62,
+      -0.01
+    ]
+  }
+}

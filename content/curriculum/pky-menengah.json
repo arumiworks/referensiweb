@@ -1,1587 +1,1380 @@
 {
- "code": "PKY",
- "name": "Prakarya",
- "kind": "wajib",
- "levels": [
-  "smp",
-  "mts"
- ],
- "topics": [
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-01",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Mengenal Budi Daya Sayuran Daun",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan aspek penting budi daya sayuran daun berdasarkan hasil observasi.",
-    "Murid mampu menjelaskan bahan, alat, dan teknik budi daya sayuran daun sesuai potensi lingkungan dan kearifan lokal.",
-    "Murid mampu mengomunikasikan hasil eksplorasi budi daya sayuran daun."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-02",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Merencanakan Budi Daya Sayuran Daun",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menyusun rencana kegiatan budi daya sayuran daun yang memuat bahan, alat, langkah kerja, dan jadwal.",
-    "Murid mampu menentukan modifikasi wadah dan media tanam sesuai potensi lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-03",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Menanam dan Merawat Sayuran Daun",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyiapkan media tanam dan menyemai benih sayuran daun dengan teknik yang benar.",
-    "Murid mampu merawat tanaman sayuran daun secara teratur dan aman.",
-    "Murid mampu memanen sayuran daun dan menampilkannya dalam kemasan sederhana."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-04",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Evaluasi Budi Daya Sayuran Daun",
-   "hours": 6,
-   "goals": [
-    "Murid mampu mengevaluasi proses dan produk budi daya sayuran daun yang dihasilkan.",
-    "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya sayuran daun."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-05",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Mengenal Tanaman Obat Keluarga",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan aspek penting budi daya tanaman obat keluarga (toga) berdasarkan hasil observasi.",
-    "Murid mampu menjelaskan bahan, alat, dan teknik budi daya tanaman obat keluarga (toga) sesuai potensi lingkungan dan kearifan lokal.",
-    "Murid mampu mengomunikasikan hasil eksplorasi budi daya tanaman obat keluarga (toga)."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-06",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Merencanakan Kebun Toga",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menyusun rencana kegiatan budi daya tanaman obat keluarga (toga) yang memuat bahan, alat, langkah kerja, dan jadwal.",
-    "Murid mampu menentukan modifikasi teknik perbanyakan dan media tanam sesuai potensi lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-07",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Memperbanyak dan Merawat Toga",
-   "hours": 12,
-   "goals": [
-    "Murid mampu memperbanyak tanaman obat keluarga dengan setek, rimpang, atau biji.",
-    "Murid mampu merawat tanaman obat keluarga dengan aman dan teratur.",
-    "Murid mampu memanen bagian tanaman obat dan mengemasnya secara sederhana."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-08",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Evaluasi Budi Daya Toga",
-   "hours": 6,
-   "goals": [
-    "Murid mampu mengevaluasi proses dan produk budi daya tanaman obat keluarga (toga) yang dihasilkan.",
-    "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya tanaman obat keluarga (toga)."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-01",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Mengenal Budi Daya Hidroponik",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan aspek penting budi daya sayuran secara hidroponik berdasarkan hasil observasi.",
-    "Murid mampu menjelaskan bahan, alat, dan teknik budi daya sayuran secara hidroponik sesuai potensi lingkungan dan kearifan lokal.",
-    "Murid mampu mengomunikasikan hasil eksplorasi budi daya sayuran secara hidroponik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-02",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Merancang Instalasi Hidroponik Sederhana",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menyusun rencana kegiatan budi daya sayuran secara hidroponik yang memuat bahan, alat, langkah kerja, dan jadwal.",
-    "Murid mampu menentukan modifikasi instalasi hidroponik dari bahan bekas sesuai potensi lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-03",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Menanam Sayuran secara Hidroponik",
-   "hours": 12,
-   "goals": [
-    "Murid mampu merakit instalasi hidroponik sederhana dan menyemai benih pada media tanam.",
-    "Murid mampu merawat tanaman hidroponik dengan mengatur larutan nutrisi dan air.",
-    "Murid mampu memanen sayuran hidroponik dan menampilkannya dalam kemasan sederhana."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-04",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Evaluasi Budi Daya Hidroponik",
-   "hours": 6,
-   "goals": [
-    "Murid mampu mengevaluasi proses dan produk budi daya sayuran secara hidroponik yang dihasilkan.",
-    "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya sayuran secara hidroponik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-05",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Mengenal Budi Daya Ikan Konsumsi",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan aspek penting budi daya ikan konsumsi berdasarkan hasil observasi.",
-    "Murid mampu menjelaskan bahan, alat, dan teknik budi daya ikan konsumsi sesuai potensi lingkungan dan kearifan lokal.",
-    "Murid mampu mengomunikasikan hasil eksplorasi budi daya ikan konsumsi."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-06",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Merencanakan Budi Daya Ikan dalam Ember",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menyusun rencana kegiatan budi daya ikan konsumsi yang memuat bahan, alat, langkah kerja, dan jadwal.",
-    "Murid mampu menentukan modifikasi wadah pemeliharaan dan pakan sesuai potensi lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-07",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Memelihara Ikan Konsumsi",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyiapkan wadah dan menebar benih ikan dengan benar.",
-    "Murid mampu memelihara ikan dengan mengatur pakan dan kualitas air.",
-    "Murid mampu memanen ikan secara higienis dan menampilkannya dalam kemasan sederhana."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-08",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Evaluasi Budi Daya Ikan Konsumsi",
-   "hours": 6,
-   "goals": [
-    "Murid mampu mengevaluasi proses dan produk budi daya ikan konsumsi yang dihasilkan.",
-    "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya ikan konsumsi."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-01",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Mengenal Budi Daya Tanaman Hias",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menjelaskan aspek penting budi daya tanaman hias berdasarkan hasil observasi.",
-    "Murid mampu menjelaskan bahan, alat, dan teknik budi daya tanaman hias sesuai potensi lingkungan dan kearifan lokal.",
-    "Murid mampu mengomunikasikan hasil eksplorasi budi daya tanaman hias."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-02",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Merencanakan Perbanyakan Tanaman Hias",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menyusun rencana kegiatan budi daya tanaman hias yang memuat bahan, alat, langkah kerja, dan jadwal.",
-    "Murid mampu menentukan modifikasi teknik perbanyakan vegetatif, media tanam, dan pot sesuai potensi lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-03",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Memperbanyak dan Merawat Tanaman Hias",
-   "hours": 12,
-   "goals": [
-    "Murid mampu memperbanyak tanaman hias dengan teknik vegetatif yang sesuai.",
-    "Murid mampu merawat tanaman hias hingga siap dipasarkan.",
-    "Murid mampu menampilkan tanaman hias dalam kemasan sederhana yang menarik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-04",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Evaluasi Budi Daya Tanaman Hias",
-   "hours": 6,
-   "goals": [
-    "Murid mampu mengevaluasi proses dan produk budi daya tanaman hias yang dihasilkan.",
-    "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya tanaman hias."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-05",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Mengenal Budi Daya Sayuran Muda",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menjelaskan aspek penting budi daya sayuran muda (microgreens) berdasarkan hasil observasi.",
-    "Murid mampu menjelaskan bahan, alat, dan teknik budi daya sayuran muda (microgreens) sesuai potensi lingkungan dan kearifan lokal.",
-    "Murid mampu mengomunikasikan hasil eksplorasi budi daya sayuran muda (microgreens)."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-06",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Merencanakan Produksi Sayuran Muda",
-   "hours": 6,
-   "goals": [
-    "Murid mampu menyusun rencana kegiatan budi daya sayuran muda (microgreens) yang memuat bahan, alat, langkah kerja, dan jadwal.",
-    "Murid mampu menentukan modifikasi media tanam, wadah, dan kemasan sesuai potensi lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-07",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Memproduksi dan Mengemas Sayuran Muda",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menyemai dan merawat sayuran muda dengan teknik yang benar.",
-    "Murid mampu memanen sayuran muda dan mengemasnya secara aman dan higienis."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-08",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Refleksi Budi Daya Fase D",
-   "hours": 4,
-   "goals": [
-    "Murid mampu mengevaluasi proses dan produk budi daya sayuran muda (microgreens) yang dihasilkan.",
-    "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya sayuran muda (microgreens)."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-01",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Mengenal Kerajinan Anyaman Bahan Alam",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan anyaman bahan alam melalui observasi.",
-    "Murid mampu menjelaskan prosedur pembuatan kerajinan anyaman bahan alam sesuai potensi lingkungan dan kearifan lokal.",
-    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan anyaman bahan alam."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-02",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Merancang Kerajinan Anyaman",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang desain kerajinan anyaman bahan alam dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
-    "Murid mampu menyusun prosedur pembuatan kerajinan anyaman bahan alam dengan mempertimbangkan potensi lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-03",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Membuat Kerajinan Anyaman",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyiapkan bahan alam untuk anyaman dengan prosedur yang benar.",
-    "Murid mampu membuat produk anyaman sesuai rancangan dengan teknik yang tepat.",
-    "Murid mampu menampilkan produk anyaman melalui displai yang sesuai."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-04",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Refleksi dan Evaluasi Kerajinan Anyaman",
-   "hours": 6,
-   "goals": [
-    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan anyaman bahan alam.",
-    "Murid mampu mengevaluasi produk kerajinan anyaman bahan alam berdasarkan fungsi, keindahan, dan kerapian."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-05",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Mengenal Kerajinan Bahan Lunak",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan bahan lunak melalui observasi.",
-    "Murid mampu menjelaskan prosedur pembuatan kerajinan bahan lunak sesuai potensi lingkungan dan kearifan lokal.",
-    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan bahan lunak."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-06",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Merancang Kerajinan Bahan Lunak",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang desain kerajinan bahan lunak dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
-    "Murid mampu menyusun prosedur pembuatan kerajinan bahan lunak dengan mempertimbangkan potensi lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-07",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Membuat Kerajinan Bahan Lunak",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyiapkan bahan lunak dan membentuk produk dengan teknik pilin, lempeng, atau cetak.",
-    "Murid mampu mengeringkan, mewarnai, dan menyelesaikan produk sesuai rancangan.",
-    "Murid mampu menampilkan produk kerajinan bahan lunak melalui displai yang sesuai."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-08",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Refleksi dan Evaluasi Kerajinan Bahan Lunak",
-   "hours": 6,
-   "goals": [
-    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan bahan lunak.",
-    "Murid mampu mengevaluasi produk kerajinan bahan lunak berdasarkan fungsi, keindahan, dan kerapian."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-01",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Mengenal Kerajinan Bahan Limbah",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan bahan limbah melalui observasi.",
-    "Murid mampu menjelaskan prosedur pembuatan kerajinan bahan limbah sesuai potensi lingkungan dan kearifan lokal.",
-    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan bahan limbah."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-02",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Merancang Kerajinan Bahan Limbah",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang desain kerajinan bahan limbah dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
-    "Murid mampu menyusun prosedur pembuatan kerajinan bahan limbah dengan mempertimbangkan potensi lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-03",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Membuat Kerajinan Bahan Limbah",
-   "hours": 12,
-   "goals": [
-    "Murid mampu mengumpulkan dan membersihkan bahan limbah sesuai prosedur.",
-    "Murid mampu membuat produk kerajinan bahan limbah sesuai rancangan.",
-    "Murid mampu menampilkan produk kerajinan bahan limbah melalui displai yang menarik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-04",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Refleksi dan Evaluasi Kerajinan Bahan Limbah",
-   "hours": 6,
-   "goals": [
-    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan bahan limbah.",
-    "Murid mampu mengevaluasi produk kerajinan bahan limbah berdasarkan fungsi, keindahan, dan kerapian."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-05",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Mengenal Kerajinan Tekstil",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan tekstil melalui observasi.",
-    "Murid mampu menjelaskan prosedur pembuatan kerajinan tekstil sesuai potensi lingkungan dan kearifan lokal.",
-    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan tekstil."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-06",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Merancang Motif Jumputan",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang desain kerajinan tekstil dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
-    "Murid mampu menyusun prosedur pembuatan kerajinan tekstil dengan mempertimbangkan potensi lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-07",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Membuat Kerajinan Jumputan",
-   "hours": 12,
-   "goals": [
-    "Murid mampu mengikat kain dan menyiapkan pewarna sesuai rancangan.",
-    "Murid mampu mewarnai, membilas, dan mengeringkan kain dengan prosedur yang aman.",
-    "Murid mampu menampilkan produk tekstil melalui displai yang sesuai."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-08",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Refleksi dan Evaluasi Kerajinan Tekstil",
-   "hours": 6,
-   "goals": [
-    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan tekstil.",
-    "Murid mampu mengevaluasi produk kerajinan tekstil berdasarkan fungsi, keindahan, dan kerapian."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-01",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Mengenal Kerajinan Bahan Keras",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan bahan keras melalui observasi.",
-    "Murid mampu menjelaskan prosedur pembuatan kerajinan bahan keras sesuai potensi lingkungan dan kearifan lokal.",
-    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan bahan keras."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-02",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Merancang Kerajinan Bahan Keras",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang desain kerajinan bahan keras dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
-    "Murid mampu menyusun prosedur pembuatan kerajinan bahan keras dengan mempertimbangkan potensi lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-03",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Membuat Kerajinan Bahan Keras",
-   "hours": 12,
-   "goals": [
-    "Murid mampu memotong dan membentuk komponen dari bahan keras dengan alat yang aman.",
-    "Murid mampu merakit dan menyelesaikan produk kerajinan bahan keras sesuai rancangan.",
-    "Murid mampu menampilkan produk kerajinan bahan keras melalui displai yang sesuai."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-04",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Refleksi dan Evaluasi Kerajinan Bahan Keras",
-   "hours": 6,
-   "goals": [
-    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan bahan keras.",
-    "Murid mampu mengevaluasi produk kerajinan bahan keras berdasarkan fungsi, keindahan, dan kerapian."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-05",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Mengenal Suvenir Khas Daerah",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan suvenir khas daerah melalui observasi.",
-    "Murid mampu menjelaskan prosedur pembuatan kerajinan suvenir khas daerah sesuai potensi lingkungan dan kearifan lokal.",
-    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan suvenir khas daerah."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-06",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Merancang Suvenir Khas Daerah",
-   "hours": 6,
-   "goals": [
-    "Murid mampu merancang desain kerajinan suvenir khas daerah dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
-    "Murid mampu menyusun prosedur pembuatan kerajinan suvenir khas daerah dengan mempertimbangkan potensi lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-07",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Membuat dan Memamerkan Suvenir",
-   "hours": 10,
-   "goals": [
-    "Murid mampu membuat suvenir khas daerah sesuai rancangan.",
-    "Murid mampu menampilkan suvenir melalui displai dan pameran sekolah."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-08",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Refleksi dan Evaluasi Kerajinan Fase D",
-   "hours": 4,
-   "goals": [
-    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan suvenir khas daerah.",
-    "Murid mampu mengevaluasi produk kerajinan suvenir khas daerah berdasarkan fungsi, keindahan, dan kerapian."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-01",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Mengenal Teknologi Penjernih Air",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan alat penjernih air sederhana.",
-    "Murid mampu mengeksplorasi alat penjernih air sederhana berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
-    "Murid mampu menjelaskan nilai ergonomis dan kegunaan alat penjernih air sederhana."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-02",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Merancang Alat Penjernih Air",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang desain alat penjernih air sederhana yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
-    "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan alat penjernih air sederhana."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-03",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Membuat Model Alat Penjernih Air",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menyiapkan bahan dan alat untuk model penjernih air dengan aman.",
-    "Murid mampu membuat model alat penjernih air sesuai rancangan.",
-    "Murid mampu menguji fungsi alat penjernih air dan memperbaikinya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-04",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Refleksi Alat Penjernih Air",
-   "hours": 6,
-   "goals": [
-    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain alat penjernih air sederhana.",
-    "Murid mampu mengevaluasi alat penjernih air sederhana berdasarkan fungsi dan nilai guna."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-05",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Mengenal Sistem Mekanik Sederhana",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan produk mekanik sederhana.",
-    "Murid mampu mengeksplorasi produk mekanik sederhana berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
-    "Murid mampu menjelaskan nilai ergonomis dan kegunaan produk mekanik sederhana."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-06",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Merancang Produk Mekanik Sederhana",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang desain produk mekanik sederhana yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
-    "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan produk mekanik sederhana."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-07",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Membuat Model Produk Mekanik",
-   "hours": 12,
-   "goals": [
-    "Murid mampu membuat komponen produk mekanik sesuai gambar kerja.",
-    "Murid mampu merakit dan menguji gerak model produk mekanik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-08",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Refleksi Produk Mekanik Sederhana",
-   "hours": 6,
-   "goals": [
-    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain produk mekanik sederhana.",
-    "Murid mampu mengevaluasi produk mekanik sederhana berdasarkan fungsi dan nilai guna."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-01",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Mengenal Rangkaian Listrik Sederhana",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan lampu belajar hemat energi.",
-    "Murid mampu mengeksplorasi lampu belajar hemat energi berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
-    "Murid mampu menjelaskan nilai ergonomis dan kegunaan lampu belajar hemat energi."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-02",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Merancang Lampu Belajar Ergonomis",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang desain lampu belajar hemat energi yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
-    "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan lampu belajar hemat energi."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-03",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Membuat Prototipe Lampu Belajar",
-   "hours": 12,
-   "goals": [
-    "Murid mampu merangkai komponen listrik lampu belajar dengan aman.",
-    "Murid mampu membuat rangka lampu belajar yang ergonomis sesuai rancangan.",
-    "Murid mampu menguji fungsi dan kenyamanan prototipe lampu belajar."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-04",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Refleksi Lampu Belajar Hemat Energi",
-   "hours": 6,
-   "goals": [
-    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain lampu belajar hemat energi.",
-    "Murid mampu mengevaluasi lampu belajar hemat energi berdasarkan fungsi dan nilai guna."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-05",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Mengenal Teknologi Tepat Guna Pertanian",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan alat penyiram tanaman tetes.",
-    "Murid mampu mengeksplorasi alat penyiram tanaman tetes berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
-    "Murid mampu menjelaskan nilai ergonomis dan kegunaan alat penyiram tanaman tetes."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-06",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Merancang Alat Penyiram Tetes",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang desain alat penyiram tanaman tetes yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
-    "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan alat penyiram tanaman tetes."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-07",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Membuat Model Alat Penyiram Tetes",
-   "hours": 12,
-   "goals": [
-    "Murid mampu membuat komponen penyiram tetes dari bahan bekas.",
-    "Murid mampu merakit model alat penyiram tetes sesuai rancangan.",
-    "Murid mampu menguji debit tetesan dan memperbaiki model."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-08",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Refleksi Alat Penyiram Tetes",
-   "hours": 6,
-   "goals": [
-    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain alat penyiram tanaman tetes.",
-    "Murid mampu mengevaluasi alat penyiram tanaman tetes berdasarkan fungsi dan nilai guna."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-01",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Mengenal Energi Terbarukan",
-   "hours": 10,
-   "goals": [
-    "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan kipas angin tenaga surya.",
-    "Murid mampu mengeksplorasi kipas angin tenaga surya berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
-    "Murid mampu menjelaskan nilai ergonomis dan kegunaan kipas angin tenaga surya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-02",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Merancang Kipas Angin Tenaga Surya",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang desain kipas angin tenaga surya yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
-    "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan kipas angin tenaga surya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-03",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Membuat Prototipe Kipas Tenaga Surya",
-   "hours": 12,
-   "goals": [
-    "Murid mampu merangkai panel surya, motor, dan baling-baling dengan aman.",
-    "Murid mampu membuat rangka kipas yang ergonomis sesuai rancangan.",
-    "Murid mampu menguji kinerja prototipe kipas tenaga surya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-04",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Refleksi Kipas Angin Tenaga Surya",
-   "hours": 6,
-   "goals": [
-    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kipas angin tenaga surya.",
-    "Murid mampu mengevaluasi kipas angin tenaga surya berdasarkan fungsi dan nilai guna."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-05",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Mengamati Masalah Sehari-hari",
-   "hours": 8,
-   "goals": [
-    "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan alat bantu sehari-hari yang ergonomis.",
-    "Murid mampu mengeksplorasi alat bantu sehari-hari yang ergonomis berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
-    "Murid mampu menjelaskan nilai ergonomis dan kegunaan alat bantu sehari-hari yang ergonomis."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-06",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Merancang Alat Bantu Ergonomis",
-   "hours": 6,
-   "goals": [
-    "Murid mampu merancang desain alat bantu sehari-hari yang ergonomis yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
-    "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan alat bantu sehari-hari yang ergonomis."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-07",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Membuat Prototipe Alat Bantu",
-   "hours": 10,
-   "goals": [
-    "Murid mampu membuat prototipe alat bantu sesuai rancangan.",
-    "Murid mampu menguji fungsi dan kenyamanan prototipe pada pengguna."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-08",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Refleksi Rekayasa Fase D",
-   "hours": 4,
-   "goals": [
-    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain alat bantu sehari-hari yang ergonomis.",
-    "Murid mampu mengevaluasi alat bantu sehari-hari yang ergonomis berdasarkan fungsi dan nilai guna."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-01",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Mengenal Olahan Umbi-umbian",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat olahan pangan dari umbi-umbian.",
-    "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian olahan pangan dari umbi-umbian sesuai potensi lingkungan.",
-    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang olahan pangan dari umbi-umbian."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-02",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Merancang Olahan Umbi-umbian",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan olahan pangan dari umbi-umbian.",
-    "Murid mampu merancang kemasan atau penyajian olahan pangan dari umbi-umbian."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-03",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Membuat dan Menyajikan Olahan Umbi",
-   "hours": 12,
-   "goals": [
-    "Murid mampu mengolah umbi-umbian menjadi produk pangan dengan menerapkan K3.",
-    "Murid mampu mengemas dan menyajikan olahan umbi-umbian secara menarik dan higienis."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-04",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 1,
-   "title": "Evaluasi Olahan Umbi-umbian",
-   "hours": 6,
-   "goals": [
-    "Murid mampu mengevaluasi setiap tahapan pembuatan olahan pangan dari umbi-umbian.",
-    "Murid mampu merefleksikan proses dan hasil modifikasi olahan pangan dari umbi-umbian."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-05",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Mengenal Olahan Buah dan Sayuran",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat olahan buah dan sayuran.",
-    "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian olahan buah dan sayuran sesuai potensi lingkungan.",
-    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang olahan buah dan sayuran."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-06",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Merancang Olahan Buah dan Sayuran",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan olahan buah dan sayuran.",
-    "Murid mampu merancang kemasan atau penyajian olahan buah dan sayuran."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-07",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Membuat dan Mengemas Olahan Buah",
-   "hours": 12,
-   "goals": [
-    "Murid mampu mengolah buah dan sayuran menjadi produk olahan dengan menerapkan K3.",
-    "Murid mampu mengemas dan menyajikan olahan buah dan sayuran secara higienis."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-08",
-   "subject": "PKY",
-   "grade": 7,
-   "semester": 2,
-   "title": "Evaluasi Olahan Buah dan Sayuran",
-   "hours": 6,
-   "goals": [
-    "Murid mampu mengevaluasi setiap tahapan pembuatan olahan buah dan sayuran.",
-    "Murid mampu merefleksikan proses dan hasil modifikasi olahan buah dan sayuran."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-01",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Mengenal Olahan Pangan Hewani",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat olahan pangan hewani.",
-    "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian olahan pangan hewani sesuai potensi lingkungan.",
-    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang olahan pangan hewani."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-02",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Merancang Olahan Pangan Hewani",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan olahan pangan hewani.",
-    "Murid mampu merancang kemasan atau penyajian olahan pangan hewani."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-03",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Membuat dan Mengemas Olahan Hewani",
-   "hours": 12,
-   "goals": [
-    "Murid mampu mengolah bahan pangan hewani dengan teknik yang tepat dan menerapkan K3.",
-    "Murid mampu mengemas dan menyajikan olahan pangan hewani secara higienis."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-04",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 1,
-   "title": "Evaluasi Olahan Pangan Hewani",
-   "hours": 6,
-   "goals": [
-    "Murid mampu mengevaluasi setiap tahapan pembuatan olahan pangan hewani.",
-    "Murid mampu merefleksikan proses dan hasil modifikasi olahan pangan hewani."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-05",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Mengenal Olahan Nonpangan",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat olahan nonpangan.",
-    "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian olahan nonpangan sesuai potensi lingkungan.",
-    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang olahan nonpangan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-06",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Merancang Lilin Aromaterapi",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan olahan nonpangan.",
-    "Murid mampu merancang kemasan atau penyajian olahan nonpangan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-07",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Membuat dan Mengemas Lilin Aromaterapi",
-   "hours": 12,
-   "goals": [
-    "Murid mampu membuat lilin aromaterapi dari bahan nonpangan dengan menerapkan K3.",
-    "Murid mampu mengemas dan menampilkan lilin aromaterapi secara menarik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-08",
-   "subject": "PKY",
-   "grade": 8,
-   "semester": 2,
-   "title": "Evaluasi Olahan Nonpangan",
-   "hours": 6,
-   "goals": [
-    "Murid mampu mengevaluasi setiap tahapan pembuatan olahan nonpangan.",
-    "Murid mampu merefleksikan proses dan hasil modifikasi olahan nonpangan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-01",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Mengenal Makanan Khas Daerah",
-   "hours": 10,
-   "goals": [
-    "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat makanan khas daerah.",
-    "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian makanan khas daerah sesuai potensi lingkungan.",
-    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang makanan khas daerah."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-02",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Merancang Modifikasi Makanan Khas",
-   "hours": 8,
-   "goals": [
-    "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan makanan khas daerah.",
-    "Murid mampu merancang kemasan atau penyajian makanan khas daerah."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-03",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Membuat dan Menyajikan Makanan Khas",
-   "hours": 12,
-   "goals": [
-    "Murid mampu membuat makanan khas daerah hasil modifikasi dengan menerapkan K3.",
-    "Murid mampu mengemas dan menyajikan makanan khas daerah secara menarik dan higienis."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-04",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 1,
-   "title": "Evaluasi Makanan Khas Daerah",
-   "hours": 6,
-   "goals": [
-    "Murid mampu mengevaluasi setiap tahapan pembuatan makanan khas daerah.",
-    "Murid mampu merefleksikan proses dan hasil modifikasi makanan khas daerah."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-05",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Mengenal Produk Olahan Siap Jual",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat produk olahan siap jual.",
-    "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian produk olahan siap jual sesuai potensi lingkungan.",
-    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang produk olahan siap jual."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-06",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Merancang Produk dan Kemasan",
-   "hours": 6,
-   "goals": [
-    "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan produk olahan siap jual.",
-    "Murid mampu merancang kemasan atau penyajian produk olahan siap jual."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-07",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Membuat dan Memasarkan Produk Olahan",
-   "hours": 10,
-   "goals": [
-    "Murid mampu membuat produk olahan siap jual dengan menerapkan K3.",
-    "Murid mampu mengemas dan menyajikan produk olahan untuk dipasarkan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-08",
-   "subject": "PKY",
-   "grade": 9,
-   "semester": 2,
-   "title": "Evaluasi Pengolahan Fase D",
-   "hours": 4,
-   "goals": [
-    "Murid mampu mengevaluasi setiap tahapan pembuatan produk olahan siap jual.",
-    "Murid mampu merefleksikan proses dan hasil modifikasi produk olahan siap jual."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04"
-   ]
-  }
- ],
- "outcomes": [
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01",
-   "phase": "D",
-   "element": "Observasi dan Eksplorasi",
-   "text": "Menjelaskan aspek- aspek penting budi daya berdasarkan hasil observasi; menjelaskan produk budi daya serta modifikasi bahan, alat, dan teknik bila diperlukan sesuai potensi lingkungan/kearifan lokal berdasarkan hasil eksplorasi."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02",
-   "phase": "D",
-   "element": "Desain/Perencanaan",
-   "text": "Menyusun rencana kegiatan budi daya serta modifikasi bahan, alat, dan teknik bila diperlukan, sesuai potensi lingkungan/kearifan lokal."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03",
-   "phase": "D",
-   "element": "Produksi",
-   "text": "Menghasilkan produk budi daya yang aman berdasarkan potensi lingkungan/kearifan lokal dengan modifikasi bahan, alat, dan teknik bila diperlukan, serta ditampilkan dalam kemasan sederhana."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04",
-   "phase": "D",
-   "element": "Refleksi dan Evaluasi",
-   "text": "Mengevaluasi dan merefleksikan proses serta produk budi daya yang dihasilkan."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01",
-   "phase": "D",
-   "element": "Observasi dan Eksplorasi",
-   "text": "Memahami proses observasi dan eksplorasi produk kerajinan berdasarkan karakteristik bentuk, bahan, alat, teknik, prosedur pembuatan sesuai potensi lingkungan/kearifan lokal"
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02",
-   "phase": "D",
-   "element": "Desain/Perencanaan",
-   "text": "Merancang desain produk kerajinan menggunakan bahan, alat, teknik, dan prosedur pembuatan, dengan mempertimbangkan potensi lingkungan/kearifan lokal."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03",
-   "phase": "D",
-   "element": "Produksi",
-   "text": "Membuat produk kerajinan sesuai dengan rancangan serta menampilkan melalui displai produk yang sesuai."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04",
-   "phase": "D",
-   "element": "Refleksi dan Evaluasi",
-   "text": "Pada akhir fase D, murid mampu merefleksikan proses observasi, eksplorasi, desain, dan mengevaluasi produk kerajinan."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01",
-   "phase": "D",
-   "element": "Observasi dan Eksplorasi",
-   "text": "Mengidentifikasi dan mengomunikasikan karakteristik bahan, alat, teknik pengolahan, pengemasan, dan penyajian produk olahan pangan dan atau nonpangan sesuai potensi lingkungan."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02",
-   "phase": "D",
-   "element": "Perencanaan",
-   "text": "Merancang modifikasi bahan, alat, atau teknik pengolahan, pengemasan atau penyajian produk olahan pangan dan atau nonpangan."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03",
-   "phase": "D",
-   "element": "Produksi",
-   "text": "Membuat, mengemas, dan menyajikan produk olahan pangan dan atau nonpangan hasil rancangan modifikasi dengan menerapkan K3 (kesehatan dan keselamatan kerja)."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04",
-   "phase": "D",
-   "element": "Refleksi dan Evaluasi",
-   "text": "Mengevaluasi dan merefleksi setiap tahapan produksi olahan pangan dan atau nonpangan hasil modifikasi."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01",
-   "phase": "D",
-   "element": "Observasi dan Eksplorasi",
-   "text": "Menganalisis aspek-aspek yang penting diobservasi dalam pengembangan produk rekayasa dan mengeksplorasi produk rekayasa teknologi tepat guna yang kreatif, inovatif, dan bernilai ergonomis berdasarkan karakteristik bahan, alat, teknik, atau prosedur pembuatan."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02",
-   "phase": "D",
-   "element": "Desain/Perencanaan",
-   "text": "Merancang desain produk rekayasa teknologi tepat guna yang bernilai ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan dengan memperhatikan potensi dan dampak lingkungan yang siap dikembangkan menjadi model."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03",
-   "phase": "D",
-   "element": "Produksi",
-   "text": "Membuat model/prototipe produk rekayasa teknologi tepat guna yang bernilai ergonomis sesuai dengan kebutuhan lingkungan dan/atau kearifan lokal melalui modifikasi bentuk, alat, teknik, atau prosedur pembuatan serta berdampak pada lingkungan maupun kehidupan sehari-hari."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04",
-   "phase": "D",
-   "element": "Refleksi dan Evaluasi",
-   "text": "Merefleksikan proses dan hasil observasi, eksplorasi, desain, dan evaluasi produk berdasarkan fungsi dan nilai guna."
-  }
- ]
+  "code": "PKY",
+  "name": "Prakarya",
+  "kind": "wajib",
+  "levels": ["smp", "mts"],
+  "topics": [
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-01",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Mengenal Budi Daya Sayuran Daun",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan aspek penting budi daya sayuran daun berdasarkan hasil observasi.",
+        "Murid mampu menjelaskan bahan, alat, dan teknik budi daya sayuran daun sesuai potensi lingkungan dan kearifan lokal.",
+        "Murid mampu mengomunikasikan hasil eksplorasi budi daya sayuran daun."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-02",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Merencanakan Budi Daya Sayuran Daun",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menyusun rencana kegiatan budi daya sayuran daun yang memuat bahan, alat, langkah kerja, dan jadwal.",
+        "Murid mampu menentukan modifikasi wadah dan media tanam sesuai potensi lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-03",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Menanam dan Merawat Sayuran Daun",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyiapkan media tanam dan menyemai benih sayuran daun dengan teknik yang benar.",
+        "Murid mampu merawat tanaman sayuran daun secara teratur dan aman.",
+        "Murid mampu memanen sayuran daun dan menampilkannya dalam kemasan sederhana."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-04",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Evaluasi Budi Daya Sayuran Daun",
+      "hours": 6,
+      "goals": [
+        "Murid mampu mengevaluasi proses dan produk budi daya sayuran daun yang dihasilkan.",
+        "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya sayuran daun."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-05",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Mengenal Tanaman Obat Keluarga",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan aspek penting budi daya tanaman obat keluarga (toga) berdasarkan hasil observasi.",
+        "Murid mampu menjelaskan bahan, alat, dan teknik budi daya tanaman obat keluarga (toga) sesuai potensi lingkungan dan kearifan lokal.",
+        "Murid mampu mengomunikasikan hasil eksplorasi budi daya tanaman obat keluarga (toga)."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-06",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Merencanakan Kebun Toga",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menyusun rencana kegiatan budi daya tanaman obat keluarga (toga) yang memuat bahan, alat, langkah kerja, dan jadwal.",
+        "Murid mampu menentukan modifikasi teknik perbanyakan dan media tanam sesuai potensi lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-07",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Memperbanyak dan Merawat Toga",
+      "hours": 12,
+      "goals": [
+        "Murid mampu memperbanyak tanaman obat keluarga dengan setek, rimpang, atau biji.",
+        "Murid mampu merawat tanaman obat keluarga dengan aman dan teratur.",
+        "Murid mampu memanen bagian tanaman obat dan mengemasnya secara sederhana."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-08",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Evaluasi Budi Daya Toga",
+      "hours": 6,
+      "goals": [
+        "Murid mampu mengevaluasi proses dan produk budi daya tanaman obat keluarga (toga) yang dihasilkan.",
+        "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya tanaman obat keluarga (toga)."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-01",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Mengenal Budi Daya Hidroponik",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan aspek penting budi daya sayuran secara hidroponik berdasarkan hasil observasi.",
+        "Murid mampu menjelaskan bahan, alat, dan teknik budi daya sayuran secara hidroponik sesuai potensi lingkungan dan kearifan lokal.",
+        "Murid mampu mengomunikasikan hasil eksplorasi budi daya sayuran secara hidroponik."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-02",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Merancang Instalasi Hidroponik Sederhana",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menyusun rencana kegiatan budi daya sayuran secara hidroponik yang memuat bahan, alat, langkah kerja, dan jadwal.",
+        "Murid mampu menentukan modifikasi instalasi hidroponik dari bahan bekas sesuai potensi lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-03",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Menanam Sayuran secara Hidroponik",
+      "hours": 12,
+      "goals": [
+        "Murid mampu merakit instalasi hidroponik sederhana dan menyemai benih pada media tanam.",
+        "Murid mampu merawat tanaman hidroponik dengan mengatur larutan nutrisi dan air.",
+        "Murid mampu memanen sayuran hidroponik dan menampilkannya dalam kemasan sederhana."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-04",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Evaluasi Budi Daya Hidroponik",
+      "hours": 6,
+      "goals": [
+        "Murid mampu mengevaluasi proses dan produk budi daya sayuran secara hidroponik yang dihasilkan.",
+        "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya sayuran secara hidroponik."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-05",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Mengenal Budi Daya Ikan Konsumsi",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan aspek penting budi daya ikan konsumsi berdasarkan hasil observasi.",
+        "Murid mampu menjelaskan bahan, alat, dan teknik budi daya ikan konsumsi sesuai potensi lingkungan dan kearifan lokal.",
+        "Murid mampu mengomunikasikan hasil eksplorasi budi daya ikan konsumsi."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-06",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Merencanakan Budi Daya Ikan dalam Ember",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menyusun rencana kegiatan budi daya ikan konsumsi yang memuat bahan, alat, langkah kerja, dan jadwal.",
+        "Murid mampu menentukan modifikasi wadah pemeliharaan dan pakan sesuai potensi lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-07",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Memelihara Ikan Konsumsi",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyiapkan wadah dan menebar benih ikan dengan benar.",
+        "Murid mampu memelihara ikan dengan mengatur pakan dan kualitas air.",
+        "Murid mampu memanen ikan secara higienis dan menampilkannya dalam kemasan sederhana."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-08",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Evaluasi Budi Daya Ikan Konsumsi",
+      "hours": 6,
+      "goals": [
+        "Murid mampu mengevaluasi proses dan produk budi daya ikan konsumsi yang dihasilkan.",
+        "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya ikan konsumsi."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-01",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Mengenal Budi Daya Tanaman Hias",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menjelaskan aspek penting budi daya tanaman hias berdasarkan hasil observasi.",
+        "Murid mampu menjelaskan bahan, alat, dan teknik budi daya tanaman hias sesuai potensi lingkungan dan kearifan lokal.",
+        "Murid mampu mengomunikasikan hasil eksplorasi budi daya tanaman hias."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-02",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Merencanakan Perbanyakan Tanaman Hias",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menyusun rencana kegiatan budi daya tanaman hias yang memuat bahan, alat, langkah kerja, dan jadwal.",
+        "Murid mampu menentukan modifikasi teknik perbanyakan vegetatif, media tanam, dan pot sesuai potensi lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-03",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Memperbanyak dan Merawat Tanaman Hias",
+      "hours": 12,
+      "goals": [
+        "Murid mampu memperbanyak tanaman hias dengan teknik vegetatif yang sesuai.",
+        "Murid mampu merawat tanaman hias hingga siap dipasarkan.",
+        "Murid mampu menampilkan tanaman hias dalam kemasan sederhana yang menarik."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-04",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Evaluasi Budi Daya Tanaman Hias",
+      "hours": 6,
+      "goals": [
+        "Murid mampu mengevaluasi proses dan produk budi daya tanaman hias yang dihasilkan.",
+        "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya tanaman hias."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-05",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Mengenal Budi Daya Sayuran Muda",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menjelaskan aspek penting budi daya sayuran muda (microgreens) berdasarkan hasil observasi.",
+        "Murid mampu menjelaskan bahan, alat, dan teknik budi daya sayuran muda (microgreens) sesuai potensi lingkungan dan kearifan lokal.",
+        "Murid mampu mengomunikasikan hasil eksplorasi budi daya sayuran muda (microgreens)."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-06",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Merencanakan Produksi Sayuran Muda",
+      "hours": 6,
+      "goals": [
+        "Murid mampu menyusun rencana kegiatan budi daya sayuran muda (microgreens) yang memuat bahan, alat, langkah kerja, dan jadwal.",
+        "Murid mampu menentukan modifikasi media tanam, wadah, dan kemasan sesuai potensi lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-07",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Memproduksi dan Mengemas Sayuran Muda",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menyemai dan merawat sayuran muda dengan teknik yang benar.",
+        "Murid mampu memanen sayuran muda dan mengemasnya secara aman dan higienis."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-08",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Refleksi Budi Daya Fase D",
+      "hours": 4,
+      "goals": [
+        "Murid mampu mengevaluasi proses dan produk budi daya sayuran muda (microgreens) yang dihasilkan.",
+        "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya sayuran muda (microgreens)."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-01",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Mengenal Kerajinan Anyaman Bahan Alam",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan anyaman bahan alam melalui observasi.",
+        "Murid mampu menjelaskan prosedur pembuatan kerajinan anyaman bahan alam sesuai potensi lingkungan dan kearifan lokal.",
+        "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan anyaman bahan alam."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-02",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Merancang Kerajinan Anyaman",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang desain kerajinan anyaman bahan alam dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
+        "Murid mampu menyusun prosedur pembuatan kerajinan anyaman bahan alam dengan mempertimbangkan potensi lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-03",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Membuat Kerajinan Anyaman",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyiapkan bahan alam untuk anyaman dengan prosedur yang benar.",
+        "Murid mampu membuat produk anyaman sesuai rancangan dengan teknik yang tepat.",
+        "Murid mampu menampilkan produk anyaman melalui displai yang sesuai."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-04",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Refleksi dan Evaluasi Kerajinan Anyaman",
+      "hours": 6,
+      "goals": [
+        "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan anyaman bahan alam.",
+        "Murid mampu mengevaluasi produk kerajinan anyaman bahan alam berdasarkan fungsi, keindahan, dan kerapian."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-05",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Mengenal Kerajinan Bahan Lunak",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan bahan lunak melalui observasi.",
+        "Murid mampu menjelaskan prosedur pembuatan kerajinan bahan lunak sesuai potensi lingkungan dan kearifan lokal.",
+        "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan bahan lunak."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-06",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Merancang Kerajinan Bahan Lunak",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang desain kerajinan bahan lunak dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
+        "Murid mampu menyusun prosedur pembuatan kerajinan bahan lunak dengan mempertimbangkan potensi lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-07",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Membuat Kerajinan Bahan Lunak",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyiapkan bahan lunak dan membentuk produk dengan teknik pilin, lempeng, atau cetak.",
+        "Murid mampu mengeringkan, mewarnai, dan menyelesaikan produk sesuai rancangan.",
+        "Murid mampu menampilkan produk kerajinan bahan lunak melalui displai yang sesuai."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-08",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Refleksi dan Evaluasi Kerajinan Bahan Lunak",
+      "hours": 6,
+      "goals": [
+        "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan bahan lunak.",
+        "Murid mampu mengevaluasi produk kerajinan bahan lunak berdasarkan fungsi, keindahan, dan kerapian."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-01",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Mengenal Kerajinan Bahan Limbah",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan bahan limbah melalui observasi.",
+        "Murid mampu menjelaskan prosedur pembuatan kerajinan bahan limbah sesuai potensi lingkungan dan kearifan lokal.",
+        "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan bahan limbah."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-02",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Merancang Kerajinan Bahan Limbah",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang desain kerajinan bahan limbah dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
+        "Murid mampu menyusun prosedur pembuatan kerajinan bahan limbah dengan mempertimbangkan potensi lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-03",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Membuat Kerajinan Bahan Limbah",
+      "hours": 12,
+      "goals": [
+        "Murid mampu mengumpulkan dan membersihkan bahan limbah sesuai prosedur.",
+        "Murid mampu membuat produk kerajinan bahan limbah sesuai rancangan.",
+        "Murid mampu menampilkan produk kerajinan bahan limbah melalui displai yang menarik."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-04",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Refleksi dan Evaluasi Kerajinan Bahan Limbah",
+      "hours": 6,
+      "goals": [
+        "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan bahan limbah.",
+        "Murid mampu mengevaluasi produk kerajinan bahan limbah berdasarkan fungsi, keindahan, dan kerapian."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-05",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Mengenal Kerajinan Tekstil",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan tekstil melalui observasi.",
+        "Murid mampu menjelaskan prosedur pembuatan kerajinan tekstil sesuai potensi lingkungan dan kearifan lokal.",
+        "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan tekstil."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-06",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Merancang Motif Jumputan",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang desain kerajinan tekstil dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
+        "Murid mampu menyusun prosedur pembuatan kerajinan tekstil dengan mempertimbangkan potensi lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-07",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Membuat Kerajinan Jumputan",
+      "hours": 12,
+      "goals": [
+        "Murid mampu mengikat kain dan menyiapkan pewarna sesuai rancangan.",
+        "Murid mampu mewarnai, membilas, dan mengeringkan kain dengan prosedur yang aman.",
+        "Murid mampu menampilkan produk tekstil melalui displai yang sesuai."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-08",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Refleksi dan Evaluasi Kerajinan Tekstil",
+      "hours": 6,
+      "goals": [
+        "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan tekstil.",
+        "Murid mampu mengevaluasi produk kerajinan tekstil berdasarkan fungsi, keindahan, dan kerapian."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-01",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Mengenal Kerajinan Bahan Keras",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan bahan keras melalui observasi.",
+        "Murid mampu menjelaskan prosedur pembuatan kerajinan bahan keras sesuai potensi lingkungan dan kearifan lokal.",
+        "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan bahan keras."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-02",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Merancang Kerajinan Bahan Keras",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang desain kerajinan bahan keras dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
+        "Murid mampu menyusun prosedur pembuatan kerajinan bahan keras dengan mempertimbangkan potensi lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-03",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Membuat Kerajinan Bahan Keras",
+      "hours": 12,
+      "goals": [
+        "Murid mampu memotong dan membentuk komponen dari bahan keras dengan alat yang aman.",
+        "Murid mampu merakit dan menyelesaikan produk kerajinan bahan keras sesuai rancangan.",
+        "Murid mampu menampilkan produk kerajinan bahan keras melalui displai yang sesuai."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-04",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Refleksi dan Evaluasi Kerajinan Bahan Keras",
+      "hours": 6,
+      "goals": [
+        "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan bahan keras.",
+        "Murid mampu mengevaluasi produk kerajinan bahan keras berdasarkan fungsi, keindahan, dan kerapian."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-05",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Mengenal Suvenir Khas Daerah",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan suvenir khas daerah melalui observasi.",
+        "Murid mampu menjelaskan prosedur pembuatan kerajinan suvenir khas daerah sesuai potensi lingkungan dan kearifan lokal.",
+        "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan suvenir khas daerah."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-06",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Merancang Suvenir Khas Daerah",
+      "hours": 6,
+      "goals": [
+        "Murid mampu merancang desain kerajinan suvenir khas daerah dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
+        "Murid mampu menyusun prosedur pembuatan kerajinan suvenir khas daerah dengan mempertimbangkan potensi lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-07",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Membuat dan Memamerkan Suvenir",
+      "hours": 10,
+      "goals": ["Murid mampu membuat suvenir khas daerah sesuai rancangan.", "Murid mampu menampilkan suvenir melalui displai dan pameran sekolah."],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-08",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Refleksi dan Evaluasi Kerajinan Fase D",
+      "hours": 4,
+      "goals": [
+        "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan suvenir khas daerah.",
+        "Murid mampu mengevaluasi produk kerajinan suvenir khas daerah berdasarkan fungsi, keindahan, dan kerapian."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-01",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Mengenal Teknologi Penjernih Air",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan alat penjernih air sederhana.",
+        "Murid mampu mengeksplorasi alat penjernih air sederhana berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
+        "Murid mampu menjelaskan nilai ergonomis dan kegunaan alat penjernih air sederhana."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-02",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Merancang Alat Penjernih Air",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang desain alat penjernih air sederhana yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
+        "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan alat penjernih air sederhana."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-03",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Membuat Model Alat Penjernih Air",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menyiapkan bahan dan alat untuk model penjernih air dengan aman.",
+        "Murid mampu membuat model alat penjernih air sesuai rancangan.",
+        "Murid mampu menguji fungsi alat penjernih air dan memperbaikinya."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-04",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Refleksi Alat Penjernih Air",
+      "hours": 6,
+      "goals": [
+        "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain alat penjernih air sederhana.",
+        "Murid mampu mengevaluasi alat penjernih air sederhana berdasarkan fungsi dan nilai guna."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-05",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Mengenal Sistem Mekanik Sederhana",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan produk mekanik sederhana.",
+        "Murid mampu mengeksplorasi produk mekanik sederhana berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
+        "Murid mampu menjelaskan nilai ergonomis dan kegunaan produk mekanik sederhana."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-06",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Merancang Produk Mekanik Sederhana",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang desain produk mekanik sederhana yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
+        "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan produk mekanik sederhana."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-07",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Membuat Model Produk Mekanik",
+      "hours": 12,
+      "goals": ["Murid mampu membuat komponen produk mekanik sesuai gambar kerja.", "Murid mampu merakit dan menguji gerak model produk mekanik."],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-08",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Refleksi Produk Mekanik Sederhana",
+      "hours": 6,
+      "goals": [
+        "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain produk mekanik sederhana.",
+        "Murid mampu mengevaluasi produk mekanik sederhana berdasarkan fungsi dan nilai guna."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-01",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Mengenal Rangkaian Listrik Sederhana",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan lampu belajar hemat energi.",
+        "Murid mampu mengeksplorasi lampu belajar hemat energi berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
+        "Murid mampu menjelaskan nilai ergonomis dan kegunaan lampu belajar hemat energi."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-02",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Merancang Lampu Belajar Ergonomis",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang desain lampu belajar hemat energi yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
+        "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan lampu belajar hemat energi."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-03",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Membuat Prototipe Lampu Belajar",
+      "hours": 12,
+      "goals": [
+        "Murid mampu merangkai komponen listrik lampu belajar dengan aman.",
+        "Murid mampu membuat rangka lampu belajar yang ergonomis sesuai rancangan.",
+        "Murid mampu menguji fungsi dan kenyamanan prototipe lampu belajar."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-04",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Refleksi Lampu Belajar Hemat Energi",
+      "hours": 6,
+      "goals": [
+        "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain lampu belajar hemat energi.",
+        "Murid mampu mengevaluasi lampu belajar hemat energi berdasarkan fungsi dan nilai guna."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-05",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Mengenal Teknologi Tepat Guna Pertanian",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan alat penyiram tanaman tetes.",
+        "Murid mampu mengeksplorasi alat penyiram tanaman tetes berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
+        "Murid mampu menjelaskan nilai ergonomis dan kegunaan alat penyiram tanaman tetes."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-06",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Merancang Alat Penyiram Tetes",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang desain alat penyiram tanaman tetes yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
+        "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan alat penyiram tanaman tetes."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-07",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Membuat Model Alat Penyiram Tetes",
+      "hours": 12,
+      "goals": [
+        "Murid mampu membuat komponen penyiram tetes dari bahan bekas.",
+        "Murid mampu merakit model alat penyiram tetes sesuai rancangan.",
+        "Murid mampu menguji debit tetesan dan memperbaiki model."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-08",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Refleksi Alat Penyiram Tetes",
+      "hours": 6,
+      "goals": [
+        "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain alat penyiram tanaman tetes.",
+        "Murid mampu mengevaluasi alat penyiram tanaman tetes berdasarkan fungsi dan nilai guna."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-01",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Mengenal Energi Terbarukan",
+      "hours": 10,
+      "goals": [
+        "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan kipas angin tenaga surya.",
+        "Murid mampu mengeksplorasi kipas angin tenaga surya berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
+        "Murid mampu menjelaskan nilai ergonomis dan kegunaan kipas angin tenaga surya."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-02",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Merancang Kipas Angin Tenaga Surya",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang desain kipas angin tenaga surya yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
+        "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan kipas angin tenaga surya."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-03",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Membuat Prototipe Kipas Tenaga Surya",
+      "hours": 12,
+      "goals": [
+        "Murid mampu merangkai panel surya, motor, dan baling-baling dengan aman.",
+        "Murid mampu membuat rangka kipas yang ergonomis sesuai rancangan.",
+        "Murid mampu menguji kinerja prototipe kipas tenaga surya."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-04",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Refleksi Kipas Angin Tenaga Surya",
+      "hours": 6,
+      "goals": [
+        "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kipas angin tenaga surya.",
+        "Murid mampu mengevaluasi kipas angin tenaga surya berdasarkan fungsi dan nilai guna."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-05",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Mengamati Masalah Sehari-hari",
+      "hours": 8,
+      "goals": [
+        "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan alat bantu sehari-hari yang ergonomis.",
+        "Murid mampu mengeksplorasi alat bantu sehari-hari yang ergonomis berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
+        "Murid mampu menjelaskan nilai ergonomis dan kegunaan alat bantu sehari-hari yang ergonomis."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-06",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Merancang Alat Bantu Ergonomis",
+      "hours": 6,
+      "goals": [
+        "Murid mampu merancang desain alat bantu sehari-hari yang ergonomis yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
+        "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan alat bantu sehari-hari yang ergonomis."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-07",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Membuat Prototipe Alat Bantu",
+      "hours": 10,
+      "goals": ["Murid mampu membuat prototipe alat bantu sesuai rancangan.", "Murid mampu menguji fungsi dan kenyamanan prototipe pada pengguna."],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-08",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Refleksi Rekayasa Fase D",
+      "hours": 4,
+      "goals": [
+        "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain alat bantu sehari-hari yang ergonomis.",
+        "Murid mampu mengevaluasi alat bantu sehari-hari yang ergonomis berdasarkan fungsi dan nilai guna."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-01",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Mengenal Olahan Umbi-umbian",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat olahan pangan dari umbi-umbian.",
+        "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian olahan pangan dari umbi-umbian sesuai potensi lingkungan.",
+        "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang olahan pangan dari umbi-umbian."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-02",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Merancang Olahan Umbi-umbian",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan olahan pangan dari umbi-umbian.",
+        "Murid mampu merancang kemasan atau penyajian olahan pangan dari umbi-umbian."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-03",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Membuat dan Menyajikan Olahan Umbi",
+      "hours": 12,
+      "goals": [
+        "Murid mampu mengolah umbi-umbian menjadi produk pangan dengan menerapkan K3.",
+        "Murid mampu mengemas dan menyajikan olahan umbi-umbian secara menarik dan higienis."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-04",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 1,
+      "title": "Evaluasi Olahan Umbi-umbian",
+      "hours": 6,
+      "goals": [
+        "Murid mampu mengevaluasi setiap tahapan pembuatan olahan pangan dari umbi-umbian.",
+        "Murid mampu merefleksikan proses dan hasil modifikasi olahan pangan dari umbi-umbian."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-05",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Mengenal Olahan Buah dan Sayuran",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat olahan buah dan sayuran.",
+        "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian olahan buah dan sayuran sesuai potensi lingkungan.",
+        "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang olahan buah dan sayuran."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-06",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Merancang Olahan Buah dan Sayuran",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan olahan buah dan sayuran.",
+        "Murid mampu merancang kemasan atau penyajian olahan buah dan sayuran."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-07",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Membuat dan Mengemas Olahan Buah",
+      "hours": 12,
+      "goals": [
+        "Murid mampu mengolah buah dan sayuran menjadi produk olahan dengan menerapkan K3.",
+        "Murid mampu mengemas dan menyajikan olahan buah dan sayuran secara higienis."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-08",
+      "subject": "PKY",
+      "grade": 7,
+      "semester": 2,
+      "title": "Evaluasi Olahan Buah dan Sayuran",
+      "hours": 6,
+      "goals": [
+        "Murid mampu mengevaluasi setiap tahapan pembuatan olahan buah dan sayuran.",
+        "Murid mampu merefleksikan proses dan hasil modifikasi olahan buah dan sayuran."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-01",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Mengenal Olahan Pangan Hewani",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat olahan pangan hewani.",
+        "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian olahan pangan hewani sesuai potensi lingkungan.",
+        "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang olahan pangan hewani."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-02",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Merancang Olahan Pangan Hewani",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan olahan pangan hewani.",
+        "Murid mampu merancang kemasan atau penyajian olahan pangan hewani."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-03",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Membuat dan Mengemas Olahan Hewani",
+      "hours": 12,
+      "goals": [
+        "Murid mampu mengolah bahan pangan hewani dengan teknik yang tepat dan menerapkan K3.",
+        "Murid mampu mengemas dan menyajikan olahan pangan hewani secara higienis."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-04",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 1,
+      "title": "Evaluasi Olahan Pangan Hewani",
+      "hours": 6,
+      "goals": [
+        "Murid mampu mengevaluasi setiap tahapan pembuatan olahan pangan hewani.",
+        "Murid mampu merefleksikan proses dan hasil modifikasi olahan pangan hewani."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-05",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Mengenal Olahan Nonpangan",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat olahan nonpangan.",
+        "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian olahan nonpangan sesuai potensi lingkungan.",
+        "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang olahan nonpangan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-06",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Merancang Lilin Aromaterapi",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan olahan nonpangan.",
+        "Murid mampu merancang kemasan atau penyajian olahan nonpangan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-07",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Membuat dan Mengemas Lilin Aromaterapi",
+      "hours": 12,
+      "goals": [
+        "Murid mampu membuat lilin aromaterapi dari bahan nonpangan dengan menerapkan K3.",
+        "Murid mampu mengemas dan menampilkan lilin aromaterapi secara menarik."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-08",
+      "subject": "PKY",
+      "grade": 8,
+      "semester": 2,
+      "title": "Evaluasi Olahan Nonpangan",
+      "hours": 6,
+      "goals": [
+        "Murid mampu mengevaluasi setiap tahapan pembuatan olahan nonpangan.",
+        "Murid mampu merefleksikan proses dan hasil modifikasi olahan nonpangan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-01",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Mengenal Makanan Khas Daerah",
+      "hours": 10,
+      "goals": [
+        "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat makanan khas daerah.",
+        "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian makanan khas daerah sesuai potensi lingkungan.",
+        "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang makanan khas daerah."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-02",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Merancang Modifikasi Makanan Khas",
+      "hours": 8,
+      "goals": [
+        "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan makanan khas daerah.",
+        "Murid mampu merancang kemasan atau penyajian makanan khas daerah."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-03",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Membuat dan Menyajikan Makanan Khas",
+      "hours": 12,
+      "goals": [
+        "Murid mampu membuat makanan khas daerah hasil modifikasi dengan menerapkan K3.",
+        "Murid mampu mengemas dan menyajikan makanan khas daerah secara menarik dan higienis."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-04",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 1,
+      "title": "Evaluasi Makanan Khas Daerah",
+      "hours": 6,
+      "goals": [
+        "Murid mampu mengevaluasi setiap tahapan pembuatan makanan khas daerah.",
+        "Murid mampu merefleksikan proses dan hasil modifikasi makanan khas daerah."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-05",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Mengenal Produk Olahan Siap Jual",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat produk olahan siap jual.",
+        "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian produk olahan siap jual sesuai potensi lingkungan.",
+        "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang produk olahan siap jual."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-06",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Merancang Produk dan Kemasan",
+      "hours": 6,
+      "goals": [
+        "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan produk olahan siap jual.",
+        "Murid mampu merancang kemasan atau penyajian produk olahan siap jual."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-07",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Membuat dan Memasarkan Produk Olahan",
+      "hours": 10,
+      "goals": ["Murid mampu membuat produk olahan siap jual dengan menerapkan K3.", "Murid mampu mengemas dan menyajikan produk olahan untuk dipasarkan."],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-08",
+      "subject": "PKY",
+      "grade": 9,
+      "semester": 2,
+      "title": "Evaluasi Pengolahan Fase D",
+      "hours": 4,
+      "goals": [
+        "Murid mampu mengevaluasi setiap tahapan pembuatan produk olahan siap jual.",
+        "Murid mampu merefleksikan proses dan hasil modifikasi produk olahan siap jual."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04"]
+    }
+  ],
+  "outcomes": [
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01",
+      "phase": "D",
+      "element": "Observasi dan Eksplorasi",
+      "text": "Menjelaskan aspek- aspek penting budi daya berdasarkan hasil observasi; menjelaskan produk budi daya serta modifikasi bahan, alat, dan teknik bila diperlukan sesuai potensi lingkungan/kearifan lokal berdasarkan hasil eksplorasi."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02",
+      "phase": "D",
+      "element": "Desain/Perencanaan",
+      "text": "Menyusun rencana kegiatan budi daya serta modifikasi bahan, alat, dan teknik bila diperlukan, sesuai potensi lingkungan/kearifan lokal."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03",
+      "phase": "D",
+      "element": "Produksi",
+      "text": "Menghasilkan produk budi daya yang aman berdasarkan potensi lingkungan/kearifan lokal dengan modifikasi bahan, alat, dan teknik bila diperlukan, serta ditampilkan dalam kemasan sederhana."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04",
+      "phase": "D",
+      "element": "Refleksi dan Evaluasi",
+      "text": "Mengevaluasi dan merefleksikan proses serta produk budi daya yang dihasilkan."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01",
+      "phase": "D",
+      "element": "Observasi dan Eksplorasi",
+      "text": "Memahami proses observasi dan eksplorasi produk kerajinan berdasarkan karakteristik bentuk, bahan, alat, teknik, prosedur pembuatan sesuai potensi lingkungan/kearifan lokal"
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02",
+      "phase": "D",
+      "element": "Desain/Perencanaan",
+      "text": "Merancang desain produk kerajinan menggunakan bahan, alat, teknik, dan prosedur pembuatan, dengan mempertimbangkan potensi lingkungan/kearifan lokal."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03",
+      "phase": "D",
+      "element": "Produksi",
+      "text": "Membuat produk kerajinan sesuai dengan rancangan serta menampilkan melalui displai produk yang sesuai."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04",
+      "phase": "D",
+      "element": "Refleksi dan Evaluasi",
+      "text": "Pada akhir fase D, murid mampu merefleksikan proses observasi, eksplorasi, desain, dan mengevaluasi produk kerajinan."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01",
+      "phase": "D",
+      "element": "Observasi dan Eksplorasi",
+      "text": "Mengidentifikasi dan mengomunikasikan karakteristik bahan, alat, teknik pengolahan, pengemasan, dan penyajian produk olahan pangan dan atau nonpangan sesuai potensi lingkungan."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02",
+      "phase": "D",
+      "element": "Perencanaan",
+      "text": "Merancang modifikasi bahan, alat, atau teknik pengolahan, pengemasan atau penyajian produk olahan pangan dan atau nonpangan."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03",
+      "phase": "D",
+      "element": "Produksi",
+      "text": "Membuat, mengemas, dan menyajikan produk olahan pangan dan atau nonpangan hasil rancangan modifikasi dengan menerapkan K3 (kesehatan dan keselamatan kerja)."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04",
+      "phase": "D",
+      "element": "Refleksi dan Evaluasi",
+      "text": "Mengevaluasi dan merefleksi setiap tahapan produksi olahan pangan dan atau nonpangan hasil modifikasi."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01",
+      "phase": "D",
+      "element": "Observasi dan Eksplorasi",
+      "text": "Menganalisis aspek-aspek yang penting diobservasi dalam pengembangan produk rekayasa dan mengeksplorasi produk rekayasa teknologi tepat guna yang kreatif, inovatif, dan bernilai ergonomis berdasarkan karakteristik bahan, alat, teknik, atau prosedur pembuatan."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02",
+      "phase": "D",
+      "element": "Desain/Perencanaan",
+      "text": "Merancang desain produk rekayasa teknologi tepat guna yang bernilai ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan dengan memperhatikan potensi dan dampak lingkungan yang siap dikembangkan menjadi model."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03",
+      "phase": "D",
+      "element": "Produksi",
+      "text": "Membuat model/prototipe produk rekayasa teknologi tepat guna yang bernilai ergonomis sesuai dengan kebutuhan lingkungan dan/atau kearifan lokal melalui modifikasi bentuk, alat, teknik, atau prosedur pembuatan serta berdampak pada lingkungan maupun kehidupan sehari-hari."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04",
+      "phase": "D",
+      "element": "Refleksi dan Evaluasi",
+      "text": "Merefleksikan proses dan hasil observasi, eksplorasi, desain, dan evaluasi produk berdasarkan fungsi dan nilai guna."
+    }
+  ]
 }

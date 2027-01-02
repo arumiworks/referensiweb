@@ -4,67 +4,33 @@
   "title": "Gerak parabola",
   "summary": "Atur sudut dan kecepatan supaya bola mengenai sasaran.",
   "subject": "ipa",
-  "grades": [
-    8,
-    9,
-    10
-  ],
+  "grades": [8, 9, 10],
   "topics": [],
   "lab": "projectile",
   "questions": [
     {
       "q": "Tanpa hambatan udara, jarak terjauh dicapai pada sudut",
-      "options": [
-        "45°",
-        "30°",
-        "60°",
-        "90°"
-      ]
+      "options": ["45°", "30°", "60°", "90°"]
     },
     {
       "q": "Pada titik tertinggi, kecepatan arah tegaknya",
-      "options": [
-        "nol",
-        "paling besar",
-        "sama dengan awal",
-        "dua kali awal"
-      ]
+      "options": ["nol", "paling besar", "sama dengan awal", "dua kali awal"]
     },
     {
       "q": "Gaya yang membuat bola melengkung turun",
-      "options": [
-        "gravitasi",
-        "magnet",
-        "pegas",
-        "gesek roda"
-      ]
+      "options": ["gravitasi", "magnet", "pegas", "gesek roda"]
     },
     {
       "q": "Lintasan bola basket ke ring berbentuk",
-      "options": [
-        "parabola",
-        "lingkaran",
-        "garis lurus",
-        "persegi"
-      ]
+      "options": ["parabola", "lingkaran", "garis lurus", "persegi"]
     },
     {
       "q": "Sudut 30° dan 60° dengan kecepatan sama menghasilkan jarak",
-      "options": [
-        "sama",
-        "berbeda dua kali",
-        "nol",
-        "tidak tentu"
-      ]
+      "options": ["sama", "berbeda dua kali", "nol", "tidak tentu"]
     },
     {
       "q": "Olahraga yang memakai gerak parabola",
-      "options": [
-        "tolak peluru",
-        "catur",
-        "senam ritmik",
-        "tarik tambang"
-      ]
+      "options": ["tolak peluru", "catur", "senam ritmik", "tarik tambang"]
     }
   ],
   "status": "draft"

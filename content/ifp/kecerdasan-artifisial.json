@@ -4,13 +4,7 @@
   "title": "Kecerdasan artifisial",
   "summary": "Pahami cara KA belajar, kelirunya, dan cara memakainya dengan jujur.",
   "subject": "kka",
-  "grades": [
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
+  "grades": [5, 6, 7, 8, 9],
   "topics": [
     "SIGRAK-SD-2026-R1-KKA-K5-03",
     "SIGRAK-SD-2026-R1-KKA-K5-04",
@@ -55,51 +49,27 @@
   "groups": [
     {
       "name": "Memakai KA",
-      "items": [
-        "pengenal wajah di ponsel",
-        "saran rute",
-        "penerjemah otomatis"
-      ]
+      "items": ["pengenal wajah di ponsel", "saran rute", "penerjemah otomatis"]
     },
     {
       "name": "Tidak memakai KA",
-      "items": [
-        "lampu dengan sakelar",
-        "kipas angin biasa",
-        "kalkulator sederhana"
-      ]
+      "items": ["lampu dengan sakelar", "kipas angin biasa", "kalkulator sederhana"]
     }
   ],
   "sequences": [
     {
       "title": "KA belajar mengenali kucing",
-      "steps": [
-        "kumpulkan foto",
-        "beri label",
-        "latih model",
-        "uji dengan foto baru",
-        "perbaiki data"
-      ]
+      "steps": ["kumpulkan foto", "beri label", "latih model", "uji dengan foto baru", "perbaiki data"]
     }
   ],
   "questions": [
     {
       "q": "KA memberi fakta yang meragukan. Kamu sebaiknya",
-      "options": [
-        "memeriksa ke sumber lain",
-        "langsung percaya",
-        "menyebarkannya",
-        "menyalahkan teman"
-      ]
+      "options": ["memeriksa ke sumber lain", "langsung percaya", "menyebarkannya", "menyalahkan teman"]
     },
     {
       "q": "Memakai KA untuk tugas sekolah yang jujur berarti",
-      "options": [
-        "menyebut bantuannya dan tetap berpikir sendiri",
-        "menyalin seluruhnya",
-        "merahasiakannya",
-        "meminta teman menyalin"
-      ]
+      "options": ["menyebut bantuannya dan tetap berpikir sendiri", "menyalin seluruhnya", "merahasiakannya", "meminta teman menyalin"]
     }
   ],
   "status": "draft"

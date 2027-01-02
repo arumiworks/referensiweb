@@ -4,39 +4,17 @@
   "title": "Papan gambar",
   "summary": "Gambar bersama di papan, lalu minta kelas menebaknya.",
   "subject": "seni",
-  "grades": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-SR-K4-01",
-    "SIGRAK-SD-2026-R1-SR-K2-01"
-  ],
+  "grades": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "topics": ["SIGRAK-SD-2026-R1-SR-K4-01", "SIGRAK-SD-2026-R1-SR-K2-01"],
   "tool": "doodle",
   "groups": [
     {
       "name": "Garis",
-      "items": [
-        "lurus",
-        "lengkung",
-        "zigzag"
-      ]
+      "items": ["lurus", "lengkung", "zigzag"]
     },
     {
       "name": "Bidang",
-      "items": [
-        "persegi",
-        "segitiga",
-        "lingkaran"
-      ]
+      "items": ["persegi", "segitiga", "lingkaran"]
     }
   ],
   "status": "draft"

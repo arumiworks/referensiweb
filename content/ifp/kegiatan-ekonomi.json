@@ -4,64 +4,30 @@
   "title": "Kegiatan ekonomi",
   "summary": "Pilah kegiatan produksi, distribusi, dan konsumsi.",
   "subject": "ips",
-  "grades": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K5-02",
-    "SIGRAK-SMP-2026-R1-IPS-K7-04",
-    "SIGRAK-SMP-2026-R1-IPS-K8-03",
-    "SIGRAK-SD-2026-R1-IPAS-K3-05"
-  ],
+  "grades": [3, 4, 5, 6, 7, 8],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K5-02", "SIGRAK-SMP-2026-R1-IPS-K7-04", "SIGRAK-SMP-2026-R1-IPS-K8-03", "SIGRAK-SD-2026-R1-IPAS-K3-05"],
   "groups": [
     {
       "name": "Produksi",
-      "items": [
-        "membuat tempe",
-        "menjahit seragam",
-        "menanam padi",
-        "membuat batik"
-      ]
+      "items": ["membuat tempe", "menjahit seragam", "menanam padi", "membuat batik"]
     },
     {
       "name": "Distribusi",
-      "items": [
-        "mengangkut sayur ke pasar",
-        "mengirim paket",
-        "menjadi agen beras"
-      ]
+      "items": ["mengangkut sayur ke pasar", "mengirim paket", "menjadi agen beras"]
     },
     {
       "name": "Konsumsi",
-      "items": [
-        "makan bakso",
-        "memakai sepatu",
-        "naik angkot"
-      ]
+      "items": ["makan bakso", "memakai sepatu", "naik angkot"]
     },
     {
       "set": 2,
       "name": "Kebutuhan",
-      "items": [
-        "makanan",
-        "pakaian",
-        "rumah",
-        "air bersih"
-      ]
+      "items": ["makanan", "pakaian", "rumah", "air bersih"]
     },
     {
       "set": 2,
       "name": "Keinginan",
-      "items": [
-        "mainan baru",
-        "konsol gim",
-        "sepatu bermerek"
-      ]
+      "items": ["mainan baru", "konsol gim", "sepatu bermerek"]
     }
   ],
   "terms": [
@@ -93,12 +59,7 @@
   "questions": [
     {
       "q": "Harga cabai naik saat",
-      "options": [
-        "pasokan sedikit dan permintaan banyak",
-        "pasokan banyak",
-        "tidak ada pembeli",
-        "panen raya"
-      ]
+      "options": ["pasokan sedikit dan permintaan banyak", "pasokan banyak", "tidak ada pembeli", "panen raya"]
     }
   ],
   "status": "draft"

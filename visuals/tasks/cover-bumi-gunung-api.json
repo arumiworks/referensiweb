@@ -4,16 +4,10 @@
   "slot": "cover",
   "ifp": "bumi-gunung-api",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A stratovolcano cut in half: layers of old lava and ash, a glowing magma chamber below, a pipe to the crater, a thin lava stream and a small ash plume.",
-  "show": [
-    "Chamber, pipe, crater and layers are connected"
-  ],
-  "avoid": [
-    "Villages on fire"
-  ],
-  "alt": "Gunung api terbelah dengan dapur magma menyala"
+  "show": ["Chamber, pipe, crater and layers are connected"],
+  "avoid": ["Villages on fire"],
+  "alt": "Gunung api terbelah dengan dapur magma menyala",
+  "redo": true
 }

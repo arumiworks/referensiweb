@@ -4,17 +4,8 @@
   "title": "Huruf hijaiyah",
   "summary": "Pasangkan huruf hijaiyah dengan namanya.",
   "subject": "pai",
-  "grades": [
-    0,
-    1,
-    2,
-    3
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-PAI-K1-01",
-    "SIGRAK-SD-2026-R1-PAI-K1-06",
-    "SIGRAK-MI-2026-R1-BAR-K1-01"
-  ],
+  "grades": [0, 1, 2, 3],
+  "topics": ["SIGRAK-SD-2026-R1-PAI-K1-01", "SIGRAK-SD-2026-R1-PAI-K1-06", "SIGRAK-MI-2026-R1-BAR-K1-01"],
   "terms": [
     {
       "term": "ا",
@@ -132,15 +123,7 @@
   "sequences": [
     {
       "title": "Urutan huruf awal",
-      "steps": [
-        "ا",
-        "ب",
-        "ت",
-        "ث",
-        "ج",
-        "ح",
-        "خ"
-      ]
+      "steps": ["ا", "ب", "ت", "ث", "ج", "ح", "خ"]
     }
   ],
   "note": "Pelafalan perlu dicontohkan guru, karena aplikasi ini belum punya suara huruf.",

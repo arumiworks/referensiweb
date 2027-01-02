@@ -4,59 +4,30 @@
   "title": "Bersuci dari najis dan hadas",
   "summary": "Pilah jenis najis dan cara menyucikannya.",
   "subject": "pai",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-  ],
-  "topics": [
-    "SIGRAK-MI-2026-R1-FIK-K1-03",
-    "SIGRAK-MTS-2026-R1-FIK-K7-02",
-    "SIGRAK-MTS-2026-R1-FIK-K7-01",
-    "SIGRAK-SD-2026-R1-PAI-K1-09"
-  ],
+  "grades": [1, 2, 3, 4, 5, 6, 7],
+  "topics": ["SIGRAK-MI-2026-R1-FIK-K1-03", "SIGRAK-MTS-2026-R1-FIK-K7-02", "SIGRAK-MTS-2026-R1-FIK-K7-01", "SIGRAK-SD-2026-R1-PAI-K1-09"],
   "groups": [
     {
       "name": "Najis ringan",
-      "items": [
-        "air kencing bayi laki-laki yang hanya minum ASI"
-      ]
+      "items": ["air kencing bayi laki-laki yang hanya minum ASI"]
     },
     {
       "name": "Najis sedang",
-      "items": [
-        "darah",
-        "kotoran manusia",
-        "nanah"
-      ]
+      "items": ["darah", "kotoran manusia", "nanah"]
     },
     {
       "name": "Najis berat",
-      "items": [
-        "air liur anjing",
-        "babi"
-      ]
+      "items": ["air liur anjing", "babi"]
     },
     {
       "set": 2,
       "name": "Hadas kecil",
-      "items": [
-        "buang air kecil",
-        "buang angin",
-        "tidur nyenyak"
-      ]
+      "items": ["buang air kecil", "buang angin", "tidur nyenyak"]
     },
     {
       "set": 2,
       "name": "Hadas besar",
-      "items": [
-        "junub",
-        "haid"
-      ]
+      "items": ["junub", "haid"]
     }
   ],
   "terms": [

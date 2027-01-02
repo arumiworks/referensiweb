@@ -1,0 +1,33 @@
+{
+  "id": "model-tongkonan",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "budaya-daerah",
+  "priority": 3,
+  "scene": "A Toraja tongkonan house from South Sulawesi: boat-shaped roof with both ends rising high, bamboo layers on the roof, a wooden body on strong posts, panels with simple geometric carving in red, black, yellow and white, and one tall post with buffalo horns in front.",
+  "show": ["Both roof ends rise high over front and back", "The body stands on posts", "One post with horns in front"],
+  "avoid": ["Graves, statues, people", "Text"],
+  "alt": "Rumah adat Toraja beratap melengkung",
+  "parts": [
+    {
+      "id": "roof",
+      "name": "atap",
+      "note": "Melengkung seperti perahu, kedua ujungnya menjulang."
+    },
+    {
+      "id": "horn-post",
+      "name": "tiang tanduk kerbau",
+      "note": "Tanduk kerbau yang disusun di tiang depan."
+    },
+    {
+      "id": "carving",
+      "name": "dinding berukir",
+      "note": "Ukiran geometris berwarna merah, hitam, kuning, dan putih."
+    },
+    {
+      "id": "posts",
+      "name": "tiang penyangga",
+      "note": "Mengangkat rumah dari tanah."
+    }
+  ]
+}

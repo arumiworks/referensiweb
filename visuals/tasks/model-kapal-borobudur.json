@@ -1,0 +1,38 @@
+{
+  "id": "model-kapal-borobudur",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "jalur-rempah",
+  "priority": 1,
+  "scene": "A wooden sailing ship after the large ship relief of Borobudur, eighth to ninth century: planked hull, an outrigger on each side, two masts of joined poles, tilted rectangular sails of woven fibre, two steering oars at the stern.",
+  "show": ["An outrigger on both sides", "Two masts, each with a tilted rectangular sail", "Steering oars at the stern, no middle rudder"],
+  "avoid": ["European sails, cannons", "Flags, people"],
+  "alt": "Kapal layar kayu bercadik ganda",
+  "parts": [
+    {
+      "id": "hull",
+      "name": "lambung",
+      "note": "Badan kapal dari papan kayu."
+    },
+    {
+      "id": "outrigger",
+      "name": "cadik",
+      "note": "Penyeimbang di kedua sisi supaya kapal tidak mudah terbalik."
+    },
+    {
+      "id": "mast",
+      "name": "tiang layar",
+      "note": "Tersusun dari beberapa batang kayu yang disatukan."
+    },
+    {
+      "id": "sail",
+      "name": "layar tanja",
+      "note": "Layar segi empat miring yang bisa diputar mengikuti angin."
+    },
+    {
+      "id": "steering-oar",
+      "name": "kemudi samping",
+      "note": "Dayung besar di buritan untuk mengatur arah."
+    }
+  ]
+}

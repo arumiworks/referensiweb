@@ -4,21 +4,11 @@
   "slot": "cover",
   "ifp": "hidup-bersih",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "Zahra and Bima wash their hands at an outdoor school tap with soap foam, sleeves pushed up, water running into a drain.",
-  "show": [
-    "Foam on both hands",
-    "Running water"
-  ],
-  "avoid": [
-    "Water flooding the ground"
-  ],
+  "show": ["Foam on both hands", "Running water"],
+  "avoid": ["Water flooding the ground"],
   "alt": "Dua anak mencuci tangan dengan sabun",
-  "cast": [
-    "zahra",
-    "bima"
-  ]
+  "cast": ["zahra", "bima"],
+  "redo": true
 }

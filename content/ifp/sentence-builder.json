@@ -4,97 +4,42 @@
   "title": "Sentence builder",
   "summary": "Susun kata menjadi kalimat dengan urutan subject, verb, object.",
   "subject": "bahasa-inggris",
-  "grades": [
-    4,
-    5,
-    6,
-    7,
-    8
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIG-K4-03",
-    "SIGRAK-SMP-2026-R1-BIG-K7-01",
-    "SIGRAK-SD-2026-R1-BIG-K6-04"
-  ],
+  "grades": [4, 5, 6, 7, 8],
+  "topics": ["SIGRAK-SD-2026-R1-BIG-K4-03", "SIGRAK-SMP-2026-R1-BIG-K7-01", "SIGRAK-SD-2026-R1-BIG-K6-04"],
   "sequences": [
     {
       "title": "Simple present",
-      "steps": [
-        "Rina",
-        "likes",
-        "fried",
-        "bananas"
-      ]
+      "steps": ["Rina", "likes", "fried", "bananas"]
     },
     {
       "title": "Simple present",
-      "steps": [
-        "My",
-        "brother",
-        "plays",
-        "the",
-        "guitar"
-      ]
+      "steps": ["My", "brother", "plays", "the", "guitar"]
     },
     {
       "title": "Present continuous",
-      "steps": [
-        "They",
-        "are",
-        "cleaning",
-        "the",
-        "classroom"
-      ]
+      "steps": ["They", "are", "cleaning", "the", "classroom"]
     },
     {
       "title": "Question",
-      "steps": [
-        "Do",
-        "you",
-        "have",
-        "a",
-        "pet?"
-      ]
+      "steps": ["Do", "you", "have", "a", "pet?"]
     },
     {
       "title": "Negative",
-      "steps": [
-        "I",
-        "do",
-        "not",
-        "like",
-        "spicy",
-        "food"
-      ]
+      "steps": ["I", "do", "not", "like", "spicy", "food"]
     }
   ],
   "groups": [
     {
       "name": "Subject",
-      "items": [
-        "Rina",
-        "My brother",
-        "They",
-        "The cat"
-      ]
+      "items": ["Rina", "My brother", "They", "The cat"]
     },
     {
       "name": "Verb",
-      "items": [
-        "likes",
-        "plays",
-        "eats",
-        "reads"
-      ]
+      "items": ["likes", "plays", "eats", "reads"]
     },
     {
       "name": "Object",
-      "items": [
-        "a book",
-        "the guitar",
-        "fried rice",
-        "an apple"
-      ]
+      "items": ["a book", "the guitar", "fried rice", "an apple"]
     }
   ],
   "status": "draft"

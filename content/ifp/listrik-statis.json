@@ -4,12 +4,8 @@
   "title": "Listrik statis",
   "summary": "Pahami muatan dari penggaris yang digosok rambut.",
   "subject": "ipa",
-  "grades": [
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K9-05"
-  ],
+  "grades": [9],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K9-05"],
   "terms": [
     {
       "term": "proton",
@@ -39,30 +35,15 @@
   "questions": [
     {
       "q": "Muatan sejenis akan",
-      "options": [
-        "tolak-menolak",
-        "tarik-menarik",
-        "diam",
-        "habis"
-      ]
+      "options": ["tolak-menolak", "tarik-menarik", "diam", "habis"]
     },
     {
       "q": "Plastik digosok kain wol menjadi bermuatan negatif karena",
-      "options": [
-        "menerima elektron",
-        "melepas elektron",
-        "menerima proton",
-        "melepas neutron"
-      ]
+      "options": ["menerima elektron", "melepas elektron", "menerima proton", "melepas neutron"]
     },
     {
       "q": "Tempat aman saat petir",
-      "options": [
-        "di dalam bangunan",
-        "di bawah pohon",
-        "di lapangan",
-        "di tepi laut"
-      ]
+      "options": ["di dalam bangunan", "di bawah pohon", "di lapangan", "di tepi laut"]
     }
   ],
   "status": "draft"

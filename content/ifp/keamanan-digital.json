@@ -4,14 +4,7 @@
   "title": "Aman di internet",
   "summary": "Pilih langkah yang menjaga data dan perasaan orang lain.",
   "subject": "informatika",
-  "grades": [
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
+  "grades": [4, 5, 6, 7, 8, 9],
   "topics": [
     "SIGRAK-SMP-2026-R1-INF-K7-07",
     "SIGRAK-SMP-2026-R1-INF-K9-05",
@@ -52,58 +45,29 @@
   "groups": [
     {
       "name": "Boleh dibagikan",
-      "items": [
-        "hobi",
-        "buku kesukaan",
-        "karya gambar"
-      ]
+      "items": ["hobi", "buku kesukaan", "karya gambar"]
     },
     {
       "name": "Jangan dibagikan",
-      "items": [
-        "kata sandi",
-        "alamat rumah",
-        "kode OTP",
-        "nomor identitas"
-      ]
+      "items": ["kata sandi", "alamat rumah", "kode OTP", "nomor identitas"]
     }
   ],
   "questions": [
     {
       "q": "Kata sandi yang paling kuat",
-      "options": [
-        "Kopi-7Gunung!biru",
-        "123456",
-        "nama sendiri",
-        "tanggal lahir"
-      ]
+      "options": ["Kopi-7Gunung!biru", "123456", "nama sendiri", "tanggal lahir"]
     },
     {
       "q": "Orang asing di gim meminta foto dan alamat. Kamu",
-      "options": [
-        "menolak, memblokir, dan bercerita kepada orang dewasa",
-        "mengirimnya",
-        "menemuinya sendiri",
-        "merahasiakannya"
-      ]
+      "options": ["menolak, memblokir, dan bercerita kepada orang dewasa", "mengirimnya", "menemuinya sendiri", "merahasiakannya"]
     },
     {
       "q": "Melihat teman diejek di grup, sebaiknya",
-      "options": [
-        "menyimpan bukti, mendukungnya, dan melapor",
-        "ikut mengejek",
-        "diam dan tertawa",
-        "menyebarkannya"
-      ]
+      "options": ["menyimpan bukti, mendukungnya, dan melapor", "ikut mengejek", "diam dan tertawa", "menyebarkannya"]
     },
     {
       "q": "Sebelum membagikan berita, periksa",
-      "options": [
-        "sumber dan tanggalnya",
-        "jumlah emotikon",
-        "panjang tulisannya",
-        "warna gambarnya"
-      ]
+      "options": ["sumber dan tanggalnya", "jumlah emotikon", "panjang tulisannya", "warna gambarnya"]
     }
   ],
   "status": "draft"

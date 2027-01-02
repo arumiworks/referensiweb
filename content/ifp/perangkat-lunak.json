@@ -4,38 +4,20 @@
   "title": "Perangkat lunak dan sistem operasi",
   "summary": "Bedakan sistem operasi, aplikasi, dan utilitas.",
   "subject": "informatika",
-  "grades": [
-    7
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-INF-K7-02"
-  ],
+  "grades": [7],
+  "topics": ["SIGRAK-SMP-2026-R1-INF-K7-02"],
   "groups": [
     {
       "name": "Sistem operasi",
-      "items": [
-        "Windows",
-        "Linux",
-        "Android",
-        "macOS"
-      ]
+      "items": ["Windows", "Linux", "Android", "macOS"]
     },
     {
       "name": "Aplikasi",
-      "items": [
-        "pengolah kata",
-        "peramban",
-        "pemutar video",
-        "lembar kerja"
-      ]
+      "items": ["pengolah kata", "peramban", "pemutar video", "lembar kerja"]
     },
     {
       "name": "Utilitas",
-      "items": [
-        "antivirus",
-        "pengompres berkas",
-        "pencadang data"
-      ]
+      "items": ["antivirus", "pengompres berkas", "pencadang data"]
     }
   ],
   "terms": [
@@ -63,21 +45,11 @@
   "questions": [
     {
       "q": "Tugas sistem operasi",
-      "options": [
-        "mengatur sumber daya komputer",
-        "mencetak uang",
-        "membuat listrik",
-        "menggambar sendiri"
-      ]
+      "options": ["mengatur sumber daya komputer", "mencetak uang", "membuat listrik", "menggambar sendiri"]
     },
     {
       "q": "Android paling banyak dipakai di",
-      "options": [
-        "ponsel",
-        "mesin cuci manual",
-        "kalkulator lama",
-        "jam pasir"
-      ]
+      "options": ["ponsel", "mesin cuci manual", "kalkulator lama", "jam pasir"]
     }
   ],
   "status": "draft"

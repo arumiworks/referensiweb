@@ -4,40 +4,20 @@
   "title": "Pencemaran lingkungan",
   "summary": "Pilah sumber pencemar air, udara, dan tanah.",
   "subject": "ipa",
-  "grades": [
-    4,
-    5,
-    7
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K7-07",
-    "SIGRAK-SD-2026-R1-IPAS-K4-08",
-    "SIGRAK-SD-2026-R1-BIN-K5-06"
-  ],
+  "grades": [4, 5, 7],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K7-07", "SIGRAK-SD-2026-R1-IPAS-K4-08", "SIGRAK-SD-2026-R1-BIN-K5-06"],
   "groups": [
     {
       "name": "Mencemari air",
-      "items": [
-        "limbah detergen",
-        "tumpahan minyak",
-        "sampah di sungai"
-      ]
+      "items": ["limbah detergen", "tumpahan minyak", "sampah di sungai"]
     },
     {
       "name": "Mencemari udara",
-      "items": [
-        "asap knalpot",
-        "asap pabrik",
-        "pembakaran sampah"
-      ]
+      "items": ["asap knalpot", "asap pabrik", "pembakaran sampah"]
     },
     {
       "name": "Mencemari tanah",
-      "items": [
-        "plastik terkubur",
-        "baterai bekas",
-        "pestisida berlebihan"
-      ]
+      "items": ["plastik terkubur", "baterai bekas", "pestisida berlebihan"]
     }
   ],
   "terms": [

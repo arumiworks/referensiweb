@@ -4,20 +4,11 @@
   "slot": "clip",
   "ifp": "gerhana",
   "priority": 2,
-  "size": [
-    1920,
-    1080
-  ],
+  "size": [1920, 1080],
   "seconds": 12,
   "scene": "Earth, Moon and Sun models on a dark table in side view. The Moon moves slowly between the Sun and Earth, its small shadow slides over the day side of Earth, then the Moon moves on.",
-  "show": [
-    "The order is Sun, Moon, Earth",
-    "The full shadow covers only a small spot"
-  ],
-  "avoid": [
-    "People looking at the Sun",
-    "Correct-scale claims"
-  ],
+  "show": ["The order is Sun, Moon, Earth", "The full shadow covers only a small spot"],
+  "avoid": ["People looking at the Sun", "Correct-scale claims"],
   "alt": "Bulan lewat di antara Matahari dan Bumi",
   "ask": "Mengapa tidak semua tempat di Bumi melihat gerhana ini?"
 }

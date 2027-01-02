@@ -1,0 +1,11 @@
+{
+  "id": "game-lab-spring",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [1600, 1200],
+  "scene": "Three equal springs hang from a bamboo pole with one, two and three equal weights. Each hangs lower than the one before.",
+  "show": ["One, two and three weights", "The springs stretch in equal steps"],
+  "avoid": ["A scale with digits"],
+  "alt": "Tiga pegas dengan beban yang makin berat"
+}

@@ -4,12 +4,8 @@
   "title": "Pertidaksamaan linear",
   "summary": "Tentukan himpunan nilai yang memenuhi pertidaksamaan.",
   "subject": "matematika",
-  "grades": [
-    7
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K7-05"
-  ],
+  "grades": [7],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K7-05"],
   "generator": "inequality",
   "status": "draft"
 }

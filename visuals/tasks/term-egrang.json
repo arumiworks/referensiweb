@@ -4,24 +4,12 @@
   "slot": "term",
   "ifp": "sepak-takraw-tradisi",
   "priority": 1,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "Togar walks on a pair of bamboo stilts, holding the tops with both hands, his feet on short foot rests about 30 cm above the ground.",
-  "show": [
-    "Both feet on the foot rests",
-    "The poles are taller than his shoulders"
-  ],
-  "avoid": [
-    "Falling"
-  ],
+  "show": ["Both feet on the foot rests", "The poles are taller than his shoulders"],
+  "avoid": ["Falling"],
   "alt": "Anak berjalan di atas sepasang tongkat bambu",
   "term": "egrang",
-  "cast": [
-    "togar"
-  ],
-  "missed": [
-    "The hands were not on the tops of the poles"
-  ]
+  "cast": ["togar"],
+  "missed": ["The hands were not on the tops of the poles"]
 }

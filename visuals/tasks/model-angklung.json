@@ -1,0 +1,33 @@
+{
+  "id": "model-angklung",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "alat-musik",
+  "priority": 1,
+  "scene": "One Sundanese angklung from West Java, standing upright: two bamboo tubes of different length that hang in a light bamboo frame, their lower ends in slots of a horizontal bamboo base tube. The upper part of each tube is cut open like a tongue. Rattan ties.",
+  "show": ["Exactly two sounding tubes, one clearly longer", "The tubes can swing in the slots of the base tube"],
+  "avoid": ["Three or more tubes", "Plastic parts"],
+  "alt": "Alat musik bambu yang digoyangkan",
+  "parts": [
+    {
+      "id": "large-tube",
+      "name": "tabung besar",
+      "note": "Menghasilkan nada yang lebih rendah."
+    },
+    {
+      "id": "small-tube",
+      "name": "tabung kecil",
+      "note": "Menghasilkan nada yang lebih tinggi."
+    },
+    {
+      "id": "frame",
+      "name": "rangka",
+      "note": "Tempat tabung bergantung dan bergoyang."
+    },
+    {
+      "id": "base-tube",
+      "name": "tabung dasar",
+      "note": "Dipegang di ujungnya, celahnya membentur kaki tabung."
+    }
+  ]
+}

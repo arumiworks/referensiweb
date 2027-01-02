@@ -4,12 +4,8 @@
   "title": "Pengurangan sampai 10",
   "summary": "Latihan mengurangi bilangan sampai 10.",
   "subject": "matematika",
-  "grades": [
-    1
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K1-03"
-  ],
+  "grades": [1],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K1-03"],
   "generator": "sub-10",
   "status": "draft"
 }

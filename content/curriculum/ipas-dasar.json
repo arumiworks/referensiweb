@@ -1,709 +1,668 @@
 {
- "code": "IPAS",
- "name": "Ilmu Pengetahuan Alam dan Sosial",
- "kind": "wajib",
- "levels": [
-  "sd",
-  "mi"
- ],
- "topics": [
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K3-01",
-   "subject": "IPAS",
-   "grade": 3,
-   "semester": 1,
-   "title": "Keajaiban Tubuhku",
-   "hours": 20,
-   "goals": [
-    "Menceritakan hubungan antara bentuk dan fungsi pancaindra serta menjelaskan cara menjaga kesehatannya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K3-02",
-   "subject": "IPAS",
-   "grade": 3,
-   "semester": 1,
-   "title": "Dahulu, Kini, dan Nanti",
-   "hours": 23,
-   "goals": [
-    "Menjelaskan sejarah keluarga sebagai bagian dari sejarah masyarakat tempat tinggal.",
-    "Mengidentifikasi perubahan sosial budaya masyarakat sekitar dan menarik maknanya bagi kehidupan masa kini serta masa depan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K3-03",
-   "subject": "IPAS",
-   "grade": 3,
-   "semester": 1,
-   "title": "Peduli dan Berbagi",
-   "hours": 22,
-   "goals": [
-    "Menceritakan kembali siklus hidup manusia melalui simulasi sederhana.",
-    "Menjelaskan peran, tugas, tanggung jawab, interaksi, nilai, dan norma dalam lingkungan keluarga."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K3-04",
-   "subject": "IPAS",
-   "grade": 3,
-   "semester": 1,
-   "title": "Siklus Hidup yang Menakjubkan",
-   "hours": 25,
-   "goals": [
-    "Menceritakan kembali siklus hidup hewan dan tumbuhan serta menentukan upaya pelestariannya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K3-05",
-   "subject": "IPAS",
-   "grade": 3,
-   "semester": 2,
-   "title": "Bijak Berbelanja Kebutuhan",
-   "hours": 22,
-   "goals": [
-    "Merelasikan nilai mata uang dan fungsinya sebagai alat tukar dalam kehidupan sehari-hari.",
-    "Menunjukkan cara sederhana mengelola keuangan secara bijak dengan membedakan kebutuhan dan keinginan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K3-06",
-   "subject": "IPAS",
-   "grade": 3,
-   "semester": 2,
-   "title": "Energi, sang Pemberi Kekuatan",
-   "hours": 23,
-   "goals": [
-    "Menelusuri bentuk dan sumber energi di sekitar serta menjelaskan manfaat dan pengaruhnya dalam kehidupan sehari-hari."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K3-07",
-   "subject": "IPAS",
-   "grade": 3,
-   "semester": 2,
-   "title": "Jejak Penjelajah",
-   "hours": 22,
-   "goals": [
-    "Membuat denah sederhana yang menggambarkan tata letak lokasi lingkungan sekitar menggunakan arah mata angin."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K3-08",
-   "subject": "IPAS",
-   "grade": 3,
-   "semester": 2,
-   "title": "Rahasia Tiga Wujud Zat",
-   "hours": 23,
-   "goals": [
-    "Menganalisis sifat dan perubahan wujud zat serta menerapkannya untuk menyelesaikan tantangan keseharian."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K4-01",
-   "subject": "IPAS",
-   "grade": 4,
-   "semester": 1,
-   "title": "Mengubah Bentuk Energi",
-   "hours": 22,
-   "goals": [
-    "Menjelaskan fenomena perubahan bentuk energi yang terjadi di lingkungan sekitar.",
-    "Mendeskripsikan manfaat perubahan bentuk energi bagi diri dan lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K4-02",
-   "subject": "IPAS",
-   "grade": 4,
-   "semester": 1,
-   "title": "Gaya di Sekitar Kita",
-   "hours": 23,
-   "goals": [
-    "Menjelaskan pengaruh gaya terhadap arah, gerak, dan bentuk benda berdasarkan hasil pengamatan.",
-    "Menelusuri dan menjelaskan manfaat gejala kemagnetan dalam kehidupan sehari-hari."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K4-03",
-   "subject": "IPAS",
-   "grade": 4,
-   "semester": 1,
-   "title": "Di Sini Tempat Tinggalku!",
-   "hours": 22,
-   "goals": [
-    "Menelaah letak geografis dan bentang alam wilayah tempat tinggal melalui peta konvensional atau digital."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K4-04",
-   "subject": "IPAS",
-   "grade": 4,
-   "semester": 1,
-   "title": "Iklim dan Perubahannya",
-   "hours": 23,
-   "goals": [
-    "Menelaah penyebab, dampak, dan masalah yang berkaitan dengan perubahan iklim."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K4-05",
-   "subject": "IPAS",
-   "grade": 4,
-   "semester": 2,
-   "title": "Ini Khas Daerahku!",
-   "hours": 23,
-   "goals": [
-    "Menganalisis hubungan bentang alam daerah tempat tinggal dengan keanekaragaman hayati dan profesi masyarakat."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K4-06",
-   "subject": "IPAS",
-   "grade": 4,
-   "semester": 2,
-   "title": "Peranku di Lingkungan Sekolah dan Masyarakat",
-   "hours": 22,
-   "goals": [
-    "Menerapkan peran, tugas, tanggung jawab, dan interaksi sosial yang terjadi di lingkungan sekolah dan masyarakat."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K4-07",
-   "subject": "IPAS",
-   "grade": 4,
-   "semester": 2,
-   "title": "Keragaman Budaya dan Kearifan Lokal",
-   "hours": 22,
-   "goals": [
-    "Menceritakan dan menjelaskan keragaman budaya serta kearifan lokal dalam lingkup daerah."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K4-08",
-   "subject": "IPAS",
-   "grade": 4,
-   "semester": 2,
-   "title": "Menjadi Pahlawan Lingkungan",
-   "hours": 23,
-   "goals": [
-    "Menunjukkan sikap peduli terhadap permasalahan lingkungan di sekitar.",
-    "Berkontribusi dalam mitigasi perubahan iklim melalui aktivitas sederhana sehari-hari.",
-    "Berkontribusi dalam pelestarian budaya dan kearifan lokal di lingkungan sekitar."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K5-01",
-   "subject": "IPAS",
-   "grade": 5,
-   "semester": 1,
-   "title": "Di Mana Indonesia Berada?",
-   "hours": 23,
-   "goals": [
-    "Peserta didik dapat mengidentifikasi letak geografis Indonesia melalui pengamatan peta.",
-    "Peserta didik dapat menganalisis pengaruh letak geografis Indonesia terhadap kehidupan masyarakatnya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K5-02",
-   "subject": "IPAS",
-   "grade": 5,
-   "semester": 1,
-   "title": "Majulah Daerahku",
-   "hours": 23,
-   "goals": [
-    "Peserta didik dapat memecahkan masalah kegiatan ekonomi yang ada di daerahnya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K5-03",
-   "subject": "IPAS",
-   "grade": 5,
-   "semester": 1,
-   "title": "Harmoni dalam Ekosistem",
-   "hours": 22,
-   "goals": [
-    "Peserta didik dapat menganalisis hubungan antarkomponen dalam ekosistem.",
-    "Peserta didik dapat mengevaluasi dampak aktivitas manusia terhadap keseimbangan ekosistem."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K5-04",
-   "subject": "IPAS",
-   "grade": 5,
-   "semester": 1,
-   "title": "Air Sumber Kehidupan",
-   "hours": 22,
-   "goals": [
-    "Peserta didik dapat menjelaskan kembali pemahaman mereka tentang siklus air.",
-    "Peserta didik dapat mengusulkan upaya menjaga ketersediaan air di lingkungan sekitarnya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K5-05",
-   "subject": "IPAS",
-   "grade": 5,
-   "semester": 2,
-   "title": "Daerahku yang Bersejarah",
-   "hours": 24,
-   "goals": [
-    "Peserta didik dapat mengetahui sejarah daerah melalui peninggalan sejarah dan warisan budaya yang ada di daerahnya masing-masing.",
-    "Peserta didik dapat menemukan keterkaitan sejarah daerahnya dengan kehidupan di masa sekarang."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K5-06",
-   "subject": "IPAS",
-   "grade": 5,
-   "semester": 2,
-   "title": "Perubahan pada Diriku",
-   "hours": 22,
-   "goals": [
-    "Peserta didik dapat menggunakan pemahamannya mengenai perubahan pada dirinya di fase pubertas untuk menjaga kesehatan dirinya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K5-07",
-   "subject": "IPAS",
-   "grade": 5,
-   "semester": 2,
-   "title": "Bermain dengan Cahaya",
-   "hours": 22,
-   "goals": [
-    "Peserta didik mampu menjelaskan konsep dasar tentang cahaya dan aplikasinya dalam kehidupan sehari-hari."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K5-08",
-   "subject": "IPAS",
-   "grade": 5,
-   "semester": 2,
-   "title": "Ramai karena Bunyi",
-   "hours": 22,
-   "goals": [
-    "Peserta didik mampu menjelaskan konsep dasar tentang bunyi dan aplikasinya dalam kehidupan sehari-hari."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K6-01",
-   "subject": "IPAS",
-   "grade": 6,
-   "semester": 1,
-   "title": "Makanan Bergizi untuk Kesehatan Pencernaanmu",
-   "hours": 31,
-   "goals": [
-    "Menerapkan cara menjaga kesehatan diri dengan menggunakan pemahaman mengenai sistem pencernaan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K6-02",
-   "subject": "IPAS",
-   "grade": 6,
-   "semester": 1,
-   "title": "Tarik dan Embuskan",
-   "hours": 29,
-   "goals": [
-    "Menerapkan cara menjaga kesehatan diri dengan menggunakan pemahaman mengenai sistem pernapasan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K6-03",
-   "subject": "IPAS",
-   "grade": 6,
-   "semester": 1,
-   "title": "Jejak Sang Pahlawan",
-   "hours": 30,
-   "goals": [
-    "Menganalisis dampak perjuangan para pahlawan daerah terhadap perkembangan daerah setempat."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K6-04",
-   "subject": "IPAS",
-   "grade": 6,
-   "semester": 2,
-   "title": "Kearifan Lokal, Warisan Leluhur untuk Persatuan Bangsa",
-   "hours": 24,
-   "goals": [
-    "Menemukan keragaman budaya nasional dalam konteks kebinekaan berdasarkan pemahaman terhadap nilai kearifan lokal di wilayah setempat."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K6-05",
-   "subject": "IPAS",
-   "grade": 6,
-   "semester": 2,
-   "title": "Energi untuk Masa Depan",
-   "hours": 23,
-   "goals": [
-    "Menganalisis penggunaan energi fosil di lingkungan dan menghasilkan upaya penghematan energi.",
-    "Menjelaskan pemanfaatan sumber energi alternatif dalam upaya mitigasi perubahan iklim."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-IPAS-K6-06",
-   "subject": "IPAS",
-   "grade": 6,
-   "semester": 2,
-   "title": "Mengembara di Jagat Raya",
-   "hours": 23,
-   "goals": [
-    "Menganalisis dan menjelaskan hubungan rotasi dan revolusi dalam sistem tata surya dengan peristiwa kehidupan sehari-hari di Bumi."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-    "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
-   ]
-  }
- ],
- "outcomes": [
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
-   "phase": "B",
-   "element": "Pemahaman IPAS",
-   "text": "Menjelaskan bentuk dan fungsi pancaindra; menganalisis siklus hidup makhluk hidup dan upaya pelestariannya; menghasilkan solusi untuk masalah yang berkaitan dengan pelestarian sumber daya alam sebagai upaya mitigasi perubahan iklim; menyimpulkan proses perubahan wujud zat; menjelaskan sumber dan bentuk energi, serta proses perubahan bentuk energi dalam kehidupan sehari-hari; membedakan jenis gaya dan pengaruhnya terhadap arah, gerak, dan bentuk benda; menjelaskan peran, tugas, dan tanggung jawab serta interaksi sosial yang terjadi di sekitar tempat tinggal dan sekolah; mengenali letak kabupaten/kota dan provinsi tempat tinggalnya dengan menggunakan peta konvensional/digital; mengklasifikasikan ragam bentang alam dan keterkaitannya dengan profesi masyarakat, ragam budaya serta upaya untuk melestarikannya; menganalisis sejarah masyarakat di lingkungan tempat tinggal; menjelaskan nilai mata uang dan fungsinya, serta cara mengelola keuangan secara bijak."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
-   "phase": "B",
-   "element": "Keterampilan Proses",
-   "text": "Murid mengamati fenomena dan peristiwa secara sederhana dan dapat mencatat hasil pengamatannya."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
-   "phase": "B",
-   "element": "Keterampilan Proses",
-   "text": "Secara mandiri, murid mengajukan pertanyaan tentang hal-hal yang ingin diketahui saat melakukan pengamatan dan membuat prediksi berdasarkan pengetahuan yang dimiliki sebelumnya."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
-   "phase": "B",
-   "element": "Keterampilan Proses",
-   "text": "Dengan panduan pendidik, murid membuat rencana dan melakukan langkah-langkah operasional untuk menjawab pertanyaan yang diajukan. Murid melakukan observasi menggunakan alat bantu pengukuran sederhana."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
-   "phase": "B",
-   "element": "Keterampilan Proses",
-   "text": "Dengan panduan pendidik, murid mengorganisasikan data dalam bentuk turus dan diagram gambar untuk menyajikan dan mengidentifikasi pola. Murid membandingkan antara hasil pengamatan dengan prediksi dan memberikan penjelasan."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
-   "phase": "B",
-   "element": "Keterampilan Proses",
-   "text": "Murid melakukan refleksi terhadap penyelidikan yang sudah dilakukan."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07",
-   "phase": "B",
-   "element": "Keterampilan Proses",
-   "text": "Murid mengomunikasikan hasil penyelidikan secara lisan dan tertulis dalam berbagai media."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
-   "phase": "C",
-   "element": "Pemahaman IPAS",
-   "text": "Merefleksikan sistem organ tubuh manusia yang dikaitkan dengan cara menjaga kesehatan tubuhnya; menganalisis hubungan antar komponen biotik dan abiotik, serta pengaruhnya terhadap ekosistem; menjelaskan fenomena gelombang bunyi dan cahaya dalam kehidupan sehari-hari; menghasilkan upaya penghematan energi, serta pemanfaatan sumber energi alternatif dari sumber daya yang ada di sekitarnya sebagai upaya mitigasi perubahan iklim; menjelaskan sistem tata surya, serta kaitannya dengan rotasi dan revolusi bumi; menjelaskan letak dan kondisi geografis negara Indonesia dengan menggunakan peta konvensional/digital; meninjau sejarah perjuangan para pahlawan di lingkungan sekitar tempat tinggalnya; menemukan keragaman budaya nasional dalam konteks kebhinekaan berdasarkan pemahaman terhadap nilai-nilai kearifan lokal yang berlaku di wilayah tempat tinggal; serta menerapkan kegiatan ekonomi masyarakat di lingkungan sekitar."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
-   "phase": "C",
-   "element": "Keterampilan Proses",
-   "text": "Murid mengamati fenomena dan peristiwa secara sederhana, mencatat hasil pengamatannya, serta mencari persamaan dan perbedaannya."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
-   "phase": "C",
-   "element": "Keterampilan Proses",
-   "text": "Dengan panduan pendidik, murid mengidentifikasi pertanyaan yang dapat diselidiki secara ilmiah dan membuat prediksinya."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
-   "phase": "C",
-   "element": "Keterampilan Proses",
-   "text": "Secara mandiri, murid merencanakan dan melakukan langkah-langkah operasional untuk menjawab pertanyaan yang diajukan. Murid melakukan observasi menggunakan alat bantu pengukuran sederhana."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
-   "phase": "C",
-   "element": "Keterampilan Proses",
-   "text": "Murid mengolah data dalam bentuk tabel dan grafik, serta menjelaskan hasil pengamatan dan pola atau hubungan pada data. Murid membandingkan data dengan prediksi dan memberikan alasan berdasarkan bukti."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
-   "phase": "C",
-   "element": "Keterampilan Proses",
-   "text": "Melakukan refleksi dan memberikan saran perbaikan terhadap penyelidikan yang sudah dilakukan."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07",
-   "phase": "C",
-   "element": "Keterampilan Proses",
-   "text": "Murid mengomunikasikan hasil penyelidikan secara utuh yang ditunjang dengan argumen dalam berbagai media."
-  }
- ]
+  "code": "IPAS",
+  "name": "Ilmu Pengetahuan Alam dan Sosial",
+  "kind": "wajib",
+  "levels": ["sd", "mi"],
+  "topics": [
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K3-01",
+      "subject": "IPAS",
+      "grade": 3,
+      "semester": 1,
+      "title": "Keajaiban Tubuhku",
+      "hours": 20,
+      "goals": ["Menceritakan hubungan antara bentuk dan fungsi pancaindra serta menjelaskan cara menjaga kesehatannya."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K3-02",
+      "subject": "IPAS",
+      "grade": 3,
+      "semester": 1,
+      "title": "Dahulu, Kini, dan Nanti",
+      "hours": 23,
+      "goals": [
+        "Menjelaskan sejarah keluarga sebagai bagian dari sejarah masyarakat tempat tinggal.",
+        "Mengidentifikasi perubahan sosial budaya masyarakat sekitar dan menarik maknanya bagi kehidupan masa kini serta masa depan."
+      ],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K3-03",
+      "subject": "IPAS",
+      "grade": 3,
+      "semester": 1,
+      "title": "Peduli dan Berbagi",
+      "hours": 22,
+      "goals": [
+        "Menceritakan kembali siklus hidup manusia melalui simulasi sederhana.",
+        "Menjelaskan peran, tugas, tanggung jawab, interaksi, nilai, dan norma dalam lingkungan keluarga."
+      ],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K3-04",
+      "subject": "IPAS",
+      "grade": 3,
+      "semester": 1,
+      "title": "Siklus Hidup yang Menakjubkan",
+      "hours": 25,
+      "goals": ["Menceritakan kembali siklus hidup hewan dan tumbuhan serta menentukan upaya pelestariannya."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K3-05",
+      "subject": "IPAS",
+      "grade": 3,
+      "semester": 2,
+      "title": "Bijak Berbelanja Kebutuhan",
+      "hours": 22,
+      "goals": [
+        "Merelasikan nilai mata uang dan fungsinya sebagai alat tukar dalam kehidupan sehari-hari.",
+        "Menunjukkan cara sederhana mengelola keuangan secara bijak dengan membedakan kebutuhan dan keinginan."
+      ],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K3-06",
+      "subject": "IPAS",
+      "grade": 3,
+      "semester": 2,
+      "title": "Energi, sang Pemberi Kekuatan",
+      "hours": 23,
+      "goals": ["Menelusuri bentuk dan sumber energi di sekitar serta menjelaskan manfaat dan pengaruhnya dalam kehidupan sehari-hari."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K3-07",
+      "subject": "IPAS",
+      "grade": 3,
+      "semester": 2,
+      "title": "Jejak Penjelajah",
+      "hours": 22,
+      "goals": ["Membuat denah sederhana yang menggambarkan tata letak lokasi lingkungan sekitar menggunakan arah mata angin."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K3-08",
+      "subject": "IPAS",
+      "grade": 3,
+      "semester": 2,
+      "title": "Rahasia Tiga Wujud Zat",
+      "hours": 23,
+      "goals": ["Menganalisis sifat dan perubahan wujud zat serta menerapkannya untuk menyelesaikan tantangan keseharian."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K4-01",
+      "subject": "IPAS",
+      "grade": 4,
+      "semester": 1,
+      "title": "Mengubah Bentuk Energi",
+      "hours": 22,
+      "goals": [
+        "Menjelaskan fenomena perubahan bentuk energi yang terjadi di lingkungan sekitar.",
+        "Mendeskripsikan manfaat perubahan bentuk energi bagi diri dan lingkungan."
+      ],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K4-02",
+      "subject": "IPAS",
+      "grade": 4,
+      "semester": 1,
+      "title": "Gaya di Sekitar Kita",
+      "hours": 23,
+      "goals": [
+        "Menjelaskan pengaruh gaya terhadap arah, gerak, dan bentuk benda berdasarkan hasil pengamatan.",
+        "Menelusuri dan menjelaskan manfaat gejala kemagnetan dalam kehidupan sehari-hari."
+      ],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K4-03",
+      "subject": "IPAS",
+      "grade": 4,
+      "semester": 1,
+      "title": "Di Sini Tempat Tinggalku!",
+      "hours": 22,
+      "goals": ["Menelaah letak geografis dan bentang alam wilayah tempat tinggal melalui peta konvensional atau digital."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K4-04",
+      "subject": "IPAS",
+      "grade": 4,
+      "semester": 1,
+      "title": "Iklim dan Perubahannya",
+      "hours": 23,
+      "goals": ["Menelaah penyebab, dampak, dan masalah yang berkaitan dengan perubahan iklim."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K4-05",
+      "subject": "IPAS",
+      "grade": 4,
+      "semester": 2,
+      "title": "Ini Khas Daerahku!",
+      "hours": 23,
+      "goals": ["Menganalisis hubungan bentang alam daerah tempat tinggal dengan keanekaragaman hayati dan profesi masyarakat."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K4-06",
+      "subject": "IPAS",
+      "grade": 4,
+      "semester": 2,
+      "title": "Peranku di Lingkungan Sekolah dan Masyarakat",
+      "hours": 22,
+      "goals": ["Menerapkan peran, tugas, tanggung jawab, dan interaksi sosial yang terjadi di lingkungan sekolah dan masyarakat."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K4-07",
+      "subject": "IPAS",
+      "grade": 4,
+      "semester": 2,
+      "title": "Keragaman Budaya dan Kearifan Lokal",
+      "hours": 22,
+      "goals": ["Menceritakan dan menjelaskan keragaman budaya serta kearifan lokal dalam lingkup daerah."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K4-08",
+      "subject": "IPAS",
+      "grade": 4,
+      "semester": 2,
+      "title": "Menjadi Pahlawan Lingkungan",
+      "hours": 23,
+      "goals": [
+        "Menunjukkan sikap peduli terhadap permasalahan lingkungan di sekitar.",
+        "Berkontribusi dalam mitigasi perubahan iklim melalui aktivitas sederhana sehari-hari.",
+        "Berkontribusi dalam pelestarian budaya dan kearifan lokal di lingkungan sekitar."
+      ],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K5-01",
+      "subject": "IPAS",
+      "grade": 5,
+      "semester": 1,
+      "title": "Di Mana Indonesia Berada?",
+      "hours": 23,
+      "goals": [
+        "Peserta didik dapat mengidentifikasi letak geografis Indonesia melalui pengamatan peta.",
+        "Peserta didik dapat menganalisis pengaruh letak geografis Indonesia terhadap kehidupan masyarakatnya."
+      ],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K5-02",
+      "subject": "IPAS",
+      "grade": 5,
+      "semester": 1,
+      "title": "Majulah Daerahku",
+      "hours": 23,
+      "goals": ["Peserta didik dapat memecahkan masalah kegiatan ekonomi yang ada di daerahnya."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K5-03",
+      "subject": "IPAS",
+      "grade": 5,
+      "semester": 1,
+      "title": "Harmoni dalam Ekosistem",
+      "hours": 22,
+      "goals": [
+        "Peserta didik dapat menganalisis hubungan antarkomponen dalam ekosistem.",
+        "Peserta didik dapat mengevaluasi dampak aktivitas manusia terhadap keseimbangan ekosistem."
+      ],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K5-04",
+      "subject": "IPAS",
+      "grade": 5,
+      "semester": 1,
+      "title": "Air Sumber Kehidupan",
+      "hours": 22,
+      "goals": [
+        "Peserta didik dapat menjelaskan kembali pemahaman mereka tentang siklus air.",
+        "Peserta didik dapat mengusulkan upaya menjaga ketersediaan air di lingkungan sekitarnya."
+      ],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K5-05",
+      "subject": "IPAS",
+      "grade": 5,
+      "semester": 2,
+      "title": "Daerahku yang Bersejarah",
+      "hours": 24,
+      "goals": [
+        "Peserta didik dapat mengetahui sejarah daerah melalui peninggalan sejarah dan warisan budaya yang ada di daerahnya masing-masing.",
+        "Peserta didik dapat menemukan keterkaitan sejarah daerahnya dengan kehidupan di masa sekarang."
+      ],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K5-06",
+      "subject": "IPAS",
+      "grade": 5,
+      "semester": 2,
+      "title": "Perubahan pada Diriku",
+      "hours": 22,
+      "goals": ["Peserta didik dapat menggunakan pemahamannya mengenai perubahan pada dirinya di fase pubertas untuk menjaga kesehatan dirinya."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K5-07",
+      "subject": "IPAS",
+      "grade": 5,
+      "semester": 2,
+      "title": "Bermain dengan Cahaya",
+      "hours": 22,
+      "goals": ["Peserta didik mampu menjelaskan konsep dasar tentang cahaya dan aplikasinya dalam kehidupan sehari-hari."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K5-08",
+      "subject": "IPAS",
+      "grade": 5,
+      "semester": 2,
+      "title": "Ramai karena Bunyi",
+      "hours": 22,
+      "goals": ["Peserta didik mampu menjelaskan konsep dasar tentang bunyi dan aplikasinya dalam kehidupan sehari-hari."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K6-01",
+      "subject": "IPAS",
+      "grade": 6,
+      "semester": 1,
+      "title": "Makanan Bergizi untuk Kesehatan Pencernaanmu",
+      "hours": 31,
+      "goals": ["Menerapkan cara menjaga kesehatan diri dengan menggunakan pemahaman mengenai sistem pencernaan."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K6-02",
+      "subject": "IPAS",
+      "grade": 6,
+      "semester": 1,
+      "title": "Tarik dan Embuskan",
+      "hours": 29,
+      "goals": ["Menerapkan cara menjaga kesehatan diri dengan menggunakan pemahaman mengenai sistem pernapasan."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K6-03",
+      "subject": "IPAS",
+      "grade": 6,
+      "semester": 1,
+      "title": "Jejak Sang Pahlawan",
+      "hours": 30,
+      "goals": ["Menganalisis dampak perjuangan para pahlawan daerah terhadap perkembangan daerah setempat."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K6-04",
+      "subject": "IPAS",
+      "grade": 6,
+      "semester": 2,
+      "title": "Kearifan Lokal, Warisan Leluhur untuk Persatuan Bangsa",
+      "hours": 24,
+      "goals": ["Menemukan keragaman budaya nasional dalam konteks kebinekaan berdasarkan pemahaman terhadap nilai kearifan lokal di wilayah setempat."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K6-05",
+      "subject": "IPAS",
+      "grade": 6,
+      "semester": 2,
+      "title": "Energi untuk Masa Depan",
+      "hours": 23,
+      "goals": [
+        "Menganalisis penggunaan energi fosil di lingkungan dan menghasilkan upaya penghematan energi.",
+        "Menjelaskan pemanfaatan sumber energi alternatif dalam upaya mitigasi perubahan iklim."
+      ],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-IPAS-K6-06",
+      "subject": "IPAS",
+      "grade": 6,
+      "semester": 2,
+      "title": "Mengembara di Jagat Raya",
+      "hours": 23,
+      "goals": ["Menganalisis dan menjelaskan hubungan rotasi dan revolusi dalam sistem tata surya dengan peristiwa kehidupan sehari-hari di Bumi."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+        "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07"
+      ]
+    }
+  ],
+  "outcomes": [
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+      "phase": "B",
+      "element": "Pemahaman IPAS",
+      "text": "Menjelaskan bentuk dan fungsi pancaindra; menganalisis siklus hidup makhluk hidup dan upaya pelestariannya; menghasilkan solusi untuk masalah yang berkaitan dengan pelestarian sumber daya alam sebagai upaya mitigasi perubahan iklim; menyimpulkan proses perubahan wujud zat; menjelaskan sumber dan bentuk energi, serta proses perubahan bentuk energi dalam kehidupan sehari-hari; membedakan jenis gaya dan pengaruhnya terhadap arah, gerak, dan bentuk benda; menjelaskan peran, tugas, dan tanggung jawab serta interaksi sosial yang terjadi di sekitar tempat tinggal dan sekolah; mengenali letak kabupaten/kota dan provinsi tempat tinggalnya dengan menggunakan peta konvensional/digital; mengklasifikasikan ragam bentang alam dan keterkaitannya dengan profesi masyarakat, ragam budaya serta upaya untuk melestarikannya; menganalisis sejarah masyarakat di lingkungan tempat tinggal; menjelaskan nilai mata uang dan fungsinya, serta cara mengelola keuangan secara bijak."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+      "phase": "B",
+      "element": "Keterampilan Proses",
+      "text": "Murid mengamati fenomena dan peristiwa secara sederhana dan dapat mencatat hasil pengamatannya."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+      "phase": "B",
+      "element": "Keterampilan Proses",
+      "text": "Secara mandiri, murid mengajukan pertanyaan tentang hal-hal yang ingin diketahui saat melakukan pengamatan dan membuat prediksi berdasarkan pengetahuan yang dimiliki sebelumnya."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+      "phase": "B",
+      "element": "Keterampilan Proses",
+      "text": "Dengan panduan pendidik, murid membuat rencana dan melakukan langkah-langkah operasional untuk menjawab pertanyaan yang diajukan. Murid melakukan observasi menggunakan alat bantu pengukuran sederhana."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+      "phase": "B",
+      "element": "Keterampilan Proses",
+      "text": "Dengan panduan pendidik, murid mengorganisasikan data dalam bentuk turus dan diagram gambar untuk menyajikan dan mengidentifikasi pola. Murid membandingkan antara hasil pengamatan dengan prediksi dan memberikan penjelasan."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+      "phase": "B",
+      "element": "Keterampilan Proses",
+      "text": "Murid melakukan refleksi terhadap penyelidikan yang sudah dilakukan."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07",
+      "phase": "B",
+      "element": "Keterampilan Proses",
+      "text": "Murid mengomunikasikan hasil penyelidikan secara lisan dan tertulis dalam berbagai media."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+      "phase": "C",
+      "element": "Pemahaman IPAS",
+      "text": "Merefleksikan sistem organ tubuh manusia yang dikaitkan dengan cara menjaga kesehatan tubuhnya; menganalisis hubungan antar komponen biotik dan abiotik, serta pengaruhnya terhadap ekosistem; menjelaskan fenomena gelombang bunyi dan cahaya dalam kehidupan sehari-hari; menghasilkan upaya penghematan energi, serta pemanfaatan sumber energi alternatif dari sumber daya yang ada di sekitarnya sebagai upaya mitigasi perubahan iklim; menjelaskan sistem tata surya, serta kaitannya dengan rotasi dan revolusi bumi; menjelaskan letak dan kondisi geografis negara Indonesia dengan menggunakan peta konvensional/digital; meninjau sejarah perjuangan para pahlawan di lingkungan sekitar tempat tinggalnya; menemukan keragaman budaya nasional dalam konteks kebhinekaan berdasarkan pemahaman terhadap nilai-nilai kearifan lokal yang berlaku di wilayah tempat tinggal; serta menerapkan kegiatan ekonomi masyarakat di lingkungan sekitar."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+      "phase": "C",
+      "element": "Keterampilan Proses",
+      "text": "Murid mengamati fenomena dan peristiwa secara sederhana, mencatat hasil pengamatannya, serta mencari persamaan dan perbedaannya."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+      "phase": "C",
+      "element": "Keterampilan Proses",
+      "text": "Dengan panduan pendidik, murid mengidentifikasi pertanyaan yang dapat diselidiki secara ilmiah dan membuat prediksinya."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+      "phase": "C",
+      "element": "Keterampilan Proses",
+      "text": "Secara mandiri, murid merencanakan dan melakukan langkah-langkah operasional untuk menjawab pertanyaan yang diajukan. Murid melakukan observasi menggunakan alat bantu pengukuran sederhana."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+      "phase": "C",
+      "element": "Keterampilan Proses",
+      "text": "Murid mengolah data dalam bentuk tabel dan grafik, serta menjelaskan hasil pengamatan dan pola atau hubungan pada data. Murid membandingkan data dengan prediksi dan memberikan alasan berdasarkan bukti."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+      "phase": "C",
+      "element": "Keterampilan Proses",
+      "text": "Melakukan refleksi dan memberikan saran perbaikan terhadap penyelidikan yang sudah dilakukan."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07",
+      "phase": "C",
+      "element": "Keterampilan Proses",
+      "text": "Murid mengomunikasikan hasil penyelidikan secara utuh yang ditunjang dengan argumen dalam berbagai media."
+    }
+  ]
 }

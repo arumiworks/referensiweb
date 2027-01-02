@@ -4,26 +4,12 @@
   "slot": "term",
   "ifp": "sepak-takraw-tradisi",
   "priority": 1,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "Bima, Zahra and Togar walk in one line on one pair of long wooden clogs with three rubber straps on each plank, left feet lifted together.",
-  "show": [
-    "Two planks only, three children on them",
-    "All left feet move together"
-  ],
-  "avoid": [
-    "Separate sandals"
-  ],
+  "show": ["Two planks only, three children on them", "All left feet move together"],
+  "avoid": ["Separate sandals"],
   "alt": "Tiga anak berjalan bersama di atas dua papan panjang",
   "term": "bakiak",
-  "cast": [
-    "bima",
-    "zahra",
-    "togar"
-  ],
-  "missed": [
-    "There were more than two planks"
-  ]
+  "cast": ["bima", "zahra", "togar"],
+  "missed": ["There were more than two planks"]
 }

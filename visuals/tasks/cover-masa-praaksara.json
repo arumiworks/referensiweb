@@ -4,17 +4,9 @@
   "slot": "cover",
   "ifp": "masa-praaksara",
   "priority": 2,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "A quiet excavation scene: a stone hand axe, a square stone adze, an earthenware pot and an upright menhir in layered soil, with a small brush and string grid.",
-  "show": [
-    "Artefacts lie in the soil layers"
-  ],
-  "avoid": [
-    "Dinosaurs",
-    "Human bones"
-  ],
+  "show": ["Artefacts lie in the soil layers"],
+  "avoid": ["Dinosaurs", "Human bones"],
   "alt": "Alat batu dan gerabah di lokasi penggalian"
 }

@@ -4,12 +4,8 @@
   "title": "Penjumlahan sampai 10",
   "summary": "Latihan menjumlah dua bilangan dengan hasil paling banyak 10.",
   "subject": "matematika",
-  "grades": [
-    1
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K1-02"
-  ],
+  "grades": [1],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K1-02"],
   "generator": "add-10",
   "status": "draft"
 }

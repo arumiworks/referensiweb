@@ -4,19 +4,10 @@
   "slot": "term",
   "ifp": "tebak-buah",
   "priority": 1,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "One tied bunch of green spinach (Spinacia oleracea) used for sayur bening, with green stems and oval leaves.",
-  "show": [
-    "Roots cut off, tied with a bamboo strip",
-    "Only the described food, centred, nothing else in the frame"
-  ],
-  "avoid": [
-    "A face on the food",
-    "Baskets, plates, hands"
-  ],
+  "show": ["Roots cut off, tied with a bamboo strip", "Only the described food, centred, nothing else in the frame"],
+  "avoid": ["A face on the food", "Baskets, plates, hands"],
   "alt": "Seikat sayur daun hijau",
   "term": "bayam"
 }

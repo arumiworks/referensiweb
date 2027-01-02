@@ -4,18 +4,8 @@
   "title": "Basis data",
   "summary": "Kenali tabel, kunci, dan perintah dasar SQL.",
   "subject": "informatika",
-  "grades": [
-    7,
-    8,
-    9,
-    10,
-    11,
-    12
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-INF-K7-05",
-    "SIGRAK-SMP-2026-R1-INF-K9-04"
-  ],
+  "grades": [7, 8, 9, 10, 11, 12],
+  "topics": ["SIGRAK-SMP-2026-R1-INF-K7-05", "SIGRAK-SMP-2026-R1-INF-K9-04"],
   "terms": [
     {
       "term": "tabel",
@@ -53,21 +43,11 @@
   "questions": [
     {
       "q": "Kolom yang cocok menjadi kunci utama data murid",
-      "options": [
-        "NISN",
-        "nama depan",
-        "kota",
-        "hobi"
-      ]
+      "options": ["NISN", "nama depan", "kota", "hobi"]
     },
     {
       "q": "Perintah menyaring data pada SQL",
-      "options": [
-        "WHERE",
-        "PRINT",
-        "LOOP",
-        "OPEN"
-      ]
+      "options": ["WHERE", "PRINT", "LOOP", "OPEN"]
     }
   ],
   "status": "draft"

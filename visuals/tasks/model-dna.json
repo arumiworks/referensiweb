@@ -1,0 +1,38 @@
+{
+  "id": "model-dna",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "pewarisan-sifat",
+  "priority": 2,
+  "scene": "A standing piece of a DNA double helix with exactly twenty base pairs in two full turns. Two backbone ribbons in slate blue, and rungs in four colours: adenine coral with thymine sunflower, guanine leaf green with cytosine violet.",
+  "show": ["A right-handed helix", "Twenty rungs, ten in each full turn", "Coral meets only sunflower, green meets only violet"],
+  "avoid": ["Letters", "A glowing background"],
+  "alt": "Tangga berpilin dengan anak tangga empat warna",
+  "parts": [
+    {
+      "id": "backbone",
+      "name": "rangka gula dan fosfat",
+      "note": "Dua pita luar yang menopang tangga."
+    },
+    {
+      "id": "adenine",
+      "name": "adenin",
+      "note": "Selalu berpasangan dengan timin."
+    },
+    {
+      "id": "thymine",
+      "name": "timin",
+      "note": "Selalu berpasangan dengan adenin."
+    },
+    {
+      "id": "guanine",
+      "name": "guanin",
+      "note": "Selalu berpasangan dengan sitosin."
+    },
+    {
+      "id": "cytosine",
+      "name": "sitosin",
+      "note": "Selalu berpasangan dengan guanin."
+    }
+  ]
+}

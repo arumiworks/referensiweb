@@ -1,0 +1,11 @@
+{
+  "id": "game-lab-trig",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [1600, 1200],
+  "scene": "A round paper disc with one coral hand from the middle to the edge. From its tip a straight blue strip drops to the level middle line, so a right triangle appears.",
+  "show": ["The strip and the middle line meet at a right angle", "The tip is on the edge of the disc"],
+  "avoid": ["Digits, formulas"],
+  "alt": "Lingkaran dengan jari-jari dan segitiga di dalamnya"
+}

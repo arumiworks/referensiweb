@@ -4,16 +4,8 @@
   "title": "Rukun Islam",
   "summary": "Urutkan lima rukun Islam dan pahami artinya.",
   "subject": "pai",
-  "grades": [
-    1,
-    2,
-    3,
-    4
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-PAI-K1-04",
-    "SIGRAK-MI-2026-R1-FIK-K1-01"
-  ],
+  "grades": [1, 2, 3, 4],
+  "topics": ["SIGRAK-SD-2026-R1-PAI-K1-04", "SIGRAK-MI-2026-R1-FIK-K1-01"],
   "terms": [
     {
       "term": "syahadat",
@@ -39,33 +31,17 @@
   "sequences": [
     {
       "title": "Rukun Islam",
-      "steps": [
-        "syahadat",
-        "salat",
-        "zakat",
-        "puasa Ramadan",
-        "haji"
-      ]
+      "steps": ["syahadat", "salat", "zakat", "puasa Ramadan", "haji"]
     }
   ],
   "questions": [
     {
       "q": "Banyaknya rukun Islam",
-      "options": [
-        "5",
-        "6",
-        "4",
-        "7"
-      ]
+      "options": ["5", "6", "4", "7"]
     },
     {
       "q": "Rukun Islam yang dikerjakan sekali seumur hidup bagi yang mampu",
-      "options": [
-        "haji",
-        "salat",
-        "puasa",
-        "zakat fitrah"
-      ]
+      "options": ["haji", "salat", "puasa", "zakat fitrah"]
     }
   ],
   "status": "draft"

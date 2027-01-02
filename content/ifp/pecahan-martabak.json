@@ -4,17 +4,8 @@
   "title": "Pecahan dari martabak",
   "summary": "Potong martabak, beri warna bagiannya, dan temukan pecahan senilai.",
   "subject": "matematika",
-  "grades": [
-    2,
-    3,
-    4,
-    5
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K2-05",
-    "SIGRAK-SD-2026-R1-MTK-K4-02",
-    "SIGRAK-SD-2026-R1-MTK-K5-03"
-  ],
+  "grades": [2, 3, 4, 5],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K2-05", "SIGRAK-SD-2026-R1-MTK-K4-02", "SIGRAK-SD-2026-R1-MTK-K5-03"],
   "lab": "fraction",
   "generator": "fraction-equal",
   "status": "draft"

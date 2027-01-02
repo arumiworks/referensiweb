@@ -1,1434 +1,1238 @@
 {
- "code": "SB",
- "name": "Seni dan Budaya",
- "kind": "wajib",
- "levels": [
-  "sd",
-  "mi"
- ],
- "topics": [
-  {
-   "code": "SIGRAK-SD-2026-R1-MUS-K1-01",
-   "subject": "SB",
-   "grade": 1,
-   "semester": 1,
-   "title": "Bermain dan Bernyanyi",
-   "hours": 12,
-   "goals": [
-    "Mengidentifikasi lagu nasional dan lagu daerah melalui kegiatan bernyanyi bersama."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-MUS-K1-02",
-   "subject": "SB",
-   "grade": 1,
-   "semester": 1,
-   "title": "Tepuk Tangan dan Entakkan Kakimu",
-   "hours": 15,
-   "goals": [
-    "Mengidentifikasi unsur tempo dan ketukan.",
-    "Mengimitasi pulsa, ketukan, tempo, dan pola irama sederhana."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03"
-   ],
-   "note": "Tempo baru disebut di CP Fase C, dan birama tidak disebut. CP Fase A menyebut nada dan irama."
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-MUS-K1-03",
-   "subject": "SB",
-   "grade": 1,
-   "semester": 2,
-   "title": "Dengarkan dan Bunyikan",
-   "hours": 15,
-   "goals": [
-    "Mengidentifikasi warna bunyi dan nada.",
-    "Mengimitasi bunyi bernada serta susunan nada sederhana."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-MUS-K1-04",
-   "subject": "SB",
-   "grade": 1,
-   "semester": 2,
-   "title": "Mari Bermain Musik",
-   "hours": 12,
-   "goals": [
-    "Mengidentifikasi lagu dalam berbagai tempo dan birama.",
-    "Merespons permainan imitasi bunyi dan bernyanyi bersama.",
-    "Mengekspresikan nyanyian menggunakan anggota tubuh.",
-    "Mempraktikkan lagu dolanan, lagu daerah, dan lagu nasional yang berdampak positif."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-05"
-   ],
-   "note": "Tempo baru disebut di CP Fase C, dan birama tidak disebut. CP Fase A menyebut nada dan irama."
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K1-01",
-   "subject": "SB",
-   "grade": 1,
-   "semester": 1,
-   "title": "Eksplorasi Media Berkarya Seni Rupa",
-   "hours": 18,
-   "goals": [
-    "Menggunakan variasi alat dan bahan yang tersedia di lingkungan sekitar untuk berkarya secara tepat dan aman."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K1-02",
-   "subject": "SB",
-   "grade": 1,
-   "semester": 1,
-   "title": "Menceritakan Hasil Pengamatan",
-   "hours": 9,
-   "goals": [
-    "Menceritakan hasil pengamatan bentuk, garis, dan warna di lingkungan sekitar menggunakan bahasa sehari-hari."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K1-03",
-   "subject": "SB",
-   "grade": 1,
-   "semester": 2,
-   "title": "Menyimpulkan Karakteristik Alat dan Bahan",
-   "hours": 9,
-   "goals": [
-    "Menyimpulkan persamaan, perbedaan, dan karakteristik alat serta bahan yang digunakan dalam berkarya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K1-04",
-   "subject": "SB",
-   "grade": 1,
-   "semester": 2,
-   "title": "Menyimpulkan Hasil Temuan Tiga Unsur Rupa di Sekitar",
-   "hours": 18,
-   "goals": [
-    "Menyimpulkan hasil temuan tentang garis, bentuk, dan warna di lingkungan sekitar serta menerapkannya dalam karya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K2-01",
-   "subject": "SB",
-   "grade": 2,
-   "semester": 1,
-   "title": "Mengenal Musik dan Unsurnya",
-   "hours": 12,
-   "goals": [
-    "Mengidentifikasi tempo, warna suara, dan tinggi-rendah nada melalui lagu.",
-    "Mengenal lagu nasional, lagu daerah, dan lagu populer anak.",
-    "Membedakan alat musik melodis, ritmis, dan bunyi tubuh.",
-    "Merespons unsur musik melalui gerak, nyanyian, dan komentar sederhana."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03"
-   ],
-   "note": "Tempo baru disebut di CP Fase C, dan birama tidak disebut. CP Fase A menyebut nada dan irama."
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K2-02",
-   "subject": "SB",
-   "grade": 2,
-   "semester": 1,
-   "title": "Bermain Melalui Musik",
-   "hours": 8,
-   "goals": [
-    "Mengimitasi melodi dan ritme sederhana.",
-    "Bernyanyi serta bermain musik menggunakan alat melodis, ritmis, dan tubuh.",
-    "Memberikan respons musikal dan verbal terhadap praktik bermusik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K2-03",
-   "subject": "SB",
-   "grade": 2,
-   "semester": 1,
-   "title": "Berkreasi dengan Alat Musik Sederhana",
-   "hours": 8,
-   "goals": [
-    "Mengenali jenis alat musik, cara memainkan, dan cara merawatnya.",
-    "Mengimitasi pola irama menggunakan alat musik sederhana.",
-    "Membedakan bunyi ritmis dan melodis serta mengenali timbre alat musik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K2-04",
-   "subject": "SB",
-   "grade": 2,
-   "semester": 2,
-   "title": "Menggali Kekuatan Bunyi",
-   "hours": 16,
-   "goals": [
-    "Mengidentifikasi bunyi alam, lingkungan, dan anggota tubuh.",
-    "Mengeksplorasi bunyi melodis dan ritmis.",
-    "Mengembangkan pola bunyi sederhana untuk mengiringi lagu anak.",
-    "Menjaga kesehatan pendengaran saat bereksplorasi bunyi."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K2-05",
-   "subject": "SB",
-   "grade": 2,
-   "semester": 2,
-   "title": "Bermain Alat Musik Ensambel",
-   "hours": 11,
-   "goals": [
-    "Bernyanyi bersama menggunakan lagu anak dan lagu daerah dengan birama berbeda.",
-    "Memainkan alat musik sederhana dalam ensambel.",
-    "Menjaga tempo, peran, dan keseimbangan bunyi dalam kelompok.",
-    "Menunjukkan kerja sama, disiplin, dan apresiasi dalam pertunjukan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-05"
-   ],
-   "note": "Tempo baru disebut di CP Fase C, dan birama tidak disebut. CP Fase A menyebut nada dan irama."
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K2-01",
-   "subject": "SB",
-   "grade": 2,
-   "semester": 1,
-   "title": "Bermain dengan Garis, Bidang, dan Warna",
-   "hours": 11,
-   "goals": [
-    "Mengelompokkan dan menggunakan garis, bidang, serta warna dalam karya.",
-    "Mengenali warna hangat dan sejuk.",
-    "Membuat komposisi dua dimensi berdasarkan pengamatan lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K2-02",
-   "subject": "SB",
-   "grade": 2,
-   "semester": 1,
-   "title": "Berpendapat Mengenai Karya Seni Rupa",
-   "hours": 4,
-   "goals": [
-    "Mengamati unsur garis, bidang, dan warna pada karya seni.",
-    "Menyampaikan pendapat tentang karya secara santun dan sederhana.",
-    "Mendengarkan serta menghargai tanggapan orang lain."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K2-03",
-   "subject": "SB",
-   "grade": 2,
-   "semester": 1,
-   "title": "Menggali Ide untuk Berkarya",
-   "hours": 4,
-   "goals": [
-    "Menemukan ide karya dari pengalaman dan lingkungan sekitar.",
-    "Mengembangkan beberapa alternatif gagasan melalui sketsa atau cerita visual.",
-    "Memilih gagasan yang akan diwujudkan menjadi karya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K2-04",
-   "subject": "SB",
-   "grade": 2,
-   "semester": 1,
-   "title": "Eksplorasi Teknik, Alat, dan Bahan untuk Berkarya",
-   "hours": 7,
-   "goals": [
-    "Mengenali fungsi dan cara aman menggunakan alat serta bahan seni.",
-    "Mengeksplorasi teknik menggambar, mewarnai, menggunting, menempel, dan membentuk.",
-    "Memilih teknik, alat, dan bahan sesuai gagasan karya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K2-05",
-   "subject": "SB",
-   "grade": 2,
-   "semester": 2,
-   "title": "Berkarya Seni Dua Dimensi dan Tiga Dimensi",
-   "hours": 6,
-   "goals": [
-    "Membedakan karya dua dimensi dan tiga dimensi.",
-    "Memilih serta mengurutkan langkah berkarya.",
-    "Menyiapkan alat dan bahan berdasarkan rencana karya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K2-06",
-   "subject": "SB",
-   "grade": 2,
-   "semester": 2,
-   "title": "Berkreasi Karya Seni Rupa",
-   "hours": 11,
-   "goals": [
-    "Membuat karya dua dimensi menggunakan teknik yang dipilih.",
-    "Membuat karya tiga dimensi menggunakan teknik yang dipilih.",
-    "Menyelesaikan karya secara mandiri atau bekerja sama dengan memperhatikan kerapian."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K2-07",
-   "subject": "SB",
-   "grade": 2,
-   "semester": 2,
-   "title": "Pengalaman dan Perasaan Berkreasi Seni Rupa",
-   "hours": 4,
-   "goals": [
-    "Menceritakan pengalaman selama proses berkarya.",
-    "Mengungkapkan perasaan melalui kata, gambar, atau gestur.",
-    "Mengidentifikasi bagian proses yang menyenangkan, menantang, dan perlu diperbaiki."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K2-08",
-   "subject": "SB",
-   "grade": 2,
-   "semester": 2,
-   "title": "Hal Baik dari Sebuah Karya Seni",
-   "hours": 6,
-   "goals": [
-    "Menjelaskan dampak suatu karya terhadap diri sendiri.",
-    "Menemukan pesan atau hal baik dalam karya.",
-    "Memberikan apresiasi dan saran sederhana secara santun.",
-    "Menunjukkan kepedulian terhadap lingkungan dan orang lain melalui karya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K3-01",
-   "subject": "SB",
-   "grade": 3,
-   "semester": 1,
-   "title": "Mari Mendengar dan Mainkan!",
-   "hours": 15,
-   "goals": [
-    "Mengenali bentuk, warna bunyi, teknik, dan penyajian alat musik perkusi.",
-    "Mengenali, menirukan, menata, dan mengembangkan pola ritme sederhana.",
-    "Membuat alat musik perkusi dari bahan sekitar dengan memperhatikan pelestarian lingkungan.",
-    "Memainkan alat musik perkusi sederhana dengan percaya diri."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K3-02",
-   "subject": "SB",
-   "grade": 3,
-   "semester": 1,
-   "title": "Coba Dengarkan dan Tirukan!",
-   "hours": 15,
-   "goals": [
-    "Mengenali dan menirukan tangga nada diatonik mayor, minor, dan tangga nada Nusantara.",
-    "Menata serta mengembangkan melodi sederhana melalui nyanyian dan alat musik melodis.",
-    "Mendemonstrasikan kemampuan bermusik dengan penghayatan dan ekspresi yang sesuai."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K3-03",
-   "subject": "SB",
-   "grade": 3,
-   "semester": 2,
-   "title": "Ayo Berlatih!",
-   "hours": 20,
-   "goals": [
-    "Mengidentifikasi unsur dan peran dalam pertunjukan musik.",
-    "Memilih peran sesuai minat serta kemampuan dan bekerja sama menyelesaikan masalah selama latihan.",
-    "Membiasakan latihan musik secara mandiri atau berkelompok untuk menyiapkan pertunjukan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K3-04",
-   "subject": "SB",
-   "grade": 3,
-   "semester": 2,
-   "title": "Buat Musiknya dan Tampilkan!",
-   "hours": 16,
-   "goals": [
-    "Mengidentifikasi dan menghargai keberagaman bentuk seni pertunjukan Indonesia.",
-    "Merancang pertunjukan seni dengan menentukan tema, penampil, tata artistik, serta pembagian peran.",
-    "Mengolaborasikan musik dengan tari, teater, puisi, atau bentuk seni lain dalam pertunjukan sederhana."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K3-01",
-   "subject": "SB",
-   "grade": 3,
-   "semester": 1,
-   "title": "Seni Rupa di Sekitarku",
-   "hours": 8,
-   "goals": [
-    "Mengidentifikasi titik, garis, bidang, bentuk, dan warna pada benda di sekitar.",
-    "Menyampaikan pendapat mengenai kelebihan karya diri sendiri.",
-    "Mengenali karakteristik alat tulis, alat potong, alat tempel, dan pewarna kering."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K3-02",
-   "subject": "SB",
-   "grade": 3,
-   "semester": 1,
-   "title": "Bicara tentang Karya",
-   "hours": 8,
-   "goals": [
-    "Mengidentifikasi unsur rupa dalam karya diri dan karya orang lain.",
-    "Menggunakan kosakata seni rupa sederhana untuk menjelaskan karya.",
-    "Memberikan tanggapan dan apresiasi terhadap karya secara positif."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K3-03",
-   "subject": "SB",
-   "grade": 3,
-   "semester": 1,
-   "title": "Berkreasi dengan Warna",
-   "hours": 8,
-   "goals": [
-    "Mengenali karakteristik warna serta alat dan bahan pewarna.",
-    "Menerapkan prosedur penggunaan alat dan bahan berkarya dua dimensi secara tepat dan aman.",
-    "Mengekspresikan pengalaman serta lingkungan sekitar melalui eksplorasi warna."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K3-04",
-   "subject": "SB",
-   "grade": 3,
-   "semester": 2,
-   "title": "Kisah Gunting dan Tempel",
-   "hours": 9,
-   "goals": [
-    "Mengenali karakteristik alat potong, alat tempel, dan bahan kolase.",
-    "Menerapkan prosedur menggunting dan menempel secara tepat serta aman.",
-    "Membuat karya kolase yang merespons pengalaman atau lingkungan sekitar."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K3-05",
-   "subject": "SB",
-   "grade": 3,
-   "semester": 2,
-   "title": "Eksplorasi Membuat Bentuk 3 Dimensi: Hewan di Sekitarku",
-   "hours": 9,
-   "goals": [
-    "Mengidentifikasi bentuk dan ciri khas hewan Indonesia melalui pengamatan.",
-    "Membuat karya tiga dimensi berdasarkan pengalaman pribadi dan pengamatan lingkungan melalui tahapan mengamati, menirukan, dan memodifikasi.",
-    "Mengapresiasi karya teman serta menunjukkan kerja sama dan kepedulian terhadap pemanfaatan bahan bekas."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K4-01",
-   "subject": "SB",
-   "grade": 4,
-   "semester": 1,
-   "title": "Irama dan Ragam Alat Musik",
-   "hours": 15,
-   "goals": [
-    "Mengidentifikasi karakteristik ragam alat musik dan bunyi yang dihasilkannya.",
-    "Mengimitasi tempo menggunakan alat musik ritmis atau melodis.",
-    "Mengimitasi pola irama dan pola bunyi menggunakan anggota tubuh atau alat musik.",
-    "Memainkan pola irama sederhana secara individu dan kelompok."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K4-02",
-   "subject": "SB",
-   "grade": 4,
-   "semester": 1,
-   "title": "Birama dan Bunyi",
-   "hours": 15,
-   "goals": [
-    "Membaca dan mengimitasi irama dalam partitur notasi angka.",
-    "Mengidentifikasi serta mempraktikkan birama 2/4, 3/4, dan 4/4.",
-    "Menggunakan dinamika dan gerakan dirigen dalam lagu.",
-    "Memainkan dasar-dasar alat musik melodis serta memberikan umpan balik dengan istilah musik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K4-03",
-   "subject": "SB",
-   "grade": 4,
-   "semester": 2,
-   "title": "Melodi dan Notasi Angka",
-   "hours": 13,
-   "goals": [
-    "Mengidentifikasi dan mengimitasi nada dalam notasi angka.",
-    "Membaca serta menyanyikan pola melodi dalam lagu anak.",
-    "Mempraktikkan harmoni dasar menggunakan akor primer.",
-    "Memainkan harmonisasi lagu dalam format ansambel serta merawat instrumen."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K4-04",
-   "subject": "SB",
-   "grade": 4,
-   "semester": 2,
-   "title": "Musik Kreasi",
-   "hours": 12,
-   "goals": [
-    "Mengembangkan pola irama menggunakan anggota tubuh atau alat musik ritmis.",
-    "Mengembangkan pola irama menggunakan alat musik melodis yang tersedia.",
-    "Menyusun dan menampilkan kreasi musik sederhana secara berkelompok.",
-    "Menjalankan praktik bermusik yang memberikan dampak positif bagi diri dan lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K4-01",
-   "subject": "SB",
-   "grade": 4,
-   "semester": 1,
-   "title": "Menggambar Sketsa",
-   "hours": 5,
-   "goals": [
-    "Menggambar sketsa yang terinspirasi dari pengalaman.",
-    "Menggambar bentuk dengan proporsi yang sesuai.",
-    "Menerapkan komposisi yang seimbang dalam sketsa.",
-    "Menambahkan keterangan pendukung pada rancangan sketsa."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K4-02",
-   "subject": "SB",
-   "grade": 4,
-   "semester": 1,
-   "title": "Menelaah Karakteristik Alat dan Bahan",
-   "hours": 6,
-   "goals": [
-    "Menelaah karakteristik alat dan bahan berkarya berdasarkan ketersediaan lingkungan.",
-    "Membedakan bahan lunak dan bahan keras untuk karya dua atau tiga dimensi.",
-    "Membedakan pewarna kering dan pewarna basah.",
-    "Memilih alat menggambar, membentuk, memotong, dan mengukur secara aman."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K4-03",
-   "subject": "SB",
-   "grade": 4,
-   "semester": 1,
-   "title": "Mengkreasikan Karya Seni Rupa Dua Dimensi dan Tiga Dimensi",
-   "hours": 13,
-   "goals": [
-    "Membuat karya dua atau tiga dimensi dengan menerapkan lima unsur rupa.",
-    "Menerapkan prinsip keseimbangan dalam komposisi karya.",
-    "Memilih teknik, alat, dan bahan sesuai gagasan karya.",
-    "Mempresentasikan proses dan hasil karya secara santun."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K4-04",
-   "subject": "SB",
-   "grade": 4,
-   "semester": 2,
-   "title": "Membuat Konstruksi Sederhana",
-   "hours": 11,
-   "goals": [
-    "Merancang konstruksi sederhana berdasarkan gagasan dan kebutuhan.",
-    "Mengidentifikasi bentuk geometris serta prinsip kekokohan konstruksi.",
-    "Menggunakan alat dan bahan secara tepat, aman, dan hemat.",
-    "Membuat miniatur bangunan sederhana melalui proses komposisi bentuk."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K4-05",
-   "subject": "SB",
-   "grade": 4,
-   "semester": 2,
-   "title": "Menanggapi Karya Seni Rupa",
-   "hours": 7,
-   "goals": [
-    "Mengamati tema, pesan, dan unsur visual pada karya seni rupa.",
-    "Menjelaskan perasaan atau tanggapan yang muncul setelah melihat karya.",
-    "Menemukan nilai positif karya bagi diri sendiri dan lingkungan terdekat.",
-    "Memberikan umpan balik terhadap karya secara santun melalui jurnal visual."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K4-06",
-   "subject": "SB",
-   "grade": 4,
-   "semester": 2,
-   "title": "Membuat Karya Seni yang Berdampak",
-   "hours": 11,
-   "goals": [
-    "Merancang karya seni rupa yang mengandung nilai positif.",
-    "Membuat karya dua atau tiga dimensi yang merespons lingkungan sekitar.",
-    "Menjelaskan muatan positif dan dampak yang diharapkan dari karya.",
-    "Mempresentasikan karya pribadi atau kelompok secara bertanggung jawab."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SMU-K5-01",
-   "subject": "SB",
-   "grade": 5,
-   "semester": 1,
-   "title": "Alat Musik Ritmis dan Melodis",
-   "hours": 14,
-   "goals": [
-    "Mengidentifikasi ciri dan bunyi alat musik ritmis.",
-    "Mengidentifikasi ciri dan bunyi alat musik melodis.",
-    "Memadukan alat musik ritmis dan melodis.",
-    "Menggunakan unsur nada, irama, dan melodi dalam kegiatan bermusik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SMU-K5-02",
-   "subject": "SB",
-   "grade": 5,
-   "semester": 1,
-   "title": "Unsur-Unsur Musik",
-   "hours": 14,
-   "goals": [
-    "Menjelaskan unsur nada, irama, dan melodi.",
-    "Menjelaskan nilai not dan tanda birama.",
-    "Menjelaskan interval dan tangga nada.",
-    "Mengeksplorasi pola irama, tempo, dan melodi."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01"
-   ],
-   "note": "Nilai not, tanda birama, interval, dan tangga nada tidak dirinci di CP Fase C. CP-nya menyebut nada, irama, melodi, dan notasi musik."
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SMU-K5-03",
-   "subject": "SB",
-   "grade": 5,
-   "semester": 1,
-   "title": "Apresiasi Musik",
-   "hours": 14,
-   "goals": [
-    "Memahami istilah musik yang digunakan dalam pertunjukan.",
-    "Mengidentifikasi unsur dan alat musik dalam pertunjukan.",
-    "Menceritakan pengalaman bermusik melalui lisan, tulisan, atau gambar.",
-    "Memberikan apresiasi dan penilaian yang santun terhadap penampilan musik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SMU-K5-04",
-   "subject": "SB",
-   "grade": 5,
-   "semester": 2,
-   "title": "Bermain Alat Musik Sederhana",
-   "hours": 14,
-   "goals": [
-    "Mengeksplorasi bunyi benda di lingkungan sekitar.",
-    "Menggunakan benda sekitar sebagai alat musik ritmis.",
-    "Menggunakan anggota tubuh sebagai sumber bunyi.",
-    "Memainkan pola irama sederhana secara individu dan kelompok."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SMU-K5-05",
-   "subject": "SB",
-   "grade": 5,
-   "semester": 2,
-   "title": "Menyanyikan Lagu",
-   "hours": 14,
-   "goals": [
-    "Menjelaskan organ tubuh penghasil suara.",
-    "Menerapkan postur, pernapasan, artikulasi, dan intonasi.",
-    "Menyanyikan lagu populer bertema anak dan lagu daerah.",
-    "Menyanyikan lagu daerah dalam paduan suara."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SMU-K5-06",
-   "subject": "SB",
-   "grade": 5,
-   "semester": 2,
-   "title": "Membuat Kreasi Musik Sederhana",
-   "hours": 14,
-   "goals": [
-    "Merancang dan membuat alat musik melodis sederhana dari material sekitar.",
-    "Menguji dan memperbaiki bunyi alat musik buatan.",
-    "Menyusun kreasi musik sederhana berbasis lagu daerah.",
-    "Memainkan dan menampilkan kreasi musik secara kelompok."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SRP-K5-01",
-   "subject": "SB",
-   "grade": 5,
-   "semester": 1,
-   "title": "Unsur dan Prinsip Seni Rupa di Sekitar Kita",
-   "hours": 4,
-   "goals": [
-    "Memahami unsur rupa dan prinsip desain.",
-    "Menemukan unsur seni rupa pada benda di lingkungan sekitar.",
-    "Mengidentifikasi prinsip ritme pada objek.",
-    "Menggambar objek sekitar dengan menerapkan prinsip ritme."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SRP-K5-02",
-   "subject": "SB",
-   "grade": 5,
-   "semester": 1,
-   "title": "Mengeksplorasi Ritme dalam Objek di Sekitar Kita",
-   "hours": 4,
-   "goals": [
-    "Menemukan ritme dalam karya atau benda sekitar.",
-    "Membandingkan ritme berdasarkan unsur visual.",
-    "Menguraikan pola pengulangan pada karya.",
-    "Menggambar bentuk atau objek dengan menerapkan ritme."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SRP-K5-03",
-   "subject": "SB",
-   "grade": 5,
-   "semester": 1,
-   "title": "Menggambar Objek dengan Proporsi dan Komposisi",
-   "hours": 4,
-   "goals": [
-    "Menemukan prinsip proporsi dan komposisi pada karya atau objek.",
-    "Membandingkan karya berdasarkan proporsi dan komposisi.",
-    "Menyimpulkan penerapan proporsi dan komposisi.",
-    "Menggambar objek dengan proporsi dan komposisi yang sesuai."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SRP-K5-04",
-   "subject": "SB",
-   "grade": 5,
-   "semester": 2,
-   "title": "Mengeksplorasi Simpul dan Berkarya Makrame",
-   "hours": 4,
-   "goals": [
-    "Menunjukkan produk seni dari teknik simpul.",
-    "Menganalisis jenis dan teknik simpul makrame.",
-    "Memilih bahan yang sesuai.",
-    "Merancang dan menciptakan karya makrame."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SRP-K5-05",
-   "subject": "SB",
-   "grade": 5,
-   "semester": 2,
-   "title": "Mengeksplorasi dan Berkarya Anyaman",
-   "hours": 4,
-   "goals": [
-    "Mengidentifikasi benda atau karya dengan teknik anyaman.",
-    "Menguraikan bahan dan memilih alat menganyam.",
-    "Menjelaskan tahapan pembuatan karya anyaman.",
-    "Membuat cendera mata anyaman secara kreatif."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SRP-K5-06",
-   "subject": "SB",
-   "grade": 5,
-   "semester": 2,
-   "title": "Berkarya Seni Rupa dari Limbah",
-   "hours": 4,
-   "goals": [
-    "Menemukan dan mengelompokkan limbah di lingkungan sekitar.",
-    "Menyeleksi limbah yang aman sebagai bahan karya.",
-    "Menjelaskan tahapan pembuatan karya dari limbah.",
-    "Merancang dan menciptakan karya seni dari limbah."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K6-01",
-   "subject": "SB",
-   "grade": 6,
-   "semester": 1,
-   "title": "Bernyanyi dengan Baik",
-   "hours": 13,
-   "goals": [
-    "Menunjukkan kepekaan terhadap unsur musik dalam bernyanyi.",
-    "Menerapkan teknik vokal secara bertahap dan rutin.",
-    "Memahami simbol not angka atau not balok yang dibutuhkan untuk latihan mandiri.",
-    "Mengamati dan merekam pengalaman bernyanyi lagu daerah dan modern."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K6-02",
-   "subject": "SB",
-   "grade": 6,
-   "semester": 1,
-   "title": "Bermain Alat Musik",
-   "hours": 13,
-   "goals": [
-    "Menunjukkan kepekaan terhadap jenis dan fungsi alat musik.",
-    "Mengalami proses memainkan alat musik tradisional dan modern.",
-    "Mempraktikkan alat musik secara bertahap dengan teknik yang benar.",
-    "Merekam pengalaman bermain alat musik secara individu atau kelompok."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K6-03",
-   "subject": "SB",
-   "grade": 6,
-   "semester": 2,
-   "title": "Membuat Karya Musik Sederhana",
-   "hours": 12,
-   "goals": [
-    "Menunjukkan kepekaan terhadap unsur dan karya musik.",
-    "Memahami dasar notasi musik untuk latihan mandiri.",
-    "Membuat karya musik sederhana secara bertahap.",
-    "Mendokumentasikan karya musik sederhana individu atau kelompok."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SM-K6-04",
-   "subject": "SB",
-   "grade": 6,
-   "semester": 2,
-   "title": "Menampilkan Karya Musik",
-   "hours": 12,
-   "goals": [
-    "Mengapresiasi pertunjukan karya musik.",
-    "Memahami proses persiapan dan pelaksanaan pementasan musik.",
-    "Menampilkan karya musik secara bertahap dan bertanggung jawab.",
-    "Merekam pengalaman menampilkan karya musik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-05"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K6-01",
-   "subject": "SB",
-   "grade": 6,
-   "semester": 1,
-   "title": "Menemukan Keindahan di Sekitar Kita",
-   "hours": 10,
-   "goals": [
-    "Menganalisis hubungan unsur seni rupa dan prinsip desain dalam komposisi visual.",
-    "Menggunakan kosakata seni rupa yang sesuai dalam menyampaikan pendapat atau ulasan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K6-02",
-   "subject": "SB",
-   "grade": 6,
-   "semester": 1,
-   "title": "Belajar dari Karya Orang Lain",
-   "hours": 9,
-   "goals": [
-    "Menyampaikan apresiasi terhadap karya diri dan teman dengan sikap terbuka dan kosakata seni rupa yang tepat.",
-    "Mengekspresikan gagasan dan perasaan dalam karya dua dimensi dengan teknik, alat, dan bahan yang sesuai."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K6-03",
-   "subject": "SB",
-   "grade": 6,
-   "semester": 1,
-   "title": "Ideku, Gagasanku",
-   "hours": 9,
-   "goals": [
-    "Mengekspresikan gagasan dan perasaan dalam karya tiga dimensi secara kreatif dan orisinal dengan bahan sekitar.",
-    "Merefleksikan proses berkarya untuk memahami perkembangan diri dan meningkatkan kualitas karya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K6-04",
-   "subject": "SB",
-   "grade": 6,
-   "semester": 2,
-   "title": "Karya yang Mewakili Diriku",
-   "hours": 9,
-   "goals": [
-    "Menemukan ide dari pengalaman, hobi, atau hal yang disukai sebagai dasar karya yang mewakili perasaan dan harapan.",
-    "Merancang sketsa kreatif tiga dimensi dengan teknik, alat, dan bahan yang sesuai."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-03",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
-   ]
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-SR-K6-05",
-   "subject": "SB",
-   "grade": 6,
-   "semester": 2,
-   "title": "Aku Seniman Cilik",
-   "hours": 9,
-   "goals": [
-    "Memamerkan karya seni rupa yang mencerminkan minat, perasaan, dan harapan secara kreatif.",
-    "Menyampaikan apresiasi lisan atau tulisan terhadap karya diri dan teman dengan kosakata seni rupa yang sesuai."
-   ],
-   "outcomes": [
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02",
-    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-05"
-   ]
-  }
- ],
- "outcomes": [
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
-   "phase": "A",
-   "element": "Mengalami",
-   "text": "Mengenali unsur-unsur musik (nada dan irama) menggunakan anggota tubuh maupun alat musik."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-02",
-   "phase": "A",
-   "element": "Merefleksikan",
-   "text": "Melakukan umpan balik mengenai praktik bermain musik diri sendiri atau orang lain menggunakan bahasa sehari-hari."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03",
-   "phase": "A",
-   "element": "Berpikir dan Bekerja Artistik",
-   "text": "Menirukan pola irama dan nada menggunakan alat musik ritmis atau melodis; mengenali ragam alat musik dan bunyi yang dihasilkan; mengenali cara memainkan dan membersihkan instrumen/alat musik."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04",
-   "phase": "A",
-   "element": "Menciptakan",
-   "text": "Membuat pola irama menggunakan anggota tubuh atau alat musik ritmis yang tersedia di lingkungan sekitar."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-05",
-   "phase": "A",
-   "element": "Berdampak",
-   "text": "Menunjukkan ekspresi senang dalam kegiatan bermusik."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
-   "phase": "B",
-   "element": "Mengalami",
-   "text": "Mengenali nada dan pola irama menggunakan anggota tubuh maupun alat musik."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-02",
-   "phase": "B",
-   "element": "Merefleksikan",
-   "text": "Melakukan umpan balik mengenai praktik bermusik diri sendiri atau orang lain menggunakan istilah musik."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03",
-   "phase": "B",
-   "element": "Berpikir dan Bekerja Artistik",
-   "text": "Menirukan pola irama dan melodi menggunakan alat musik ritmis atau melodis; menyebutkan karakteristik ragam alat musik dan bunyi yang dihasilkan; mengetahui cara memainkan dan merawat alat musik."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04",
-   "phase": "B",
-   "element": "Menciptakan",
-   "text": "Membuat bunyi menggunakan anggota tubuh atau alat musik ritmis dan melodis yang tersedia di lingkungan sekitar."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-05",
-   "phase": "B",
-   "element": "Berdampak",
-   "text": "Menunjukkan minat dalam kegiatan bermusik."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01",
-   "phase": "C",
-   "element": "Mengalami",
-   "text": "Mengenali dan menerapkan unsur-unsur musik (nada, irama dan melodi) menggunakan alat musik ritmis dan melodis serta menunjukkan tingkat kepekaan akan unsur-unsur musik dengan menggunakan alat musik ritmis dan melodis."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-02",
-   "phase": "C",
-   "element": "Merefleksikan",
-   "text": "Melakukan umpan balik mengenai karya dan kemampuan bermusik diri sendiri atau orang lain menggunakan istilah musik yang tepat."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03",
-   "phase": "C",
-   "element": "Berpikir dan Bekerja Artistik",
-   "text": "Mengeksplorasi variasi pola irama, tempo dan melodi dengan alat musik ritmis dan melodis menggunakan notasi musik dan teknik dasar yang telah dipelajari; menemukan alternatif untuk menghasilkan bunyi musik sederhana melalui eksplorasi material yang tersedia di lingkungan sekitar dan menerapkan cara memainkan dan merawat alat musik dengan teknik yang tepat sesuai dengan spesifikasi bahan alat musik."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-04",
-   "phase": "C",
-   "element": "Menciptakan",
-   "text": "Membuat dan mengembangkan pola irama menggunakan anggota tubuh atau alat musik ritmis yang tersedia berdasarkan nilai kearifan lokal daerahnya."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-05",
-   "phase": "C",
-   "element": "Berdampak",
-   "text": "Menunjukkan minat dan rasa ingin tahu dalam kegiatan bermusik."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01",
-   "phase": "A",
-   "element": "Mengalami",
-   "text": "Mengenali dan menyebutkan unsur-unsur rupa dalam benda-benda di sekitar/karya seni rupa."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02",
-   "phase": "A",
-   "element": "Merefleksikan",
-   "text": "Merefleksikan dan mengapresiasi karya diri sendiri."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03",
-   "phase": "A",
-   "element": "Berpikir dan Bekerja Artistik",
-   "text": "Mengenali dan menguji coba alat dan/atau bahan yang dimiliki."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04",
-   "phase": "A",
-   "element": "Menciptakan",
-   "text": "Membuat karya seni rupa berdasarkan pengalaman dan hasil pengamatan terhadap lingkungan sekitar."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-05",
-   "phase": "A",
-   "element": "Berdampak",
-   "text": "Menghasilkan karya seni rupa yang berdampak pada perasaan dirinya."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-01",
-   "phase": "B",
-   "element": "Mengalami",
-   "text": "Mengidentifikasi unsur rupa dan prinsip desain dalam benda-benda di sekitar/karya seni rupa."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02",
-   "phase": "B",
-   "element": "Merefleksikan",
-   "text": "Merefleksikan dan mengapresiasi karya diri sendiri dan teman sekelas menggunakan kosa kata seni rupa yang sesuai."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-03",
-   "phase": "B",
-   "element": "Berpikir dan Bekerja Artistik",
-   "text": "Mengenali dan menguji coba alat dan/atau bahan yang dimiliki serta prosedur penggunaannya."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04",
-   "phase": "B",
-   "element": "Menciptakan",
-   "text": "Membuat karya seni rupa berdasarkan pengalaman dan hasil pengamatan terhadap lingkungan sekitar."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-05",
-   "phase": "B",
-   "element": "Berdampak",
-   "text": "Menghasilkan karya seni rupa yang berdampak pada perasaan atau mewakili harapannya."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01",
-   "phase": "C",
-   "element": "Mengalami",
-   "text": "Menjelaskan unsur rupa dan prinsip desain dalam benda-benda di sekitar/karya seni rupa."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02",
-   "phase": "C",
-   "element": "Merefleksikan",
-   "text": "Merefleksikan dan mengapresiasi karya diri sendiri dan teman sekelas menggunakan kosa kata seni rupa yang sesuai."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-03",
-   "phase": "C",
-   "element": "Berpikir dan Bekerja Artistik",
-   "text": "Mengenali dan menguji coba variasi teknik penggunaan alat dan/atau bahan."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04",
-   "phase": "C",
-   "element": "Menciptakan",
-   "text": "Membuat karya seni rupa berdasarkan pengalaman dan/atau hasil pengamatan terhadap lingkungan sekitar melalui pengembangan imajinasi."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-05",
-   "phase": "C",
-   "element": "Berdampak",
-   "text": "Menghasilkan karya seni rupa yang mewakili minatnya."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-A-01",
-   "phase": "A",
-   "element": "Mengalami",
-   "text": "Mengenal bentuk tari sebagai media komunikasi serta mengembangkan kesadaran diri dalam bereksplorasi unsur utama tari meliputi gerak, ruang, tenaga, waktu, gerak di tempat dan gerak berpindah."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-A-02",
-   "phase": "A",
-   "element": "Merefleksikan",
-   "text": "Mengidentifikasi unsur utama tari meliputi gerak, ruang, tenaga, waktu, gerak di tempat dan gerak berpindah, serta mengemukakan pencapaian diri secara lisan, tulisan, dan kinestetik."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-A-03",
-   "phase": "A",
-   "element": "Berpikir dan Bekerja Artistik",
-   "text": "Meragakan hasil gerak berdasarkan etika sebagai penampil dan penonton dengan keyakinan dan percaya diri saat mengekspresikan ide, perasaan kepada penonton atau lingkungan sekitar."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-A-04",
-   "phase": "A",
-   "element": "Menciptakan",
-   "text": "Mengembangkan unsur utama tari (gerak, ruang, waktu, dan tenaga), gerak di tempat, dan gerak berpindah untuk membuat gerak sederhana yang memiliki kesatuan gerak yang indah."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-A-05",
-   "phase": "A",
-   "element": "Berdampak",
-   "text": "Menerima proses pembelajaran sehingga tumbuh rasa ingin tahu dan dapat menunjukkan antusiasme yang berdampak pada kemampuan diri dalam menyelesaikan aktivitas pembelajaran tari."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-B-01",
-   "phase": "B",
-   "element": "Mengalami",
-   "text": "Mengamati bentuk penyajian tari berdasarkan latar belakang serta mengeksplorasi unsur utama tari sesuai level gerak, dan perubahan arah hadap."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-B-02",
-   "phase": "B",
-   "element": "Merefleksikan",
-   "text": "Mengidentifikasi unsur utama tari sesuai level gerak, dan perubahan arah hadap, serta menilai pencapaian diri saat melakukan aktivitas pembelajaran tari."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-B-03",
-   "phase": "B",
-   "element": "Berpikir dan Bekerja Artistik",
-   "text": "Meragakan hasil tari dengan bekerja secara kooperatif untuk mengembangkan kemampuan bekerja sama dan saling menghargai demi tercapainya tujuan bersama."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-B-04",
-   "phase": "B",
-   "element": "Menciptakan",
-   "text": "Mengembangkan gerak dengan unsur utama tari, level, dan perubahan arah hadap."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-B-05",
-   "phase": "B",
-   "element": "Berdampak",
-   "text": "Menerima proses pembelajaran sehingga tumbuh rasa ingin tahu dan dapat menunjukkan usaha yang berdampak pada kemampuan diri dalam menyelesaikan aktivitas pembelajaran tari."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-C-01",
-   "phase": "C",
-   "element": "Mengalami",
-   "text": "Mengamati berbagai bentuk tari tradisi yang dapat digunakan untuk mengekspresikan diri melalui unsur pendukung tari."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-C-02",
-   "phase": "C",
-   "element": "Merefleksikan",
-   "text": "Mengidentifikasi unsur pendukung tari dalam tari tradisi serta menghargai hasil pencapaian diri dengan mempertimbangkan pendapat orang lain."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-C-03",
-   "phase": "C",
-   "element": "Berpikir dan Bekerja Artistik",
-   "text": "Meragakan hasil rangkaian gerak tari menggunakan unsur pendukung tari dengan menunjukan kerja sama dan berperan aktif dalam kelompok."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-C-04",
-   "phase": "C",
-   "element": "Menciptakan",
-   "text": "Merangkai gerak tari yang berpijak pada tradisi/ kreasi dengan menerapkan desain kelompok."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-C-05",
-   "phase": "C",
-   "element": "Berdampak",
-   "text": "Menanggapi kejadian-kejadian di lingkungan sekitar melalui tari yang disajikan kepada penonton atau masyarakat sekitar."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-A-01",
-   "phase": "A",
-   "element": "Mengalami",
-   "text": "Mengamati, merespons, meniru gerak tubuh dan suara sebagai media untuk mengomunikasikan emosi."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-A-02",
-   "phase": "A",
-   "element": "Merefleksikan",
-   "text": "Mengenali pengalaman dan emosi selama proses berseni teater serta menceritakan sebuah karya dengan kosakata sehari-hari."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-A-03",
-   "phase": "A",
-   "element": "Berpikir dan Bekerja Artistik",
-   "text": "Mengenal jenis-jenis properti/alat bantu yang dapat mendukung cerita/permainan peran."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-A-04",
-   "phase": "A",
-   "element": "Menciptakan",
-   "text": "Mengeksplorasi beragam peran mengenai tokoh di sekitar atau rekaan, dan memainkan sebuah lakon pertunjukan."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-A-05",
-   "phase": "A",
-   "element": "Berdampak",
-   "text": "Memainkan gerak dan lagu sesuai arahan dari pendidik."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-B-01",
-   "phase": "B",
-   "element": "Mengalami",
-   "text": "Mengenal teknik dasar akting (pemeranan) melalui proses meniru (mimesis), mengenal gerak tubuh, suara/vokal sesuai tokoh/peran atau perilaku objek sekitar."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-B-02",
-   "phase": "B",
-   "element": "Merefleksikan",
-   "text": "Mengenali lingkungan sekitarnya dan pengalaman dalam bermain teater."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-B-03",
-   "phase": "B",
-   "element": "Berpikir dan Bekerja Artistik",
-   "text": "Menggunakan properti yang sesuai dengan tokoh yang diperankan."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-B-04",
-   "phase": "B",
-   "element": "Menciptakan",
-   "text": "Mengamati berbagai peran, mengenal tokoh di sekitar, dan memainkan sebuah lakon dalam cerita."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-B-05",
-   "phase": "B",
-   "element": "Berdampak",
-   "text": "Mengenal bentuk lakon dalam bermain teater."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-C-01",
-   "phase": "C",
-   "element": "Mengalami",
-   "text": "Melakukan permainan peran berkelompok, seperti improvisasi untuk melatih aksi dan reaksi dalam mengelaborasi cerita atau tokoh dan melakukan pengenalan karakter melalui pengamatan kebiasaan tokoh yang diperankan."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-C-02",
-   "phase": "C",
-   "element": "Merefleksikan",
-   "text": "Menceritakan pendapatnya tentang sebuah cerita sederhana (penokohan, perwatakan)."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-C-03",
-   "phase": "C",
-   "element": "Berpikir dan Bekerja Artistik",
-   "text": "Mengidentifikasi properti sederhana berdasarkan cerita yang akan dimainkan."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-C-04",
-   "phase": "C",
-   "element": "Menciptakan",
-   "text": "Mengenal dan memainkan ragam peran dari cerita sederhana berdasarkan hasil pengamatan."
-  },
-  {
-   "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-C-05",
-   "phase": "C",
-   "element": "Berdampak",
-   "text": "Memerankan lakon secara individu maupun berkelompok berdasarkan minat, pengamatan, dan pengalaman."
-  }
- ]
+  "code": "SB",
+  "name": "Seni dan Budaya",
+  "kind": "wajib",
+  "levels": ["sd", "mi"],
+  "topics": [
+    {
+      "code": "SIGRAK-SD-2026-R1-MUS-K1-01",
+      "subject": "SB",
+      "grade": 1,
+      "semester": 1,
+      "title": "Bermain dan Bernyanyi",
+      "hours": 12,
+      "goals": ["Mengidentifikasi lagu nasional dan lagu daerah melalui kegiatan bernyanyi bersama."],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-MUS-K1-02",
+      "subject": "SB",
+      "grade": 1,
+      "semester": 1,
+      "title": "Tepuk Tangan dan Entakkan Kakimu",
+      "hours": 15,
+      "goals": ["Mengidentifikasi unsur tempo dan ketukan.", "Mengimitasi pulsa, ketukan, tempo, dan pola irama sederhana."],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03"],
+      "note": "Tempo baru disebut di CP Fase C, dan birama tidak disebut. CP Fase A menyebut nada dan irama."
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-MUS-K1-03",
+      "subject": "SB",
+      "grade": 1,
+      "semester": 2,
+      "title": "Dengarkan dan Bunyikan",
+      "hours": 15,
+      "goals": ["Mengidentifikasi warna bunyi dan nada.", "Mengimitasi bunyi bernada serta susunan nada sederhana."],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-MUS-K1-04",
+      "subject": "SB",
+      "grade": 1,
+      "semester": 2,
+      "title": "Mari Bermain Musik",
+      "hours": 12,
+      "goals": [
+        "Mengidentifikasi lagu dalam berbagai tempo dan birama.",
+        "Merespons permainan imitasi bunyi dan bernyanyi bersama.",
+        "Mengekspresikan nyanyian menggunakan anggota tubuh.",
+        "Mempraktikkan lagu dolanan, lagu daerah, dan lagu nasional yang berdampak positif."
+      ],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
+        "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-02",
+        "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04",
+        "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-05"
+      ],
+      "note": "Tempo baru disebut di CP Fase C, dan birama tidak disebut. CP Fase A menyebut nada dan irama."
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K1-01",
+      "subject": "SB",
+      "grade": 1,
+      "semester": 1,
+      "title": "Eksplorasi Media Berkarya Seni Rupa",
+      "hours": 18,
+      "goals": ["Menggunakan variasi alat dan bahan yang tersedia di lingkungan sekitar untuk berkarya secara tepat dan aman."],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K1-02",
+      "subject": "SB",
+      "grade": 1,
+      "semester": 1,
+      "title": "Menceritakan Hasil Pengamatan",
+      "hours": 9,
+      "goals": ["Menceritakan hasil pengamatan bentuk, garis, dan warna di lingkungan sekitar menggunakan bahasa sehari-hari."],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K1-03",
+      "subject": "SB",
+      "grade": 1,
+      "semester": 2,
+      "title": "Menyimpulkan Karakteristik Alat dan Bahan",
+      "hours": 9,
+      "goals": ["Menyimpulkan persamaan, perbedaan, dan karakteristik alat serta bahan yang digunakan dalam berkarya."],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K1-04",
+      "subject": "SB",
+      "grade": 1,
+      "semester": 2,
+      "title": "Menyimpulkan Hasil Temuan Tiga Unsur Rupa di Sekitar",
+      "hours": 18,
+      "goals": ["Menyimpulkan hasil temuan tentang garis, bentuk, dan warna di lingkungan sekitar serta menerapkannya dalam karya."],
+      "outcomes": [
+        "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01",
+        "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02",
+        "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04",
+        "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-05"
+      ]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K2-01",
+      "subject": "SB",
+      "grade": 2,
+      "semester": 1,
+      "title": "Mengenal Musik dan Unsurnya",
+      "hours": 12,
+      "goals": [
+        "Mengidentifikasi tempo, warna suara, dan tinggi-rendah nada melalui lagu.",
+        "Mengenal lagu nasional, lagu daerah, dan lagu populer anak.",
+        "Membedakan alat musik melodis, ritmis, dan bunyi tubuh.",
+        "Merespons unsur musik melalui gerak, nyanyian, dan komentar sederhana."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-02", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03"],
+      "note": "Tempo baru disebut di CP Fase C, dan birama tidak disebut. CP Fase A menyebut nada dan irama."
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K2-02",
+      "subject": "SB",
+      "grade": 2,
+      "semester": 1,
+      "title": "Bermain Melalui Musik",
+      "hours": 8,
+      "goals": [
+        "Mengimitasi melodi dan ritme sederhana.",
+        "Bernyanyi serta bermain musik menggunakan alat melodis, ritmis, dan tubuh.",
+        "Memberikan respons musikal dan verbal terhadap praktik bermusik."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K2-03",
+      "subject": "SB",
+      "grade": 2,
+      "semester": 1,
+      "title": "Berkreasi dengan Alat Musik Sederhana",
+      "hours": 8,
+      "goals": [
+        "Mengenali jenis alat musik, cara memainkan, dan cara merawatnya.",
+        "Mengimitasi pola irama menggunakan alat musik sederhana.",
+        "Membedakan bunyi ritmis dan melodis serta mengenali timbre alat musik."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K2-04",
+      "subject": "SB",
+      "grade": 2,
+      "semester": 2,
+      "title": "Menggali Kekuatan Bunyi",
+      "hours": 16,
+      "goals": [
+        "Mengidentifikasi bunyi alam, lingkungan, dan anggota tubuh.",
+        "Mengeksplorasi bunyi melodis dan ritmis.",
+        "Mengembangkan pola bunyi sederhana untuk mengiringi lagu anak.",
+        "Menjaga kesehatan pendengaran saat bereksplorasi bunyi."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K2-05",
+      "subject": "SB",
+      "grade": 2,
+      "semester": 2,
+      "title": "Bermain Alat Musik Ensambel",
+      "hours": 11,
+      "goals": [
+        "Bernyanyi bersama menggunakan lagu anak dan lagu daerah dengan birama berbeda.",
+        "Memainkan alat musik sederhana dalam ensambel.",
+        "Menjaga tempo, peran, dan keseimbangan bunyi dalam kelompok.",
+        "Menunjukkan kerja sama, disiplin, dan apresiasi dalam pertunjukan."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-05"],
+      "note": "Tempo baru disebut di CP Fase C, dan birama tidak disebut. CP Fase A menyebut nada dan irama."
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K2-01",
+      "subject": "SB",
+      "grade": 2,
+      "semester": 1,
+      "title": "Bermain dengan Garis, Bidang, dan Warna",
+      "hours": 11,
+      "goals": [
+        "Mengelompokkan dan menggunakan garis, bidang, serta warna dalam karya.",
+        "Mengenali warna hangat dan sejuk.",
+        "Membuat komposisi dua dimensi berdasarkan pengamatan lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K2-02",
+      "subject": "SB",
+      "grade": 2,
+      "semester": 1,
+      "title": "Berpendapat Mengenai Karya Seni Rupa",
+      "hours": 4,
+      "goals": [
+        "Mengamati unsur garis, bidang, dan warna pada karya seni.",
+        "Menyampaikan pendapat tentang karya secara santun dan sederhana.",
+        "Mendengarkan serta menghargai tanggapan orang lain."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K2-03",
+      "subject": "SB",
+      "grade": 2,
+      "semester": 1,
+      "title": "Menggali Ide untuk Berkarya",
+      "hours": 4,
+      "goals": [
+        "Menemukan ide karya dari pengalaman dan lingkungan sekitar.",
+        "Mengembangkan beberapa alternatif gagasan melalui sketsa atau cerita visual.",
+        "Memilih gagasan yang akan diwujudkan menjadi karya."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K2-04",
+      "subject": "SB",
+      "grade": 2,
+      "semester": 1,
+      "title": "Eksplorasi Teknik, Alat, dan Bahan untuk Berkarya",
+      "hours": 7,
+      "goals": [
+        "Mengenali fungsi dan cara aman menggunakan alat serta bahan seni.",
+        "Mengeksplorasi teknik menggambar, mewarnai, menggunting, menempel, dan membentuk.",
+        "Memilih teknik, alat, dan bahan sesuai gagasan karya."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K2-05",
+      "subject": "SB",
+      "grade": 2,
+      "semester": 2,
+      "title": "Berkarya Seni Dua Dimensi dan Tiga Dimensi",
+      "hours": 6,
+      "goals": [
+        "Membedakan karya dua dimensi dan tiga dimensi.",
+        "Memilih serta mengurutkan langkah berkarya.",
+        "Menyiapkan alat dan bahan berdasarkan rencana karya."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K2-06",
+      "subject": "SB",
+      "grade": 2,
+      "semester": 2,
+      "title": "Berkreasi Karya Seni Rupa",
+      "hours": 11,
+      "goals": [
+        "Membuat karya dua dimensi menggunakan teknik yang dipilih.",
+        "Membuat karya tiga dimensi menggunakan teknik yang dipilih.",
+        "Menyelesaikan karya secara mandiri atau bekerja sama dengan memperhatikan kerapian."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K2-07",
+      "subject": "SB",
+      "grade": 2,
+      "semester": 2,
+      "title": "Pengalaman dan Perasaan Berkreasi Seni Rupa",
+      "hours": 4,
+      "goals": [
+        "Menceritakan pengalaman selama proses berkarya.",
+        "Mengungkapkan perasaan melalui kata, gambar, atau gestur.",
+        "Mengidentifikasi bagian proses yang menyenangkan, menantang, dan perlu diperbaiki."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K2-08",
+      "subject": "SB",
+      "grade": 2,
+      "semester": 2,
+      "title": "Hal Baik dari Sebuah Karya Seni",
+      "hours": 6,
+      "goals": [
+        "Menjelaskan dampak suatu karya terhadap diri sendiri.",
+        "Menemukan pesan atau hal baik dalam karya.",
+        "Memberikan apresiasi dan saran sederhana secara santun.",
+        "Menunjukkan kepedulian terhadap lingkungan dan orang lain melalui karya."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K3-01",
+      "subject": "SB",
+      "grade": 3,
+      "semester": 1,
+      "title": "Mari Mendengar dan Mainkan!",
+      "hours": 15,
+      "goals": [
+        "Mengenali bentuk, warna bunyi, teknik, dan penyajian alat musik perkusi.",
+        "Mengenali, menirukan, menata, dan mengembangkan pola ritme sederhana.",
+        "Membuat alat musik perkusi dari bahan sekitar dengan memperhatikan pelestarian lingkungan.",
+        "Memainkan alat musik perkusi sederhana dengan percaya diri."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K3-02",
+      "subject": "SB",
+      "grade": 3,
+      "semester": 1,
+      "title": "Coba Dengarkan dan Tirukan!",
+      "hours": 15,
+      "goals": [
+        "Mengenali dan menirukan tangga nada diatonik mayor, minor, dan tangga nada Nusantara.",
+        "Menata serta mengembangkan melodi sederhana melalui nyanyian dan alat musik melodis.",
+        "Mendemonstrasikan kemampuan bermusik dengan penghayatan dan ekspresi yang sesuai."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K3-03",
+      "subject": "SB",
+      "grade": 3,
+      "semester": 2,
+      "title": "Ayo Berlatih!",
+      "hours": 20,
+      "goals": [
+        "Mengidentifikasi unsur dan peran dalam pertunjukan musik.",
+        "Memilih peran sesuai minat serta kemampuan dan bekerja sama menyelesaikan masalah selama latihan.",
+        "Membiasakan latihan musik secara mandiri atau berkelompok untuk menyiapkan pertunjukan."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-02", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K3-04",
+      "subject": "SB",
+      "grade": 3,
+      "semester": 2,
+      "title": "Buat Musiknya dan Tampilkan!",
+      "hours": 16,
+      "goals": [
+        "Mengidentifikasi dan menghargai keberagaman bentuk seni pertunjukan Indonesia.",
+        "Merancang pertunjukan seni dengan menentukan tema, penampil, tata artistik, serta pembagian peran.",
+        "Mengolaborasikan musik dengan tari, teater, puisi, atau bentuk seni lain dalam pertunjukan sederhana."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-02", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K3-01",
+      "subject": "SB",
+      "grade": 3,
+      "semester": 1,
+      "title": "Seni Rupa di Sekitarku",
+      "hours": 8,
+      "goals": [
+        "Mengidentifikasi titik, garis, bidang, bentuk, dan warna pada benda di sekitar.",
+        "Menyampaikan pendapat mengenai kelebihan karya diri sendiri.",
+        "Mengenali karakteristik alat tulis, alat potong, alat tempel, dan pewarna kering."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-01", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K3-02",
+      "subject": "SB",
+      "grade": 3,
+      "semester": 1,
+      "title": "Bicara tentang Karya",
+      "hours": 8,
+      "goals": [
+        "Mengidentifikasi unsur rupa dalam karya diri dan karya orang lain.",
+        "Menggunakan kosakata seni rupa sederhana untuk menjelaskan karya.",
+        "Memberikan tanggapan dan apresiasi terhadap karya secara positif."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-01", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K3-03",
+      "subject": "SB",
+      "grade": 3,
+      "semester": 1,
+      "title": "Berkreasi dengan Warna",
+      "hours": 8,
+      "goals": [
+        "Mengenali karakteristik warna serta alat dan bahan pewarna.",
+        "Menerapkan prosedur penggunaan alat dan bahan berkarya dua dimensi secara tepat dan aman.",
+        "Mengekspresikan pengalaman serta lingkungan sekitar melalui eksplorasi warna."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-01", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K3-04",
+      "subject": "SB",
+      "grade": 3,
+      "semester": 2,
+      "title": "Kisah Gunting dan Tempel",
+      "hours": 9,
+      "goals": [
+        "Mengenali karakteristik alat potong, alat tempel, dan bahan kolase.",
+        "Menerapkan prosedur menggunting dan menempel secara tepat serta aman.",
+        "Membuat karya kolase yang merespons pengalaman atau lingkungan sekitar."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-03", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K3-05",
+      "subject": "SB",
+      "grade": 3,
+      "semester": 2,
+      "title": "Eksplorasi Membuat Bentuk 3 Dimensi: Hewan di Sekitarku",
+      "hours": 9,
+      "goals": [
+        "Mengidentifikasi bentuk dan ciri khas hewan Indonesia melalui pengamatan.",
+        "Membuat karya tiga dimensi berdasarkan pengalaman pribadi dan pengamatan lingkungan melalui tahapan mengamati, menirukan, dan memodifikasi.",
+        "Mengapresiasi karya teman serta menunjukkan kerja sama dan kepedulian terhadap pemanfaatan bahan bekas."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K4-01",
+      "subject": "SB",
+      "grade": 4,
+      "semester": 1,
+      "title": "Irama dan Ragam Alat Musik",
+      "hours": 15,
+      "goals": [
+        "Mengidentifikasi karakteristik ragam alat musik dan bunyi yang dihasilkannya.",
+        "Mengimitasi tempo menggunakan alat musik ritmis atau melodis.",
+        "Mengimitasi pola irama dan pola bunyi menggunakan anggota tubuh atau alat musik.",
+        "Memainkan pola irama sederhana secara individu dan kelompok."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K4-02",
+      "subject": "SB",
+      "grade": 4,
+      "semester": 1,
+      "title": "Birama dan Bunyi",
+      "hours": 15,
+      "goals": [
+        "Membaca dan mengimitasi irama dalam partitur notasi angka.",
+        "Mengidentifikasi serta mempraktikkan birama 2/4, 3/4, dan 4/4.",
+        "Menggunakan dinamika dan gerakan dirigen dalam lagu.",
+        "Memainkan dasar-dasar alat musik melodis serta memberikan umpan balik dengan istilah musik."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-02", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K4-03",
+      "subject": "SB",
+      "grade": 4,
+      "semester": 2,
+      "title": "Melodi dan Notasi Angka",
+      "hours": 13,
+      "goals": [
+        "Mengidentifikasi dan mengimitasi nada dalam notasi angka.",
+        "Membaca serta menyanyikan pola melodi dalam lagu anak.",
+        "Mempraktikkan harmoni dasar menggunakan akor primer.",
+        "Memainkan harmonisasi lagu dalam format ansambel serta merawat instrumen."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K4-04",
+      "subject": "SB",
+      "grade": 4,
+      "semester": 2,
+      "title": "Musik Kreasi",
+      "hours": 12,
+      "goals": [
+        "Mengembangkan pola irama menggunakan anggota tubuh atau alat musik ritmis.",
+        "Mengembangkan pola irama menggunakan alat musik melodis yang tersedia.",
+        "Menyusun dan menampilkan kreasi musik sederhana secara berkelompok.",
+        "Menjalankan praktik bermusik yang memberikan dampak positif bagi diri dan lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K4-01",
+      "subject": "SB",
+      "grade": 4,
+      "semester": 1,
+      "title": "Menggambar Sketsa",
+      "hours": 5,
+      "goals": [
+        "Menggambar sketsa yang terinspirasi dari pengalaman.",
+        "Menggambar bentuk dengan proporsi yang sesuai.",
+        "Menerapkan komposisi yang seimbang dalam sketsa.",
+        "Menambahkan keterangan pendukung pada rancangan sketsa."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K4-02",
+      "subject": "SB",
+      "grade": 4,
+      "semester": 1,
+      "title": "Menelaah Karakteristik Alat dan Bahan",
+      "hours": 6,
+      "goals": [
+        "Menelaah karakteristik alat dan bahan berkarya berdasarkan ketersediaan lingkungan.",
+        "Membedakan bahan lunak dan bahan keras untuk karya dua atau tiga dimensi.",
+        "Membedakan pewarna kering dan pewarna basah.",
+        "Memilih alat menggambar, membentuk, memotong, dan mengukur secara aman."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K4-03",
+      "subject": "SB",
+      "grade": 4,
+      "semester": 1,
+      "title": "Mengkreasikan Karya Seni Rupa Dua Dimensi dan Tiga Dimensi",
+      "hours": 13,
+      "goals": [
+        "Membuat karya dua atau tiga dimensi dengan menerapkan lima unsur rupa.",
+        "Menerapkan prinsip keseimbangan dalam komposisi karya.",
+        "Memilih teknik, alat, dan bahan sesuai gagasan karya.",
+        "Mempresentasikan proses dan hasil karya secara santun."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K4-04",
+      "subject": "SB",
+      "grade": 4,
+      "semester": 2,
+      "title": "Membuat Konstruksi Sederhana",
+      "hours": 11,
+      "goals": [
+        "Merancang konstruksi sederhana berdasarkan gagasan dan kebutuhan.",
+        "Mengidentifikasi bentuk geometris serta prinsip kekokohan konstruksi.",
+        "Menggunakan alat dan bahan secara tepat, aman, dan hemat.",
+        "Membuat miniatur bangunan sederhana melalui proses komposisi bentuk."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K4-05",
+      "subject": "SB",
+      "grade": 4,
+      "semester": 2,
+      "title": "Menanggapi Karya Seni Rupa",
+      "hours": 7,
+      "goals": [
+        "Mengamati tema, pesan, dan unsur visual pada karya seni rupa.",
+        "Menjelaskan perasaan atau tanggapan yang muncul setelah melihat karya.",
+        "Menemukan nilai positif karya bagi diri sendiri dan lingkungan terdekat.",
+        "Memberikan umpan balik terhadap karya secara santun melalui jurnal visual."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K4-06",
+      "subject": "SB",
+      "grade": 4,
+      "semester": 2,
+      "title": "Membuat Karya Seni yang Berdampak",
+      "hours": 11,
+      "goals": [
+        "Merancang karya seni rupa yang mengandung nilai positif.",
+        "Membuat karya dua atau tiga dimensi yang merespons lingkungan sekitar.",
+        "Menjelaskan muatan positif dan dampak yang diharapkan dari karya.",
+        "Mempresentasikan karya pribadi atau kelompok secara bertanggung jawab."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SMU-K5-01",
+      "subject": "SB",
+      "grade": 5,
+      "semester": 1,
+      "title": "Alat Musik Ritmis dan Melodis",
+      "hours": 14,
+      "goals": [
+        "Mengidentifikasi ciri dan bunyi alat musik ritmis.",
+        "Mengidentifikasi ciri dan bunyi alat musik melodis.",
+        "Memadukan alat musik ritmis dan melodis.",
+        "Menggunakan unsur nada, irama, dan melodi dalam kegiatan bermusik."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SMU-K5-02",
+      "subject": "SB",
+      "grade": 5,
+      "semester": 1,
+      "title": "Unsur-Unsur Musik",
+      "hours": 14,
+      "goals": [
+        "Menjelaskan unsur nada, irama, dan melodi.",
+        "Menjelaskan nilai not dan tanda birama.",
+        "Menjelaskan interval dan tangga nada.",
+        "Mengeksplorasi pola irama, tempo, dan melodi."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01"],
+      "note": "Nilai not, tanda birama, interval, dan tangga nada tidak dirinci di CP Fase C. CP-nya menyebut nada, irama, melodi, dan notasi musik."
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SMU-K5-03",
+      "subject": "SB",
+      "grade": 5,
+      "semester": 1,
+      "title": "Apresiasi Musik",
+      "hours": 14,
+      "goals": [
+        "Memahami istilah musik yang digunakan dalam pertunjukan.",
+        "Mengidentifikasi unsur dan alat musik dalam pertunjukan.",
+        "Menceritakan pengalaman bermusik melalui lisan, tulisan, atau gambar.",
+        "Memberikan apresiasi dan penilaian yang santun terhadap penampilan musik."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SMU-K5-04",
+      "subject": "SB",
+      "grade": 5,
+      "semester": 2,
+      "title": "Bermain Alat Musik Sederhana",
+      "hours": 14,
+      "goals": [
+        "Mengeksplorasi bunyi benda di lingkungan sekitar.",
+        "Menggunakan benda sekitar sebagai alat musik ritmis.",
+        "Menggunakan anggota tubuh sebagai sumber bunyi.",
+        "Memainkan pola irama sederhana secara individu dan kelompok."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SMU-K5-05",
+      "subject": "SB",
+      "grade": 5,
+      "semester": 2,
+      "title": "Menyanyikan Lagu",
+      "hours": 14,
+      "goals": [
+        "Menjelaskan organ tubuh penghasil suara.",
+        "Menerapkan postur, pernapasan, artikulasi, dan intonasi.",
+        "Menyanyikan lagu populer bertema anak dan lagu daerah.",
+        "Menyanyikan lagu daerah dalam paduan suara."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SMU-K5-06",
+      "subject": "SB",
+      "grade": 5,
+      "semester": 2,
+      "title": "Membuat Kreasi Musik Sederhana",
+      "hours": 14,
+      "goals": [
+        "Merancang dan membuat alat musik melodis sederhana dari material sekitar.",
+        "Menguji dan memperbaiki bunyi alat musik buatan.",
+        "Menyusun kreasi musik sederhana berbasis lagu daerah.",
+        "Memainkan dan menampilkan kreasi musik secara kelompok."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SRP-K5-01",
+      "subject": "SB",
+      "grade": 5,
+      "semester": 1,
+      "title": "Unsur dan Prinsip Seni Rupa di Sekitar Kita",
+      "hours": 4,
+      "goals": [
+        "Memahami unsur rupa dan prinsip desain.",
+        "Menemukan unsur seni rupa pada benda di lingkungan sekitar.",
+        "Mengidentifikasi prinsip ritme pada objek.",
+        "Menggambar objek sekitar dengan menerapkan prinsip ritme."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SRP-K5-02",
+      "subject": "SB",
+      "grade": 5,
+      "semester": 1,
+      "title": "Mengeksplorasi Ritme dalam Objek di Sekitar Kita",
+      "hours": 4,
+      "goals": [
+        "Menemukan ritme dalam karya atau benda sekitar.",
+        "Membandingkan ritme berdasarkan unsur visual.",
+        "Menguraikan pola pengulangan pada karya.",
+        "Menggambar bentuk atau objek dengan menerapkan ritme."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SRP-K5-03",
+      "subject": "SB",
+      "grade": 5,
+      "semester": 1,
+      "title": "Menggambar Objek dengan Proporsi dan Komposisi",
+      "hours": 4,
+      "goals": [
+        "Menemukan prinsip proporsi dan komposisi pada karya atau objek.",
+        "Membandingkan karya berdasarkan proporsi dan komposisi.",
+        "Menyimpulkan penerapan proporsi dan komposisi.",
+        "Menggambar objek dengan proporsi dan komposisi yang sesuai."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SRP-K5-04",
+      "subject": "SB",
+      "grade": 5,
+      "semester": 2,
+      "title": "Mengeksplorasi Simpul dan Berkarya Makrame",
+      "hours": 4,
+      "goals": [
+        "Menunjukkan produk seni dari teknik simpul.",
+        "Menganalisis jenis dan teknik simpul makrame.",
+        "Memilih bahan yang sesuai.",
+        "Merancang dan menciptakan karya makrame."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-03", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SRP-K5-05",
+      "subject": "SB",
+      "grade": 5,
+      "semester": 2,
+      "title": "Mengeksplorasi dan Berkarya Anyaman",
+      "hours": 4,
+      "goals": [
+        "Mengidentifikasi benda atau karya dengan teknik anyaman.",
+        "Menguraikan bahan dan memilih alat menganyam.",
+        "Menjelaskan tahapan pembuatan karya anyaman.",
+        "Membuat cendera mata anyaman secara kreatif."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SRP-K5-06",
+      "subject": "SB",
+      "grade": 5,
+      "semester": 2,
+      "title": "Berkarya Seni Rupa dari Limbah",
+      "hours": 4,
+      "goals": [
+        "Menemukan dan mengelompokkan limbah di lingkungan sekitar.",
+        "Menyeleksi limbah yang aman sebagai bahan karya.",
+        "Menjelaskan tahapan pembuatan karya dari limbah.",
+        "Merancang dan menciptakan karya seni dari limbah."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K6-01",
+      "subject": "SB",
+      "grade": 6,
+      "semester": 1,
+      "title": "Bernyanyi dengan Baik",
+      "hours": 13,
+      "goals": [
+        "Menunjukkan kepekaan terhadap unsur musik dalam bernyanyi.",
+        "Menerapkan teknik vokal secara bertahap dan rutin.",
+        "Memahami simbol not angka atau not balok yang dibutuhkan untuk latihan mandiri.",
+        "Mengamati dan merekam pengalaman bernyanyi lagu daerah dan modern."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-02", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K6-02",
+      "subject": "SB",
+      "grade": 6,
+      "semester": 1,
+      "title": "Bermain Alat Musik",
+      "hours": 13,
+      "goals": [
+        "Menunjukkan kepekaan terhadap jenis dan fungsi alat musik.",
+        "Mengalami proses memainkan alat musik tradisional dan modern.",
+        "Mempraktikkan alat musik secara bertahap dengan teknik yang benar.",
+        "Merekam pengalaman bermain alat musik secara individu atau kelompok."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K6-03",
+      "subject": "SB",
+      "grade": 6,
+      "semester": 2,
+      "title": "Membuat Karya Musik Sederhana",
+      "hours": 12,
+      "goals": [
+        "Menunjukkan kepekaan terhadap unsur dan karya musik.",
+        "Memahami dasar notasi musik untuk latihan mandiri.",
+        "Membuat karya musik sederhana secara bertahap.",
+        "Mendokumentasikan karya musik sederhana individu atau kelompok."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SM-K6-04",
+      "subject": "SB",
+      "grade": 6,
+      "semester": 2,
+      "title": "Menampilkan Karya Musik",
+      "hours": 12,
+      "goals": [
+        "Mengapresiasi pertunjukan karya musik.",
+        "Memahami proses persiapan dan pelaksanaan pementasan musik.",
+        "Menampilkan karya musik secara bertahap dan bertanggung jawab.",
+        "Merekam pengalaman menampilkan karya musik."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-02", "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-05"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K6-01",
+      "subject": "SB",
+      "grade": 6,
+      "semester": 1,
+      "title": "Menemukan Keindahan di Sekitar Kita",
+      "hours": 10,
+      "goals": [
+        "Menganalisis hubungan unsur seni rupa dan prinsip desain dalam komposisi visual.",
+        "Menggunakan kosakata seni rupa yang sesuai dalam menyampaikan pendapat atau ulasan."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K6-02",
+      "subject": "SB",
+      "grade": 6,
+      "semester": 1,
+      "title": "Belajar dari Karya Orang Lain",
+      "hours": 9,
+      "goals": [
+        "Menyampaikan apresiasi terhadap karya diri dan teman dengan sikap terbuka dan kosakata seni rupa yang tepat.",
+        "Mengekspresikan gagasan dan perasaan dalam karya dua dimensi dengan teknik, alat, dan bahan yang sesuai."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K6-03",
+      "subject": "SB",
+      "grade": 6,
+      "semester": 1,
+      "title": "Ideku, Gagasanku",
+      "hours": 9,
+      "goals": [
+        "Mengekspresikan gagasan dan perasaan dalam karya tiga dimensi secara kreatif dan orisinal dengan bahan sekitar.",
+        "Merefleksikan proses berkarya untuk memahami perkembangan diri dan meningkatkan kualitas karya."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K6-04",
+      "subject": "SB",
+      "grade": 6,
+      "semester": 2,
+      "title": "Karya yang Mewakili Diriku",
+      "hours": 9,
+      "goals": [
+        "Menemukan ide dari pengalaman, hobi, atau hal yang disukai sebagai dasar karya yang mewakili perasaan dan harapan.",
+        "Merancang sketsa kreatif tiga dimensi dengan teknik, alat, dan bahan yang sesuai."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-03", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"]
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-SR-K6-05",
+      "subject": "SB",
+      "grade": 6,
+      "semester": 2,
+      "title": "Aku Seniman Cilik",
+      "hours": 9,
+      "goals": [
+        "Memamerkan karya seni rupa yang mencerminkan minat, perasaan, dan harapan secara kreatif.",
+        "Menyampaikan apresiasi lisan atau tulisan terhadap karya diri dan teman dengan kosakata seni rupa yang sesuai."
+      ],
+      "outcomes": ["CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02", "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-05"]
+    }
+  ],
+  "outcomes": [
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
+      "phase": "A",
+      "element": "Mengalami",
+      "text": "Mengenali unsur-unsur musik (nada dan irama) menggunakan anggota tubuh maupun alat musik."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-02",
+      "phase": "A",
+      "element": "Merefleksikan",
+      "text": "Melakukan umpan balik mengenai praktik bermain musik diri sendiri atau orang lain menggunakan bahasa sehari-hari."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03",
+      "phase": "A",
+      "element": "Berpikir dan Bekerja Artistik",
+      "text": "Menirukan pola irama dan nada menggunakan alat musik ritmis atau melodis; mengenali ragam alat musik dan bunyi yang dihasilkan; mengenali cara memainkan dan membersihkan instrumen/alat musik."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04",
+      "phase": "A",
+      "element": "Menciptakan",
+      "text": "Membuat pola irama menggunakan anggota tubuh atau alat musik ritmis yang tersedia di lingkungan sekitar."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-05",
+      "phase": "A",
+      "element": "Berdampak",
+      "text": "Menunjukkan ekspresi senang dalam kegiatan bermusik."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
+      "phase": "B",
+      "element": "Mengalami",
+      "text": "Mengenali nada dan pola irama menggunakan anggota tubuh maupun alat musik."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-02",
+      "phase": "B",
+      "element": "Merefleksikan",
+      "text": "Melakukan umpan balik mengenai praktik bermusik diri sendiri atau orang lain menggunakan istilah musik."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03",
+      "phase": "B",
+      "element": "Berpikir dan Bekerja Artistik",
+      "text": "Menirukan pola irama dan melodi menggunakan alat musik ritmis atau melodis; menyebutkan karakteristik ragam alat musik dan bunyi yang dihasilkan; mengetahui cara memainkan dan merawat alat musik."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04",
+      "phase": "B",
+      "element": "Menciptakan",
+      "text": "Membuat bunyi menggunakan anggota tubuh atau alat musik ritmis dan melodis yang tersedia di lingkungan sekitar."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-05",
+      "phase": "B",
+      "element": "Berdampak",
+      "text": "Menunjukkan minat dalam kegiatan bermusik."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01",
+      "phase": "C",
+      "element": "Mengalami",
+      "text": "Mengenali dan menerapkan unsur-unsur musik (nada, irama dan melodi) menggunakan alat musik ritmis dan melodis serta menunjukkan tingkat kepekaan akan unsur-unsur musik dengan menggunakan alat musik ritmis dan melodis."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-02",
+      "phase": "C",
+      "element": "Merefleksikan",
+      "text": "Melakukan umpan balik mengenai karya dan kemampuan bermusik diri sendiri atau orang lain menggunakan istilah musik yang tepat."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03",
+      "phase": "C",
+      "element": "Berpikir dan Bekerja Artistik",
+      "text": "Mengeksplorasi variasi pola irama, tempo dan melodi dengan alat musik ritmis dan melodis menggunakan notasi musik dan teknik dasar yang telah dipelajari; menemukan alternatif untuk menghasilkan bunyi musik sederhana melalui eksplorasi material yang tersedia di lingkungan sekitar dan menerapkan cara memainkan dan merawat alat musik dengan teknik yang tepat sesuai dengan spesifikasi bahan alat musik."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-04",
+      "phase": "C",
+      "element": "Menciptakan",
+      "text": "Membuat dan mengembangkan pola irama menggunakan anggota tubuh atau alat musik ritmis yang tersedia berdasarkan nilai kearifan lokal daerahnya."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-05",
+      "phase": "C",
+      "element": "Berdampak",
+      "text": "Menunjukkan minat dan rasa ingin tahu dalam kegiatan bermusik."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01",
+      "phase": "A",
+      "element": "Mengalami",
+      "text": "Mengenali dan menyebutkan unsur-unsur rupa dalam benda-benda di sekitar/karya seni rupa."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02",
+      "phase": "A",
+      "element": "Merefleksikan",
+      "text": "Merefleksikan dan mengapresiasi karya diri sendiri."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03",
+      "phase": "A",
+      "element": "Berpikir dan Bekerja Artistik",
+      "text": "Mengenali dan menguji coba alat dan/atau bahan yang dimiliki."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04",
+      "phase": "A",
+      "element": "Menciptakan",
+      "text": "Membuat karya seni rupa berdasarkan pengalaman dan hasil pengamatan terhadap lingkungan sekitar."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-05",
+      "phase": "A",
+      "element": "Berdampak",
+      "text": "Menghasilkan karya seni rupa yang berdampak pada perasaan dirinya."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-01",
+      "phase": "B",
+      "element": "Mengalami",
+      "text": "Mengidentifikasi unsur rupa dan prinsip desain dalam benda-benda di sekitar/karya seni rupa."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02",
+      "phase": "B",
+      "element": "Merefleksikan",
+      "text": "Merefleksikan dan mengapresiasi karya diri sendiri dan teman sekelas menggunakan kosa kata seni rupa yang sesuai."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-03",
+      "phase": "B",
+      "element": "Berpikir dan Bekerja Artistik",
+      "text": "Mengenali dan menguji coba alat dan/atau bahan yang dimiliki serta prosedur penggunaannya."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04",
+      "phase": "B",
+      "element": "Menciptakan",
+      "text": "Membuat karya seni rupa berdasarkan pengalaman dan hasil pengamatan terhadap lingkungan sekitar."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-05",
+      "phase": "B",
+      "element": "Berdampak",
+      "text": "Menghasilkan karya seni rupa yang berdampak pada perasaan atau mewakili harapannya."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01",
+      "phase": "C",
+      "element": "Mengalami",
+      "text": "Menjelaskan unsur rupa dan prinsip desain dalam benda-benda di sekitar/karya seni rupa."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02",
+      "phase": "C",
+      "element": "Merefleksikan",
+      "text": "Merefleksikan dan mengapresiasi karya diri sendiri dan teman sekelas menggunakan kosa kata seni rupa yang sesuai."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-03",
+      "phase": "C",
+      "element": "Berpikir dan Bekerja Artistik",
+      "text": "Mengenali dan menguji coba variasi teknik penggunaan alat dan/atau bahan."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04",
+      "phase": "C",
+      "element": "Menciptakan",
+      "text": "Membuat karya seni rupa berdasarkan pengalaman dan/atau hasil pengamatan terhadap lingkungan sekitar melalui pengembangan imajinasi."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-05",
+      "phase": "C",
+      "element": "Berdampak",
+      "text": "Menghasilkan karya seni rupa yang mewakili minatnya."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-A-01",
+      "phase": "A",
+      "element": "Mengalami",
+      "text": "Mengenal bentuk tari sebagai media komunikasi serta mengembangkan kesadaran diri dalam bereksplorasi unsur utama tari meliputi gerak, ruang, tenaga, waktu, gerak di tempat dan gerak berpindah."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-A-02",
+      "phase": "A",
+      "element": "Merefleksikan",
+      "text": "Mengidentifikasi unsur utama tari meliputi gerak, ruang, tenaga, waktu, gerak di tempat dan gerak berpindah, serta mengemukakan pencapaian diri secara lisan, tulisan, dan kinestetik."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-A-03",
+      "phase": "A",
+      "element": "Berpikir dan Bekerja Artistik",
+      "text": "Meragakan hasil gerak berdasarkan etika sebagai penampil dan penonton dengan keyakinan dan percaya diri saat mengekspresikan ide, perasaan kepada penonton atau lingkungan sekitar."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-A-04",
+      "phase": "A",
+      "element": "Menciptakan",
+      "text": "Mengembangkan unsur utama tari (gerak, ruang, waktu, dan tenaga), gerak di tempat, dan gerak berpindah untuk membuat gerak sederhana yang memiliki kesatuan gerak yang indah."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-A-05",
+      "phase": "A",
+      "element": "Berdampak",
+      "text": "Menerima proses pembelajaran sehingga tumbuh rasa ingin tahu dan dapat menunjukkan antusiasme yang berdampak pada kemampuan diri dalam menyelesaikan aktivitas pembelajaran tari."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-B-01",
+      "phase": "B",
+      "element": "Mengalami",
+      "text": "Mengamati bentuk penyajian tari berdasarkan latar belakang serta mengeksplorasi unsur utama tari sesuai level gerak, dan perubahan arah hadap."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-B-02",
+      "phase": "B",
+      "element": "Merefleksikan",
+      "text": "Mengidentifikasi unsur utama tari sesuai level gerak, dan perubahan arah hadap, serta menilai pencapaian diri saat melakukan aktivitas pembelajaran tari."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-B-03",
+      "phase": "B",
+      "element": "Berpikir dan Bekerja Artistik",
+      "text": "Meragakan hasil tari dengan bekerja secara kooperatif untuk mengembangkan kemampuan bekerja sama dan saling menghargai demi tercapainya tujuan bersama."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-B-04",
+      "phase": "B",
+      "element": "Menciptakan",
+      "text": "Mengembangkan gerak dengan unsur utama tari, level, dan perubahan arah hadap."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-B-05",
+      "phase": "B",
+      "element": "Berdampak",
+      "text": "Menerima proses pembelajaran sehingga tumbuh rasa ingin tahu dan dapat menunjukkan usaha yang berdampak pada kemampuan diri dalam menyelesaikan aktivitas pembelajaran tari."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-C-01",
+      "phase": "C",
+      "element": "Mengalami",
+      "text": "Mengamati berbagai bentuk tari tradisi yang dapat digunakan untuk mengekspresikan diri melalui unsur pendukung tari."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-C-02",
+      "phase": "C",
+      "element": "Merefleksikan",
+      "text": "Mengidentifikasi unsur pendukung tari dalam tari tradisi serta menghargai hasil pencapaian diri dengan mempertimbangkan pendapat orang lain."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-C-03",
+      "phase": "C",
+      "element": "Berpikir dan Bekerja Artistik",
+      "text": "Meragakan hasil rangkaian gerak tari menggunakan unsur pendukung tari dengan menunjukan kerja sama dan berperan aktif dalam kelompok."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-C-04",
+      "phase": "C",
+      "element": "Menciptakan",
+      "text": "Merangkai gerak tari yang berpijak pada tradisi/ kreasi dengan menerapkan desain kelompok."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TARI-C-05",
+      "phase": "C",
+      "element": "Berdampak",
+      "text": "Menanggapi kejadian-kejadian di lingkungan sekitar melalui tari yang disajikan kepada penonton atau masyarakat sekitar."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-A-01",
+      "phase": "A",
+      "element": "Mengalami",
+      "text": "Mengamati, merespons, meniru gerak tubuh dan suara sebagai media untuk mengomunikasikan emosi."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-A-02",
+      "phase": "A",
+      "element": "Merefleksikan",
+      "text": "Mengenali pengalaman dan emosi selama proses berseni teater serta menceritakan sebuah karya dengan kosakata sehari-hari."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-A-03",
+      "phase": "A",
+      "element": "Berpikir dan Bekerja Artistik",
+      "text": "Mengenal jenis-jenis properti/alat bantu yang dapat mendukung cerita/permainan peran."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-A-04",
+      "phase": "A",
+      "element": "Menciptakan",
+      "text": "Mengeksplorasi beragam peran mengenai tokoh di sekitar atau rekaan, dan memainkan sebuah lakon pertunjukan."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-A-05",
+      "phase": "A",
+      "element": "Berdampak",
+      "text": "Memainkan gerak dan lagu sesuai arahan dari pendidik."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-B-01",
+      "phase": "B",
+      "element": "Mengalami",
+      "text": "Mengenal teknik dasar akting (pemeranan) melalui proses meniru (mimesis), mengenal gerak tubuh, suara/vokal sesuai tokoh/peran atau perilaku objek sekitar."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-B-02",
+      "phase": "B",
+      "element": "Merefleksikan",
+      "text": "Mengenali lingkungan sekitarnya dan pengalaman dalam bermain teater."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-B-03",
+      "phase": "B",
+      "element": "Berpikir dan Bekerja Artistik",
+      "text": "Menggunakan properti yang sesuai dengan tokoh yang diperankan."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-B-04",
+      "phase": "B",
+      "element": "Menciptakan",
+      "text": "Mengamati berbagai peran, mengenal tokoh di sekitar, dan memainkan sebuah lakon dalam cerita."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-B-05",
+      "phase": "B",
+      "element": "Berdampak",
+      "text": "Mengenal bentuk lakon dalam bermain teater."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-C-01",
+      "phase": "C",
+      "element": "Mengalami",
+      "text": "Melakukan permainan peran berkelompok, seperti improvisasi untuk melatih aksi dan reaksi dalam mengelaborasi cerita atau tokoh dan melakukan pengenalan karakter melalui pengamatan kebiasaan tokoh yang diperankan."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-C-02",
+      "phase": "C",
+      "element": "Merefleksikan",
+      "text": "Menceritakan pendapatnya tentang sebuah cerita sederhana (penokohan, perwatakan)."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-C-03",
+      "phase": "C",
+      "element": "Berpikir dan Bekerja Artistik",
+      "text": "Mengidentifikasi properti sederhana berdasarkan cerita yang akan dimainkan."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-C-04",
+      "phase": "C",
+      "element": "Menciptakan",
+      "text": "Mengenal dan memainkan ragam peran dari cerita sederhana berdasarkan hasil pengamatan."
+    },
+    {
+      "code": "CP-UMUM-SD-BSKAP-046-2025-SB-TEATER-C-05",
+      "phase": "C",
+      "element": "Berdampak",
+      "text": "Memerankan lakon secara individu maupun berkelompok berdasarkan minat, pengamatan, dan pengalaman."
+    }
+  ]
 }

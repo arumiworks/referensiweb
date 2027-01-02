@@ -4,37 +4,16 @@
   "title": "Procedure text",
   "summary": "Urutkan langkah dan kenali kata perintah.",
   "subject": "bahasa-inggris",
-  "grades": [
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIG-K5-02",
-    "SIGRAK-SMP-2026-R1-BIG-K9-03"
-  ],
+  "grades": [5, 6, 7, 8, 9],
+  "topics": ["SIGRAK-SD-2026-R1-BIG-K5-02", "SIGRAK-SMP-2026-R1-BIG-K9-03"],
   "sequences": [
     {
       "title": "How to make iced tea",
-      "steps": [
-        "Boil some water",
-        "Put a tea bag in a glass",
-        "Pour the hot water",
-        "Add sugar and stir",
-        "Add ice cubes"
-      ]
+      "steps": ["Boil some water", "Put a tea bag in a glass", "Pour the hot water", "Add sugar and stir", "Add ice cubes"]
     },
     {
       "title": "How to wash your hands",
-      "steps": [
-        "Wet your hands",
-        "Use soap",
-        "Rub for twenty seconds",
-        "Rinse with clean water",
-        "Dry your hands"
-      ]
+      "steps": ["Wet your hands", "Use soap", "Rub for twenty seconds", "Rinse with clean water", "Dry your hands"]
     }
   ],
   "terms": [
@@ -70,21 +49,11 @@
   "questions": [
     {
       "q": "A procedure text usually starts with",
-      "options": [
-        "the goal",
-        "the ending",
-        "a dialogue",
-        "an opinion"
-      ]
+      "options": ["the goal", "the ending", "a dialogue", "an opinion"]
     },
     {
       "q": "\"First, next, then, finally\" are",
-      "options": [
-        "sequence words",
-        "adjectives",
-        "nouns",
-        "prepositions"
-      ]
+      "options": ["sequence words", "adjectives", "nouns", "prepositions"]
     }
   ],
   "status": "draft"

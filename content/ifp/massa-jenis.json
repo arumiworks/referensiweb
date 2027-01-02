@@ -4,14 +4,8 @@
   "title": "Terapung, melayang, tenggelam",
   "summary": "Ubah massa dan volume benda, lalu masukkan ke air.",
   "subject": "ipa",
-  "grades": [
-    7,
-    8
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K7-01",
-    "SIGRAK-SMP-2026-R1-IPA-K8-06"
-  ],
+  "grades": [7, 8],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K7-01", "SIGRAK-SMP-2026-R1-IPA-K8-06"],
   "lab": "density",
   "generator": "density",
   "status": "draft"

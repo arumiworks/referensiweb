@@ -4,74 +4,32 @@
   "title": "Mengenal bahasa isyarat",
   "summary": "Kenali cara Tuli berkomunikasi dan sikap yang menghargai.",
   "subject": "bahasa-indonesia",
-  "grades": [
-    1,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIN-K1-06",
-    "SIGRAK-SMP-2026-R1-PP-K7-04"
-  ],
+  "grades": [1, 3, 4, 5, 6, 7, 8, 9],
+  "topics": ["SIGRAK-SD-2026-R1-BIN-K1-06", "SIGRAK-SMP-2026-R1-PP-K7-04"],
   "questions": [
     {
       "q": "Bahasa isyarat yang tumbuh di komunitas Tuli Indonesia",
-      "options": [
-        "BISINDO",
-        "Braille",
-        "Morse",
-        "Pegon"
-      ]
+      "options": ["BISINDO", "Braille", "Morse", "Pegon"]
     },
     {
       "q": "Bahasa isyarat memakai",
-      "options": [
-        "gerak tangan, mimik, dan tubuh",
-        "suara keras",
-        "titik timbul",
-        "lampu"
-      ]
+      "options": ["gerak tangan, mimik, dan tubuh", "suara keras", "titik timbul", "lampu"]
     },
     {
       "q": "Saat berbicara dengan teman Tuli, sebaiknya",
-      "options": [
-        "menghadap wajahnya",
-        "berbicara sambil membelakangi",
-        "berteriak",
-        "menutup mulut"
-      ]
+      "options": ["menghadap wajahnya", "berbicara sambil membelakangi", "berteriak", "menutup mulut"]
     },
     {
       "q": "Cara sopan memanggil teman Tuli",
-      "options": [
-        "melambaikan tangan atau menyentuh bahunya pelan",
-        "berteriak",
-        "melempar kertas",
-        "mendorong"
-      ]
+      "options": ["melambaikan tangan atau menyentuh bahunya pelan", "berteriak", "melempar kertas", "mendorong"]
     },
     {
       "q": "Huruf dengan titik timbul untuk orang dengan disabilitas netra",
-      "options": [
-        "Braille",
-        "BISINDO",
-        "SIBI",
-        "Latin"
-      ]
+      "options": ["Braille", "BISINDO", "SIBI", "Latin"]
     },
     {
       "q": "Semua negara memakai bahasa isyarat yang sama. Pernyataan ini",
-      "options": [
-        "keliru",
-        "benar",
-        "benar di Asia",
-        "hanya untuk anak"
-      ]
+      "options": ["keliru", "benar", "benar di Asia", "hanya untuk anak"]
     }
   ],
   "note": "Libatkan guru atau komunitas Tuli bila ingin mengajarkan gerakan isyaratnya.",

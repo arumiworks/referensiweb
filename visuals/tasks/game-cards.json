@@ -1,0 +1,11 @@
+{
+  "id": "game-cards",
+  "kind": "image",
+  "slot": "game",
+  "priority": 1,
+  "size": [1600, 1200],
+  "scene": "A fan of four large paper cards. The front card is half turned over, its corner curled up, and a yellow rice-field bird flies out of it. The other three show only their coloured backs with one big shape each: circle, square, triangle.",
+  "show": ["Exactly four cards, one of them turning", "The bird comes out of the turning card"],
+  "avoid": ["Playing-card symbols", "A table of cards without action"],
+  "alt": "Empat kartu, satu sedang dibuka dan seekor burung keluar"
+}

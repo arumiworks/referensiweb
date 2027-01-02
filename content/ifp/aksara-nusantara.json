@@ -4,19 +4,8 @@
   "title": "Aksara Nusantara",
   "summary": "Kenali aksara daerah dan wilayah asalnya.",
   "subject": "bahasa-indonesia",
-  "grades": [
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K4-07",
-    "SIGRAK-SMP-2026-R1-PP-K8-06"
-  ],
+  "grades": [4, 5, 6, 7, 8, 9, 10],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K4-07", "SIGRAK-SMP-2026-R1-PP-K8-06"],
   "terms": [
     {
       "term": "Hanacaraka",
@@ -54,30 +43,15 @@
   "questions": [
     {
       "q": "Jumlah aksara dasar Jawa (carakan)",
-      "options": [
-        "20",
-        "26",
-        "33",
-        "10"
-      ]
+      "options": ["20", "26", "33", "10"]
     },
     {
       "q": "Bahan tulis naskah lama di Bali dan Jawa",
-      "options": [
-        "daun lontar",
-        "plastik",
-        "kaca",
-        "wol"
-      ]
+      "options": ["daun lontar", "plastik", "kaca", "wol"]
     },
     {
       "q": "Bacaan baris pertama carakan",
-      "options": [
-        "ha na ca ra ka",
-        "da ta sa wa la",
-        "pa dha ja ya nya",
-        "ma ga ba tha nga"
-      ]
+      "options": ["ha na ca ra ka", "da ta sa wa la", "pa dha ja ya nya", "ma ga ba tha nga"]
     }
   ],
   "note": "Bentuk huruf belum ditampilkan. Tambahkan contoh tulisan dari buku bahasa daerah di sekolahmu.",

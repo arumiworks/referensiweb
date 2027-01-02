@@ -1,0 +1,11 @@
+{
+  "id": "game-tool-music",
+  "kind": "image",
+  "slot": "game",
+  "priority": 2,
+  "size": [1600, 1200],
+  "scene": "A row of five bamboo bars in growing length on a small frame, each in another colour, with two round-headed mallets. One bar is hit and small paper circles jump up from it.",
+  "show": ["Exactly five bars, longest at the left", "Two mallets"],
+  "avoid": ["Staff notes and clefs", "A piano"],
+  "alt": "Alat musik bilah bambu dengan dua pemukul"
+}

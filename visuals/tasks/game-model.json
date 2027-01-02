@@ -1,0 +1,11 @@
+{
+  "id": "game-model",
+  "kind": "image",
+  "slot": "game",
+  "priority": 1,
+  "size": [1600, 1200],
+  "scene": "A paper globe of the Earth on a low wooden stand, cut open by a quarter so that its coloured inner layers show. A curved paper ribbon bends around it from left to right, as a hand would turn it. Two small paper dots on thin stalks mark two of the layers.",
+  "show": ["The cut quarter shows four layers in four clearly different colours", "The ribbon bends around the globe, so turning is the idea"],
+  "avoid": ["A full solar system", "Arrows with sharp technical heads"],
+  "alt": "Bola Bumi kertas yang terpotong dan bisa diputar"
+}

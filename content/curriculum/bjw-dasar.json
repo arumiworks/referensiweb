@@ -1,733 +1,730 @@
 {
- "code": "BJW",
- "name": "Bahasa Jawa",
- "kind": "mulok",
- "levels": [
-  "sd",
-  "mi"
- ],
- "topics": [
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K1-PAR-01",
-   "subject": "BJW",
-   "grade": 1,
-   "semester": 1,
-   "title": "Swara Sekitar",
-   "hours": 12,
-   "goals": [
-    "Mengenali suara dan nama hewan yang terdapat di lingkungan sekitar.",
-    "Mengenali nama benda yang terdapat di lingkungan sekitar.",
-    "Mengeja bunyi, suku kata, dan kata yang berkaitan dengan hewan dan benda sekitar.",
-    "Melengkapi suku kata menjadi kata yang tepat.",
-    "Menyebutkan nama hewan dan benda secara lisan berdasarkan gambar atau bunyi."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K1-PAR-02",
-   "subject": "BJW",
-   "grade": 1,
-   "semester": 1,
-   "title": "Tembang Dolanan",
-   "hours": 12,
-   "goals": [
-    "Membedakan dan menirukan bunyi yang terdapat dalam tembang dolanan.",
-    "Mengenali lambang bunyi dan kata berbahasa Jawa ragam ngoko dan krama.",
-    "Memahami pesan sederhana yang disampaikan melalui tembang dolanan.",
-    "Mengeja dan membaca kata-kata sederhana dalam tembang dolanan.",
-    "Melagukan tembang dolanan dengan lafal, volume, dan intonasi yang sesuai.",
-    "Menceritakan kembali informasi sederhana yang diperoleh dari tembang dolanan."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K1-PAR-03",
-   "subject": "BJW",
-   "grade": 1,
-   "semester": 1,
-   "title": "Dongeng (Fabel)",
-   "hours": 12,
-   "goals": [
-    "Memahami isi dongeng fabel yang dibacakan atau dibaca.",
-    "Menjawab pertanyaan berdasarkan isi dongeng fabel.",
-    "Menentukan tokoh, sifat tokoh, dan nilai moral dalam dongeng.",
-    "Menemukan serta mengartikan kosakata yang belum dipahami.",
-    "Melengkapi teks rumpang berdasarkan alur dongeng.",
-    "Menceritakan kembali dongeng secara sederhana dan runtut."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K1-PAR-04",
-   "subject": "BJW",
-   "grade": 1,
-   "semester": 2,
-   "title": "Tembang Dolanan",
-   "hours": 12,
-   "goals": [
-    "Memahami tembang dolanan tentang kehidupan sehari-hari yang mengandung nasihat.",
-    "Melafalkan dan menyanyikan tembang Wajibe Dadi Murid, Padhang Bulan, dan Sinten Numpak Sepur.",
-    "Menentukan nasihat atau pesan yang terkandung dalam tembang dolanan.",
-    "Menanggapi isi tembang dolanan dengan bahasa Jawa yang santun."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K1-PAR-05",
-   "subject": "BJW",
-   "grade": 1,
-   "semester": 2,
-   "title": "Legenda Kearifan Lokal Kota Kudus",
-   "hours": 12,
-   "goals": [
-    "Memahami isi legenda kearifan lokal Kota Kudus yang didengar atau dibaca.",
-    "Mengeja dan melafalkan kosakata dalam legenda Dumadine Kutha Kudus dan Kudus Kutha Kretek.",
-    "Menjawab pertanyaan tentang tokoh, tempat, peristiwa, dan pesan cerita.",
-    "Menceritakan kembali legenda secara sederhana dengan bahasa yang santun."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K1-PAR-06",
-   "subject": "BJW",
-   "grade": 1,
-   "semester": 2,
-   "title": "Perangan Awak",
-   "hours": 12,
-   "goals": [
-    "Memahami nama bagian-bagian tubuh dalam ragam ngoko dan krama.",
-    "Menirukan pelafalan kosakata bagian tubuh dengan tepat.",
-    "Mencocokkan nama bagian tubuh dengan gambar yang sesuai.",
-    "Menggunakan kosakata bagian tubuh dalam ungkapan atau kalimat sederhana.",
-    "Menyampaikan kembali informasi sederhana tentang bagian tubuh."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-01",
-   "subject": "BJW",
-   "grade": 2,
-   "semester": 1,
-   "title": "Fabel",
-   "hours": 9,
-   "goals": [
-    "Menyimak fabel yang dibacakan dengan penuh perhatian.",
-    "Membaca dan memahami isi fabel sederhana.",
-    "Menjawab pertanyaan berdasarkan isi cerita.",
-    "Mengidentifikasi tokoh, sifat tokoh, dan pesan cerita.",
-    "Menceritakan kembali fabel dengan urutan yang benar."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-02",
-   "subject": "BJW",
-   "grade": 2,
-   "semester": 1,
-   "title": "Teks Nonsastra: Kagiyatan Saben Dina",
-   "hours": 9,
-   "goals": [
-    "Membaca teks nonsastra tentang kegiatan sehari-hari.",
-    "Menjawab pertanyaan berdasarkan informasi dalam bacaan.",
-    "Memahami kata kerja kegiatan sehari-hari dalam ragam ngoko dan krama.",
-    "Menggunakan kosakata kegiatan sehari-hari dalam kalimat sederhana.",
-    "Menceritakan kembali isi bacaan secara lisan."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-03",
-   "subject": "BJW",
-   "grade": 2,
-   "semester": 1,
-   "title": "Tembang Dolanan",
-   "hours": 9,
-   "goals": [
-    "Mengenali tembang Jaranan, Kidang Talun, dan Gundhul-Gundhul Pacul.",
-    "Memahami pesan lisan dan kosakata dalam tembang dolanan.",
-    "Menirukan dan melagukan tembang dengan lafal serta intonasi yang tepat.",
-    "Menjawab pertanyaan tentang isi tembang.",
-    "Menceritakan kembali pesan tembang dengan bahasa sederhana."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-04",
-   "subject": "BJW",
-   "grade": 2,
-   "semester": 1,
-   "title": "Gamelan",
-   "hours": 9,
-   "goals": [
-    "Mengenali gamelan sebagai salah satu kesenian tradisional Jawa.",
-    "Mengidentifikasi nama beberapa ricikan gamelan melalui gambar atau bunyi.",
-    "Memahami informasi sederhana tentang bentuk, bunyi, atau fungsi ricikan gamelan.",
-    "Melafalkan kosakata yang berkaitan dengan gamelan dengan tepat.",
-    "Menyampaikan informasi sederhana tentang gamelan secara lisan."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-05",
-   "subject": "BJW",
-   "grade": 2,
-   "semester": 2,
-   "title": "Crita Wayang Pandhawa lan Punakawan",
-   "hours": 14,
-   "goals": [
-    "Mengidentifikasi cerita wayang Pandhawa dan Punakawan.",
-    "Mencocokkan gambar dengan nama tokoh Pandhawa dan Punakawan.",
-    "Membaca dan memahami cerita wayang sederhana.",
-    "Menjawab pertanyaan tentang tokoh dan isi cerita.",
-    "Menyebutkan serta mendeskripsikan tokoh wayang secara sederhana."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-06",
-   "subject": "BJW",
-   "grade": 2,
-   "semester": 2,
-   "title": "Pendhidhikan",
-   "hours": 11,
-   "goals": [
-    "Memahami isi teks bacaan bertema sekolah atau pendidikan.",
-    "Menemukan informasi penting dari bacaan.",
-    "Memperoleh kosakata kata kerja baru dalam ragam ngoko dan krama.",
-    "Menggunakan kosakata baru dalam percakapan sederhana.",
-    "Menceritakan kembali informasi dari bacaan dengan runtut."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-07",
-   "subject": "BJW",
-   "grade": 2,
-   "semester": 2,
-   "title": "Gugur Gunung",
-   "hours": 11,
-   "goals": [
-    "Membaca dan memahami teks tentang gugur gunung.",
-    "Menjawab pertanyaan berdasarkan isi bacaan.",
-    "Mengartikan kata atau istilah sulit dalam teks.",
-    "Melengkapi kalimat atau teks rumpang dengan kata yang tepat.",
-    "Menyampaikan kembali nilai gotong royong yang terkandung dalam bacaan."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-01",
-   "subject": "BJW",
-   "grade": 3,
-   "semester": 1,
-   "title": "Crita Wayang Pandhawa",
-   "hours": 9,
-   "goals": [
-    "Memahami isi cerita wayang Pandhawa yang dibaca atau didengar.",
-    "Mengartikan kosakata sulit dalam cerita.",
-    "Menjawab dan mengajukan pertanyaan tentang tokoh serta peristiwa.",
-    "Menjelaskan watak tokoh dan nilai kepahlawanan.",
-    "Menuliskan nilai luhur yang diperoleh dari cerita."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-02",
-   "subject": "BJW",
-   "grade": 3,
-   "semester": 1,
-   "title": "Cerita Rakyat",
-   "hours": 9,
-   "goals": [
-    "Memahami isi cerita rakyat berbahasa Jawa.",
-    "Menemukan tokoh, latar, urutan peristiwa, dan masalah dalam cerita.",
-    "Mengartikan kosakata baru atau sulit.",
-    "Menentukan pesan atau nilai luhur cerita.",
-    "Menceritakan kembali cerita rakyat secara runtut."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-03",
-   "subject": "BJW",
-   "grade": 3,
-   "semester": 1,
-   "title": "Tembang Dolanan",
-   "hours": 9,
-   "goals": [
-    "Memahami isi dan pesan tembang dolanan.",
-    "Menemukan kosakata baru dalam teks tembang.",
-    "Membaca atau melagukan tembang dengan lafal dan irama yang tepat.",
-    "Menjelaskan hubungan isi tembang dengan kehidupan sehari-hari.",
-    "Menyampaikan nilai budi pekerti yang terkandung dalam tembang."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-04",
-   "subject": "BJW",
-   "grade": 3,
-   "semester": 1,
-   "title": "Aksara Jawa Nglagena",
-   "hours": 9,
-   "goals": [
-    "Mengenali 20 aksara Jawa legena.",
-    "Membaca aksara, suku kata, dan kata sederhana berhuruf Jawa.",
-    "Mencocokkan aksara Jawa dengan bentuk latinnya.",
-    "Menulis kata sederhana menggunakan aksara Jawa legena.",
-    "Memeriksa ketepatan bentuk dan urutan penulisan aksara."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-05",
-   "subject": "BJW",
-   "grade": 3,
-   "semester": 2,
-   "title": "Tembang Macapat Pocung",
-   "hours": 9,
-   "goals": [
-    "Mengenali tembang Macapat Pocung dan paugerannya.",
-    "Mengartikan kosakata sulit dalam tembang.",
-    "Memahami isi dan pesan tembang Pocung.",
-    "Membaca atau melagukan tembang dengan lafal serta irama yang tepat.",
-    "Menuliskan ringkasan atau piwulang yang terkandung dalam tembang."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-06",
-   "subject": "BJW",
-   "grade": 3,
-   "semester": 2,
-   "title": "Kabudayan Jawa",
-   "hours": 9,
-   "goals": [
-    "Memahami teks informasi tentang kebudayaan Jawa.",
-    "Menjawab pertanyaan dan menemukan informasi pokok dari bacaan.",
-    "Mengartikan kosakata sulit yang berkaitan dengan budaya.",
-    "Menjelaskan secara sederhana budaya Gamelan, Ruwatan Rambut Gimbal, dan Buka Luwur Sunan Kudus.",
-    "Menyampaikan tanggapan terhadap pelestarian budaya."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-07",
-   "subject": "BJW",
-   "grade": 3,
-   "semester": 2,
-   "title": "Pengalaman Pribadi lan Unggah-Ungguh Basa",
-   "hours": 9,
-   "goals": [
-    "Memahami teks pengalaman pribadi dan peristiwa alam.",
-    "Menceritakan pengalaman menarik menggunakan ragam ngoko atau krama yang sesuai.",
-    "Menggunakan unggah-ungguh basa sesuai lawan bicara.",
-    "Menentukan urutan kejadian dalam pengalaman.",
-    "Menulis cerita pengalaman pribadi secara runtut."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-08",
-   "subject": "BJW",
-   "grade": 3,
-   "semester": 2,
-   "title": "Aksara Jawa lan Nulis Tegak Bersambung",
-   "hours": 9,
-   "goals": [
-    "Membaca aksara Jawa legena ha sampai nga.",
-    "Menulis kata dan kalimat sederhana menggunakan aksara Jawa.",
-    "Mengalihaksarakan kata sederhana dari Latin ke Jawa dan sebaliknya.",
-    "Menulis pengalaman pribadi dengan tulisan tegak bersambung secara rapi.",
-    "Memeriksa ketepatan dan keterbacaan tulisan."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-01",
-   "subject": "BJW",
-   "grade": 4,
-   "semester": 1,
-   "title": "Geguritan",
-   "hours": 9,
-   "goals": [
-    "Memahami pesan yang disampaikan melalui teks geguritan.",
-    "Mengartikan kata-kata sulit dan menemukan pokok isi geguritan.",
-    "Menjawab pertanyaan tentang isi geguritan dalam ragam krama.",
-    "Membaca geguritan dengan lafal, intonasi, dan ekspresi yang tepat.",
-    "Menuliskan isi serta nilai luhur geguritan dalam ragam krama.",
-    "Membuat geguritan sederhana bertema budaya atau lingkungan."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-02",
-   "subject": "BJW",
-   "grade": 4,
-   "semester": 1,
-   "title": "Crita Wayang",
-   "hours": 9,
-   "goals": [
-    "Memahami isi cerita wayang yang dibaca atau didengar.",
-    "Menemukan tokoh, watak, latar, dan urutan peristiwa.",
-    "Mengartikan kosakata sulit dalam cerita.",
-    "Menjawab pertanyaan dan menyampaikan tanggapan tentang isi cerita.",
-    "Menceritakan kembali cerita wayang serta nilai luhurnya."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-03",
-   "subject": "BJW",
-   "grade": 4,
-   "semester": 1,
-   "title": "Tradhisi",
-   "hours": 9,
-   "goals": [
-    "Memahami pesan dan pokok isi teks tentang tradisi.",
-    "Mengartikan kosakata sulit dalam teks budaya.",
-    "Menjawab pertanyaan berdasarkan isi teks.",
-    "Menyampaikan kembali isi teks tradisi secara lisan dan tertulis dalam ragam krama.",
-    "Memberikan tanggapan terhadap nilai budaya dalam tradisi."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-04",
-   "subject": "BJW",
-   "grade": 4,
-   "semester": 1,
-   "title": "Aksara Jawa: Sandhangan Swara",
-   "hours": 9,
-   "goals": [
-    "Mengenali bentuk dan fungsi sandhangan swara.",
-    "Membaca kata dan kalimat sederhana yang menggunakan sandhangan swara.",
-    "Mengalihaksarakan kata dari aksara Jawa ke Latin dan sebaliknya.",
-    "Menulis kata serta kalimat sederhana dengan sandhangan swara.",
-    "Memeriksa ketepatan penggunaan sandhangan."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-05",
-   "subject": "BJW",
-   "grade": 4,
-   "semester": 2,
-   "title": "Cerita Rakyat",
-   "hours": 9,
-   "goals": [
-    "Memahami isi cerita rakyat dalam ragam ngoko atau krama.",
-    "Menemukan ide pokok, tokoh, latar, masalah, dan penyelesaian.",
-    "Mengartikan kosakata baru dari bacaan.",
-    "Menentukan pesan dan nilai luhur cerita.",
-    "Menceritakan kembali cerita rakyat secara runtut."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-06",
-   "subject": "BJW",
-   "grade": 4,
-   "semester": 2,
-   "title": "Tembang Macapat Gambuh",
-   "hours": 9,
-   "goals": [
-    "Mengenali tembang Macapat Gambuh dan paugerannya.",
-    "Mengartikan kosakata sulit dalam tembang.",
-    "Memahami isi serta pesan tembang Gambuh.",
-    "Membaca atau melagukan tembang dengan lafal dan irama yang tepat.",
-    "Menuliskan piwulang yang diperoleh dari tembang."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-07",
-   "subject": "BJW",
-   "grade": 4,
-   "semester": 2,
-   "title": "Teks Budaya Cerita Wayang",
-   "hours": 9,
-   "goals": [
-    "Memahami pesan yang disampaikan melalui pembacaan teks budaya cerita wayang.",
-    "Menemukan pokok-pokok isi dan informasi penting dalam teks.",
-    "Menjawab pertanyaan tentang isi cerita wayang dan tradisi.",
-    "Menyampaikan isi teks budaya secara lisan.",
-    "Memberikan tanggapan terhadap nilai yang terkandung dalam cerita."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-08",
-   "subject": "BJW",
-   "grade": 4,
-   "semester": 2,
-   "title": "Katrampilan Aksara Jawa",
-   "hours": 9,
-   "goals": [
-    "Membaca 20 aksara Jawa legena dengan lancar.",
-    "Mengenali dan menggunakan pasangan serta sandhangan yang dipelajari.",
-    "Membaca kata dan kalimat sederhana berhuruf Jawa.",
-    "Mengalihaksarakan teks sederhana dari Latin ke Jawa dan sebaliknya.",
-    "Menulis kata dan kalimat sederhana sesuai kaidah."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-01",
-   "subject": "BJW",
-   "grade": 5,
-   "semester": 1,
-   "title": "Tembang Macapat Maskumambang",
-   "hours": 9,
-   "goals": [
-    "Menentukan jenis tembang Macapat Maskumambang.",
-    "Menyebutkan paugeran tembang Maskumambang.",
-    "Menemukan dan mengartikan kata sulit dalam tembang.",
-    "Menjelaskan isi serta watak tembang.",
-    "Menyampaikan informasi tembang dalam ragam ngoko atau krama yang tepat."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-02",
-   "subject": "BJW",
-   "grade": 5,
-   "semester": 1,
-   "title": "Geguritan",
-   "hours": 9,
-   "goals": [
-    "Memahami pengertian, ciri, unsur, dan struktur geguritan.",
-    "Membaca geguritan dengan teknik 4W serta ekspresi yang sesuai.",
-    "Menemukan dan mengartikan kata sulit.",
-    "Menentukan isi, tema, amanat, dan nilai luhur geguritan.",
-    "Membuat parafrase dan menulis geguritan sederhana."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-03",
-   "subject": "BJW",
-   "grade": 5,
-   "semester": 1,
-   "title": "Legendha",
-   "hours": 9,
-   "goals": [
-    "Memahami isi dan jenis cerita rakyat berupa legenda.",
-    "Mengidentifikasi unsur intrinsik legenda.",
-    "Menemukan kosakata sulit serta menggunakan unggah-ungguh basa yang sesuai.",
-    "Menjawab dan menanggapi pertanyaan dalam percakapan atau diskusi.",
-    "Menceritakan kembali legenda dengan volume, intonasi, dan gestur yang tepat."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-04",
-   "subject": "BJW",
-   "grade": 5,
-   "semester": 1,
-   "title": "Aksara Jawa",
-   "hours": 9,
-   "goals": [
-    "Mengenali bentuk dan fungsi pasangan aksara Jawa yang dipelajari.",
-    "Membaca kata dan kalimat sederhana berhuruf Jawa.",
-    "Mengalihaksarakan tulisan Jawa ke Latin dan sebaliknya.",
-    "Menulis kalimat tunggal berhuruf Jawa sesuai kaidah.",
-    "Memeriksa ketepatan pasangan dan sandhangan dalam tulisan."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-05",
-   "subject": "BJW",
-   "grade": 5,
-   "semester": 2,
-   "title": "Sesorah",
-   "hours": 8,
-   "goals": [
-    "Mengartikan kata-kata sulit dalam teks sesorah.",
-    "Menjawab pertanyaan dan menemukan pokok isi sesorah.",
-    "Menceritakan kembali serta menanggapi isi sesorah.",
-    "Membuat dan mengembangkan kerangka sesorah.",
-    "Menyajikan sesorah dengan lafal, intonasi, sikap, dan unggah-ungguh yang tepat."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-06",
-   "subject": "BJW",
-   "grade": 5,
-   "semester": 2,
-   "title": "Crita Wayang lan Unggah-Ungguh Basa",
-   "hours": 10,
-   "goals": [
-    "Membaca dan memahami cerita wayang Pandhawa atau Punakawan.",
-    "Menemukan kata sulit dan pokok-pokok isi cerita.",
-    "Menjawab pertanyaan menggunakan ragam ngoko atau krama yang sesuai.",
-    "Menuliskan ringkasan isi cerita dalam ragam krama.",
-    "Menanggapi watak tokoh dan nilai luhur dalam cerita."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-07",
-   "subject": "BJW",
-   "grade": 5,
-   "semester": 2,
-   "title": "Teks Dheskriptif lan Karangan",
-   "hours": 8,
-   "goals": [
-    "Memahami ciri dan isi teks deskriptif.",
-    "Mengartikan kosakata sulit serta menjawab pertanyaan dalam ragam krama.",
-    "Menentukan objek, ciri, dan informasi rinci dalam teks.",
-    "Menyampaikan isi teks deskriptif secara lisan.",
-    "Menentukan topik, menyusun kerangka, dan menulis karangan deskriptif tentang tempat, benda, atau peristiwa alam."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-08",
-   "subject": "BJW",
-   "grade": 5,
-   "semester": 2,
-   "title": "Aksara Jawa: Pasangan",
-   "hours": 10,
-   "goals": [
-    "Mengidentifikasi bentuk dan penggunaan pasangan aksara Jawa yang dipelajari.",
-    "Membaca kata dan kalimat yang menggunakan pasangan.",
-    "Mengalihaksarakan tulisan Jawa ke Latin.",
-    "Mengalihaksarakan tulisan Latin ke Jawa.",
-    "Menulis kata serta kalimat sesuai kaidah pasangan dan sandhangan."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-01",
-   "subject": "BJW",
-   "grade": 6,
-   "semester": 1,
-   "title": "Teks Prosedur",
-   "hours": 9,
-   "goals": [
-    "Memahami tujuan, ciri, dan struktur teks prosedur.",
-    "Mengidentifikasi urutan langkah serta informasi penting.",
-    "Mengartikan kosakata baru atau sulit.",
-    "Menjelaskan kembali prosedur secara lisan dengan runtut.",
-    "Menulis teks prosedur sederhana menggunakan bahasa Jawa yang tepat."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-02",
-   "subject": "BJW",
-   "grade": 6,
-   "semester": 1,
-   "title": "Crita Wayang",
-   "hours": 9,
-   "goals": [
-    "Memahami isi cerita wayang dan hubungan antarperistiwa.",
-    "Mengidentifikasi tokoh, watak, konflik, dan nilai luhur.",
-    "Mengartikan kosakata baru dan ungkapan kiasan.",
-    "Menanggapi isi cerita dalam diskusi.",
-    "Menceritakan kembali cerita dengan bahasa Jawa yang runtut dan santun."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-03",
-   "subject": "BJW",
-   "grade": 6,
-   "semester": 1,
-   "title": "Prastawa Budaya",
-   "hours": 9,
-   "goals": [
-    "Memahami informasi dalam teks tentang peristiwa budaya.",
-    "Menentukan ide pokok, informasi rinci, dan urutan peristiwa.",
-    "Mengartikan kosakata budaya dalam ragam ngoko dan krama.",
-    "Menyampaikan tanggapan terhadap nilai dan pelestarian budaya.",
-    "Menulis atau mempresentasikan laporan sederhana tentang peristiwa budaya."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-04",
-   "subject": "BJW",
-   "grade": 6,
-   "semester": 1,
-   "title": "Tembang Macapat lan Aksara Jawa",
-   "hours": 9,
-   "goals": [
-    "Memahami jenis, paugeran, isi, dan pesan tembang macapat yang dipelajari.",
-    "Membaca atau melagukan tembang dengan teknik yang tepat.",
-    "Mengartikan kosakata sulit dan ungkapan kiasan.",
-    "Membaca tulisan berhuruf Jawa yang berkaitan dengan materi.",
-    "Menulis kata atau kalimat berhuruf Jawa sesuai kaidah."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-05",
-   "subject": "BJW",
-   "grade": 6,
-   "semester": 2,
-   "title": "Sesorah",
-   "hours": 7,
-   "goals": [
-    "Memahami isi dan struktur teks sesorah.",
-    "Menemukan kata sulit, pokok isi, dan pesan sesorah.",
-    "Membuat serta mengembangkan kerangka sesorah.",
-    "Menulis teks sesorah bertema kepahlawanan atau perpisahan.",
-    "Menyajikan sesorah dengan lafal, intonasi, gestur, dan unggah-ungguh yang tepat."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-06",
-   "subject": "BJW",
-   "grade": 6,
-   "semester": 2,
-   "title": "Geguritan",
-   "hours": 7,
-   "goals": [
-    "Menganalisis isi karya sastra geguritan berbahasa Jawa ngoko atau krama.",
-    "Mengidentifikasi ciri, unsur, dan struktur geguritan.",
-    "Membaca geguritan dengan indah dan ekspresif.",
-    "Menemukan nilai-nilai yang terkandung dalam geguritan.",
-    "Menulis geguritan secara kreatif dengan pilihan kata yang tepat."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-07",
-   "subject": "BJW",
-   "grade": 6,
-   "semester": 2,
-   "title": "Pacelathon",
-   "hours": 7,
-   "goals": [
-    "Memahami isi pacelathon dalam berbagai situasi sosial.",
-    "Mengidentifikasi ragam ngoko dan krama sesuai hubungan penutur.",
-    "Menjawab dan menanggapi percakapan dengan santun.",
-    "Menyusun teks pacelathon sederhana.",
-    "Memeragakan pacelathon dengan lafal, intonasi, dan gestur yang sesuai."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-08",
-   "subject": "BJW",
-   "grade": 6,
-   "semester": 2,
-   "title": "Aksara Jawa",
-   "hours": 7,
-   "goals": [
-    "Membaca kata, kalimat, dan teks sederhana berhuruf Jawa.",
-    "Menggunakan pasangan dan sandhangan sesuai kaidah.",
-    "Mengalihaksarakan teks Jawa ke Latin dan sebaliknya.",
-    "Menulis kalimat sederhana menggunakan aksara Jawa.",
-    "Menyusun satu paragraf berisi 5-7 kalimat dalam aksara Jawa."
-   ],
-   "outcomes": []
-  }
- ],
- "outcomes": []
+  "code": "BJW",
+  "name": "Bahasa Jawa",
+  "kind": "mulok",
+  "levels": ["sd", "mi"],
+  "topics": [
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K1-PAR-01",
+      "subject": "BJW",
+      "grade": 1,
+      "semester": 1,
+      "title": "Swara Sekitar",
+      "hours": 12,
+      "goals": [
+        "Mengenali suara dan nama hewan yang terdapat di lingkungan sekitar.",
+        "Mengenali nama benda yang terdapat di lingkungan sekitar.",
+        "Mengeja bunyi, suku kata, dan kata yang berkaitan dengan hewan dan benda sekitar.",
+        "Melengkapi suku kata menjadi kata yang tepat.",
+        "Menyebutkan nama hewan dan benda secara lisan berdasarkan gambar atau bunyi."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K1-PAR-02",
+      "subject": "BJW",
+      "grade": 1,
+      "semester": 1,
+      "title": "Tembang Dolanan",
+      "hours": 12,
+      "goals": [
+        "Membedakan dan menirukan bunyi yang terdapat dalam tembang dolanan.",
+        "Mengenali lambang bunyi dan kata berbahasa Jawa ragam ngoko dan krama.",
+        "Memahami pesan sederhana yang disampaikan melalui tembang dolanan.",
+        "Mengeja dan membaca kata-kata sederhana dalam tembang dolanan.",
+        "Melagukan tembang dolanan dengan lafal, volume, dan intonasi yang sesuai.",
+        "Menceritakan kembali informasi sederhana yang diperoleh dari tembang dolanan."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K1-PAR-03",
+      "subject": "BJW",
+      "grade": 1,
+      "semester": 1,
+      "title": "Dongeng (Fabel)",
+      "hours": 12,
+      "goals": [
+        "Memahami isi dongeng fabel yang dibacakan atau dibaca.",
+        "Menjawab pertanyaan berdasarkan isi dongeng fabel.",
+        "Menentukan tokoh, sifat tokoh, dan nilai moral dalam dongeng.",
+        "Menemukan serta mengartikan kosakata yang belum dipahami.",
+        "Melengkapi teks rumpang berdasarkan alur dongeng.",
+        "Menceritakan kembali dongeng secara sederhana dan runtut."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K1-PAR-04",
+      "subject": "BJW",
+      "grade": 1,
+      "semester": 2,
+      "title": "Tembang Dolanan",
+      "hours": 12,
+      "goals": [
+        "Memahami tembang dolanan tentang kehidupan sehari-hari yang mengandung nasihat.",
+        "Melafalkan dan menyanyikan tembang Wajibe Dadi Murid, Padhang Bulan, dan Sinten Numpak Sepur.",
+        "Menentukan nasihat atau pesan yang terkandung dalam tembang dolanan.",
+        "Menanggapi isi tembang dolanan dengan bahasa Jawa yang santun."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K1-PAR-05",
+      "subject": "BJW",
+      "grade": 1,
+      "semester": 2,
+      "title": "Legenda Kearifan Lokal Kota Kudus",
+      "hours": 12,
+      "goals": [
+        "Memahami isi legenda kearifan lokal Kota Kudus yang didengar atau dibaca.",
+        "Mengeja dan melafalkan kosakata dalam legenda Dumadine Kutha Kudus dan Kudus Kutha Kretek.",
+        "Menjawab pertanyaan tentang tokoh, tempat, peristiwa, dan pesan cerita.",
+        "Menceritakan kembali legenda secara sederhana dengan bahasa yang santun."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K1-PAR-06",
+      "subject": "BJW",
+      "grade": 1,
+      "semester": 2,
+      "title": "Perangan Awak",
+      "hours": 12,
+      "goals": [
+        "Memahami nama bagian-bagian tubuh dalam ragam ngoko dan krama.",
+        "Menirukan pelafalan kosakata bagian tubuh dengan tepat.",
+        "Mencocokkan nama bagian tubuh dengan gambar yang sesuai.",
+        "Menggunakan kosakata bagian tubuh dalam ungkapan atau kalimat sederhana.",
+        "Menyampaikan kembali informasi sederhana tentang bagian tubuh."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-01",
+      "subject": "BJW",
+      "grade": 2,
+      "semester": 1,
+      "title": "Fabel",
+      "hours": 9,
+      "goals": [
+        "Menyimak fabel yang dibacakan dengan penuh perhatian.",
+        "Membaca dan memahami isi fabel sederhana.",
+        "Menjawab pertanyaan berdasarkan isi cerita.",
+        "Mengidentifikasi tokoh, sifat tokoh, dan pesan cerita.",
+        "Menceritakan kembali fabel dengan urutan yang benar."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-02",
+      "subject": "BJW",
+      "grade": 2,
+      "semester": 1,
+      "title": "Teks Nonsastra: Kagiyatan Saben Dina",
+      "hours": 9,
+      "goals": [
+        "Membaca teks nonsastra tentang kegiatan sehari-hari.",
+        "Menjawab pertanyaan berdasarkan informasi dalam bacaan.",
+        "Memahami kata kerja kegiatan sehari-hari dalam ragam ngoko dan krama.",
+        "Menggunakan kosakata kegiatan sehari-hari dalam kalimat sederhana.",
+        "Menceritakan kembali isi bacaan secara lisan."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-03",
+      "subject": "BJW",
+      "grade": 2,
+      "semester": 1,
+      "title": "Tembang Dolanan",
+      "hours": 9,
+      "goals": [
+        "Mengenali tembang Jaranan, Kidang Talun, dan Gundhul-Gundhul Pacul.",
+        "Memahami pesan lisan dan kosakata dalam tembang dolanan.",
+        "Menirukan dan melagukan tembang dengan lafal serta intonasi yang tepat.",
+        "Menjawab pertanyaan tentang isi tembang.",
+        "Menceritakan kembali pesan tembang dengan bahasa sederhana."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-04",
+      "subject": "BJW",
+      "grade": 2,
+      "semester": 1,
+      "title": "Gamelan",
+      "hours": 9,
+      "goals": [
+        "Mengenali gamelan sebagai salah satu kesenian tradisional Jawa.",
+        "Mengidentifikasi nama beberapa ricikan gamelan melalui gambar atau bunyi.",
+        "Memahami informasi sederhana tentang bentuk, bunyi, atau fungsi ricikan gamelan.",
+        "Melafalkan kosakata yang berkaitan dengan gamelan dengan tepat.",
+        "Menyampaikan informasi sederhana tentang gamelan secara lisan."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-05",
+      "subject": "BJW",
+      "grade": 2,
+      "semester": 2,
+      "title": "Crita Wayang Pandhawa lan Punakawan",
+      "hours": 14,
+      "goals": [
+        "Mengidentifikasi cerita wayang Pandhawa dan Punakawan.",
+        "Mencocokkan gambar dengan nama tokoh Pandhawa dan Punakawan.",
+        "Membaca dan memahami cerita wayang sederhana.",
+        "Menjawab pertanyaan tentang tokoh dan isi cerita.",
+        "Menyebutkan serta mendeskripsikan tokoh wayang secara sederhana."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-06",
+      "subject": "BJW",
+      "grade": 2,
+      "semester": 2,
+      "title": "Pendhidhikan",
+      "hours": 11,
+      "goals": [
+        "Memahami isi teks bacaan bertema sekolah atau pendidikan.",
+        "Menemukan informasi penting dari bacaan.",
+        "Memperoleh kosakata kata kerja baru dalam ragam ngoko dan krama.",
+        "Menggunakan kosakata baru dalam percakapan sederhana.",
+        "Menceritakan kembali informasi dari bacaan dengan runtut."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K2-PAR-07",
+      "subject": "BJW",
+      "grade": 2,
+      "semester": 2,
+      "title": "Gugur Gunung",
+      "hours": 11,
+      "goals": [
+        "Membaca dan memahami teks tentang gugur gunung.",
+        "Menjawab pertanyaan berdasarkan isi bacaan.",
+        "Mengartikan kata atau istilah sulit dalam teks.",
+        "Melengkapi kalimat atau teks rumpang dengan kata yang tepat.",
+        "Menyampaikan kembali nilai gotong royong yang terkandung dalam bacaan."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-01",
+      "subject": "BJW",
+      "grade": 3,
+      "semester": 1,
+      "title": "Crita Wayang Pandhawa",
+      "hours": 9,
+      "goals": [
+        "Memahami isi cerita wayang Pandhawa yang dibaca atau didengar.",
+        "Mengartikan kosakata sulit dalam cerita.",
+        "Menjawab dan mengajukan pertanyaan tentang tokoh serta peristiwa.",
+        "Menjelaskan watak tokoh dan nilai kepahlawanan.",
+        "Menuliskan nilai luhur yang diperoleh dari cerita."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-02",
+      "subject": "BJW",
+      "grade": 3,
+      "semester": 1,
+      "title": "Cerita Rakyat",
+      "hours": 9,
+      "goals": [
+        "Memahami isi cerita rakyat berbahasa Jawa.",
+        "Menemukan tokoh, latar, urutan peristiwa, dan masalah dalam cerita.",
+        "Mengartikan kosakata baru atau sulit.",
+        "Menentukan pesan atau nilai luhur cerita.",
+        "Menceritakan kembali cerita rakyat secara runtut."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-03",
+      "subject": "BJW",
+      "grade": 3,
+      "semester": 1,
+      "title": "Tembang Dolanan",
+      "hours": 9,
+      "goals": [
+        "Memahami isi dan pesan tembang dolanan.",
+        "Menemukan kosakata baru dalam teks tembang.",
+        "Membaca atau melagukan tembang dengan lafal dan irama yang tepat.",
+        "Menjelaskan hubungan isi tembang dengan kehidupan sehari-hari.",
+        "Menyampaikan nilai budi pekerti yang terkandung dalam tembang."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-04",
+      "subject": "BJW",
+      "grade": 3,
+      "semester": 1,
+      "title": "Aksara Jawa Nglagena",
+      "hours": 9,
+      "goals": [
+        "Mengenali 20 aksara Jawa legena.",
+        "Membaca aksara, suku kata, dan kata sederhana berhuruf Jawa.",
+        "Mencocokkan aksara Jawa dengan bentuk latinnya.",
+        "Menulis kata sederhana menggunakan aksara Jawa legena.",
+        "Memeriksa ketepatan bentuk dan urutan penulisan aksara."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-05",
+      "subject": "BJW",
+      "grade": 3,
+      "semester": 2,
+      "title": "Tembang Macapat Pocung",
+      "hours": 9,
+      "goals": [
+        "Mengenali tembang Macapat Pocung dan paugerannya.",
+        "Mengartikan kosakata sulit dalam tembang.",
+        "Memahami isi dan pesan tembang Pocung.",
+        "Membaca atau melagukan tembang dengan lafal serta irama yang tepat.",
+        "Menuliskan ringkasan atau piwulang yang terkandung dalam tembang."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-06",
+      "subject": "BJW",
+      "grade": 3,
+      "semester": 2,
+      "title": "Kabudayan Jawa",
+      "hours": 9,
+      "goals": [
+        "Memahami teks informasi tentang kebudayaan Jawa.",
+        "Menjawab pertanyaan dan menemukan informasi pokok dari bacaan.",
+        "Mengartikan kosakata sulit yang berkaitan dengan budaya.",
+        "Menjelaskan secara sederhana budaya Gamelan, Ruwatan Rambut Gimbal, dan Buka Luwur Sunan Kudus.",
+        "Menyampaikan tanggapan terhadap pelestarian budaya."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-07",
+      "subject": "BJW",
+      "grade": 3,
+      "semester": 2,
+      "title": "Pengalaman Pribadi lan Unggah-Ungguh Basa",
+      "hours": 9,
+      "goals": [
+        "Memahami teks pengalaman pribadi dan peristiwa alam.",
+        "Menceritakan pengalaman menarik menggunakan ragam ngoko atau krama yang sesuai.",
+        "Menggunakan unggah-ungguh basa sesuai lawan bicara.",
+        "Menentukan urutan kejadian dalam pengalaman.",
+        "Menulis cerita pengalaman pribadi secara runtut."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K3-PAR-08",
+      "subject": "BJW",
+      "grade": 3,
+      "semester": 2,
+      "title": "Aksara Jawa lan Nulis Tegak Bersambung",
+      "hours": 9,
+      "goals": [
+        "Membaca aksara Jawa legena ha sampai nga.",
+        "Menulis kata dan kalimat sederhana menggunakan aksara Jawa.",
+        "Mengalihaksarakan kata sederhana dari Latin ke Jawa dan sebaliknya.",
+        "Menulis pengalaman pribadi dengan tulisan tegak bersambung secara rapi.",
+        "Memeriksa ketepatan dan keterbacaan tulisan."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-01",
+      "subject": "BJW",
+      "grade": 4,
+      "semester": 1,
+      "title": "Geguritan",
+      "hours": 9,
+      "goals": [
+        "Memahami pesan yang disampaikan melalui teks geguritan.",
+        "Mengartikan kata-kata sulit dan menemukan pokok isi geguritan.",
+        "Menjawab pertanyaan tentang isi geguritan dalam ragam krama.",
+        "Membaca geguritan dengan lafal, intonasi, dan ekspresi yang tepat.",
+        "Menuliskan isi serta nilai luhur geguritan dalam ragam krama.",
+        "Membuat geguritan sederhana bertema budaya atau lingkungan."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-02",
+      "subject": "BJW",
+      "grade": 4,
+      "semester": 1,
+      "title": "Crita Wayang",
+      "hours": 9,
+      "goals": [
+        "Memahami isi cerita wayang yang dibaca atau didengar.",
+        "Menemukan tokoh, watak, latar, dan urutan peristiwa.",
+        "Mengartikan kosakata sulit dalam cerita.",
+        "Menjawab pertanyaan dan menyampaikan tanggapan tentang isi cerita.",
+        "Menceritakan kembali cerita wayang serta nilai luhurnya."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-03",
+      "subject": "BJW",
+      "grade": 4,
+      "semester": 1,
+      "title": "Tradhisi",
+      "hours": 9,
+      "goals": [
+        "Memahami pesan dan pokok isi teks tentang tradisi.",
+        "Mengartikan kosakata sulit dalam teks budaya.",
+        "Menjawab pertanyaan berdasarkan isi teks.",
+        "Menyampaikan kembali isi teks tradisi secara lisan dan tertulis dalam ragam krama.",
+        "Memberikan tanggapan terhadap nilai budaya dalam tradisi."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-04",
+      "subject": "BJW",
+      "grade": 4,
+      "semester": 1,
+      "title": "Aksara Jawa: Sandhangan Swara",
+      "hours": 9,
+      "goals": [
+        "Mengenali bentuk dan fungsi sandhangan swara.",
+        "Membaca kata dan kalimat sederhana yang menggunakan sandhangan swara.",
+        "Mengalihaksarakan kata dari aksara Jawa ke Latin dan sebaliknya.",
+        "Menulis kata serta kalimat sederhana dengan sandhangan swara.",
+        "Memeriksa ketepatan penggunaan sandhangan."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-05",
+      "subject": "BJW",
+      "grade": 4,
+      "semester": 2,
+      "title": "Cerita Rakyat",
+      "hours": 9,
+      "goals": [
+        "Memahami isi cerita rakyat dalam ragam ngoko atau krama.",
+        "Menemukan ide pokok, tokoh, latar, masalah, dan penyelesaian.",
+        "Mengartikan kosakata baru dari bacaan.",
+        "Menentukan pesan dan nilai luhur cerita.",
+        "Menceritakan kembali cerita rakyat secara runtut."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-06",
+      "subject": "BJW",
+      "grade": 4,
+      "semester": 2,
+      "title": "Tembang Macapat Gambuh",
+      "hours": 9,
+      "goals": [
+        "Mengenali tembang Macapat Gambuh dan paugerannya.",
+        "Mengartikan kosakata sulit dalam tembang.",
+        "Memahami isi serta pesan tembang Gambuh.",
+        "Membaca atau melagukan tembang dengan lafal dan irama yang tepat.",
+        "Menuliskan piwulang yang diperoleh dari tembang."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-07",
+      "subject": "BJW",
+      "grade": 4,
+      "semester": 2,
+      "title": "Teks Budaya Cerita Wayang",
+      "hours": 9,
+      "goals": [
+        "Memahami pesan yang disampaikan melalui pembacaan teks budaya cerita wayang.",
+        "Menemukan pokok-pokok isi dan informasi penting dalam teks.",
+        "Menjawab pertanyaan tentang isi cerita wayang dan tradisi.",
+        "Menyampaikan isi teks budaya secara lisan.",
+        "Memberikan tanggapan terhadap nilai yang terkandung dalam cerita."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K4-PAR-08",
+      "subject": "BJW",
+      "grade": 4,
+      "semester": 2,
+      "title": "Katrampilan Aksara Jawa",
+      "hours": 9,
+      "goals": [
+        "Membaca 20 aksara Jawa legena dengan lancar.",
+        "Mengenali dan menggunakan pasangan serta sandhangan yang dipelajari.",
+        "Membaca kata dan kalimat sederhana berhuruf Jawa.",
+        "Mengalihaksarakan teks sederhana dari Latin ke Jawa dan sebaliknya.",
+        "Menulis kata dan kalimat sederhana sesuai kaidah."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-01",
+      "subject": "BJW",
+      "grade": 5,
+      "semester": 1,
+      "title": "Tembang Macapat Maskumambang",
+      "hours": 9,
+      "goals": [
+        "Menentukan jenis tembang Macapat Maskumambang.",
+        "Menyebutkan paugeran tembang Maskumambang.",
+        "Menemukan dan mengartikan kata sulit dalam tembang.",
+        "Menjelaskan isi serta watak tembang.",
+        "Menyampaikan informasi tembang dalam ragam ngoko atau krama yang tepat."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-02",
+      "subject": "BJW",
+      "grade": 5,
+      "semester": 1,
+      "title": "Geguritan",
+      "hours": 9,
+      "goals": [
+        "Memahami pengertian, ciri, unsur, dan struktur geguritan.",
+        "Membaca geguritan dengan teknik 4W serta ekspresi yang sesuai.",
+        "Menemukan dan mengartikan kata sulit.",
+        "Menentukan isi, tema, amanat, dan nilai luhur geguritan.",
+        "Membuat parafrase dan menulis geguritan sederhana."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-03",
+      "subject": "BJW",
+      "grade": 5,
+      "semester": 1,
+      "title": "Legendha",
+      "hours": 9,
+      "goals": [
+        "Memahami isi dan jenis cerita rakyat berupa legenda.",
+        "Mengidentifikasi unsur intrinsik legenda.",
+        "Menemukan kosakata sulit serta menggunakan unggah-ungguh basa yang sesuai.",
+        "Menjawab dan menanggapi pertanyaan dalam percakapan atau diskusi.",
+        "Menceritakan kembali legenda dengan volume, intonasi, dan gestur yang tepat."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-04",
+      "subject": "BJW",
+      "grade": 5,
+      "semester": 1,
+      "title": "Aksara Jawa",
+      "hours": 9,
+      "goals": [
+        "Mengenali bentuk dan fungsi pasangan aksara Jawa yang dipelajari.",
+        "Membaca kata dan kalimat sederhana berhuruf Jawa.",
+        "Mengalihaksarakan tulisan Jawa ke Latin dan sebaliknya.",
+        "Menulis kalimat tunggal berhuruf Jawa sesuai kaidah.",
+        "Memeriksa ketepatan pasangan dan sandhangan dalam tulisan."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-05",
+      "subject": "BJW",
+      "grade": 5,
+      "semester": 2,
+      "title": "Sesorah",
+      "hours": 8,
+      "goals": [
+        "Mengartikan kata-kata sulit dalam teks sesorah.",
+        "Menjawab pertanyaan dan menemukan pokok isi sesorah.",
+        "Menceritakan kembali serta menanggapi isi sesorah.",
+        "Membuat dan mengembangkan kerangka sesorah.",
+        "Menyajikan sesorah dengan lafal, intonasi, sikap, dan unggah-ungguh yang tepat."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-06",
+      "subject": "BJW",
+      "grade": 5,
+      "semester": 2,
+      "title": "Crita Wayang lan Unggah-Ungguh Basa",
+      "hours": 10,
+      "goals": [
+        "Membaca dan memahami cerita wayang Pandhawa atau Punakawan.",
+        "Menemukan kata sulit dan pokok-pokok isi cerita.",
+        "Menjawab pertanyaan menggunakan ragam ngoko atau krama yang sesuai.",
+        "Menuliskan ringkasan isi cerita dalam ragam krama.",
+        "Menanggapi watak tokoh dan nilai luhur dalam cerita."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-07",
+      "subject": "BJW",
+      "grade": 5,
+      "semester": 2,
+      "title": "Teks Dheskriptif lan Karangan",
+      "hours": 8,
+      "goals": [
+        "Memahami ciri dan isi teks deskriptif.",
+        "Mengartikan kosakata sulit serta menjawab pertanyaan dalam ragam krama.",
+        "Menentukan objek, ciri, dan informasi rinci dalam teks.",
+        "Menyampaikan isi teks deskriptif secara lisan.",
+        "Menentukan topik, menyusun kerangka, dan menulis karangan deskriptif tentang tempat, benda, atau peristiwa alam."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K5-PAR-08",
+      "subject": "BJW",
+      "grade": 5,
+      "semester": 2,
+      "title": "Aksara Jawa: Pasangan",
+      "hours": 10,
+      "goals": [
+        "Mengidentifikasi bentuk dan penggunaan pasangan aksara Jawa yang dipelajari.",
+        "Membaca kata dan kalimat yang menggunakan pasangan.",
+        "Mengalihaksarakan tulisan Jawa ke Latin.",
+        "Mengalihaksarakan tulisan Latin ke Jawa.",
+        "Menulis kata serta kalimat sesuai kaidah pasangan dan sandhangan."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-01",
+      "subject": "BJW",
+      "grade": 6,
+      "semester": 1,
+      "title": "Teks Prosedur",
+      "hours": 9,
+      "goals": [
+        "Memahami tujuan, ciri, dan struktur teks prosedur.",
+        "Mengidentifikasi urutan langkah serta informasi penting.",
+        "Mengartikan kosakata baru atau sulit.",
+        "Menjelaskan kembali prosedur secara lisan dengan runtut.",
+        "Menulis teks prosedur sederhana menggunakan bahasa Jawa yang tepat."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-02",
+      "subject": "BJW",
+      "grade": 6,
+      "semester": 1,
+      "title": "Crita Wayang",
+      "hours": 9,
+      "goals": [
+        "Memahami isi cerita wayang dan hubungan antarperistiwa.",
+        "Mengidentifikasi tokoh, watak, konflik, dan nilai luhur.",
+        "Mengartikan kosakata baru dan ungkapan kiasan.",
+        "Menanggapi isi cerita dalam diskusi.",
+        "Menceritakan kembali cerita dengan bahasa Jawa yang runtut dan santun."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-03",
+      "subject": "BJW",
+      "grade": 6,
+      "semester": 1,
+      "title": "Prastawa Budaya",
+      "hours": 9,
+      "goals": [
+        "Memahami informasi dalam teks tentang peristiwa budaya.",
+        "Menentukan ide pokok, informasi rinci, dan urutan peristiwa.",
+        "Mengartikan kosakata budaya dalam ragam ngoko dan krama.",
+        "Menyampaikan tanggapan terhadap nilai dan pelestarian budaya.",
+        "Menulis atau mempresentasikan laporan sederhana tentang peristiwa budaya."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-04",
+      "subject": "BJW",
+      "grade": 6,
+      "semester": 1,
+      "title": "Tembang Macapat lan Aksara Jawa",
+      "hours": 9,
+      "goals": [
+        "Memahami jenis, paugeran, isi, dan pesan tembang macapat yang dipelajari.",
+        "Membaca atau melagukan tembang dengan teknik yang tepat.",
+        "Mengartikan kosakata sulit dan ungkapan kiasan.",
+        "Membaca tulisan berhuruf Jawa yang berkaitan dengan materi.",
+        "Menulis kata atau kalimat berhuruf Jawa sesuai kaidah."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-05",
+      "subject": "BJW",
+      "grade": 6,
+      "semester": 2,
+      "title": "Sesorah",
+      "hours": 7,
+      "goals": [
+        "Memahami isi dan struktur teks sesorah.",
+        "Menemukan kata sulit, pokok isi, dan pesan sesorah.",
+        "Membuat serta mengembangkan kerangka sesorah.",
+        "Menulis teks sesorah bertema kepahlawanan atau perpisahan.",
+        "Menyajikan sesorah dengan lafal, intonasi, gestur, dan unggah-ungguh yang tepat."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-06",
+      "subject": "BJW",
+      "grade": 6,
+      "semester": 2,
+      "title": "Geguritan",
+      "hours": 7,
+      "goals": [
+        "Menganalisis isi karya sastra geguritan berbahasa Jawa ngoko atau krama.",
+        "Mengidentifikasi ciri, unsur, dan struktur geguritan.",
+        "Membaca geguritan dengan indah dan ekspresif.",
+        "Menemukan nilai-nilai yang terkandung dalam geguritan.",
+        "Menulis geguritan secara kreatif dengan pilihan kata yang tepat."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-07",
+      "subject": "BJW",
+      "grade": 6,
+      "semester": 2,
+      "title": "Pacelathon",
+      "hours": 7,
+      "goals": [
+        "Memahami isi pacelathon dalam berbagai situasi sosial.",
+        "Mengidentifikasi ragam ngoko dan krama sesuai hubungan penutur.",
+        "Menjawab dan menanggapi percakapan dengan santun.",
+        "Menyusun teks pacelathon sederhana.",
+        "Memeragakan pacelathon dengan lafal, intonasi, dan gestur yang sesuai."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-BJW-K6-PAR-08",
+      "subject": "BJW",
+      "grade": 6,
+      "semester": 2,
+      "title": "Aksara Jawa",
+      "hours": 7,
+      "goals": [
+        "Membaca kata, kalimat, dan teks sederhana berhuruf Jawa.",
+        "Menggunakan pasangan dan sandhangan sesuai kaidah.",
+        "Mengalihaksarakan teks Jawa ke Latin dan sebaliknya.",
+        "Menulis kalimat sederhana menggunakan aksara Jawa.",
+        "Menyusun satu paragraf berisi 5-7 kalimat dalam aksara Jawa."
+      ],
+      "outcomes": []
+    }
+  ],
+  "outcomes": []
 }

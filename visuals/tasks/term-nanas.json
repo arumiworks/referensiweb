@@ -4,19 +4,10 @@
   "slot": "term",
   "ifp": "tebak-buah",
   "priority": 1,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "One whole pineapple standing upright with a full green crown.",
-  "show": [
-    "Diamond pattern on the skin",
-    "Only the described food, centred, nothing else in the frame"
-  ],
-  "avoid": [
-    "A face on the food",
-    "Baskets, plates, hands"
-  ],
+  "show": ["Diamond pattern on the skin", "Only the described food, centred, nothing else in the frame"],
+  "avoid": ["A face on the food", "Baskets, plates, hands"],
   "alt": "Buah bersisik dengan mahkota daun",
   "term": "nanas"
 }

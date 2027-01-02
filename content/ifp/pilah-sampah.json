@@ -4,14 +4,7 @@
   "title": "Pahlawan pemilah sampah",
   "summary": "Masukkan sampah ke wadah yang tepat.",
   "subject": "ipas",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-  ],
+  "grades": [1, 2, 3, 4, 5, 6],
   "topics": [
     "SIGRAK-SD-2026-R1-IPAS-K4-08",
     "SIGRAK-SD-2026-R1-BIN-K2-07",
@@ -22,88 +15,41 @@
   "groups": [
     {
       "name": "Organik",
-      "items": [
-        "kulit pisang",
-        "daun kering",
-        "sisa nasi",
-        "cangkang telur",
-        "sisa sayur"
-      ]
+      "items": ["kulit pisang", "daun kering", "sisa nasi", "cangkang telur", "sisa sayur"]
     },
     {
       "name": "Anorganik",
-      "items": [
-        "botol plastik",
-        "kaleng",
-        "kaca",
-        "kantong plastik",
-        "sedotan"
-      ]
+      "items": ["botol plastik", "kaleng", "kaca", "kantong plastik", "sedotan"]
     },
     {
       "name": "Bahan berbahaya",
-      "items": [
-        "baterai",
-        "lampu bekas",
-        "obat kedaluwarsa",
-        "kaleng semprotan"
-      ]
+      "items": ["baterai", "lampu bekas", "obat kedaluwarsa", "kaleng semprotan"]
     }
   ],
   "questions": [
     {
       "q": "Sampah organik bisa diolah menjadi",
-      "options": [
-        "kompos",
-        "kaca",
-        "plastik",
-        "baterai"
-      ]
+      "options": ["kompos", "kaca", "plastik", "baterai"]
     },
     {
       "q": "Membawa botol minum sendiri adalah contoh",
-      "options": [
-        "mengurangi sampah",
-        "menambah sampah",
-        "membakar sampah",
-        "menimbun sampah"
-      ]
+      "options": ["mengurangi sampah", "menambah sampah", "membakar sampah", "menimbun sampah"]
     },
     {
       "q": "Botol bekas menjadi pot tanaman adalah contoh",
-      "options": [
-        "memakai kembali",
-        "membuang",
-        "membakar",
-        "mengubur"
-      ]
+      "options": ["memakai kembali", "membuang", "membakar", "mengubur"]
     },
     {
       "q": "Mengolah kertas bekas menjadi kertas baru disebut",
-      "options": [
-        "daur ulang",
-        "menumpuk",
-        "mengurangi",
-        "menolak"
-      ]
+      "options": ["daur ulang", "menumpuk", "mengurangi", "menolak"]
     },
     {
       "q": "Sampah yang paling lama terurai",
-      "options": [
-        "plastik",
-        "daun",
-        "kulit buah",
-        "kertas"
-      ]
+      "options": ["plastik", "daun", "kulit buah", "kertas"]
     },
     {
       "q": "Membakar sampah plastik berbahaya karena",
-      "options": [
-        "asapnya beracun",
-        "apinya kecil",
-        "abunya wangi",
-        "menyuburkan tanah"
-      ]
+      "options": ["asapnya beracun", "apinya kecil", "abunya wangi", "menyuburkan tanah"]
     }
   ],
   "status": "draft"

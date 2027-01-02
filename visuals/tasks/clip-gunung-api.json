@@ -4,20 +4,11 @@
   "slot": "clip",
   "ifp": "bumi-gunung-api",
   "priority": 2,
-  "size": [
-    1920,
-    1080
-  ],
+  "size": [1920, 1080],
   "seconds": 14,
   "scene": "The cut-open volcano. Magma rises slowly in the pipe, pressure lifts the surface a little, ash rises first, then a slow lava stream runs down one side and darkens as it cools.",
-  "show": [
-    "Magma comes from the chamber below",
-    "Lava darkens from the edges"
-  ],
-  "avoid": [
-    "People, houses",
-    "Explosive flashes"
-  ],
+  "show": ["Magma comes from the chamber below", "Lava darkens from the edges"],
+  "avoid": ["People, houses", "Explosive flashes"],
   "alt": "Magma naik lalu keluar menjadi lava",
   "ask": "Kapan magma mulai disebut lava?"
 }

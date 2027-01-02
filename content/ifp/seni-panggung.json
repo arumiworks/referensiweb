@@ -4,11 +4,7 @@
   "title": "Tari dan teater",
   "summary": "Kenali istilah gerak, panggung, dan peran.",
   "subject": "seni",
-  "grades": [
-    7,
-    8,
-    9
-  ],
+  "grades": [7, 8, 9],
   "topics": [
     "SIGRAK-SMP-2026-R1-SB-TARI-K7-02",
     "SIGRAK-SMP-2026-R1-SB-TARI-K7-04",
@@ -52,21 +48,11 @@
   "questions": [
     {
       "q": "Pola garis yang dilalui penari disebut",
-      "options": [
-        "desain lantai",
-        "tata rias",
-        "tempo",
-        "naskah"
-      ]
+      "options": ["desain lantai", "tata rias", "tempo", "naskah"]
     },
     {
       "q": "Lenong adalah teater rakyat dari",
-      "options": [
-        "Betawi",
-        "Bali",
-        "Aceh",
-        "Papua"
-      ]
+      "options": ["Betawi", "Bali", "Aceh", "Papua"]
     }
   ],
   "status": "draft"

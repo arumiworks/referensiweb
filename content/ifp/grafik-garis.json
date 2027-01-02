@@ -4,12 +4,8 @@
   "title": "Grafik garis lurus",
   "summary": "Ubah gradien dan titik potong, amati arah garisnya.",
   "subject": "matematika",
-  "grades": [
-    8
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K8-04"
-  ],
+  "grades": [8],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K8-04"],
   "lab": "line-graph",
   "generator": "slope",
   "status": "draft"

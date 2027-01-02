@@ -4,93 +4,42 @@
   "title": "Pertolongan pertama",
   "summary": "Urutkan langkah menolong luka ringan, mimisan, dan terkilir.",
   "subject": "pjok",
-  "grades": [
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-PJOK-K6-05",
-    "SIGRAK-SMP-2026-R1-PJOK-K8-08"
-  ],
+  "grades": [5, 6, 7, 8, 9],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K6-05", "SIGRAK-SMP-2026-R1-PJOK-K8-08"],
   "sequences": [
     {
       "title": "Merawat luka lecet",
-      "steps": [
-        "cuci tangan",
-        "alirkan air bersih ke luka",
-        "keringkan sekitar luka",
-        "tutup dengan perban bersih",
-        "lapor kepada guru"
-      ]
+      "steps": ["cuci tangan", "alirkan air bersih ke luka", "keringkan sekitar luka", "tutup dengan perban bersih", "lapor kepada guru"]
     },
     {
       "title": "Menolong mimisan",
-      "steps": [
-        "duduk tegak",
-        "condongkan badan ke depan",
-        "jepit cuping hidung",
-        "bernapas lewat mulut",
-        "cari bantuan jika tidak berhenti"
-      ]
+      "steps": ["duduk tegak", "condongkan badan ke depan", "jepit cuping hidung", "bernapas lewat mulut", "cari bantuan jika tidak berhenti"]
     }
   ],
   "questions": [
     {
       "q": "Kaki terkilir, langkah awal",
-      "options": [
-        "istirahatkan dan kompres dingin",
-        "dipijat kuat",
-        "dipaksa berlari",
-        "dikompres air panas"
-      ]
+      "options": ["istirahatkan dan kompres dingin", "dipijat kuat", "dipaksa berlari", "dikompres air panas"]
     },
     {
       "q": "Luka bakar ringan pertama-tama",
-      "options": [
-        "aliri air mengalir suhu ruang",
-        "diolesi pasta gigi",
-        "ditempeli es batu",
-        "diolesi mentega"
-      ]
+      "options": ["aliri air mengalir suhu ruang", "diolesi pasta gigi", "ditempeli es batu", "diolesi mentega"]
     },
     {
       "q": "Teman pingsan, sebaiknya",
-      "options": [
-        "panggil orang dewasa dan pastikan ia bernapas",
-        "beri minum",
-        "guncang keras",
-        "tinggalkan"
-      ]
+      "options": ["panggil orang dewasa dan pastikan ia bernapas", "beri minum", "guncang keras", "tinggalkan"]
     },
     {
       "q": "Nomor layanan ambulans di Indonesia",
-      "options": [
-        "119",
-        "113",
-        "110",
-        "123"
-      ]
+      "options": ["119", "113", "110", "123"]
     },
     {
       "q": "Sebelum menolong, pastikan",
-      "options": [
-        "tempatnya aman",
-        "ada kamera",
-        "teman banyak",
-        "cuaca cerah"
-      ]
+      "options": ["tempatnya aman", "ada kamera", "teman banyak", "cuaca cerah"]
     },
     {
       "q": "Tersedak dan masih bisa batuk, anjurkan",
-      "options": [
-        "terus batuk",
-        "minum banyak",
-        "berbaring",
-        "makan nasi"
-      ]
+      "options": ["terus batuk", "minum banyak", "berbaring", "makan nasi"]
     }
   ],
   "note": "Ini pengenalan, bukan pengganti pelatihan. Kejadian berat selalu ditangani orang dewasa atau tenaga kesehatan.",

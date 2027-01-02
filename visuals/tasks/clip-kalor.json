@@ -4,19 +4,11 @@
   "slot": "clip",
   "ifp": "kalor",
   "priority": 2,
-  "size": [
-    1920,
-    1080
-  ],
+  "size": [1920, 1080],
   "seconds": 15,
   "scene": "Three short scenes in one take, camera slides right: a metal spoon in hot tea with small butter dabs melting one after another from the tea upwards; coloured water circling in a glass pot over a small flame; hands warmed in front of a campfire.",
-  "show": [
-    "Butter near the tea melts first",
-    "Water rises above the flame and sinks at the side"
-  ],
-  "avoid": [
-    "Children near open fire without distance"
-  ],
+  "show": ["Butter near the tea melts first", "Water rises above the flame and sinks at the side"],
+  "avoid": ["Children near open fire without distance"],
   "alt": "Mentega meleleh di sendok, air berputar, dan tangan menghangat",
   "ask": "Dari tiga kejadian itu, mana yang tidak memerlukan zat perantara?"
 }

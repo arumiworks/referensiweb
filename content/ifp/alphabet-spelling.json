@@ -4,106 +4,48 @@
   "title": "Spelling",
   "summary": "Lengkapi huruf yang hilang pada kata bahasa Inggris.",
   "subject": "bahasa-inggris",
-  "grades": [
-    1,
-    2,
-    3,
-    4
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIG-K1-03",
-    "SIGRAK-SD-2026-R1-BIG-K3-05"
-  ],
+  "grades": [1, 2, 3, 4],
+  "topics": ["SIGRAK-SD-2026-R1-BIG-K1-03", "SIGRAK-SD-2026-R1-BIG-K3-05"],
   "questions": [
     {
       "q": "app_e",
-      "options": [
-        "l",
-        "r",
-        "e",
-        "i"
-      ]
+      "options": ["l", "r", "e", "i"]
     },
     {
       "q": "b_ok",
-      "options": [
-        "o",
-        "a",
-        "u",
-        "e"
-      ]
+      "options": ["o", "a", "u", "e"]
     },
     {
       "q": "sch_ol",
-      "options": [
-        "o",
-        "a",
-        "u",
-        "i"
-      ]
+      "options": ["o", "a", "u", "i"]
     },
     {
       "q": "w_ter",
-      "options": [
-        "a",
-        "o",
-        "e",
-        "i"
-      ]
+      "options": ["a", "o", "e", "i"]
     },
     {
       "q": "fri_nd",
-      "options": [
-        "e",
-        "i",
-        "a",
-        "o"
-      ]
+      "options": ["e", "i", "a", "o"]
     },
     {
       "q": "moth_r",
-      "options": [
-        "e",
-        "a",
-        "o",
-        "u"
-      ]
+      "options": ["e", "a", "o", "u"]
     },
     {
       "q": "k_te",
-      "options": [
-        "i",
-        "a",
-        "o",
-        "u"
-      ]
+      "options": ["i", "a", "o", "u"]
     },
     {
       "q": "tr_e",
-      "options": [
-        "e",
-        "a",
-        "i",
-        "o"
-      ]
+      "options": ["e", "a", "i", "o"]
     },
     {
       "q": "ch_ir",
-      "options": [
-        "a",
-        "e",
-        "o",
-        "u"
-      ]
+      "options": ["a", "e", "o", "u"]
     },
     {
       "q": "h_use",
-      "options": [
-        "o",
-        "a",
-        "e",
-        "i"
-      ]
+      "options": ["o", "a", "e", "i"]
     }
   ],
   "status": "draft"

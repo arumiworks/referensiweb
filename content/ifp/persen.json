@@ -4,14 +4,8 @@
   "title": "Persentase",
   "summary": "Warnai kisi seratus dan lihat hubungan persen, pecahan, dan desimal.",
   "subject": "matematika",
-  "grades": [
-    6,
-    7
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K7-02",
-    "SIGRAK-SMP-2026-R1-MTK-K7-03"
-  ],
+  "grades": [6, 7],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K7-02", "SIGRAK-SMP-2026-R1-MTK-K7-03"],
   "lab": "percent",
   "generator": "percent",
   "status": "draft"

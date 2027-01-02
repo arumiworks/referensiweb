@@ -4,15 +4,8 @@
   "title": "Keliling dan luas",
   "summary": "Ubah panjang dan lebar kebun, bandingkan keliling dengan luasnya.",
   "subject": "matematika",
-  "grades": [
-    4,
-    5
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K4-04",
-    "SIGRAK-SD-2026-R1-MTK-K5-04",
-    "SIGRAK-SD-2026-R1-MTK-K5-05"
-  ],
+  "grades": [4, 5],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K4-04", "SIGRAK-SD-2026-R1-MTK-K5-04", "SIGRAK-SD-2026-R1-MTK-K5-05"],
   "lab": "area",
   "generator": "perimeter-area",
   "status": "draft"

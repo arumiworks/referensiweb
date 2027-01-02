@@ -4,18 +4,10 @@
   "slot": "term",
   "ifp": "batik",
   "priority": 2,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "A flat square piece of cotton with the truntum motif: small star-like flowers scattered evenly on a dark brown ground, cream lines.",
-  "show": [
-    "Small eight-pointed blossoms at regular distance"
-  ],
-  "avoid": [
-    "Large flowers, leaves",
-    "A person wearing the cloth"
-  ],
+  "show": ["Small eight-pointed blossoms at regular distance"],
+  "avoid": ["Large flowers, leaves", "A person wearing the cloth"],
   "alt": "Kain gelap dengan bunga kecil seperti bintang",
   "term": "truntum"
 }

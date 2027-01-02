@@ -4,12 +4,8 @@
   "title": "Bioteknologi",
   "summary": "Pasangkan makanan dengan mikroorganisme pembuatnya.",
   "subject": "ipa",
-  "grades": [
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K9-04"
-  ],
+  "grades": [9],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K9-04"],
   "terms": [
     {
       "term": "tempe",
@@ -43,34 +39,17 @@
   "groups": [
     {
       "name": "Konvensional",
-      "items": [
-        "tempe",
-        "tape",
-        "yoghurt",
-        "roti"
-      ]
+      "items": ["tempe", "tape", "yoghurt", "roti"]
     },
     {
       "name": "Modern",
-      "items": [
-        "tanaman transgenik",
-        "insulin rekayasa",
-        "kultur jaringan",
-        "kloning"
-      ]
+      "items": ["tanaman transgenik", "insulin rekayasa", "kultur jaringan", "kloning"]
     }
   ],
   "sequences": [
     {
       "title": "Membuat tempe",
-      "steps": [
-        "rendam dan kupas kedelai",
-        "kukus kedelai",
-        "dinginkan",
-        "taburi ragi tempe",
-        "bungkus",
-        "simpan satu sampai dua hari"
-      ]
+      "steps": ["rendam dan kupas kedelai", "kukus kedelai", "dinginkan", "taburi ragi tempe", "bungkus", "simpan satu sampai dua hari"]
     }
   ],
   "status": "draft"

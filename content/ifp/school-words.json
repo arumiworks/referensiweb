@@ -4,20 +4,8 @@
   "title": "My school day",
   "summary": "Susun kata benda di sekolah dalam bahasa Inggris.",
   "subject": "bahasa-inggris",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIG-K1-07",
-    "SIGRAK-SD-2026-R1-BIG-K3-05",
-    "SIGRAK-SMP-2026-R1-BIG-K7-03"
-  ],
+  "grades": [1, 2, 3, 4, 5, 6, 7],
+  "topics": ["SIGRAK-SD-2026-R1-BIG-K1-07", "SIGRAK-SD-2026-R1-BIG-K3-05", "SIGRAK-SMP-2026-R1-BIG-K7-03"],
   "terms": [
     {
       "term": "book",

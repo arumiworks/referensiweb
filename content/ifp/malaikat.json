@@ -4,18 +4,8 @@
   "title": "Malaikat dan tugasnya",
   "summary": "Pasangkan nama malaikat dengan tugasnya.",
   "subject": "pai",
-  "grades": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-PAI-K2-07",
-    "SIGRAK-SMP-2026-R1-PAI-K7-07"
-  ],
+  "grades": [2, 3, 4, 5, 6, 7],
+  "topics": ["SIGRAK-SD-2026-R1-PAI-K2-07", "SIGRAK-SMP-2026-R1-PAI-K7-07"],
   "terms": [
     {
       "term": "Jibril",

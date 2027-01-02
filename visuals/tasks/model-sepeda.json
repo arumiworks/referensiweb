@@ -1,0 +1,38 @@
+{
+  "id": "model-sepeda",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "gaya",
+  "priority": 2,
+  "scene": "A simple city bicycle from the side, standing on its stand: two wheels with spokes and rubber tyres with clear tread, steel frame, pedals with chain and chain wheel, handlebar with brake levers, brake blocks at both rims.",
+  "show": ["Brake blocks sit at the rim of both wheels", "The chain runs from the chain wheel to the rear wheel"],
+  "avoid": ["Brand marks", "A rider"],
+  "alt": "Sepeda dengan rem, rantai, dan pedal",
+  "parts": [
+    {
+      "id": "tyre",
+      "name": "ban",
+      "note": "Alurnya memperbesar gaya gesek dengan jalan."
+    },
+    {
+      "id": "brake",
+      "name": "rem",
+      "note": "Gaya gesek karet rem memperlambat roda."
+    },
+    {
+      "id": "pedal",
+      "name": "pedal",
+      "note": "Otot kaki memberi dorongan di sini."
+    },
+    {
+      "id": "chain",
+      "name": "rantai",
+      "note": "Meneruskan tarikan dari pedal ke roda belakang."
+    },
+    {
+      "id": "handlebar",
+      "name": "setang",
+      "note": "Mengubah arah gerak sepeda."
+    }
+  ]
+}

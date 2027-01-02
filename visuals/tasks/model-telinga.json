@@ -1,0 +1,38 @@
+{
+  "id": "model-telinga",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "bunyi",
+  "priority": 1,
+  "scene": "A human ear cut open from the front: the outer ear with its folds, the ear canal, the thin eardrum, the chain of three tiny ear bones and the snail-shaped cochlea with the three half-circle canals above it. Skin in a warm brown, bone in cream, cochlea in violet.",
+  "show": ["The eardrum closes the end of the canal", "Three ear bones lead from the eardrum to the cochlea", "The cochlea has about two and a half turns"],
+  "avoid": ["A whole head", "Blood, hair"],
+  "alt": "Telinga yang dibuka sehingga bagian dalamnya terlihat",
+  "parts": [
+    {
+      "id": "pinna",
+      "name": "daun telinga",
+      "note": "Menangkap bunyi dari sekitar kita."
+    },
+    {
+      "id": "canal",
+      "name": "saluran telinga",
+      "note": "Menyalurkan bunyi ke gendang telinga."
+    },
+    {
+      "id": "eardrum",
+      "name": "gendang telinga",
+      "note": "Selaput tipis yang bergetar saat bunyi datang."
+    },
+    {
+      "id": "ossicles",
+      "name": "tulang pendengaran",
+      "note": "Tiga tulang kecil yang memperkuat getaran."
+    },
+    {
+      "id": "cochlea",
+      "name": "rumah siput",
+      "note": "Mengubah getaran menjadi sinyal untuk otak."
+    }
+  ]
+}

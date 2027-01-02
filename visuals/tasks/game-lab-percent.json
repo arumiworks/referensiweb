@@ -1,0 +1,11 @@
+{
+  "id": "game-lab-percent",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [1600, 1200],
+  "scene": "A square sheet of ten by ten small tiles. The lower quarter is coral, the rest cream. One coral tile is just being laid down.",
+  "show": ["Ten by ten tiles", "Two full rows and a half row are coral"],
+  "avoid": ["Digits", "A percent sign"],
+  "alt": "Kisi seratus petak, seperempatnya berwarna"
+}

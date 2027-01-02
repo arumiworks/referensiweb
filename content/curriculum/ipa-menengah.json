@@ -1,467 +1,414 @@
 {
- "code": "IPA",
- "name": "Ilmu Pengetahuan Alam",
- "kind": "wajib",
- "levels": [
-  "smp",
-  "mts"
- ],
- "topics": [
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K7-01",
-   "subject": "IPA",
-   "grade": 7,
-   "semester": 1,
-   "title": "Hakikat IPA dan Pengukuran",
-   "hours": 20,
-   "goals": [
-    "Murid mampu menjelaskan langkah-langkah metode ilmiah serta mengidentifikasi pertanyaan yang dapat diselidiki dan membuat prediksinya.",
-    "Murid mampu mengukur panjang, massa, waktu, dan suhu dengan alat ukur dan satuan yang tepat.",
-    "Murid mampu mengidentifikasi potensi kekeliruan dalam pengukuran dan menjelaskan cara meningkatkan kualitas data.",
-    "Murid mampu menerapkan keselamatan kerja di laboratorium dan mengomunikasikan hasil pengukuran secara sistematis."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K7-02",
-   "subject": "IPA",
-   "grade": 7,
-   "semester": 1,
-   "title": "Klasifikasi Materi",
-   "hours": 16,
-   "goals": [
-    "Murid mampu mengelompokkan materi menjadi unsur, senyawa, dan campuran berdasarkan hasil pengamatan.",
-    "Murid mampu membedakan campuran homogen dan heterogen serta merencanakan cara memisahkannya.",
-    "Murid mampu mengidentifikasi sifat asam, basa, dan garam dengan indikator."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K7-03",
-   "subject": "IPA",
-   "grade": 7,
-   "semester": 1,
-   "title": "Sifat dan Perubahan Materi",
-   "hours": 16,
-   "goals": [
-    "Murid mampu menjelaskan wujud zat, susunan partikelnya, serta sifat fisika dan sifat kimia zat.",
-    "Murid mampu menganalisis perubahan wujud zat.",
-    "Murid mampu membedakan perubahan fisika dan perubahan kimia berdasarkan data pengamatan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K7-04",
-   "subject": "IPA",
-   "grade": 7,
-   "semester": 1,
-   "title": "Suhu, Kalor, dan Perpindahannya",
-   "hours": 20,
-   "goals": [
-    "Murid mampu menjelaskan konsep suhu dan mengonversi skala termometer.",
-    "Murid mampu menganalisis pengaruh kalor terhadap perubahan suhu dan wujud zat.",
-    "Murid mampu menjelaskan pemuaian zat dan penerapannya dalam kehidupan sehari-hari.",
-    "Murid mampu menyelidiki perpindahan kalor secara konduksi, konveksi, dan radiasi serta mengolah datanya dalam tabel dan grafik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K7-05",
-   "subject": "IPA",
-   "grade": 7,
-   "semester": 2,
-   "title": "Gerak dan Gaya",
-   "hours": 20,
-   "goals": [
-    "Murid mampu membedakan gerak lurus beraturan dan gerak lurus berubah beraturan berdasarkan data jarak dan waktu.",
-    "Murid mampu menyajikan data gerak dalam grafik dan menarik kesimpulan dari pola datanya.",
-    "Murid mampu menganalisis jenis-jenis gaya dan pengaruhnya terhadap gerak benda.",
-    "Murid mampu menerapkan hukum Newton pada peristiwa sehari-hari."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K7-06",
-   "subject": "IPA",
-   "grade": 7,
-   "semester": 2,
-   "title": "Klasifikasi Makhluk Hidup",
-   "hours": 20,
-   "goals": [
-    "Murid mampu mengidentifikasi ciri-ciri makhluk hidup melalui pengamatan.",
-    "Murid mampu menelaah hasil identifikasi makhluk hidup dan mengelompokkannya berdasarkan karakteristiknya.",
-    "Murid mampu menggunakan kunci determinasi sederhana untuk mengklasifikasi makhluk hidup.",
-    "Murid mampu menjelaskan sistem klasifikasi lima kingdom dan tata nama ilmiah."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K7-07",
-   "subject": "IPA",
-   "grade": 7,
-   "semester": 2,
-   "title": "Interaksi Makhluk Hidup dan Lingkungannya",
-   "hours": 16,
-   "goals": [
-    "Murid mampu menjelaskan komponen biotik dan abiotik serta tingkatan organisasi dalam ekosistem.",
-    "Murid mampu menganalisis pola interaksi makhluk hidup, rantai makanan, dan jaring-jaring makanan.",
-    "Murid mampu menganalisis pengaruh kegiatan manusia terhadap ekosistem dan keanekaragaman hayati."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K7-08",
-   "subject": "IPA",
-   "grade": 7,
-   "semester": 2,
-   "title": "Perubahan Iklim",
-   "hours": 16,
-   "goals": [
-    "Murid mampu menjelaskan efek rumah kaca dan penyebab perubahan iklim.",
-    "Murid mampu menganalisis data tentang akibat perubahan iklim bagi makhluk hidup dan lingkungan sekitarnya.",
-    "Murid mampu merancang upaya untuk mencegah dan mengatasi perubahan iklim di lingkungan sekitarnya.",
-    "Murid mampu mengomunikasikan rancangan upaya mengatasi perubahan iklim dengan argumen yang didukung data."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K8-01",
-   "subject": "IPA",
-   "grade": 8,
-   "semester": 1,
-   "title": "Sistem Organisasi Kehidupan",
-   "hours": 16,
-   "goals": [
-    "Murid mampu mengamati sel tumbuhan dan sel hewan dengan mikroskop serta mencatat perbedaannya.",
-    "Murid mampu menjelaskan bagian-bagian sel dan fungsinya.",
-    "Murid mampu menganalisis tingkatan organisasi kehidupan dari sel hingga organisme."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K8-02",
-   "subject": "IPA",
-   "grade": 8,
-   "semester": 1,
-   "title": "Sistem Gerak Manusia",
-   "hours": 16,
-   "goals": [
-    "Murid mampu menjelaskan struktur dan fungsi rangka, sendi, dan otot.",
-    "Murid mampu menganalisis mekanisme gerak pada manusia.",
-    "Murid mampu menganalisis kelainan dan gangguan sistem gerak serta cara mencegahnya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K8-03",
-   "subject": "IPA",
-   "grade": 8,
-   "semester": 1,
-   "title": "Usaha, Energi, dan Pesawat Sederhana",
-   "hours": 20,
-   "goals": [
-    "Murid mampu menjelaskan bentuk-bentuk energi dan perubahannya.",
-    "Murid mampu menganalisis hubungan usaha, gaya, dan perpindahan.",
-    "Murid mampu menganalisis hubungan usaha dan energi, termasuk daya.",
-    "Murid mampu menyelidiki keuntungan mekanis pesawat sederhana dan mengomunikasikan hasilnya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K8-04",
-   "subject": "IPA",
-   "grade": 8,
-   "semester": 1,
-   "title": "Sistem Pencernaan",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan zat makanan dan kebutuhan gizi seimbang.",
-    "Murid mampu menganalisis organ pencernaan dan fungsinya.",
-    "Murid mampu menganalisis gangguan sistem pencernaan dan cara mencegahnya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K8-05",
-   "subject": "IPA",
-   "grade": 8,
-   "semester": 1,
-   "title": "Zat Aditif dan Zat Adiktif",
-   "hours": 8,
-   "goals": [
-    "Murid mampu mengidentifikasi zat aditif alami dan buatan dari label kemasan makanan.",
-    "Murid mampu mengevaluasi keputusan yang tepat untuk menghindari zat aditif dan zat adiktif yang membahayakan diri dan lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K8-06",
-   "subject": "IPA",
-   "grade": 8,
-   "semester": 2,
-   "title": "Tekanan Zat",
-   "hours": 20,
-   "goals": [
-    "Murid mampu menjelaskan tekanan zat padat.",
-    "Murid mampu menyelidiki tekanan hidrostatis dan hukum Pascal.",
-    "Murid mampu menjelaskan hukum Archimedes serta peristiwa terapung, melayang, dan tenggelam.",
-    "Murid mampu menjelaskan tekanan gas dan tekanan pada makhluk hidup."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K8-07",
-   "subject": "IPA",
-   "grade": 8,
-   "semester": 2,
-   "title": "Sistem Peredaran Darah",
-   "hours": 16,
-   "goals": [
-    "Murid mampu menjelaskan komponen darah dan fungsinya.",
-    "Murid mampu menganalisis organ peredaran darah serta mekanisme peredaran darah besar dan kecil.",
-    "Murid mampu mengukur denyut nadi dan menyajikan datanya dalam tabel dan grafik.",
-    "Murid mampu menganalisis kelainan dan gangguan sistem peredaran darah serta cara mencegahnya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K8-08",
-   "subject": "IPA",
-   "grade": 8,
-   "semester": 2,
-   "title": "Sistem Pernapasan",
-   "hours": 16,
-   "goals": [
-    "Murid mampu menjelaskan organ pernapasan dan fungsinya.",
-    "Murid mampu menganalisis mekanisme pernapasan dada dan pernapasan perut.",
-    "Murid mampu menganalisis gangguan sistem pernapasan, termasuk bahaya asap rokok, serta cara mencegahnya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K8-09",
-   "subject": "IPA",
-   "grade": 8,
-   "semester": 2,
-   "title": "Getaran, Gelombang, Bunyi, dan Cahaya",
-   "hours": 20,
-   "goals": [
-    "Murid mampu menjelaskan getaran beserta periode dan frekuensinya.",
-    "Murid mampu menganalisis gelombang transversal dan gelombang longitudinal.",
-    "Murid mampu menganalisis sifat bunyi dan pemanfaatannya dalam kehidupan sehari-hari.",
-    "Murid mampu menganalisis sifat cahaya serta pemanfaatannya pada cermin, lensa, dan alat optik."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K9-01",
-   "subject": "IPA",
-   "grade": 9,
-   "semester": 1,
-   "title": "Sistem Ekskresi",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan organ ekskresi dan fungsinya.",
-    "Murid mampu menganalisis proses pembentukan urine.",
-    "Murid mampu menganalisis gangguan sistem ekskresi dan cara menjaga kesehatannya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K9-02",
-   "subject": "IPA",
-   "grade": 9,
-   "semester": 1,
-   "title": "Sistem Reproduksi Manusia",
-   "hours": 16,
-   "goals": [
-    "Murid mampu menjelaskan organ reproduksi laki-laki dan perempuan serta fungsinya.",
-    "Murid mampu menjelaskan perubahan pada masa pubertas.",
-    "Murid mampu menjelaskan proses pembuahan dan perkembangan janin.",
-    "Murid mampu menganalisis gangguan sistem reproduksi dan cara menjaga kesehatannya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K9-03",
-   "subject": "IPA",
-   "grade": 9,
-   "semester": 1,
-   "title": "Pewarisan Sifat",
-   "hours": 20,
-   "goals": [
-    "Murid mampu menjelaskan materi genetik, yaitu gen, DNA, dan kromosom.",
-    "Murid mampu menganalisis pewarisan sifat menurut hukum Mendel pada persilangan monohibrid dan dihibrid.",
-    "Murid mampu memprediksi hasil persilangan dan membandingkannya dengan data hasil simulasi.",
-    "Murid mampu menganalisis penerapan pewarisan sifat pada manusia dan pemuliaan makhluk hidup."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K9-04",
-   "subject": "IPA",
-   "grade": 9,
-   "semester": 1,
-   "title": "Bioteknologi Konvensional",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan prinsip bioteknologi konvensional dan peran mikroorganisme di dalamnya.",
-    "Murid mampu membuat produk bioteknologi konvensional dari bahan di lingkungan sekitarnya.",
-    "Murid mampu mengevaluasi hasil pembuatan produk dan mengomunikasikannya."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K9-05",
-   "subject": "IPA",
-   "grade": 9,
-   "semester": 1,
-   "title": "Listrik Statis",
-   "hours": 12,
-   "goals": [
-    "Murid mampu menjelaskan muatan listrik dan cara memberi muatan pada benda.",
-    "Murid mampu menganalisis gaya listrik antarmuatan.",
-    "Murid mampu menjelaskan gejala listrik statis dalam kehidupan sehari-hari, termasuk petir dan penangkal petir."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K9-06",
-   "subject": "IPA",
-   "grade": 9,
-   "semester": 2,
-   "title": "Listrik Dinamis dan Sumber Energi Listrik",
-   "hours": 20,
-   "goals": [
-    "Murid mampu menyelidiki hubungan kuat arus, tegangan, dan hambatan pada rangkaian listrik.",
-    "Murid mampu menganalisis rangkaian listrik seri dan paralel.",
-    "Murid mampu menghitung energi dan daya listrik serta biaya pemakaiannya di rumah.",
-    "Murid mampu mengevaluasi pemanfaatan sumber energi listrik ramah lingkungan."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K9-07",
-   "subject": "IPA",
-   "grade": 9,
-   "semester": 2,
-   "title": "Kemagnetan",
-   "hours": 16,
-   "goals": [
-    "Murid mampu menjelaskan sifat magnet dan cara membuat magnet.",
-    "Murid mampu menganalisis medan magnet di sekitar kawat berarus dan elektromagnet.",
-    "Murid mampu menjelaskan induksi elektromagnetik dan penerapannya pada generator dan transformator."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  },
-  {
-   "code": "SIGRAK-SMP-2026-R1-IPA-K9-08",
-   "subject": "IPA",
-   "grade": 9,
-   "semester": 2,
-   "title": "Bumi, Bulan, dan Matahari dalam Sistem Tata Surya",
-   "hours": 20,
-   "goals": [
-    "Murid mampu menjelaskan anggota sistem tata surya dan karakteristiknya.",
-    "Murid mampu menganalisis rotasi dan revolusi bumi serta akibatnya.",
-    "Murid mampu menganalisis posisi relatif bumi, bulan, dan matahari untuk menjelaskan fase bulan, gerhana, dan pasang surut.",
-    "Murid mampu menghubungkan posisi bumi terhadap matahari dengan musim dan perubahan iklim."
-   ],
-   "outcomes": [
-    "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"
-   ]
-  }
- ],
- "outcomes": [
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01",
-   "phase": "D",
-   "element": "Pemahaman IPA",
-   "text": "Menelaah hasil identifikasi makhluk hidup sesuai dengan karakteristiknya; menganalisis klasifikasi, sifat, dan perubahan materi; menganalisis sistem organisasi kehidupan, fungsi, serta kelainan atau gangguan yang muncul pada sistem organ; menganalisis interaksi antar makhluk hidup dan lingkungannya dalam merancang upaya-upaya untuk mencegah dan mengatasi perubahan iklim; menganalisis pewarisan sifat; membuat bioteknologi konvensional di lingkungan sekitarnya; menerapkan pengukuran terhadap aspek fisis dalam kehidupan sehari-hari; menganalisis ragam gerak, gaya, dan tekanan; menganalisis hubungan usaha dan energi; menganalisis pengaruh kalor dan perpindahannya terhadap perubahan suhu; menganalisis gelombang dan pemanfaatannya dalam kehidupan sehari-hari; menganalisis gejala kemagnetan dan kelistrikan untuk menyelesaikan tantangan yang dihadapi dalam kehidupan sehari-hari termasuk pemanfaatan sumber energi listrik ramah lingkungan; menganalisis posisi relatif bumi-bulan-matahari dalam sistem tata surya untuk menjelaskan fenomena alam dan perubahan iklim; serta mengevaluasi keputusan yang tepat untuk menghindari zat aditif dan adiktif yang membahayakan dirinya dan lingkungan."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-02",
-   "phase": "D",
-   "element": "Keterampilan Proses",
-   "text": "Melakukan pengamatan terhadap fenomena dan peristiwa di sekitarnya dan mencatat hasil pengamatannya dengan memperhatikan karakteristik objek yang diamati."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-03",
-   "phase": "D",
-   "element": "Keterampilan Proses",
-   "text": "Mengidentifikasi pertanyaan yang dapat diselidiki secara ilmiah dan membuat prediksinya."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-04",
-   "phase": "D",
-   "element": "Keterampilan Proses",
-   "text": "Merencanakan dan melakukan langkah-langkah operasional untuk menjawab pertanyaan; murid menggunakan alat bantu pengukuran untuk mendapatkan data yang akurat dan memahami adanya potensi kekeliruan dalam penyelidikan."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-05",
-   "phase": "D",
-   "element": "Keterampilan Proses",
-   "text": "Mengolah data dalam bentuk tabel, grafik, dan model serta menjelaskan hasil pengamatan dan pola atau hubungan pada data; murid mengumpulkan data dari penyelidikan yang dilakukannya, serta menggunakan pemahaman sains untuk mengidentifikasi hubungan dan menarik kesimpulan berdasarkan bukti."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-06",
-   "phase": "D",
-   "element": "Keterampilan Proses",
-   "text": "Mengidentifikasi sumber ketidakpastian dan kemungkinan penjelasan alternatif dalam rangka mengevaluasi kesimpulan, serta menjelaskan cara spesifik untuk meningkatkan kualitas data."
-  },
-  {
-   "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-07",
-   "phase": "D",
-   "element": "Keterampilan Proses",
-   "text": "Mengomunikasikan hasil penyelidikan secara sistematis dan utuh yang ditunjang dengan argumen dan bahasa yang sesuai konteks penyelidikan."
-  }
- ]
+  "code": "IPA",
+  "name": "Ilmu Pengetahuan Alam",
+  "kind": "wajib",
+  "levels": ["smp", "mts"],
+  "topics": [
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K7-01",
+      "subject": "IPA",
+      "grade": 7,
+      "semester": 1,
+      "title": "Hakikat IPA dan Pengukuran",
+      "hours": 20,
+      "goals": [
+        "Murid mampu menjelaskan langkah-langkah metode ilmiah serta mengidentifikasi pertanyaan yang dapat diselidiki dan membuat prediksinya.",
+        "Murid mampu mengukur panjang, massa, waktu, dan suhu dengan alat ukur dan satuan yang tepat.",
+        "Murid mampu mengidentifikasi potensi kekeliruan dalam pengukuran dan menjelaskan cara meningkatkan kualitas data.",
+        "Murid mampu menerapkan keselamatan kerja di laboratorium dan mengomunikasikan hasil pengukuran secara sistematis."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K7-02",
+      "subject": "IPA",
+      "grade": 7,
+      "semester": 1,
+      "title": "Klasifikasi Materi",
+      "hours": 16,
+      "goals": [
+        "Murid mampu mengelompokkan materi menjadi unsur, senyawa, dan campuran berdasarkan hasil pengamatan.",
+        "Murid mampu membedakan campuran homogen dan heterogen serta merencanakan cara memisahkannya.",
+        "Murid mampu mengidentifikasi sifat asam, basa, dan garam dengan indikator."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K7-03",
+      "subject": "IPA",
+      "grade": 7,
+      "semester": 1,
+      "title": "Sifat dan Perubahan Materi",
+      "hours": 16,
+      "goals": [
+        "Murid mampu menjelaskan wujud zat, susunan partikelnya, serta sifat fisika dan sifat kimia zat.",
+        "Murid mampu menganalisis perubahan wujud zat.",
+        "Murid mampu membedakan perubahan fisika dan perubahan kimia berdasarkan data pengamatan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K7-04",
+      "subject": "IPA",
+      "grade": 7,
+      "semester": 1,
+      "title": "Suhu, Kalor, dan Perpindahannya",
+      "hours": 20,
+      "goals": [
+        "Murid mampu menjelaskan konsep suhu dan mengonversi skala termometer.",
+        "Murid mampu menganalisis pengaruh kalor terhadap perubahan suhu dan wujud zat.",
+        "Murid mampu menjelaskan pemuaian zat dan penerapannya dalam kehidupan sehari-hari.",
+        "Murid mampu menyelidiki perpindahan kalor secara konduksi, konveksi, dan radiasi serta mengolah datanya dalam tabel dan grafik."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K7-05",
+      "subject": "IPA",
+      "grade": 7,
+      "semester": 2,
+      "title": "Gerak dan Gaya",
+      "hours": 20,
+      "goals": [
+        "Murid mampu membedakan gerak lurus beraturan dan gerak lurus berubah beraturan berdasarkan data jarak dan waktu.",
+        "Murid mampu menyajikan data gerak dalam grafik dan menarik kesimpulan dari pola datanya.",
+        "Murid mampu menganalisis jenis-jenis gaya dan pengaruhnya terhadap gerak benda.",
+        "Murid mampu menerapkan hukum Newton pada peristiwa sehari-hari."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K7-06",
+      "subject": "IPA",
+      "grade": 7,
+      "semester": 2,
+      "title": "Klasifikasi Makhluk Hidup",
+      "hours": 20,
+      "goals": [
+        "Murid mampu mengidentifikasi ciri-ciri makhluk hidup melalui pengamatan.",
+        "Murid mampu menelaah hasil identifikasi makhluk hidup dan mengelompokkannya berdasarkan karakteristiknya.",
+        "Murid mampu menggunakan kunci determinasi sederhana untuk mengklasifikasi makhluk hidup.",
+        "Murid mampu menjelaskan sistem klasifikasi lima kingdom dan tata nama ilmiah."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K7-07",
+      "subject": "IPA",
+      "grade": 7,
+      "semester": 2,
+      "title": "Interaksi Makhluk Hidup dan Lingkungannya",
+      "hours": 16,
+      "goals": [
+        "Murid mampu menjelaskan komponen biotik dan abiotik serta tingkatan organisasi dalam ekosistem.",
+        "Murid mampu menganalisis pola interaksi makhluk hidup, rantai makanan, dan jaring-jaring makanan.",
+        "Murid mampu menganalisis pengaruh kegiatan manusia terhadap ekosistem dan keanekaragaman hayati."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K7-08",
+      "subject": "IPA",
+      "grade": 7,
+      "semester": 2,
+      "title": "Perubahan Iklim",
+      "hours": 16,
+      "goals": [
+        "Murid mampu menjelaskan efek rumah kaca dan penyebab perubahan iklim.",
+        "Murid mampu menganalisis data tentang akibat perubahan iklim bagi makhluk hidup dan lingkungan sekitarnya.",
+        "Murid mampu merancang upaya untuk mencegah dan mengatasi perubahan iklim di lingkungan sekitarnya.",
+        "Murid mampu mengomunikasikan rancangan upaya mengatasi perubahan iklim dengan argumen yang didukung data."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K8-01",
+      "subject": "IPA",
+      "grade": 8,
+      "semester": 1,
+      "title": "Sistem Organisasi Kehidupan",
+      "hours": 16,
+      "goals": [
+        "Murid mampu mengamati sel tumbuhan dan sel hewan dengan mikroskop serta mencatat perbedaannya.",
+        "Murid mampu menjelaskan bagian-bagian sel dan fungsinya.",
+        "Murid mampu menganalisis tingkatan organisasi kehidupan dari sel hingga organisme."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K8-02",
+      "subject": "IPA",
+      "grade": 8,
+      "semester": 1,
+      "title": "Sistem Gerak Manusia",
+      "hours": 16,
+      "goals": [
+        "Murid mampu menjelaskan struktur dan fungsi rangka, sendi, dan otot.",
+        "Murid mampu menganalisis mekanisme gerak pada manusia.",
+        "Murid mampu menganalisis kelainan dan gangguan sistem gerak serta cara mencegahnya."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K8-03",
+      "subject": "IPA",
+      "grade": 8,
+      "semester": 1,
+      "title": "Usaha, Energi, dan Pesawat Sederhana",
+      "hours": 20,
+      "goals": [
+        "Murid mampu menjelaskan bentuk-bentuk energi dan perubahannya.",
+        "Murid mampu menganalisis hubungan usaha, gaya, dan perpindahan.",
+        "Murid mampu menganalisis hubungan usaha dan energi, termasuk daya.",
+        "Murid mampu menyelidiki keuntungan mekanis pesawat sederhana dan mengomunikasikan hasilnya."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K8-04",
+      "subject": "IPA",
+      "grade": 8,
+      "semester": 1,
+      "title": "Sistem Pencernaan",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan zat makanan dan kebutuhan gizi seimbang.",
+        "Murid mampu menganalisis organ pencernaan dan fungsinya.",
+        "Murid mampu menganalisis gangguan sistem pencernaan dan cara mencegahnya."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K8-05",
+      "subject": "IPA",
+      "grade": 8,
+      "semester": 1,
+      "title": "Zat Aditif dan Zat Adiktif",
+      "hours": 8,
+      "goals": [
+        "Murid mampu mengidentifikasi zat aditif alami dan buatan dari label kemasan makanan.",
+        "Murid mampu mengevaluasi keputusan yang tepat untuk menghindari zat aditif dan zat adiktif yang membahayakan diri dan lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K8-06",
+      "subject": "IPA",
+      "grade": 8,
+      "semester": 2,
+      "title": "Tekanan Zat",
+      "hours": 20,
+      "goals": [
+        "Murid mampu menjelaskan tekanan zat padat.",
+        "Murid mampu menyelidiki tekanan hidrostatis dan hukum Pascal.",
+        "Murid mampu menjelaskan hukum Archimedes serta peristiwa terapung, melayang, dan tenggelam.",
+        "Murid mampu menjelaskan tekanan gas dan tekanan pada makhluk hidup."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K8-07",
+      "subject": "IPA",
+      "grade": 8,
+      "semester": 2,
+      "title": "Sistem Peredaran Darah",
+      "hours": 16,
+      "goals": [
+        "Murid mampu menjelaskan komponen darah dan fungsinya.",
+        "Murid mampu menganalisis organ peredaran darah serta mekanisme peredaran darah besar dan kecil.",
+        "Murid mampu mengukur denyut nadi dan menyajikan datanya dalam tabel dan grafik.",
+        "Murid mampu menganalisis kelainan dan gangguan sistem peredaran darah serta cara mencegahnya."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K8-08",
+      "subject": "IPA",
+      "grade": 8,
+      "semester": 2,
+      "title": "Sistem Pernapasan",
+      "hours": 16,
+      "goals": [
+        "Murid mampu menjelaskan organ pernapasan dan fungsinya.",
+        "Murid mampu menganalisis mekanisme pernapasan dada dan pernapasan perut.",
+        "Murid mampu menganalisis gangguan sistem pernapasan, termasuk bahaya asap rokok, serta cara mencegahnya."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K8-09",
+      "subject": "IPA",
+      "grade": 8,
+      "semester": 2,
+      "title": "Getaran, Gelombang, Bunyi, dan Cahaya",
+      "hours": 20,
+      "goals": [
+        "Murid mampu menjelaskan getaran beserta periode dan frekuensinya.",
+        "Murid mampu menganalisis gelombang transversal dan gelombang longitudinal.",
+        "Murid mampu menganalisis sifat bunyi dan pemanfaatannya dalam kehidupan sehari-hari.",
+        "Murid mampu menganalisis sifat cahaya serta pemanfaatannya pada cermin, lensa, dan alat optik."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K9-01",
+      "subject": "IPA",
+      "grade": 9,
+      "semester": 1,
+      "title": "Sistem Ekskresi",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan organ ekskresi dan fungsinya.",
+        "Murid mampu menganalisis proses pembentukan urine.",
+        "Murid mampu menganalisis gangguan sistem ekskresi dan cara menjaga kesehatannya."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K9-02",
+      "subject": "IPA",
+      "grade": 9,
+      "semester": 1,
+      "title": "Sistem Reproduksi Manusia",
+      "hours": 16,
+      "goals": [
+        "Murid mampu menjelaskan organ reproduksi laki-laki dan perempuan serta fungsinya.",
+        "Murid mampu menjelaskan perubahan pada masa pubertas.",
+        "Murid mampu menjelaskan proses pembuahan dan perkembangan janin.",
+        "Murid mampu menganalisis gangguan sistem reproduksi dan cara menjaga kesehatannya."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K9-03",
+      "subject": "IPA",
+      "grade": 9,
+      "semester": 1,
+      "title": "Pewarisan Sifat",
+      "hours": 20,
+      "goals": [
+        "Murid mampu menjelaskan materi genetik, yaitu gen, DNA, dan kromosom.",
+        "Murid mampu menganalisis pewarisan sifat menurut hukum Mendel pada persilangan monohibrid dan dihibrid.",
+        "Murid mampu memprediksi hasil persilangan dan membandingkannya dengan data hasil simulasi.",
+        "Murid mampu menganalisis penerapan pewarisan sifat pada manusia dan pemuliaan makhluk hidup."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K9-04",
+      "subject": "IPA",
+      "grade": 9,
+      "semester": 1,
+      "title": "Bioteknologi Konvensional",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan prinsip bioteknologi konvensional dan peran mikroorganisme di dalamnya.",
+        "Murid mampu membuat produk bioteknologi konvensional dari bahan di lingkungan sekitarnya.",
+        "Murid mampu mengevaluasi hasil pembuatan produk dan mengomunikasikannya."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K9-05",
+      "subject": "IPA",
+      "grade": 9,
+      "semester": 1,
+      "title": "Listrik Statis",
+      "hours": 12,
+      "goals": [
+        "Murid mampu menjelaskan muatan listrik dan cara memberi muatan pada benda.",
+        "Murid mampu menganalisis gaya listrik antarmuatan.",
+        "Murid mampu menjelaskan gejala listrik statis dalam kehidupan sehari-hari, termasuk petir dan penangkal petir."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K9-06",
+      "subject": "IPA",
+      "grade": 9,
+      "semester": 2,
+      "title": "Listrik Dinamis dan Sumber Energi Listrik",
+      "hours": 20,
+      "goals": [
+        "Murid mampu menyelidiki hubungan kuat arus, tegangan, dan hambatan pada rangkaian listrik.",
+        "Murid mampu menganalisis rangkaian listrik seri dan paralel.",
+        "Murid mampu menghitung energi dan daya listrik serta biaya pemakaiannya di rumah.",
+        "Murid mampu mengevaluasi pemanfaatan sumber energi listrik ramah lingkungan."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K9-07",
+      "subject": "IPA",
+      "grade": 9,
+      "semester": 2,
+      "title": "Kemagnetan",
+      "hours": 16,
+      "goals": [
+        "Murid mampu menjelaskan sifat magnet dan cara membuat magnet.",
+        "Murid mampu menganalisis medan magnet di sekitar kawat berarus dan elektromagnet.",
+        "Murid mampu menjelaskan induksi elektromagnetik dan penerapannya pada generator dan transformator."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    },
+    {
+      "code": "SIGRAK-SMP-2026-R1-IPA-K9-08",
+      "subject": "IPA",
+      "grade": 9,
+      "semester": 2,
+      "title": "Bumi, Bulan, dan Matahari dalam Sistem Tata Surya",
+      "hours": 20,
+      "goals": [
+        "Murid mampu menjelaskan anggota sistem tata surya dan karakteristiknya.",
+        "Murid mampu menganalisis rotasi dan revolusi bumi serta akibatnya.",
+        "Murid mampu menganalisis posisi relatif bumi, bulan, dan matahari untuk menjelaskan fase bulan, gerhana, dan pasang surut.",
+        "Murid mampu menghubungkan posisi bumi terhadap matahari dengan musim dan perubahan iklim."
+      ],
+      "outcomes": ["CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01"]
+    }
+  ],
+  "outcomes": [
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01",
+      "phase": "D",
+      "element": "Pemahaman IPA",
+      "text": "Menelaah hasil identifikasi makhluk hidup sesuai dengan karakteristiknya; menganalisis klasifikasi, sifat, dan perubahan materi; menganalisis sistem organisasi kehidupan, fungsi, serta kelainan atau gangguan yang muncul pada sistem organ; menganalisis interaksi antar makhluk hidup dan lingkungannya dalam merancang upaya-upaya untuk mencegah dan mengatasi perubahan iklim; menganalisis pewarisan sifat; membuat bioteknologi konvensional di lingkungan sekitarnya; menerapkan pengukuran terhadap aspek fisis dalam kehidupan sehari-hari; menganalisis ragam gerak, gaya, dan tekanan; menganalisis hubungan usaha dan energi; menganalisis pengaruh kalor dan perpindahannya terhadap perubahan suhu; menganalisis gelombang dan pemanfaatannya dalam kehidupan sehari-hari; menganalisis gejala kemagnetan dan kelistrikan untuk menyelesaikan tantangan yang dihadapi dalam kehidupan sehari-hari termasuk pemanfaatan sumber energi listrik ramah lingkungan; menganalisis posisi relatif bumi-bulan-matahari dalam sistem tata surya untuk menjelaskan fenomena alam dan perubahan iklim; serta mengevaluasi keputusan yang tepat untuk menghindari zat aditif dan adiktif yang membahayakan dirinya dan lingkungan."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-02",
+      "phase": "D",
+      "element": "Keterampilan Proses",
+      "text": "Melakukan pengamatan terhadap fenomena dan peristiwa di sekitarnya dan mencatat hasil pengamatannya dengan memperhatikan karakteristik objek yang diamati."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-03",
+      "phase": "D",
+      "element": "Keterampilan Proses",
+      "text": "Mengidentifikasi pertanyaan yang dapat diselidiki secara ilmiah dan membuat prediksinya."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-04",
+      "phase": "D",
+      "element": "Keterampilan Proses",
+      "text": "Merencanakan dan melakukan langkah-langkah operasional untuk menjawab pertanyaan; murid menggunakan alat bantu pengukuran untuk mendapatkan data yang akurat dan memahami adanya potensi kekeliruan dalam penyelidikan."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-05",
+      "phase": "D",
+      "element": "Keterampilan Proses",
+      "text": "Mengolah data dalam bentuk tabel, grafik, dan model serta menjelaskan hasil pengamatan dan pola atau hubungan pada data; murid mengumpulkan data dari penyelidikan yang dilakukannya, serta menggunakan pemahaman sains untuk mengidentifikasi hubungan dan menarik kesimpulan berdasarkan bukti."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-06",
+      "phase": "D",
+      "element": "Keterampilan Proses",
+      "text": "Mengidentifikasi sumber ketidakpastian dan kemungkinan penjelasan alternatif dalam rangka mengevaluasi kesimpulan, serta menjelaskan cara spesifik untuk meningkatkan kualitas data."
+    },
+    {
+      "code": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-07",
+      "phase": "D",
+      "element": "Keterampilan Proses",
+      "text": "Mengomunikasikan hasil penyelidikan secara sistematis dan utuh yang ditunjang dengan argumen dan bahasa yang sesuai konteks penyelidikan."
+    }
+  ]
 }

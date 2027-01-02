@@ -1,123 +1,118 @@
 {
- "code": "KTB",
- "name": "Keterampilan Tata Boga",
- "kind": "mulok",
- "levels": [
-  "sd",
-  "mi"
- ],
- "topics": [
-  {
-   "code": "SIGRAK-SD-2026-R1-KTB-K3-01",
-   "subject": "KTB",
-   "grade": 3,
-   "semester": 1,
-   "title": "Persiapan Pengolahan",
-   "hours": 36,
-   "goals": [
-    "Mengelompokkan aneka bahan makanan yang ada di sekelilingnya/lingkungan rumahnya.",
-    "Memilih peralatan sederhana sesuai dengan fungsinya.",
-    "Menerapkan sanitasi hygiene pribadi dan lingkungan secara sederhana.",
-    "Memahami zat gizi yang terdapat pada makanan secara sederhana."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-KTB-K3-02",
-   "subject": "KTB",
-   "grade": 3,
-   "semester": 2,
-   "title": "Pengolahan Makanan",
-   "hours": 36,
-   "goals": [
-    "Memahami teknik olah sederhana yakni merebus, mengukus, dan menggoreng.",
-    "Mengolah makanan dengan teknik merebus di bawah pengawasan orang dewasa untuk dirinya sendiri dan keluarga.",
-    "Mengolah makanan dengan teknik mengukus di bawah pengawasan orang dewasa untuk dirinya sendiri dan keluarga.",
-    "Mengolah makanan dengan teknik menggoreng di bawah pengawasan orang dewasa untuk dirinya sendiri dan keluarga."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-KTB-K4-03",
-   "subject": "KTB",
-   "grade": 4,
-   "semester": 1,
-   "title": "Penyajian Makanan",
-   "hours": 36,
-   "goals": [
-    "Memahami porsi penyajian makanan sederhana dengan memperhatikan kerapian dan kebersihan.",
-    "Menyajikan makanan sederhana dengan menggunakan alat saji yang sesuai."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-KTB-K4-04",
-   "subject": "KTB",
-   "grade": 4,
-   "semester": 2,
-   "title": "Wirausaha Bidang Boga",
-   "hours": 36,
-   "goals": [
-    "Menunjukkan produk hasil makanan sederhana untuk diri sendiri dan keluarga untuk mendapatkan respon."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-KTB-K5-01",
-   "subject": "KTB",
-   "grade": 5,
-   "semester": 1,
-   "title": "Persiapan Pengolahan (mise en place)",
-   "hours": 36,
-   "goals": [
-    "Memahami aneka bahan makanan yang ada di sekelilingnya atau tempat tinggal.",
-    "Menerapkan peralatan sederhana sesuai dengan fungsi dan jenisnya.",
-    "Menerapkan sanitasi hygiene untuk pribadi, lingkungan, dan makanan secara sederhana.",
-    "Memahami zat-zat gizi dalam bahan makanan yang meliputi bahan pangan nabati dan hewani.",
-    "Memahami bahan tambahan makanan pewarna, pemanis, perisa, pengenyal, pengawet."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-KTB-K5-02",
-   "subject": "KTB",
-   "grade": 5,
-   "semester": 2,
-   "title": "Pengolahan Makanan",
-   "hours": 36,
-   "goals": [
-    "Menerapkan teknik olah panas basah untuk keperluan diri dan keluarga dengan memperhatikan keselamatan dan kesehatan kerja.",
-    "Menerapkan teknik olah panas kering untuk keperluan diri dan keluarga dengan memperhatikan keselamatan dan kesehatan kerja."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-KTB-K6-03",
-   "subject": "KTB",
-   "grade": 6,
-   "semester": 1,
-   "title": "Penyajian Makanan",
-   "hours": 36,
-   "goals": [
-    "Menerapkan porsi standar penyajian makanan dengan memperhatikan kerapian dan kebersihan penyajian makanan.",
-    "Menggunakan alat saji sesuai dengan fungsinya.",
-    "Menerapkan penggunaan garnis sesuai dengan jenis dan porsi makanan."
-   ],
-   "outcomes": []
-  },
-  {
-   "code": "SIGRAK-SD-2026-R1-KTB-K6-04",
-   "subject": "KTB",
-   "grade": 6,
-   "semester": 2,
-   "title": "Wirausaha Bidang Boga",
-   "hours": 28,
-   "goals": [
-    "Menampilkan produk dari berbagai bahan makanan yang diolah dengan teknik panas basah dan panas kering.",
-    "Menunjukkan kelebihan produk makanan yang diolah kepada masyarakat sekitar."
-   ],
-   "outcomes": []
-  }
- ],
- "outcomes": []
+  "code": "KTB",
+  "name": "Keterampilan Tata Boga",
+  "kind": "mulok",
+  "levels": ["sd", "mi"],
+  "topics": [
+    {
+      "code": "SIGRAK-SD-2026-R1-KTB-K3-01",
+      "subject": "KTB",
+      "grade": 3,
+      "semester": 1,
+      "title": "Persiapan Pengolahan",
+      "hours": 36,
+      "goals": [
+        "Mengelompokkan aneka bahan makanan yang ada di sekelilingnya/lingkungan rumahnya.",
+        "Memilih peralatan sederhana sesuai dengan fungsinya.",
+        "Menerapkan sanitasi hygiene pribadi dan lingkungan secara sederhana.",
+        "Memahami zat gizi yang terdapat pada makanan secara sederhana."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-KTB-K3-02",
+      "subject": "KTB",
+      "grade": 3,
+      "semester": 2,
+      "title": "Pengolahan Makanan",
+      "hours": 36,
+      "goals": [
+        "Memahami teknik olah sederhana yakni merebus, mengukus, dan menggoreng.",
+        "Mengolah makanan dengan teknik merebus di bawah pengawasan orang dewasa untuk dirinya sendiri dan keluarga.",
+        "Mengolah makanan dengan teknik mengukus di bawah pengawasan orang dewasa untuk dirinya sendiri dan keluarga.",
+        "Mengolah makanan dengan teknik menggoreng di bawah pengawasan orang dewasa untuk dirinya sendiri dan keluarga."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-KTB-K4-03",
+      "subject": "KTB",
+      "grade": 4,
+      "semester": 1,
+      "title": "Penyajian Makanan",
+      "hours": 36,
+      "goals": [
+        "Memahami porsi penyajian makanan sederhana dengan memperhatikan kerapian dan kebersihan.",
+        "Menyajikan makanan sederhana dengan menggunakan alat saji yang sesuai."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-KTB-K4-04",
+      "subject": "KTB",
+      "grade": 4,
+      "semester": 2,
+      "title": "Wirausaha Bidang Boga",
+      "hours": 36,
+      "goals": ["Menunjukkan produk hasil makanan sederhana untuk diri sendiri dan keluarga untuk mendapatkan respon."],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-KTB-K5-01",
+      "subject": "KTB",
+      "grade": 5,
+      "semester": 1,
+      "title": "Persiapan Pengolahan (mise en place)",
+      "hours": 36,
+      "goals": [
+        "Memahami aneka bahan makanan yang ada di sekelilingnya atau tempat tinggal.",
+        "Menerapkan peralatan sederhana sesuai dengan fungsi dan jenisnya.",
+        "Menerapkan sanitasi hygiene untuk pribadi, lingkungan, dan makanan secara sederhana.",
+        "Memahami zat-zat gizi dalam bahan makanan yang meliputi bahan pangan nabati dan hewani.",
+        "Memahami bahan tambahan makanan pewarna, pemanis, perisa, pengenyal, pengawet."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-KTB-K5-02",
+      "subject": "KTB",
+      "grade": 5,
+      "semester": 2,
+      "title": "Pengolahan Makanan",
+      "hours": 36,
+      "goals": [
+        "Menerapkan teknik olah panas basah untuk keperluan diri dan keluarga dengan memperhatikan keselamatan dan kesehatan kerja.",
+        "Menerapkan teknik olah panas kering untuk keperluan diri dan keluarga dengan memperhatikan keselamatan dan kesehatan kerja."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-KTB-K6-03",
+      "subject": "KTB",
+      "grade": 6,
+      "semester": 1,
+      "title": "Penyajian Makanan",
+      "hours": 36,
+      "goals": [
+        "Menerapkan porsi standar penyajian makanan dengan memperhatikan kerapian dan kebersihan penyajian makanan.",
+        "Menggunakan alat saji sesuai dengan fungsinya.",
+        "Menerapkan penggunaan garnis sesuai dengan jenis dan porsi makanan."
+      ],
+      "outcomes": []
+    },
+    {
+      "code": "SIGRAK-SD-2026-R1-KTB-K6-04",
+      "subject": "KTB",
+      "grade": 6,
+      "semester": 2,
+      "title": "Wirausaha Bidang Boga",
+      "hours": 28,
+      "goals": [
+        "Menampilkan produk dari berbagai bahan makanan yang diolah dengan teknik panas basah dan panas kering.",
+        "Menunjukkan kelebihan produk makanan yang diolah kepada masyarakat sekitar."
+      ],
+      "outcomes": []
+    }
+  ],
+  "outcomes": []
 }

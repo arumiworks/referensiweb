@@ -1,15 +1,26 @@
-import { Button, Column, Grid, InlineLoading } from '@carbon/react'
 import { Link } from 'react-router'
+import { PageMessage } from './blocks/page-message.tsx'
+import { Button } from './ui/button.tsx'
 
-export const Loading = () => <Grid className="page min-h-[60vh]"><Column sm={4} md={8} lg={16}><InlineLoading description="Memuat" /></Column></Grid>
+export const Loading = () => <p className="grid min-h-dvh place-items-center bg-background text-[1.75rem] text-muted-foreground">Memuat</p>
 export function Notice({ title, body, action }: { title: string; body: string; action?: { label: string; to?: string; run?: () => void } }) {
   return (
-    <Grid className="page min-h-[60vh] content-start">
-      <Column sm={4} md={8} lg={10}>
-        <h1 className="type-page mt-6">{title}</h1>
-        <p className="type-lead mt-4 text-secondary">{body}</p>
-        <div className="mt-8">{action && (action.to ? <Button as={Link} to={action.to}>{action.label}</Button> : <Button onClick={action.run}>{action.label}</Button>)}</div>
-      </Column>
-    </Grid>
+    <PageMessage
+      title={title}
+      body={body}
+      action={
+        action?.to ? (
+          <Button asChild>
+            <Link to={action.to}>{action.label}</Link>
+          </Button>
+        ) : action ? (
+          <Button onClick={action.run}>{action.label}</Button>
+        ) : (
+          <Button asChild>
+            <Link to="/">Katalog</Link>
+          </Button>
+        )
+      }
+    />
   )
 }

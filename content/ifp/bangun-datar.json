@@ -4,19 +4,8 @@
   "title": "Mengenal bangun datar",
   "summary": "Kenali bangun datar dari sisi, sudut, dan simetrinya.",
   "subject": "matematika",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K1-04",
-    "SIGRAK-SD-2026-R1-MTK-K3-04",
-    "SIGRAK-SD-2026-R1-MTK-K4-05",
-    "SIGRAK-SD-2026-R1-MTK-K5-07"
-  ],
+  "grades": [1, 2, 3, 4, 5],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K1-04", "SIGRAK-SD-2026-R1-MTK-K3-04", "SIGRAK-SD-2026-R1-MTK-K4-05", "SIGRAK-SD-2026-R1-MTK-K5-07"],
   "terms": [
     {
       "term": "persegi",
@@ -54,42 +43,21 @@
   "groups": [
     {
       "name": "Punya empat sisi",
-      "items": [
-        "persegi",
-        "trapesium",
-        "belah ketupat",
-        "layang-layang",
-        "jajar genjang"
-      ]
+      "items": ["persegi", "trapesium", "belah ketupat", "layang-layang", "jajar genjang"]
     },
     {
       "name": "Bukan segi empat",
-      "items": [
-        "segitiga",
-        "lingkaran",
-        "segi lima",
-        "segi enam"
-      ]
+      "items": ["segitiga", "lingkaran", "segi lima", "segi enam"]
     }
   ],
   "questions": [
     {
       "q": "Banyak simetri lipat pada persegi",
-      "options": [
-        "4",
-        "2",
-        "1",
-        "8"
-      ]
+      "options": ["4", "2", "1", "8"]
     },
     {
       "q": "Banyak sumbu simetri segitiga sama sisi",
-      "options": [
-        "3",
-        "1",
-        "2",
-        "6"
-      ]
+      "options": ["3", "1", "2", "6"]
     }
   ],
   "note": "Sebagian buku memakai definisi trapesium \"paling sedikit sepasang sisi sejajar\". Samakan dengan buku di kelasmu.",

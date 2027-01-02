@@ -4,14 +4,8 @@
   "title": "Gerhana Matahari dan Bulan",
   "summary": "Geser Bulan sampai bayangannya jatuh tepat di tempatnya.",
   "subject": "ipas",
-  "grades": [
-    6,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K6-06",
-    "SIGRAK-SMP-2026-R1-IPA-K9-08"
-  ],
+  "grades": [6, 9],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K6-06", "SIGRAK-SMP-2026-R1-IPA-K9-08"],
   "lab": "eclipse",
   "questions": [
     {
@@ -25,48 +19,23 @@
     },
     {
       "q": "Gerhana Bulan terjadi saat fase",
-      "options": [
-        "purnama",
-        "Bulan baru",
-        "sabit",
-        "kuartal pertama"
-      ]
+      "options": ["purnama", "Bulan baru", "sabit", "kuartal pertama"]
     },
     {
       "q": "Gerhana Matahari terjadi saat fase",
-      "options": [
-        "Bulan baru",
-        "purnama",
-        "cembung",
-        "kuartal akhir"
-      ]
+      "options": ["Bulan baru", "purnama", "cembung", "kuartal akhir"]
     },
     {
       "q": "Bayangan inti yang gelap disebut",
-      "options": [
-        "umbra",
-        "penumbra",
-        "korona",
-        "orbit"
-      ]
+      "options": ["umbra", "penumbra", "korona", "orbit"]
     },
     {
       "q": "Bayangan kabur di sekitar bayangan inti disebut",
-      "options": [
-        "penumbra",
-        "umbra",
-        "kromosfer",
-        "rotasi"
-      ]
+      "options": ["penumbra", "umbra", "kromosfer", "rotasi"]
     },
     {
       "q": "Melihat gerhana Matahari yang aman adalah dengan",
-      "options": [
-        "kacamata khusus gerhana",
-        "mata langsung",
-        "kacamata hitam biasa",
-        "kamera tanpa saringan"
-      ]
+      "options": ["kacamata khusus gerhana", "mata langsung", "kacamata hitam biasa", "kamera tanpa saringan"]
     }
   ],
   "status": "draft"

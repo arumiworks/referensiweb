@@ -4,14 +4,8 @@
   "title": "Jelajah tata surya",
   "summary": "Amati planet mengelilingi Matahari dan bandingkan lamanya.",
   "subject": "ipas",
-  "grades": [
-    6,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K6-06",
-    "SIGRAK-SMP-2026-R1-IPA-K9-08"
-  ],
+  "grades": [6, 9],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K6-06", "SIGRAK-SMP-2026-R1-IPA-K9-08"],
   "lab": "planets",
   "terms": [
     {
@@ -62,51 +56,25 @@
   "groups": [
     {
       "name": "Planet dalam",
-      "items": [
-        "Merkurius",
-        "Venus",
-        "Bumi",
-        "Mars"
-      ]
+      "items": ["Merkurius", "Venus", "Bumi", "Mars"]
     },
     {
       "name": "Planet luar",
-      "items": [
-        "Jupiter",
-        "Saturnus",
-        "Uranus",
-        "Neptunus"
-      ]
+      "items": ["Jupiter", "Saturnus", "Uranus", "Neptunus"]
     }
   ],
   "sequences": [
     {
       "title": "Urutan planet dari yang terdekat dengan Matahari",
-      "steps": [
-        "Merkurius",
-        "Venus",
-        "Bumi",
-        "Mars",
-        "Jupiter",
-        "Saturnus",
-        "Uranus",
-        "Neptunus"
-      ]
+      "steps": ["Merkurius", "Venus", "Bumi", "Mars", "Jupiter", "Saturnus", "Uranus", "Neptunus"]
     }
   ],
   "questions": [
     {
       "q": "Benda langit yang memancarkan cahaya sendiri",
-      "options": [
-        "Matahari",
-        "Bulan",
-        "Venus",
-        "Bumi"
-      ]
+      "options": ["Matahari", "Bulan", "Venus", "Bumi"]
     }
   ],
-  "models": [
-    "solar"
-  ],
+  "models": ["solar"],
   "status": "draft"
 }

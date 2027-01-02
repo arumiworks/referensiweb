@@ -10,12 +10,26 @@ export const TEAMS = [
 
 /** Bare shapes on a 24 by 24 field, for use inside another drawing. */
 export const SHAPES = [
-  <circle key="0" cx="12" cy="12" r="9" />, <rect key="1" x="3.5" y="3.5" width="17" height="17" rx="1.5" />,
-  <path key="2" d="M12 2.8 22 20.5H2z" />, <path key="3" d="M12 1.8 22.2 12 12 22.2 1.8 12z" />,
+  <circle key="0" cx="12" cy="12" r="9" />,
+  <rect key="1" x="3.5" y="3.5" width="17" height="17" rx="1.5" />,
+  <path key="2" d="M12 2.8 22 20.5H2z" />,
+  <path key="3" d="M12 1.8 22.2 12 12 22.2 1.8 12z" />,
 ]
-export const TeamShape = ({ team, className, color }: { team: number; className?: string; color?: string }) =>
-  <svg viewBox="0 0 24 24" className={cn('size-[1.2em] shrink-0', className)} fill={color ?? TEAMS[team]!.color} aria-hidden="true">{SHAPES[team]}</svg>
-export const TeamName = ({ team, score, active }: { team: number; score?: number | string; active?: boolean }) =>
-  <span className={cn('inline-flex items-center gap-[0.5em] px-[0.7em] py-[0.35em] font-medium', active ? cn(TEAMS[team]!.bg, 'text-white') : 'bg-surface')}>
-    <TeamShape team={team} {...(active ? { color: '#fff' } : {})} />{TEAMS[team]!.name}{score !== undefined && <b className="tnum pl-[0.3em] font-semibold">{score}</b>}
+export const TeamShape = ({ team, className, color }: { team: number; className?: string; color?: string }) => (
+  <svg viewBox="0 0 24 24" className={cn('size-[1.2em] shrink-0', className)} fill={color ?? TEAMS[team]!.color} aria-hidden="true">
+    {SHAPES[team]}
+  </svg>
+)
+export const TeamName = ({ team, score, active }: { team: number; score?: number | string; active?: boolean }) => (
+  <span
+    className={cn(
+      'flex min-h-[2.6em] w-full items-center gap-[0.5em] rounded-full px-[0.8em] font-display font-bold text-white',
+      TEAMS[team]!.bg,
+      active && 'ring-4 ring-white/70',
+    )}
+  >
+    <TeamShape team={team} color="#fff" />
+    {TEAMS[team]!.name}
+    {score !== undefined && <b className="tnum ml-auto font-extrabold">{score}</b>}
   </span>
+)

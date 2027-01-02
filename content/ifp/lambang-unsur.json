@@ -4,15 +4,8 @@
   "title": "Lambang unsur",
   "summary": "Cocokkan nama unsur dengan lambangnya di tabel periodik.",
   "subject": "ipa",
-  "grades": [
-    7,
-    8,
-    9,
-    10
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K7-02"
-  ],
+  "grades": [7, 8, 9, 10],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K7-02"],
   "terms": [
     {
       "term": "H",
@@ -78,23 +71,11 @@
   "groups": [
     {
       "name": "Logam",
-      "items": [
-        "natrium",
-        "besi",
-        "tembaga",
-        "emas",
-        "kalsium"
-      ]
+      "items": ["natrium", "besi", "tembaga", "emas", "kalsium"]
     },
     {
       "name": "Nonlogam",
-      "items": [
-        "oksigen",
-        "karbon",
-        "nitrogen",
-        "klorin",
-        "helium"
-      ]
+      "items": ["oksigen", "karbon", "nitrogen", "klorin", "helium"]
     }
   ],
   "status": "draft"

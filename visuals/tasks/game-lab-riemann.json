@@ -1,0 +1,11 @@
+{
+  "id": "game-lab-riemann",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [1600, 1200],
+  "scene": "A smooth green hill under which six upright paper strips of equal width stand, each as high as the hill there.",
+  "show": ["Exactly six strips of equal width"],
+  "avoid": ["Trees, houses", "Axes with digits"],
+  "alt": "Bukit yang diisi enam lembar persegi panjang"
+}

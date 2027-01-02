@@ -4,16 +4,8 @@
   "title": "Puisi dan pantun",
   "summary": "Lengkapi pantun dan kenali unsur puisi.",
   "subject": "bahasa-indonesia",
-  "grades": [
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-BIN-K7-05"
-  ],
+  "grades": [5, 6, 7, 8, 9],
+  "topics": ["SIGRAK-SMP-2026-R1-BIN-K7-05"],
   "terms": [
     {
       "term": "rima",
@@ -51,30 +43,15 @@
   "questions": [
     {
       "q": "Rima akhir pantun berpola",
-      "options": [
-        "a-b-a-b",
-        "a-a-b-b",
-        "a-a-a-a",
-        "a-b-c-d"
-      ]
+      "options": ["a-b-a-b", "a-a-b-b", "a-a-a-a", "a-b-c-d"]
     },
     {
       "q": "Banyak baris dalam satu bait pantun",
-      "options": [
-        "4",
-        "2",
-        "3",
-        "6"
-      ]
+      "options": ["4", "2", "3", "6"]
     },
     {
       "q": "Musikalisasi puisi berarti menyajikan puisi dengan",
-      "options": [
-        "musik",
-        "gambar",
-        "angka",
-        "bahasa asing"
-      ]
+      "options": ["musik", "gambar", "angka", "bahasa asing"]
     }
   ],
   "status": "draft"

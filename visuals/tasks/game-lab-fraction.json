@@ -1,0 +1,11 @@
+{
+  "id": "game-lab-fraction",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [1600, 1200],
+  "scene": "A round martabak cut in eight equal pieces, seen from above. Three pieces have a sunflower colour, and one of them is pulled out a little.",
+  "show": ["Eight equal pieces, three coloured"],
+  "avoid": ["Pizza with salami", "Digits"],
+  "alt": "Martabak delapan potong, tiga di antaranya berwarna"
+}

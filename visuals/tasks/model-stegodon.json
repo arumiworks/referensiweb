@@ -1,0 +1,38 @@
+{
+  "id": "model-stegodon",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "fosil-dinosaurus",
+  "priority": 2,
+  "scene": "A complete skeleton of a Stegodon on a low plain base, standing. Warm brown fossil bone. Very long, slightly curved tusks that run close together, a high skull, sturdy pillar legs.",
+  "show": ["Two tusks, long and close to each other", "Four pillar legs, a short tail"],
+  "avoid": ["Skin, fur", "Dinosaurs, people"],
+  "alt": "Rangka hewan purba bergading panjang",
+  "parts": [
+    {
+      "id": "tusks",
+      "name": "gading",
+      "note": "Sangat panjang dan hampir saling menempel."
+    },
+    {
+      "id": "skull",
+      "name": "tengkorak",
+      "note": "Di dalam rahangnya ada geraham besar untuk menggiling tumbuhan."
+    },
+    {
+      "id": "ribs",
+      "name": "tulang rusuk",
+      "note": "Melindungi jantung dan paru-paru."
+    },
+    {
+      "id": "spine",
+      "name": "tulang belakang",
+      "note": "Menopang tubuh dari leher sampai ekor."
+    },
+    {
+      "id": "legs",
+      "name": "tulang kaki",
+      "note": "Tegak seperti tiang untuk menahan badan yang berat."
+    }
+  ]
+}

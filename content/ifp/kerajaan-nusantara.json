@@ -4,19 +4,8 @@
   "title": "Kerajaan Hindu, Buddha, dan Islam",
   "summary": "Cocokkan kerajaan dengan peninggalan dan tokohnya.",
   "subject": "ips",
-  "grades": [
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K5-05",
-    "SIGRAK-SMP-2026-R1-IPS-K8-06",
-    "SIGRAK-SMP-2026-R1-PAI-K9-04",
-    "SIGRAK-SMP-2026-R1-IPS-K7-05"
-  ],
+  "grades": [5, 6, 7, 8, 9],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K5-05", "SIGRAK-SMP-2026-R1-IPS-K8-06", "SIGRAK-SMP-2026-R1-PAI-K9-04", "SIGRAK-SMP-2026-R1-IPS-K7-05"],
   "terms": [
     {
       "term": "Kutai",
@@ -58,32 +47,17 @@
   "groups": [
     {
       "name": "Bercorak Hindu atau Buddha",
-      "items": [
-        "Kutai",
-        "Sriwijaya",
-        "Majapahit",
-        "Tarumanegara"
-      ]
+      "items": ["Kutai", "Sriwijaya", "Majapahit", "Tarumanegara"]
     },
     {
       "name": "Bercorak Islam",
-      "items": [
-        "Demak",
-        "Samudra Pasai",
-        "Banten",
-        "Ternate"
-      ]
+      "items": ["Demak", "Samudra Pasai", "Banten", "Ternate"]
     }
   ],
   "questions": [
     {
       "q": "Candi Borobudur adalah candi",
-      "options": [
-        "Buddha",
-        "Hindu",
-        "Jain",
-        "Khonghucu"
-      ]
+      "options": ["Buddha", "Hindu", "Jain", "Khonghucu"]
     }
   ],
   "status": "draft"

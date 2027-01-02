@@ -13,7 +13,19 @@ export function buildSql({ ifps, curriculum, topics, sources }: ReturnType<typeo
     ...ifps.map((i) => {
       const { $schema: _, ...body } = i
       const search = [i.title, i.summary, ...i.terms.map((t) => t.term), ...i.topics.map((c) => topics.get(c)!.title)].join(' ').toLowerCase()
-      return row('ifp', [i.id, i.title, i.summary, i.subject, JSON.stringify(i.grades), JSON.stringify(modesOf(i)), i.status, i.topics.length, JSON.stringify(previewOf(i)), search, JSON.stringify(body)])
+      return row('ifp', [
+        i.id,
+        i.title,
+        i.summary,
+        i.subject,
+        JSON.stringify(i.grades),
+        JSON.stringify(modesOf(i)),
+        i.status,
+        i.topics.length,
+        JSON.stringify(previewOf(i)),
+        search,
+        JSON.stringify(body),
+      ])
     }),
     ...ifps.flatMap((i) => i.topics.map((t) => row('ifp_topic', [i.id, t]))),
     ...curriculum.flatMap((c) => [

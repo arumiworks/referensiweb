@@ -4,80 +4,38 @@
   "title": "Salat jamak dan qasar",
   "summary": "Tentukan salat yang boleh digabung dan diringkas saat bepergian.",
   "subject": "pai",
-  "grades": [
-    3,
-    4,
-    5,
-    6,
-    7
-  ],
-  "topics": [
-    "SIGRAK-MI-2026-R1-FIK-K3-07",
-    "SIGRAK-MI-2026-R1-FIK-K3-08",
-    "SIGRAK-MTS-2026-R1-FIK-K7-05",
-    "SIGRAK-SMP-2026-R1-PAI-K7-08"
-  ],
+  "grades": [3, 4, 5, 6, 7],
+  "topics": ["SIGRAK-MI-2026-R1-FIK-K3-07", "SIGRAK-MI-2026-R1-FIK-K3-08", "SIGRAK-MTS-2026-R1-FIK-K7-05", "SIGRAK-SMP-2026-R1-PAI-K7-08"],
   "groups": [
     {
       "name": "Boleh dijamak",
-      "items": [
-        "Zuhur dan Asar",
-        "Magrib dan Isya"
-      ]
+      "items": ["Zuhur dan Asar", "Magrib dan Isya"]
     },
     {
       "name": "Tidak dijamak",
-      "items": [
-        "Subuh dan Zuhur",
-        "Asar dan Magrib"
-      ]
+      "items": ["Subuh dan Zuhur", "Asar dan Magrib"]
     }
   ],
   "questions": [
     {
       "q": "Salat yang boleh diqasar",
-      "options": [
-        "Zuhur, Asar, dan Isya",
-        "Subuh",
-        "Magrib",
-        "Subuh dan Magrib"
-      ]
+      "options": ["Zuhur, Asar, dan Isya", "Subuh", "Magrib", "Subuh dan Magrib"]
     },
     {
       "q": "Jamak takdim Zuhur dan Asar dikerjakan di waktu",
-      "options": [
-        "Zuhur",
-        "Asar",
-        "Magrib",
-        "Subuh"
-      ]
+      "options": ["Zuhur", "Asar", "Magrib", "Subuh"]
     },
     {
       "q": "Jamak takhir Magrib dan Isya dikerjakan di waktu",
-      "options": [
-        "Isya",
-        "Magrib",
-        "Asar",
-        "Subuh"
-      ]
+      "options": ["Isya", "Magrib", "Asar", "Subuh"]
     },
     {
       "q": "Salat empat rakaat yang diqasar menjadi",
-      "options": [
-        "2 rakaat",
-        "3 rakaat",
-        "1 rakaat",
-        "4 rakaat"
-      ]
+      "options": ["2 rakaat", "3 rakaat", "1 rakaat", "4 rakaat"]
     },
     {
       "q": "Keringanan dalam ibadah disebut",
-      "options": [
-        "rukhsah",
-        "sunah",
-        "fardu",
-        "makruh"
-      ]
+      "options": ["rukhsah", "sunah", "fardu", "makruh"]
     }
   ],
   "note": "Jarak minimal perjalanan berbeda menurut ulama. Pakai rujukan yang dipakai sekolahmu.",

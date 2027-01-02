@@ -4,20 +4,11 @@
   "slot": "cover",
   "ifp": "pilah-sampah",
   "priority": 1,
-  "size": [
-    1600,
-    1200
-  ],
+  "size": [1600, 1200],
   "scene": "Three open bins in a school yard: green for leaves and food scraps, yellow for bottles and paper, red for batteries. Nona drops a banana skin in the green bin, Togar a bottle in the yellow bin.",
-  "show": [
-    "Each item goes in the right bin"
-  ],
-  "avoid": [
-    "Symbols on the bins"
-  ],
+  "show": ["Each item goes in the right bin"],
+  "avoid": ["Symbols on the bins"],
   "alt": "Dua anak memasukkan sampah ke tong yang sesuai",
-  "cast": [
-    "nona",
-    "togar"
-  ]
+  "cast": ["nona", "togar"],
+  "redo": true
 }

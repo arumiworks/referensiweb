@@ -1,0 +1,11 @@
+{
+  "id": "game-lab-dice",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [1600, 1200],
+  "scene": "Two big cream dice in the air above a small stack of paper bars, like a bar chart, the middle bar the highest.",
+  "show": ["Exactly two dice", "The bars rise to the middle and fall again"],
+  "avoid": ["Cards, casino"],
+  "alt": "Dua dadu di atas diagram batang"
+}

@@ -4,22 +4,11 @@
   "slot": "term",
   "ifp": "hari-besar-toleransi",
   "priority": 1,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "A Balinese Hindu temple gate court: a split gate (candi bentar) of red brick and grey stone, two mirrored halves with a gap in the middle, and one meru shrine with a seven-tier black thatched roof behind it.",
-  "show": [
-    "The two gate halves mirror each other",
-    "The meru has seven roof tiers"
-  ],
-  "avoid": [
-    "Deity statues",
-    "People praying"
-  ],
+  "show": ["The two gate halves mirror each other", "The meru has seven roof tiers"],
+  "avoid": ["Deity statues", "People praying"],
   "alt": "Gerbang terbelah dan bangunan beratap tumpang",
   "term": "pura",
-  "missed": [
-    "The meru did not have seven roof tiers"
-  ]
+  "missed": ["The meru did not have seven roof tiers"]
 }

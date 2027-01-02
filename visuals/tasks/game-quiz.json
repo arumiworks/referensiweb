@@ -1,0 +1,11 @@
+{
+  "id": "game-quiz",
+  "kind": "image",
+  "slot": "game",
+  "priority": 1,
+  "size": [1600, 1200],
+  "scene": "A tall stack of four rounded answer strips in coral, sky, sunflower and leaf, slightly fanned. A large round brass school bell swings above them and hits the sunflower strip, which jumps out to the right.",
+  "show": ["Exactly four strips in four colours", "Only the sunflower strip has jumped out"],
+  "avoid": ["Ticks or crosses", "A stopwatch: the game has no countdown"],
+  "alt": "Empat papan jawaban berwarna dan bel sekolah yang berbunyi"
+}

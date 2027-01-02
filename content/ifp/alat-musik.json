@@ -4,14 +4,7 @@
   "title": "Alat musik Nusantara",
   "summary": "Cocokkan alat musik dengan daerah dan cara mainnya.",
   "subject": "seni",
-  "grades": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-  ],
+  "grades": [3, 4, 5, 6, 7, 8],
   "topics": [
     "SIGRAK-SD-2026-R1-SM-K4-01",
     "SIGRAK-SD-2026-R1-SMU-K5-01",
@@ -56,32 +49,17 @@
   "groups": [
     {
       "name": "Ritmis",
-      "items": [
-        "kendang",
-        "tifa",
-        "rebana",
-        "triangle"
-      ]
+      "items": ["kendang", "tifa", "rebana", "triangle"]
     },
     {
       "name": "Melodis",
-      "items": [
-        "sasando",
-        "pianika",
-        "saluang",
-        "kolintang"
-      ]
+      "items": ["sasando", "pianika", "saluang", "kolintang"]
     }
   ],
   "questions": [
     {
       "q": "Angklung dimainkan dengan cara",
-      "options": [
-        "digoyangkan",
-        "ditiup",
-        "digesek",
-        "dipetik"
-      ]
+      "options": ["digoyangkan", "ditiup", "digesek", "dipetik"]
     }
   ],
   "status": "draft"

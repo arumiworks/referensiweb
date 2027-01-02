@@ -4,12 +4,8 @@
   "title": "Pola bilangan",
   "summary": "Temukan aturan pola, lalu lanjutkan bilangannya.",
   "subject": "matematika",
-  "grades": [
-    4
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K4-03"
-  ],
+  "grades": [4],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K4-03"],
   "generator": "pattern",
   "status": "draft"
 }

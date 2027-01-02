@@ -1,0 +1,11 @@
+{
+  "id": "game-lab-thermometer",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [1600, 1200],
+  "scene": "A big thermometer with a red column at two thirds, between a block of ice at the lower left and a steaming kettle at the upper right.",
+  "show": ["Ice at the cold end, kettle at the hot end"],
+  "avoid": ["Digits", "A sick child"],
+  "alt": "Termometer di antara es dan ceret panas"
+}

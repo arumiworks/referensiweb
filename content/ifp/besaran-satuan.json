@@ -4,12 +4,8 @@
   "title": "Pengukuran dan besaran",
   "summary": "Cocokkan besaran, satuan, dan alat ukurnya.",
   "subject": "ipa",
-  "grades": [
-    7
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K7-01"
-  ],
+  "grades": [7],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K7-01"],
   "terms": [
     {
       "term": "panjang",
@@ -47,34 +43,17 @@
   "groups": [
     {
       "name": "Besaran pokok",
-      "items": [
-        "panjang",
-        "massa",
-        "waktu",
-        "suhu",
-        "kuat arus"
-      ]
+      "items": ["panjang", "massa", "waktu", "suhu", "kuat arus"]
     },
     {
       "name": "Besaran turunan",
-      "items": [
-        "volume",
-        "luas",
-        "kecepatan",
-        "gaya",
-        "massa jenis"
-      ]
+      "items": ["volume", "luas", "kecepatan", "gaya", "massa jenis"]
     }
   ],
   "questions": [
     {
       "q": "Sikap ilmiah yang tepat saat hasil percobaan tidak sesuai dugaan",
-      "options": [
-        "mencatat hasil apa adanya",
-        "mengubah data",
-        "menghapus catatan",
-        "meniru data teman"
-      ]
+      "options": ["mencatat hasil apa adanya", "mengubah data", "menghapus catatan", "meniru data teman"]
     }
   ],
   "status": "draft"

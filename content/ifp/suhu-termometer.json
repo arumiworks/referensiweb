@@ -4,12 +4,8 @@
   "title": "Termometer dan satuan suhu",
   "summary": "Naikkan suhu dan bandingkan skala Celsius, Kelvin, Fahrenheit, dan Reamur.",
   "subject": "ipa",
-  "grades": [
-    7
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K7-04"
-  ],
+  "grades": [7],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K7-04"],
   "lab": "thermometer",
   "generator": "temperature",
   "status": "draft"

@@ -4,127 +4,56 @@
   "title": "Kata baku",
   "summary": "Temukan bentuk kata yang sesuai dengan kamus.",
   "subject": "bahasa-indonesia",
-  "grades": [
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIN-K5-02",
-    "SIGRAK-SD-2026-R1-BIN-K6-02",
-    "SIGRAK-SMP-2026-R1-BIN-K8-03"
-  ],
+  "grades": [4, 5, 6, 7, 8, 9],
+  "topics": ["SIGRAK-SD-2026-R1-BIN-K5-02", "SIGRAK-SD-2026-R1-BIN-K6-02", "SIGRAK-SMP-2026-R1-BIN-K8-03"],
   "questions": [
     {
       "q": "Bentuk baku",
-      "options": [
-        "nasihat",
-        "nasehat",
-        "nasehad",
-        "nasihad"
-      ]
+      "options": ["nasihat", "nasehat", "nasehad", "nasihad"]
     },
     {
       "q": "Bentuk baku",
-      "options": [
-        "apotek",
-        "apotik",
-        "apotex",
-        "apotec"
-      ]
+      "options": ["apotek", "apotik", "apotex", "apotec"]
     },
     {
       "q": "Bentuk baku",
-      "options": [
-        "izin",
-        "ijin",
-        "idzin",
-        "izzin"
-      ]
+      "options": ["izin", "ijin", "idzin", "izzin"]
     },
     {
       "q": "Bentuk baku",
-      "options": [
-        "praktik",
-        "praktek",
-        "pratek",
-        "pratik"
-      ]
+      "options": ["praktik", "praktek", "pratek", "pratik"]
     },
     {
       "q": "Bentuk baku",
-      "options": [
-        "risiko",
-        "resiko",
-        "resico",
-        "risico"
-      ]
+      "options": ["risiko", "resiko", "resico", "risico"]
     },
     {
       "q": "Bentuk baku",
-      "options": [
-        "sistem",
-        "sistim",
-        "system",
-        "sistym"
-      ]
+      "options": ["sistem", "sistim", "system", "sistym"]
     },
     {
       "q": "Bentuk baku",
-      "options": [
-        "aktivitas",
-        "aktifitas",
-        "aktipitas",
-        "activitas"
-      ]
+      "options": ["aktivitas", "aktifitas", "aktipitas", "activitas"]
     },
     {
       "q": "Bentuk baku",
-      "options": [
-        "antre",
-        "antri",
-        "anteri",
-        "antrie"
-      ]
+      "options": ["antre", "antri", "anteri", "antrie"]
     },
     {
       "q": "Bentuk baku",
-      "options": [
-        "cenderamata",
-        "cinderamata",
-        "cindramata",
-        "cendramata"
-      ]
+      "options": ["cenderamata", "cinderamata", "cindramata", "cendramata"]
     },
     {
       "q": "Bentuk baku",
-      "options": [
-        "kualitas",
-        "kwalitas",
-        "qualitas",
-        "kuwalitas"
-      ]
+      "options": ["kualitas", "kwalitas", "qualitas", "kuwalitas"]
     },
     {
       "q": "Bentuk baku",
-      "options": [
-        "jadwal",
-        "jadual",
-        "jadwel",
-        "jaduwal"
-      ]
+      "options": ["jadwal", "jadual", "jadwel", "jaduwal"]
     },
     {
       "q": "Bentuk baku",
-      "options": [
-        "zaman",
-        "jaman",
-        "zamam",
-        "djaman"
-      ]
+      "options": ["zaman", "jaman", "zamam", "djaman"]
     }
   ],
   "status": "draft"

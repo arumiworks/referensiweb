@@ -5,14 +5,8 @@
   "ifp": "peredaran-darah",
   "priority": 1,
   "scene": "A human heart, front view, with a window cut in the front wall so that the four chambers are visible. Muscle in warm red-brown. The aorta is bright red, the pulmonary artery blue, the vena cava blue, the pulmonary veins red.",
-  "show": [
-    "The left ventricle wall is clearly the thickest",
-    "Left and right are the heart's own, so the left side is on the viewer's right"
-  ],
-  "avoid": [
-    "Wet, bloody surfaces",
-    "A Valentine heart"
-  ],
+  "show": ["The left ventricle wall is clearly the thickest", "Left and right are the heart's own, so the left side is on the viewer's right"],
+  "avoid": ["Wet, bloody surfaces", "A Valentine heart"],
   "alt": "Jantung dengan jendela pada dinding depannya",
   "parts": [
     {
@@ -41,7 +35,5 @@
       "note": "Pembuluh terbesar yang membawa darah kaya oksigen."
     }
   ],
-  "missed": [
-    "The window in the front wall was not clear enough to see the four chambers"
-  ]
+  "missed": ["The window in the front wall was not clear enough to see the four chambers"]
 }

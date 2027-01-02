@@ -4,14 +4,8 @@
   "title": "Rata-rata, median, dan modus",
   "summary": "Geser batang data dan amati ukuran pemusatannya.",
   "subject": "matematika",
-  "grades": [
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-MTK-K8-08",
-    "SIGRAK-SMP-2026-R1-MTK-K9-06"
-  ],
+  "grades": [8, 9],
+  "topics": ["SIGRAK-SMP-2026-R1-MTK-K8-08", "SIGRAK-SMP-2026-R1-MTK-K9-06"],
   "lab": "stats",
   "generator": "average",
   "status": "draft"

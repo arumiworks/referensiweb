@@ -4,18 +4,8 @@
   "title": "Peta dan arah mata angin",
   "summary": "Baca legenda, arah, dan bagian peta.",
   "subject": "ips",
-  "grades": [
-    3,
-    4,
-    5,
-    6,
-    7
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-IPAS-K4-03",
-    "SIGRAK-SMP-2026-R1-IPS-K7-02",
-    "SIGRAK-SD-2026-R1-IPAS-K3-07"
-  ],
+  "grades": [3, 4, 5, 6, 7],
+  "topics": ["SIGRAK-SD-2026-R1-IPAS-K4-03", "SIGRAK-SMP-2026-R1-IPS-K7-02", "SIGRAK-SD-2026-R1-IPAS-K3-07"],
   "terms": [
     {
       "term": "legenda",
@@ -53,30 +43,15 @@
   "questions": [
     {
       "q": "Matahari terbit dari arah",
-      "options": [
-        "timur",
-        "barat",
-        "utara",
-        "selatan"
-      ]
+      "options": ["timur", "barat", "utara", "selatan"]
     },
     {
       "q": "Menghadap utara, tangan kananmu menunjuk",
-      "options": [
-        "timur",
-        "barat",
-        "selatan",
-        "utara"
-      ]
+      "options": ["timur", "barat", "selatan", "utara"]
     },
     {
       "q": "Warna biru di peta umumnya berarti",
-      "options": [
-        "perairan",
-        "gunung",
-        "jalan",
-        "hutan"
-      ]
+      "options": ["perairan", "gunung", "jalan", "hutan"]
     }
   ],
   "status": "draft"

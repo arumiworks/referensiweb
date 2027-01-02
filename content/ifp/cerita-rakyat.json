@@ -4,19 +4,8 @@
   "title": "Cerita rakyat Nusantara",
   "summary": "Cocokkan cerita dengan daerah asalnya dan susun alurnya.",
   "subject": "bahasa-indonesia",
-  "grades": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    8
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIN-K6-02",
-    "SIGRAK-SMP-2026-R1-BIN-K7-02",
-    "SIGRAK-SMP-2026-R1-BIG-K8-06"
-  ],
+  "grades": [3, 4, 5, 6, 7, 8],
+  "topics": ["SIGRAK-SD-2026-R1-BIN-K6-02", "SIGRAK-SMP-2026-R1-BIN-K7-02", "SIGRAK-SMP-2026-R1-BIG-K8-06"],
   "terms": [
     {
       "term": "Malin Kundang",
@@ -50,42 +39,21 @@
   "sequences": [
     {
       "title": "Alur cerita",
-      "steps": [
-        "pengenalan tokoh",
-        "masalah muncul",
-        "masalah memuncak",
-        "masalah mereda",
-        "penyelesaian"
-      ]
+      "steps": ["pengenalan tokoh", "masalah muncul", "masalah memuncak", "masalah mereda", "penyelesaian"]
     }
   ],
   "questions": [
     {
       "q": "Pesan cerita Malin Kundang",
-      "options": [
-        "menghormati orang tua",
-        "rajin menabung",
-        "suka menolong hewan",
-        "berani berlayar"
-      ]
+      "options": ["menghormati orang tua", "rajin menabung", "suka menolong hewan", "berani berlayar"]
     },
     {
       "q": "Tokoh yang berwatak baik disebut",
-      "options": [
-        "protagonis",
-        "antagonis",
-        "figuran",
-        "narator"
-      ]
+      "options": ["protagonis", "antagonis", "figuran", "narator"]
     },
     {
       "q": "Cerita yang tokohnya hewan disebut",
-      "options": [
-        "fabel",
-        "mite",
-        "biografi",
-        "berita"
-      ]
+      "options": ["fabel", "mite", "biografi", "berita"]
     }
   ],
   "status": "draft"

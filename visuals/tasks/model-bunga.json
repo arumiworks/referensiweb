@@ -1,0 +1,38 @@
+{
+  "id": "model-bunga",
+  "kind": "model",
+  "slot": "model",
+  "ifp": "bagian-tumbuhan",
+  "priority": 1,
+  "scene": "A large red hibiscus flower with one petal taken away so that the inside shows: green sepals, red petals, a long column with many small yellow stamens, and at its tip five round stigmas. The green ovary at the base is cut open and shows small ovules.",
+  "show": ["Four petals of five are left", "The stamens sit around the column, the five stigmas at its tip", "The ovary is cut open"],
+  "avoid": ["Insects", "A bouquet"],
+  "alt": "Bunga kembang sepatu yang satu mahkotanya dilepas",
+  "parts": [
+    {
+      "id": "sepal",
+      "name": "kelopak",
+      "note": "Melindungi bunga saat masih kuncup."
+    },
+    {
+      "id": "petal",
+      "name": "mahkota",
+      "note": "Warnanya menarik hewan penyerbuk."
+    },
+    {
+      "id": "stamen",
+      "name": "benang sari",
+      "note": "Alat kelamin jantan yang menghasilkan serbuk sari."
+    },
+    {
+      "id": "stigma",
+      "name": "kepala putik",
+      "note": "Tempat serbuk sari menempel."
+    },
+    {
+      "id": "ovary",
+      "name": "bakal buah",
+      "note": "Berisi bakal biji dan nanti menjadi buah."
+    }
+  ]
+}

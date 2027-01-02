@@ -4,18 +4,8 @@
   "title": "Puzzle geser",
   "summary": "Geser ubin sampai urutan bilangan kembali lengkap.",
   "subject": "matematika",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K2-04",
-    "SIGRAK-SD-2026-R1-MTK-K4-03"
-  ],
+  "grades": [1, 2, 3, 4, 5, 6],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K2-04", "SIGRAK-SD-2026-R1-MTK-K4-03"],
   "tool": "slide",
   "status": "draft"
 }

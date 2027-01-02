@@ -4,39 +4,20 @@
   "title": "Adaptasi makhluk hidup",
   "summary": "Pilah cara makhluk hidup menyesuaikan diri.",
   "subject": "ipa",
-  "grades": [
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPA-K7-07"
-  ],
+  "grades": [6, 7, 8, 9],
+  "topics": ["SIGRAK-SMP-2026-R1-IPA-K7-07"],
   "groups": [
     {
       "name": "Bentuk tubuh",
-      "items": [
-        "paruh elang tajam",
-        "kaki bebek berselaput",
-        "daun kaktus berupa duri"
-      ]
+      "items": ["paruh elang tajam", "kaki bebek berselaput", "daun kaktus berupa duri"]
     },
     {
       "name": "Tingkah laku",
-      "items": [
-        "bunglon mengubah warna",
-        "trenggiling menggulung badan",
-        "paus muncul mengambil udara"
-      ]
+      "items": ["bunglon mengubah warna", "trenggiling menggulung badan", "paus muncul mengambil udara"]
     },
     {
       "name": "Kerja tubuh",
-      "items": [
-        "unta hemat air",
-        "manusia berkeringat",
-        "ikan laut mengatur garam"
-      ]
+      "items": ["unta hemat air", "manusia berkeringat", "ikan laut mengatur garam"]
     }
   ],
   "terms": [

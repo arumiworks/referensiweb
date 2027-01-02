@@ -1,0 +1,11 @@
+{
+  "id": "game-tool-pipes",
+  "kind": "image",
+  "slot": "game",
+  "priority": 2,
+  "size": [1600, 1200],
+  "scene": "Four big bamboo water pipes, two straight and two bent, joined into one line from a spring at the upper left to a small garden bed at the lower right. Blue paper water runs out onto three young plants.",
+  "show": ["The pipes join without a gap", "Exactly three plants"],
+  "avoid": ["Metal taps", "Leaks"],
+  "alt": "Pipa bambu yang mengalirkan air ke kebun"
+}

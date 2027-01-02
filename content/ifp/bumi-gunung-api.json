@@ -4,14 +4,8 @@
   "title": "Bumi, gempa, dan gunung api",
   "summary": "Kenali lapisan Bumi, lempeng, dan batuan.",
   "subject": "ipa",
-  "grades": [
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPS-K9-02"
-  ],
+  "grades": [7, 8, 9],
+  "topics": ["SIGRAK-SMP-2026-R1-IPS-K9-02"],
   "terms": [
     {
       "term": "kerak",
@@ -57,43 +51,23 @@
   "sequences": [
     {
       "title": "Lapisan Bumi dari luar",
-      "steps": [
-        "kerak",
-        "mantel",
-        "inti luar",
-        "inti dalam"
-      ]
+      "steps": ["kerak", "mantel", "inti luar", "inti dalam"]
     }
   ],
   "groups": [
     {
       "name": "Batuan beku",
-      "items": [
-        "granit",
-        "basal",
-        "batu apung"
-      ]
+      "items": ["granit", "basal", "batu apung"]
     },
     {
       "name": "Batuan sedimen",
-      "items": [
-        "batu pasir",
-        "batu gamping",
-        "batu lempung"
-      ]
+      "items": ["batu pasir", "batu gamping", "batu lempung"]
     },
     {
       "name": "Batuan malihan",
-      "items": [
-        "marmer",
-        "batu sabak",
-        "genes"
-      ]
+      "items": ["marmer", "batu sabak", "genes"]
     }
   ],
-  "models": [
-    "earth",
-    "volcano"
-  ],
+  "models": ["earth", "volcano"],
   "status": "draft"
 }

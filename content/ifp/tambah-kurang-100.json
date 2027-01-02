@@ -4,13 +4,8 @@
   "title": "Tambah kurang sampai 100",
   "summary": "Hitung cepat dua angka, cocok untuk pemanasan sebelum pelajaran.",
   "subject": "matematika",
-  "grades": [
-    2
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-MTK-K2-02",
-    "SIGRAK-SD-2026-R1-MTK-K2-07"
-  ],
+  "grades": [2],
+  "topics": ["SIGRAK-SD-2026-R1-MTK-K2-02", "SIGRAK-SD-2026-R1-MTK-K2-07"],
   "generator": "addsub-100",
   "status": "draft"
 }

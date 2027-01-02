@@ -4,13 +4,8 @@
   "title": "Manusia praaksara",
   "summary": "Kenali cara mempelajari masa sebelum tulisan.",
   "subject": "ips",
-  "grades": [
-    7
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-IPS-K7-06",
-    "SIGRAK-SMP-2026-R1-IPS-K7-01"
-  ],
+  "grades": [7],
+  "topics": ["SIGRAK-SMP-2026-R1-IPS-K7-06", "SIGRAK-SMP-2026-R1-IPS-K7-01"],
   "terms": [
     {
       "term": "artefak",
@@ -44,41 +39,23 @@
   "questions": [
     {
       "q": "Bangsa yang dianggap banyak menurunkan nenek moyang bangsa Indonesia",
-      "options": [
-        "Austronesia",
-        "Romawi",
-        "Mesir",
-        "Viking"
-      ]
+      "options": ["Austronesia", "Romawi", "Mesir", "Viking"]
     }
   ],
   "sequences": [
     {
       "title": "Tahap kehidupan praaksara",
-      "steps": [
-        "berburu dan meramu berpindah-pindah",
-        "berburu dan mulai menetap di gua",
-        "bercocok tanam",
-        "perundagian atau membuat logam"
-      ]
+      "steps": ["berburu dan meramu berpindah-pindah", "berburu dan mulai menetap di gua", "bercocok tanam", "perundagian atau membuat logam"]
     }
   ],
   "groups": [
     {
       "name": "Sumber primer",
-      "items": [
-        "prasasti",
-        "foto asli",
-        "buku harian pelaku"
-      ]
+      "items": ["prasasti", "foto asli", "buku harian pelaku"]
     },
     {
       "name": "Sumber sekunder",
-      "items": [
-        "buku pelajaran",
-        "artikel ulasan",
-        "film sejarah"
-      ]
+      "items": ["buku pelajaran", "artikel ulasan", "film sejarah"]
     }
   ],
   "status": "draft"

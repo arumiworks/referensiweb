@@ -4,30 +4,12 @@
   "title": "Batik dan motif hias",
   "summary": "Kenali motif dan urutkan cara membuat batik tulis.",
   "subject": "seni",
-  "grades": [
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-SB-RUPA-K9-02",
-    "SIGRAK-SMP-2026-R1-SB-RUPA-K9-01",
-    "SIGRAK-SD-2026-R1-IPAS-K4-07",
-    "SIGRAK-SMP-2026-R1-PP-K8-06"
-  ],
+  "grades": [4, 5, 6, 7, 8, 9],
+  "topics": ["SIGRAK-SMP-2026-R1-SB-RUPA-K9-02", "SIGRAK-SMP-2026-R1-SB-RUPA-K9-01", "SIGRAK-SD-2026-R1-IPAS-K4-07", "SIGRAK-SMP-2026-R1-PP-K8-06"],
   "sequences": [
     {
       "title": "Membuat batik tulis",
-      "steps": [
-        "menggambar pola",
-        "mencanting malam",
-        "mewarnai kain",
-        "melorod malam",
-        "menjemur"
-      ]
+      "steps": ["menggambar pola", "mencanting malam", "mewarnai kain", "melorod malam", "menjemur"]
     }
   ],
   "terms": [
@@ -63,30 +45,17 @@
   "groups": [
     {
       "name": "Motif geometris",
-      "items": [
-        "kawung",
-        "parang",
-        "ceplok"
-      ]
+      "items": ["kawung", "parang", "ceplok"]
     },
     {
       "name": "Motif alam",
-      "items": [
-        "megamendung",
-        "buketan",
-        "burung hong"
-      ]
+      "items": ["megamendung", "buketan", "burung hong"]
     }
   ],
   "questions": [
     {
       "q": "Batik Indonesia diakui UNESCO pada tahun",
-      "options": [
-        "2009",
-        "1999",
-        "2015",
-        "1945"
-      ]
+      "options": ["2009", "1999", "2015", "1945"]
     }
   ],
   "status": "draft"

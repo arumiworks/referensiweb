@@ -4,15 +4,8 @@
   "title": "Susun nama benda",
   "summary": "Susun huruf menjadi nama benda di rumah dan sekolah.",
   "subject": "bahasa-indonesia",
-  "grades": [
-    1,
-    2,
-    3
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIN-K1-08",
-    "SIGRAK-SD-2026-R1-BIN-K2-04"
-  ],
+  "grades": [1, 2, 3],
+  "topics": ["SIGRAK-SD-2026-R1-BIN-K1-08", "SIGRAK-SD-2026-R1-BIN-K2-04"],
   "terms": [
     {
       "term": "meja",

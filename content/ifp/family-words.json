@@ -4,20 +4,8 @@
   "title": "My family",
   "summary": "Sebutkan anggota keluarga dalam bahasa Inggris.",
   "subject": "bahasa-inggris",
-  "grades": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-  ],
-  "topics": [
-    "SIGRAK-SD-2026-R1-BIG-K1-06",
-    "SIGRAK-SD-2026-R1-BIG-K3-02",
-    "SIGRAK-SMP-2026-R1-BIG-K7-02"
-  ],
+  "grades": [1, 2, 3, 4, 5, 6, 7],
+  "topics": ["SIGRAK-SD-2026-R1-BIG-K1-06", "SIGRAK-SD-2026-R1-BIG-K3-02", "SIGRAK-SMP-2026-R1-BIG-K7-02"],
   "terms": [
     {
       "term": "mother",
@@ -67,12 +55,7 @@
   "questions": [
     {
       "q": "My father's brother is my",
-      "options": [
-        "uncle",
-        "aunt",
-        "cousin",
-        "nephew"
-      ]
+      "options": ["uncle", "aunt", "cousin", "nephew"]
     }
   ],
   "status": "draft"

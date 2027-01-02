@@ -4,29 +4,12 @@
   "title": "Membangun aplikasi",
   "summary": "Urutkan tahap membuat aplikasi untuk masalah nyata.",
   "subject": "kka",
-  "grades": [
-    8,
-    9,
-    10,
-    11,
-    12
-  ],
-  "topics": [
-    "SIGRAK-SMP-2026-R1-KKA-K9-03",
-    "SIGRAK-SMP-2026-R1-KKA-K9-05"
-  ],
+  "grades": [8, 9, 10, 11, 12],
+  "topics": ["SIGRAK-SMP-2026-R1-KKA-K9-03", "SIGRAK-SMP-2026-R1-KKA-K9-05"],
   "sequences": [
     {
       "title": "Tahap membuat aplikasi",
-      "steps": [
-        "cari masalah pengguna",
-        "rancang",
-        "tulis kode",
-        "uji",
-        "perbaiki",
-        "terbitkan",
-        "dengarkan masukan"
-      ]
+      "steps": ["cari masalah pengguna", "rancang", "tulis kode", "uji", "perbaiki", "terbitkan", "dengarkan masukan"]
     }
   ],
   "terms": [
@@ -58,21 +41,11 @@
   "questions": [
     {
       "q": "Langkah pertama membuat aplikasi",
-      "options": [
-        "memahami masalah pengguna",
-        "memilih warna",
-        "membeli komputer",
-        "membuat logo"
-      ]
+      "options": ["memahami masalah pengguna", "memilih warna", "membeli komputer", "membuat logo"]
     },
     {
       "q": "Kode berjalan tetapi hasilnya salah. Ini kesalahan",
-      "options": [
-        "logika",
-        "listrik",
-        "tata letak",
-        "jaringan"
-      ]
+      "options": ["logika", "listrik", "tata letak", "jaringan"]
     }
   ],
   "status": "draft"

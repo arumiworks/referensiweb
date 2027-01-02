@@ -4,19 +4,10 @@
   "slot": "term",
   "ifp": "tebak-buah",
   "priority": 1,
-  "size": [
-    1200,
-    1200
-  ],
+  "size": [1200, 1200],
   "scene": "One hand of five ripe yellow bananas joined at the stem.",
-  "show": [
-    "Five bananas",
-    "Only the described food, centred, nothing else in the frame"
-  ],
-  "avoid": [
-    "A face on the food",
-    "Baskets, plates, hands"
-  ],
+  "show": ["Five bananas", "Only the described food, centred, nothing else in the frame"],
+  "avoid": ["A face on the food", "Baskets, plates, hands"],
   "alt": "Lima buah kuning melengkung dalam satu sisir",
   "term": "pisang"
 }

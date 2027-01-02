@@ -1,0 +1,11 @@
+{
+  "id": "game-lab-moon",
+  "kind": "image",
+  "slot": "game",
+  "priority": 3,
+  "size": [1600, 1200],
+  "scene": "The Earth in the middle, and around it in a circle eight moons. Every moon is lit on the side of the Sun, which shines from the right edge.",
+  "show": ["Exactly eight moons", "The lit half of each moon points to the Sun"],
+  "avoid": ["A face on the moon"],
+  "alt": "Delapan bentuk Bulan mengelilingi Bumi"
+}

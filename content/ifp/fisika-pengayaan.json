@@ -4,11 +4,7 @@
   "title": "Fisika lanjutan",
   "summary": "Pengayaan: momentum, medan listrik, dan energi inti.",
   "subject": "ipa",
-  "grades": [
-    10,
-    11,
-    12
-  ],
+  "grades": [10, 11, 12],
   "topics": [],
   "terms": [
     {
@@ -47,21 +43,11 @@
   "questions": [
     {
       "q": "Sumber energi Matahari berasal dari reaksi",
-      "options": [
-        "fusi",
-        "fisi",
-        "pembakaran",
-        "elektrolisis"
-      ]
+      "options": ["fusi", "fisi", "pembakaran", "elektrolisis"]
     },
     {
       "q": "Pada tumbukan lenting sempurna, yang juga kekal selain momentum",
-      "options": [
-        "energi kinetik",
-        "gaya",
-        "panas",
-        "percepatan"
-      ]
+      "options": ["energi kinetik", "gaya", "panas", "percepatan"]
     }
   ],
   "status": "draft"

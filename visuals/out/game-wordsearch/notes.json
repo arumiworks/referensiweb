@@ -1,0 +1,12 @@
+{
+  "tool": "SVG written by a coding agent with scripts/paper-games.mjs and paper-kit.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
+  "checked": [
+    "Five by five cream tiles with grey bars",
+    "Exactly three bright tiles in one diagonal",
+    "The glass is round and lies over them",
+    "No readable letters",
+    "Clear at 200 pixels wide and without colour"
+  ]
+}

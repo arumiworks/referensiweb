@@ -1,0 +1,11 @@
+{
+  "tool": "SVG written by a coding agent with scripts/paper-games.mjs and paper-kit.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
+  "checked": [
+    "Twelve places, five open, one peeling",
+    "The peeling tile shows the top of the volcano",
+    "The picture under the tiles fits together",
+    "Clear at 200 pixels wide and without colour"
+  ]
+}

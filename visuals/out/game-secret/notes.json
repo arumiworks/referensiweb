@@ -1,0 +1,12 @@
+{
+  "tool": "SVG written by a coding agent with scripts/paper-games.mjs and paper-kit.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
+  "checked": [
+    "Exactly five doors, two open",
+    "One key in front of a closed door",
+    "Green tile behind one open door, yellow behind the other",
+    "No letters",
+    "Clear at 200 pixels wide and without colour"
+  ]
+}

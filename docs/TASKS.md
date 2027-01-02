@@ -5,7 +5,6 @@ Each task has a result that can be checked. Take the first one that you can fini
 ## Ready
 
 1. **Open visuals.** `pnpm visuals` lists them. Makers start at `visuals/AGENTS.md`, the installer uses `install-visual`. Done when the game pictures, covers and models with priority 1 are in `visuals/out/`.
-2. **Fill curriculum gaps.** `pnpm curriculum:gaps` lists them per subject. Done when a subject prints no open topic.
 
 ## Waiting for the owner
 

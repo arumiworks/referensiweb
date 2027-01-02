@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema.json",
+  "id": "pengenalan-air",
+  "title": "Pengenalan air",
+  "summary": "Kenali posisi badan, gerak kaki, gerak lengan, dan napas di air.",
+  "subject": "pjok",
+  "grades": [3],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K3-06"],
+  "terms": [
+    { "term": "apung", "meaning": "tubuh tetap di permukaan air" },
+    { "term": "luncur", "meaning": "tubuh melaju lurus setelah menolak dinding" },
+    { "term": "napas", "meaning": "ambil udara, lalu buang pelan di air" },
+    { "term": "kaki", "meaning": "gerak naik turun agar tubuh maju" },
+    { "term": "lengan", "meaning": "gerak menarik air agar tubuh maju" },
+    { "term": "pengawas", "meaning": "orang dewasa yang menjaga di tepi kolam" }
+  ],
+  "groups": [
+    { "name": "Gerak di air", "items": ["jalan di air dangkal", "tiup gelembung", "meluncur"] },
+    { "name": "Bukan latihan air", "items": ["lari di tepi kolam", "dorong teman", "loncat dari tempat tinggi"] }
+  ],
+  "questions": [
+    {
+      "q": "Pengenalan air bertujuan",
+      "options": ["membuat tubuh nyaman dan aman di air", "langsung lomba jauh", "menyelam tanpa napas lama", "bermain di laut deras"]
+    },
+    {
+      "q": "Posisi badan yang baik saat belajar di air",
+      "options": ["lurus dan rileks, wajah boleh masuk air", "duduk di dasar", "berdiri kaku", "kepala selalu menoleh ke belakang"]
+    },
+    {
+      "q": "Gerak kaki dasar di air",
+      "options": ["naik turun pelan dari pangkal paha", "menendang teman", "diam di dasar", "hanya jari bergerak"]
+    },
+    {
+      "q": "Gerak lengan dasar di air",
+      "options": ["menarik air ke belakang", "memukul air ke atas", "memegang teman", "menutup telinga"]
+    },
+    {
+      "q": "Napas di air yang aman",
+      "options": ["ambil udara di atas, buang pelan di air", "tahan napas sampai pusing", "minum air kolam", "berteriak di dalam air"]
+    },
+    {
+      "q": "Sebelum masuk kolam, lakukan",
+      "options": ["dengar aturan guru dan pemanasan", "lari di tepi kolam", "makan kenyang", "loncat tanpa melihat"]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Belajar di air dengan aman",
+      "steps": ["dengar aturan guru", "pemanasan", "masuk kolam dangkal", "latihan napas, kaki, dan lengan", "keluar dengan tertib"]
+    }
+  ],
+  "note": "Kegiatan air hanya dengan pengawas dewasa. Jangan memaksa murid memasukkan wajah jika belum siap.",
+  "status": "draft"
+}

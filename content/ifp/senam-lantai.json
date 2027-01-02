@@ -4,8 +4,8 @@
   "title": "Senam lantai",
   "summary": "Kenali guling, sikap lilin, kayang, dan cara merangkai gerak dengan aman.",
   "subject": "pjok",
-  "grades": [3, 4, 7, 9],
-  "topics": ["SIGRAK-SD-2026-R1-PJOK-K3-04", "SIGRAK-SD-2026-R1-PJOK-K4-03", "SIGRAK-SMP-2026-R1-PJOK-K7-06", "SIGRAK-SMP-2026-R1-PJOK-K9-03"],
+  "grades": [4, 7, 9],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K4-03", "SIGRAK-SMP-2026-R1-PJOK-K7-06", "SIGRAK-SMP-2026-R1-PJOK-K9-03"],
   "terms": [
     { "term": "matras", "meaning": "alas empuk untuk senam lantai" },
     { "term": "guling", "meaning": "tubuh berputar di matras ke depan atau belakang" },

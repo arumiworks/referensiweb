@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema.json",
+  "id": "senam-dasar",
+  "title": "Gerak dasar senam",
+  "summary": "Kenali guling, tumpuan, dan cara senam yang aman di matras.",
+  "subject": "pjok",
+  "grades": [3],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K3-04"],
+  "terms": [
+    { "term": "matras", "meaning": "alas empuk untuk senam" },
+    { "term": "guling", "meaning": "tubuh berputar di matras" },
+    { "term": "tumpuan", "meaning": "bagian tubuh yang menahan berat badan" },
+    { "term": "lentur", "meaning": "tubuh mudah ditekuk tanpa dipaksa" },
+    { "term": "imbang", "meaning": "tubuh tidak mudah jatuh" },
+    { "term": "bantuan", "meaning": "guru atau teman menolong agar gerak aman" }
+  ],
+  "groups": [
+    { "name": "Gerak senam", "items": ["guling depan", "guling belakang", "sikap lilin"] },
+    { "name": "Cara aman", "items": ["pakai matras", "pemanasan", "minta bantuan"] }
+  ],
+  "questions": [
+    {
+      "q": "Saat guling depan, dagu sebaiknya",
+      "options": ["didekatkan ke dada", "ditengadah tinggi", "menoleh ke belakang", "digigit keras"]
+    },
+    {
+      "q": "Guling sebaiknya tidak bertumpu pada",
+      "options": ["puncak kepala", "bahu", "punggung", "tengkuk"]
+    },
+    {
+      "q": "Senam lantai dilakukan di",
+      "options": ["matras dengan ruang cukup", "lantai basah", "tangga", "jalan raya"]
+    },
+    {
+      "q": "Jika gerak terasa sakit, kamu sebaiknya",
+      "options": ["berhenti dan lapor guru", "dipaksa terus", "tertawa", "dorong teman"]
+    },
+    {
+      "q": "Sebelum senam, lakukan",
+      "options": ["pemanasan", "langsung guling", "lari di matras basah", "tutup mata"]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Guling depan",
+      "steps": ["jongkok", "letak telapak tangan", "dagu ke dada", "guling ke depan", "jongkok lalu berdiri"]
+    }
+  ],
+  "note": "Gerak senam hanya dengan matras, ruang cukup, dan pengawasan guru. Jangan memaksa murid yang belum siap.",
+  "status": "draft"
+}

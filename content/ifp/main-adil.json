@@ -4,15 +4,8 @@
   "title": "Main adil dan kompak",
   "summary": "Pilih sikap adil, kerja sama, dan aturan yang membuat semua bisa ikut.",
   "subject": "pjok",
-  "grades": [1, 2, 5, 6, 8, 9],
-  "topics": [
-    "SIGRAK-SD-2026-R1-PJOK-K1-04",
-    "SIGRAK-SD-2026-R1-PJOK-K2-02",
-    "SIGRAK-SD-2026-R1-PJOK-K5-03",
-    "SIGRAK-SD-2026-R1-PJOK-K6-02",
-    "SIGRAK-SMP-2026-R1-PJOK-K8-07",
-    "SIGRAK-SMP-2026-R1-PJOK-K9-05"
-  ],
+  "grades": [5, 6, 8, 9],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K5-03", "SIGRAK-SD-2026-R1-PJOK-K6-02", "SIGRAK-SMP-2026-R1-PJOK-K8-07", "SIGRAK-SMP-2026-R1-PJOK-K9-05"],
   "terms": [
     { "term": "adil", "meaning": "semua mendapat giliran dan aturan yang sama" },
     { "term": "giliran", "meaning": "kesempatan bermain secara bergantian" },

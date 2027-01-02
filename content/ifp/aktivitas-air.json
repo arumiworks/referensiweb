@@ -2,10 +2,10 @@
   "$schema": "../schema.json",
   "id": "aktivitas-air",
   "title": "Aktivitas air",
-  "summary": "Kenali pengenalan air, gaya bebas, dan aturan aman di kolam.",
+  "summary": "Kenali gerak kaki, lengan, napas, dan aturan aman renang gaya bebas.",
   "subject": "pjok",
-  "grades": [3, 8],
-  "topics": ["SIGRAK-SD-2026-R1-PJOK-K3-06", "SIGRAK-SMP-2026-R1-PJOK-K8-06"],
+  "grades": [8],
+  "topics": ["SIGRAK-SMP-2026-R1-PJOK-K8-06"],
   "terms": [
     { "term": "apung", "meaning": "tubuh tetap di permukaan air" },
     { "term": "luncur", "meaning": "tubuh melaju lurus setelah menolak dinding" },
@@ -22,8 +22,8 @@
   ],
   "questions": [
     {
-      "q": "Pengenalan air bertujuan",
-      "options": ["membuat tubuh nyaman dan aman di air", "langsung lomba jauh", "menyelam tanpa napas lama", "bermain di laut deras"]
+      "q": "Pengenalan air dan meluncur berguna untuk",
+      "options": ["membuat tubuh siap sebelum renang gaya bebas", "mengganti semua gerak kaki", "berenang tanpa napas", "bermain di laut deras"]
     },
     { "q": "Napas gaya bebas diambil saat", "options": ["kepala menoleh ke samping", "wajah tetap di dalam air", "mulut tertutup rapat", "berdiri di dasar"] },
     { "q": "Gerak kaki gaya bebas berasal dari", "options": ["pangkal paha", "hanya lutut yang ditekuk lebar", "jari tangan", "leher"] },

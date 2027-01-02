@@ -8,8 +8,6 @@ For: Bumi, gempa, dan gunung api (teen). Kind: image. Look: paper. Priority: 1.
 
 Adapt the wording to your tool. Never change the facts, the counts or the characters.
 
-A file is already delivered in `visuals/out/`. The owner wants a new one in the look below, so do not imitate the old one.
-
 ```text
 SCENE
 A stratovolcano cut in half: layers of old lava and ash, a glowing magma chamber below, a pipe to the crater, a thin lava stream and a small ash plume.

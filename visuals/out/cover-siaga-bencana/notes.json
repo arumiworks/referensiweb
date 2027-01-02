@@ -1,16 +1,14 @@
 {
-  "tool": "GenerateImage, with ref-cast as character reference",
+  "tool": "SVG written with scripts/paper-kit.mjs and scripts/paper-covers.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
   "checked": [
-    "Both children completely under the desk",
-    "Head protected with one arm",
-    "Other hand holds a desk leg",
-    "Calm faces, no injuries",
-    "No letters"
+    "Both children are under the desk",
+    "One arm covers the head, the other reaches a desk leg",
+    "Calm faces, no falling ceiling"
   ],
   "sources": [
-    "https://www.shakeout.org/dropcoverholdon/",
-    "https://www.ready.gov/earthquakes"
-  ],
-  "made": "2026-12-31",
-  "licence": "CC0-1.0"
+    "https://www.ready.gov/earthquakes",
+    "https://www.shakeout.org/dropcoverholdon/"
+  ]
 }

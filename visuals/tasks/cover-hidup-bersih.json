@@ -9,6 +9,5 @@
   "show": ["Foam on both hands", "Running water"],
   "avoid": ["Water flooding the ground"],
   "alt": "Dua anak mencuci tangan dengan sabun",
-  "cast": ["zahra", "bima"],
-  "redo": true
+  "cast": ["zahra", "bima"]
 }

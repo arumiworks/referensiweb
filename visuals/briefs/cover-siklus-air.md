@@ -8,8 +8,6 @@ For: Siklus air (middle). Kind: image. Look: paper. Priority: 1.
 
 Adapt the wording to your tool. Never change the facts, the counts or the characters.
 
-A file is already delivered in `visuals/out/`. The owner wants a new one in the look below, so do not imitate the old one.
-
 ```text
 SCENE
 An island cut open like a slice of cake: sea at the left, mountain with a river at the right, clouds above, rain on the mountain, water soaking into brown soil layers.
@@ -40,12 +38,6 @@ OUTPUT
 One still picture, 4 by 3. It stands beside text on a 16 by 9 classroom panel, about 80 cm wide. Keep 6 percent of empty space at every edge. The backdrop runs to every edge. No frame, no border, no rounded corners, no shadow around the picture: the app adds those.
 1600 by 1200 pixels.
 ```
-
-## Earlier attempts missed
-
-- The vapour rose from the land. It must rise from the sea.
-
-An image tool has failed here before. Build it in code or in a 3D tool, where a count is a number, or leave the task open.
 
 ## Hand over
 

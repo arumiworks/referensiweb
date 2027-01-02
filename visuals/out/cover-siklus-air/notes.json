@@ -1,14 +1,14 @@
 {
-  "tool": "GenerateImage",
+  "tool": "SVG written with scripts/paper-kit.mjs and scripts/paper-covers.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
   "checked": [
     "Sea, vapour, cloud, rain, river and groundwater are visible",
-    "No arrows",
-    "No letters"
+    "Vapour rises from the sea, not the land",
+    "No arrows"
   ],
   "sources": [
     "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
     "https://www.britannica.com/science/water-cycle"
-  ],
-  "made": "2026-12-31",
-  "licence": "CC0-1.0"
+  ]
 }

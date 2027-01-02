@@ -1,15 +1,15 @@
 {
-  "tool": "GenerateImage, with ref-cast as character reference",
+  "tool": "SVG written with scripts/paper-kit.mjs and scripts/paper-covers.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
   "checked": [
     "Banana skin goes in the green bin",
     "Bottle goes in the yellow bin",
-    "Red bin holds batteries",
-    "No symbols or letters on the bins"
+    "Batteries sit in the red bin",
+    "No symbols on the bins"
   ],
   "sources": [
-    "https://www.epa.gov/recycle/recycling-basics",
-    "https://www.menlhk.go.id/"
-  ],
-  "made": "2026-12-31",
-  "licence": "CC0-1.0"
+    "https://www.britannica.com/technology/recycling",
+    "https://www.epa.gov/recycle/recycling-basics-and-benefits"
+  ]
 }

@@ -8,8 +8,6 @@ For: Membilang sampai 10 (early). Kind: image. Look: paper. Priority: 1.
 
 Adapt the wording to your tool. Never change the facts, the counts or the characters.
 
-A file is already delivered in `visuals/out/`. The owner wants a new one in the look below, so do not imitate the old one.
-
 ```text
 SCENE
 Ten ducks in two rows of five cross a small wooden bridge.

@@ -8,8 +8,6 @@ For: Pahlawan pemilah sampah (middle). Kind: image. Look: paper. Priority: 1.
 
 Adapt the wording to your tool. Never change the facts, the counts or the characters.
 
-A file is already delivered in `visuals/out/`. The owner wants a new one in the look below, so do not imitate the old one.
-
 ```text
 SCENE
 Three open bins in a school yard: green for leaves and food scraps, yellow for bottles and paper, red for batteries. Nona drops a banana skin in the green bin, Togar a bottle in the yellow bin.

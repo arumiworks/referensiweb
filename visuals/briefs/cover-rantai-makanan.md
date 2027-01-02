@@ -8,8 +8,6 @@ For: Rantai makanan dan ekosistem (middle). Kind: image. Look: paper. Priority: 
 
 Adapt the wording to your tool. Never change the facts, the counts or the characters.
 
-A file is already delivered in `visuals/out/`. The owner wants a new one in the look below, so do not imitate the old one.
-
 ```text
 SCENE
 A rice field in one row from left to right: rice plant, grasshopper on a stalk, frog looking at the grasshopper, snake behind the frog, eagle in the air. Mushrooms on a log in front.

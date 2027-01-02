@@ -9,6 +9,5 @@
   "show": ["Each item goes in the right bin"],
   "avoid": ["Symbols on the bins"],
   "alt": "Dua anak memasukkan sampah ke tong yang sesuai",
-  "cast": ["nona", "togar"],
-  "redo": true
+  "cast": ["nona", "togar"]
 }

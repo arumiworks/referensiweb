@@ -1,15 +1,14 @@
 {
-  "tool": "GenerateImage",
+  "tool": "SVG written with scripts/paper-kit.mjs and scripts/paper-covers.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
   "checked": [
-    "Rice, grasshopper, frog, snake and eagle in that order",
+    "Five living things left to right: rice, grasshopper, frog, snake, eagle",
     "Mushrooms on a log in front",
-    "No animal being eaten",
-    "No letters"
+    "No animal being eaten"
   ],
   "sources": [
     "https://www.britannica.com/science/food-chain",
-    "https://education.nationalgeographic.org/resource/food-chain/"
-  ],
-  "made": "2026-12-31",
-  "licence": "CC0-1.0"
+    "https://www.britannica.com/science/food-web"
+  ]
 }

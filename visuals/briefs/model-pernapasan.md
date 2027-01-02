@@ -46,6 +46,7 @@ One GLB file, at most 60 000 triangles and 4 MB, at most 60 separate pieces and 
 ## Earlier attempts missed
 
 - The cut-open lung was not clear enough to see the branches
+- The viewer's-right lung still did not read as cut open with branching bronchi inside it
 
 An image tool has failed here before. Build it in code or in a 3D tool, where a count is a number, or leave the task open.
 

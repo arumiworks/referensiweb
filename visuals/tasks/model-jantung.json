@@ -35,5 +35,8 @@
       "note": "Pembuluh terbesar yang membawa darah kaya oksigen."
     }
   ],
-  "missed": ["The window in the front wall was not clear enough to see the four chambers"]
+  "missed": [
+    "The window in the front wall was not clear enough to see the four chambers",
+    "A coronal opening still did not show four separate chambers, and the left ventricle wall was not clearly the thickest"
+  ]
 }

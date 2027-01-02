@@ -40,5 +40,8 @@
       "note": "Otot yang turun saat kita menarik napas."
     }
   ],
-  "missed": ["The cut-open lung was not clear enough to see the branches"]
+  "missed": [
+    "The cut-open lung was not clear enough to see the branches",
+    "The viewer's-right lung still did not read as cut open with branching bronchi inside it"
+  ]
 }

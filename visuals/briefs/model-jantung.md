@@ -46,6 +46,7 @@ One GLB file, at most 60 000 triangles and 4 MB, at most 60 separate pieces and 
 ## Earlier attempts missed
 
 - The window in the front wall was not clear enough to see the four chambers
+- A coronal opening still did not show four separate chambers, and the left ventricle wall was not clearly the thickest
 
 An image tool has failed here before. Build it in code or in a 3D tool, where a count is a number, or leave the task open.
 

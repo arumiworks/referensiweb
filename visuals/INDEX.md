@@ -115,6 +115,7 @@ A task is **open** when `visuals/out/<task>/` does not exist, or its brief says 
 | [game-tool-ships](briefs/game-tool-ships.md) | image | paper | 1600 x 1200 | the game Papan alat, ships | 2 |
 | [game-tool-shop](briefs/game-tool-shop.md) | image | paper | 1600 x 1200 | the game Papan alat, shop | 2 |
 | [game-tool-slide](briefs/game-tool-slide.md) | image | paper | 1600 x 1200 | the game Papan alat, slide | 2 |
+| [game-tool-tangram](briefs/game-tool-tangram.md) | image | paper | 1600 x 1200 | the game Papan alat, tangram | 2 |
 | [game-tool-trace](briefs/game-tool-trace.md) | image | paper | 1600 x 1200 | the game Papan alat, trace | 2 |
 | [game-tool-wheel](briefs/game-tool-wheel.md) | image | paper | 1600 x 1200 | the game Papan alat, wheel | 2 |
 | [model-dna](briefs/model-dna.md) | model | real | GLB | Pewarisan sifat (teen) | 2 |

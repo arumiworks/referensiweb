@@ -1,0 +1,15 @@
+{
+  "id": "game-tool-tangram",
+  "kind": "image",
+  "slot": "game",
+  "priority": 2,
+  "size": [1600, 1200],
+  "scene": "Seven cut-paper polygons, two large triangles, one middle triangle, two small triangles, one square and one slanted four-sided piece, lie beside a cream house outline. A mitten hand lowers the last small triangle into the roof.",
+  "show": [
+    "Exactly seven pieces",
+    "Two large triangles, one middle triangle, two small triangles, one square, one parallelogram",
+    "The house outline is still partly empty"
+  ],
+  "avoid": ["Numbers", "Letters", "A finished picture with no loose piece"],
+  "alt": "Tujuh keping kertas warna-warni di samping garis rumah"
+}

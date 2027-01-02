@@ -19,6 +19,7 @@ import { board, flow, opens } from '../web/play/tools/pipes.tsx'
 import { expand, find, LEVELS } from '../web/play/tools/robot.tsx'
 import { place } from '../web/play/tools/ships.tsx'
 import { shuffled } from '../web/play/tools/slide.tsx'
+import { FIGURES, laid } from '../web/play/tools/tangram.tsx'
 import { crossword, markGuess, wordSearch, wordsOf } from '../web/play/words.ts'
 
 const { ifps } = readContent()
@@ -137,6 +138,13 @@ describe('board tools', () => {
       expect(new Set(s.flat()).size).toBe(9)
       for (const c of s.flat()) for (const v of c.split(',')) expect(Math.abs(Number(v))).toBeLessThanOrEqual(5)
     }
+  })
+  it('lays every tangram figure with the seven pieces', () => {
+    for (const f of FIGURES) {
+      expect(f.solution, f.name).toHaveLength(7)
+      expect(laid(f.outline, f.solution), f.name).toBe(true)
+    }
+    expect(laid(FIGURES[0]!.outline, FIGURES[0]!.solution.slice(0, 6))).toBe(false)
   })
   it('shuffles the sliding board by legal moves', () => {
     for (const s of [2, 3, 4]) {

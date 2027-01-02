@@ -1,19 +1,21 @@
 import { motion } from 'motion/react'
 import { useEffect, useState } from 'react'
 import { useAfter } from '../hooks.ts'
+import type { PictureName } from '../pictures.tsx'
+import { Picture } from '../pictures.tsx'
 import { MotionPress } from '../press.tsx'
 import type { PlayProps } from '../types.ts'
 import { Act, Bench } from '../ui.tsx'
 
-const GOODS: [string, string, number][] = [
-  ['Pensil', '✏️', 3000],
-  ['Buku tulis', '📓', 5000],
-  ['Pisang', '🍌', 2000],
-  ['Roti', '🍞', 7000],
-  ['Telur', '🥚', 2500],
-  ['Susu kotak', '🥛', 6000],
-  ['Jeruk', '🍊', 3500],
-  ['Sabun', '🧼', 4500],
+const GOODS: [string, PictureName, number][] = [
+  ['Pensil', 'pencil', 3000],
+  ['Buku tulis', 'notebook', 5000],
+  ['Pisang', 'banana', 2000],
+  ['Roti', 'bread', 7000],
+  ['Telur', 'egg', 2500],
+  ['Susu kotak', 'milk', 6000],
+  ['Jeruk', 'orange', 3500],
+  ['Sabun', 'soap', 4500],
 ]
 const MONEY = [500, 1000, 2000, 5000, 10000, 20000]
 const TINT: Record<number, string> = { 500: '#6f6f6f', 1000: '#4d7c0f', 2000: '#6b7280', 5000: '#a16207', 10000: '#6929c4', 20000: '#198038' }
@@ -51,9 +53,9 @@ export default function Shop({ setStatus, finish }: PlayProps) {
       board={
         <div className="flex h-full flex-col justify-center gap-[1em] p-[1.5em]">
           <ul className="flex justify-center gap-[1.5em]">
-            {items.map(([name, e, p]) => (
+            {items.map(([name, picture, p]) => (
               <motion.li key={name} initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} className="grid justify-items-center gap-[0.2em]">
-                <span className="text-[4.5em] leading-tight">{e}</span>
+                <Picture name={picture} className="size-[4.5em]" />
                 <b className="font-medium">{name}</b>
                 <span className="tnum bg-ink px-[0.6em] py-[0.2em] text-on-ink">{rp(p)}</span>
               </motion.li>

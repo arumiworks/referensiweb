@@ -2,6 +2,8 @@ import { motion } from 'motion/react'
 import { useMemo, useRef, useState } from 'react'
 import { useMotion } from '../../lib/motion.tsx'
 import { useFrame } from '../hooks.ts'
+import type { PictureName } from '../pictures.tsx'
+import { Picture } from '../pictures.tsx'
 import { Press, Tap } from '../press.tsx'
 import { Choice, Fact, Slider, say } from '../ui.tsx'
 import type { LabProps } from './lab.tsx'
@@ -515,11 +517,11 @@ export function FoodWeb(p: LabProps) {
   const [v, setV] = useState<[number, number, number, number]>([50, 50, 50, 50])
   const after = web(...v),
     N = [
-      ['Padi', '🌾', 'produsen'],
-      ['Belalang', '🦗', 'konsumen I'],
-      ['Katak', '🐸', 'konsumen II'],
-      ['Ular', '🐍', 'konsumen III'],
-    ] as const
+      ['Padi', 'riceplant', 'produsen'],
+      ['Belalang', 'grasshopper', 'konsumen I'],
+      ['Katak', 'frog', 'konsumen II'],
+      ['Ular', 'snake', 'konsumen III'],
+    ] as const satisfies readonly (readonly [string, PictureName, string])[]
   const trend = (i: number) => {
     const d = after[i]! - web(50, 50, 50, 50)[i]!
     return v[i] === 0 ? 'tidak ada' : d > 4 ? 'bertambah' : d < -4 ? 'berkurang' : 'tetap'
@@ -543,15 +545,13 @@ export function FoodWeb(p: LabProps) {
       ]}
       board={
         <div className="grid h-full grid-cols-4 items-end gap-[1em] p-[1.4em]">
-          {N.map(([n, e, role], i) => (
+          {N.map(([n, picture, role], i) => (
             <div key={n} className="flex h-full flex-col items-center justify-end gap-[0.4em]">
               <div className="flex min-h-0 w-full flex-1 items-end justify-center gap-[0.5em]">
                 <span className="w-[30%] bg-line" style={{ height: `${v[i]}%` }} title="sekarang" />
                 <motion.span className="w-[30%] bg-ink" initial={false} animate={{ height: `${after[i]}%` }} />
               </div>
-              <span className="text-[3.4em] leading-none" style={{ opacity: v[i] === 0 ? 0.2 : 1 }}>
-                {e}
-              </span>
+              <Picture name={picture} className="size-[3.4em]" style={{ opacity: v[i] === 0 ? 0.2 : 1 }} />
               <b className="font-medium">{n}</b>
               <span className="t-small text-center text-muted-foreground">{role}</span>
               <span className="font-medium">{trend(i)}</span>

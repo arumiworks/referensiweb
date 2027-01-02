@@ -1,6 +1,7 @@
 import type { Figure } from '../../shared/generators.ts'
 import { seeded } from '../../shared/generators.ts'
 import { shuffle } from '../../shared/questions.ts'
+import { Picture } from './pictures.tsx'
 
 export function ClockFace({ h, m, className }: { h: number; m: number; className?: string }) {
   const hand = (deg: number, len: number, w: number) => (
@@ -240,9 +241,9 @@ export function QuestionFigure({ figure }: { figure: Figure }) {
   if (figure.kind === 'ruler') return <Ruler {...figure} />
   if (figure.kind === 'scale') return <KitchenScale {...figure} />
   return (
-    <div className="count grid grid-cols-5 gap-[0.2em] text-[3em] leading-none" role="img" aria-label="Kumpulan gambar untuk dihitung">
+    <div className="count flex max-w-[18em] flex-wrap justify-center gap-[0.2em]" role="img" aria-label="Kumpulan gambar untuk dihitung">
       {Array.from({ length: figure.n }, (_, i) => (
-        <span key={i}>{figure.emoji}</span>
+        <Picture key={i} name={figure.thing} className="size-[2.8em]" />
       ))}
     </div>
   )

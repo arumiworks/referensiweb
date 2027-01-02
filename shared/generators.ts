@@ -6,7 +6,7 @@ export interface Made {
   figure?: Figure
 }
 export type Figure =
-  | { kind: 'count'; emoji: string; n: number }
+  | { kind: 'count'; thing: CountThing; n: number }
   | { kind: 'clock'; h: number; m: number }
   | { kind: 'image'; url: string }
   /** `n` equal units laid end to end under a thing. `shown` draws only the first ones, for estimating. */
@@ -69,14 +69,15 @@ export function terbilang(n: number): string {
 }
 const PLACES = ['satuan', 'puluhan', 'ratusan', 'ribuan', 'puluh ribuan', 'ratus ribuan']
 
-const OBJECTS = ['🍎', '🐟', '⭐', '🍌', '🐥', '🌼', '🚲', '⚽', '🥭', '🦋']
+export const COUNT_THINGS = ['apple', 'fish', 'star', 'banana', 'chick', 'flower', 'bicycle', 'ball', 'mango', 'butterfly'] as const
+export type CountThing = (typeof COUNT_THINGS)[number]
 
 export const GENERATORS: Record<string, { name: string; make: Maker }> = {
   'count-10': {
     name: 'Membilang sampai 10',
     make: (r) => {
       const n = int(r, 1, 10)
-      return { ...num(r, 'Ada berapa gambar?', n, 1, 1), figure: { kind: 'count', emoji: pick(r, OBJECTS), n } }
+      return { ...num(r, 'Ada berapa gambar?', n, 1, 1), figure: { kind: 'count', thing: pick(r, COUNT_THINGS), n } }
     },
   },
   'compare-20': {

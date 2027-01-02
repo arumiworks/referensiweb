@@ -102,7 +102,7 @@ describe('ways to play', () => {
   })
 })
 describe('question pictures', () => {
-  it.each(['length-informal', 'count-50', 'length-weight'])('%s has a name that does not give the answer away', (k) => {
+  it.each(['count-10', 'length-informal', 'count-50', 'length-weight'])('%s has a name that does not give the answer away', (k) => {
     const r = seeded(2)
     for (let n = 0; n < 60; n++) {
       const m = GENERATORS[k]!.make(r)

@@ -1,0 +1,118 @@
+{
+  "$schema": "../schema.json",
+  "id": "konektivitas-ruang",
+  "title": "Konektivitas antarruang",
+  "summary": "Jelaskan hubungan antarwilayah, penghambatnya, dan pengaruhnya pada sumber daya.",
+  "subject": "ips",
+  "grades": [8],
+  "topics": ["SIGRAK-SMP-2026-R1-IPS-K8-02"],
+  "terms": [
+    {
+      "term": "konektivitas",
+      "meaning": "hubungan antarwilayah agar orang, barang, dan informasi bisa berpindah"
+    },
+    {
+      "term": "aksesibilitas",
+      "meaning": "kemudahan mencapai suatu tempat"
+    },
+    {
+      "term": "pelabuhan",
+      "meaning": "tempat kapal berlabuh serta bongkar muat"
+    },
+    {
+      "term": "bandara",
+      "meaning": "tempat pesawat lepas landas dan mendarat"
+    },
+    {
+      "term": "logistik",
+      "meaning": "pengaturan aliran barang dari asal ke tujuan"
+    },
+    {
+      "term": "trayek",
+      "meaning": "jalur angkutan yang dilayani secara tetap"
+    },
+    {
+      "term": "hinterland",
+      "meaning": "daerah pendukung di belakang pelabuhan atau kota"
+    },
+    {
+      "term": "isolasi",
+      "meaning": "keadaan wilayah yang sulit dijangkau"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Mendukung konektivitas",
+      "items": ["jalan baik", "kapal rutin", "serat optik", "jembatan"]
+    },
+    {
+      "name": "Menghambat konektivitas",
+      "items": ["laut sepi", "jalan rusak", "badai", "ongkos mahal"]
+    },
+    {
+      "set": 2,
+      "name": "Angkutan laut",
+      "items": ["kapal barang", "kapal penyeberangan", "pelabuhan"]
+    },
+    {
+      "set": 2,
+      "name": "Angkutan darat",
+      "items": ["truk", "kereta api", "terminal bus"]
+    },
+    {
+      "set": 2,
+      "name": "Angkutan udara",
+      "items": ["pesawat kargo", "bandara", "helikopter"]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Konektivitas antarruang berarti",
+      "options": ["hubungan antarwilayah lewat angkutan dan komunikasi", "batas negara yang tertutup", "jumlah penduduk di satu desa", "jenis tanah di sawah"]
+    },
+    {
+      "q": "Program tol laut terutama bertujuan",
+      "options": ["menghubungkan pulau dan menekan ongkos angkut", "menutup pelabuhan kecil", "menghentikan pelayaran rakyat", "memindahkan ibu kota"]
+    },
+    {
+      "q": "Palapa Ring dibangun untuk",
+      "options": ["menghubungkan daerah dengan jaringan serat optik", "mengganti semua jalan tol", "menambang nikel", "mengeringkan rawa"]
+    },
+    {
+      "q": "Daerah penghasil ikan yang sulit dijangkau biasanya",
+      "options": ["sulit menjual hasil ke pasar jauh", "selalu kelebihan pembeli", "tidak perlu pelabuhan", "otomatis menjaga terumbu"]
+    },
+    {
+      "q": "Jalan baru ke hutan lindung perlu diwaspadai karena",
+      "options": [
+        "dapat memudahkan penebangan liar jika tidak diawasi",
+        "pohon otomatis bertambah",
+        "hewan tidak terpengaruh",
+        "air sungai selalu lebih jernih"
+      ]
+    },
+    {
+      "q": "Peta konektivitas sederhana di daerahmu paling perlu memuat",
+      "options": ["jalan, pelabuhan, dan arah ke tempat lain", "hanya warna favorit", "daftar nama artis", "jadwal ulangan"]
+    },
+    {
+      "q": "Wilayah kepulauan sangat bergantung pada",
+      "options": ["angkutan laut dan udara", "kereta cepat saja", "jalan kaki antar pulau", "sungai es"]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Ikan dari nelayan ke pasar kota",
+      "steps": [
+        "nelayan mendaratkan ikan di pelabuhan",
+        "ikan disimpan dingin",
+        "ikan diangkut ke pasar kota",
+        "pedagang menjual ikan",
+        "pembeli membawa ikan pulang"
+      ]
+    }
+  ],
+  "tool": "peta",
+  "note": "Trayek tol laut, Palapa Ring, dan kondisi jalan berubah. Cocokkan dengan data daerahmu. Peta di papan menampilkan provinsi, bukan peta konektivitas lokal.",
+  "status": "draft"
+}

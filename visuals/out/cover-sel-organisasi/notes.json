@@ -1,16 +1,15 @@
 {
-  "tool": "GenerateImage",
+  "tool": "SVG written with scripts/paper-kit.mjs and scripts/paper-covers.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
   "checked": [
     "One nucleus and one large vacuole",
     "Five chloroplasts and three mitochondria",
     "Wall thicker than the membrane",
-    "No centrioles",
-    "No letters"
+    "No centrioles"
   ],
   "sources": [
-    "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
-    "https://www.britannica.com/science/plant-cell"
-  ],
-  "made": "2026-12-31",
-  "licence": "CC0-1.0"
+    "https://www.britannica.com/science/plant-cell",
+    "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+  ]
 }

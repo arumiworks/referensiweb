@@ -8,8 +8,6 @@ For: Bagian tubuh dan pancaindra (early). Kind: image. Look: paper. Priority: 1.
 
 Adapt the wording to your tool. Never change the facts, the counts or the characters.
 
-A file is already delivered in `visuals/out/`. The owner wants a new one in the look below, so do not imitate the old one.
-
 ```text
 SCENE
 Bima smells a frangipani flower, Zahra listens to a small bell, Togar looks through a magnifying glass, Nona tastes a slice of papaya. They stand in a loose half circle.

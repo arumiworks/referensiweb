@@ -8,6 +8,5 @@
   "scene": "A stratovolcano cut in half: layers of old lava and ash, a glowing magma chamber below, a pipe to the crater, a thin lava stream and a small ash plume.",
   "show": ["Chamber, pipe, crater and layers are connected"],
   "avoid": ["Villages on fire"],
-  "alt": "Gunung api terbelah dengan dapur magma menyala",
-  "redo": true
+  "alt": "Gunung api terbelah dengan dapur magma menyala"
 }

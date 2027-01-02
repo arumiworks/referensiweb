@@ -8,8 +8,6 @@ For: Hidup bersih dan sehat (middle). Kind: image. Look: paper. Priority: 1.
 
 Adapt the wording to your tool. Never change the facts, the counts or the characters.
 
-A file is already delivered in `visuals/out/`. The owner wants a new one in the look below, so do not imitate the old one.
-
 ```text
 SCENE
 Zahra and Bima wash their hands at an outdoor school tap with soap foam, sleeves pushed up, water running into a drain.

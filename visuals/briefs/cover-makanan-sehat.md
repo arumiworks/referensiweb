@@ -8,8 +8,6 @@ For: Isi piringku (middle). Kind: image. Look: paper. Priority: 1.
 
 Adapt the wording to your tool. Never change the facts, the counts or the characters.
 
-A file is already delivered in `visuals/out/`. The owner wants a new one in the look below, so do not imitate the old one.
-
 ```text
 SCENE
 One round plate from above, "Isi Piringku": one half with vegetables and fruit, the other half with rice and with side dishes of fish and tempeh. A glass of water beside it.

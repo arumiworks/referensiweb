@@ -1,17 +1,14 @@
 {
-  "tool": "GenerateImage, with ref-cast as character reference",
-  "made": "2026-12-31",
+  "tool": "SVG written with scripts/paper-kit.mjs and scripts/paper-covers.mjs, rendered with sharp",
+  "made": "2027-01-02",
   "licence": "CC0-1.0",
   "checked": [
     "Foam on both pairs of hands",
     "Running water into a drain",
-    "Sleeves pushed up",
-    "Zahra and Bima match the cast",
-    "Ground is not flooded",
-    "No letters"
+    "Zahra and Bima at an outdoor tap"
   ],
   "sources": [
-    "https://www.who.int/campaigns/world-hand-hygiene-day",
+    "https://www.who.int/teams/integrated-health-services/infection-prevention-control/hand-hygiene",
     "https://www.cdc.gov/clean-hands/about/index.html"
   ]
 }

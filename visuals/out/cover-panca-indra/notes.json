@@ -1,15 +1,14 @@
 {
-  "tool": "GenerateImage, with ref-cast as character reference",
+  "tool": "SVG written with scripts/paper-kit.mjs and scripts/paper-covers.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
   "checked": [
     "Each child uses a different sense",
     "Flower at the nose, bell at the ear, glass at the eye, papaya at the mouth",
-    "Cast matches ref-cast",
-    "No letters"
+    "Four cast children, no floating body parts"
   ],
   "sources": [
     "https://www.britannica.com/science/human-sensory-reception",
-    "https://www.ncbi.nlm.nih.gov/books/NBK10867/"
-  ],
-  "made": "2026-12-31",
-  "licence": "CC0-1.0"
+    "https://www.britannica.com/plant/frangipani"
+  ]
 }

@@ -9,6 +9,5 @@
   "show": ["Each child uses a different sense", "The object is close to the matching sense organ"],
   "avoid": ["Floating body parts"],
   "alt": "Empat anak mencium, mendengar, melihat, dan mengecap",
-  "cast": ["bima", "zahra", "togar", "nona"],
-  "redo": true
+  "cast": ["bima", "zahra", "togar", "nona"]
 }

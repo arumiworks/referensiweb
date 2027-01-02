@@ -8,8 +8,6 @@ For: Sistem pencernaan (teen). Kind: image. Look: paper. Priority: 1.
 
 Adapt the wording to your tool. Never change the facts, the counts or the characters.
 
-A file is already delivered in `visuals/out/`. The owner wants a new one in the look below, so do not imitate the old one.
-
 ```text
 SCENE
 A clean anatomical model of the human digestive tract without a body: mouth cavity, oesophagus, stomach, liver, small intestine framed by the large intestine.

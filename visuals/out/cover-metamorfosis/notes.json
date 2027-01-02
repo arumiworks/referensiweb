@@ -1,14 +1,14 @@
 {
-  "tool": "GenerateImage",
-  "made": "2026-12-31",
+  "tool": "SVG written with scripts/paper-kit.mjs and scripts/paper-covers.mjs, rendered with sharp",
+  "made": "2027-01-02",
   "licence": "CC0-1.0",
   "checked": [
-    "Four stages clockwise: eggs on a leaf, striped caterpillar, chrysalis, orange butterfly",
-    "One butterfly",
-    "No letters"
+    "Four stages clockwise: eggs, caterpillar, chrysalis, butterfly",
+    "One orange butterfly",
+    "Eggs sit on a leaf"
   ],
   "sources": [
     "https://www.britannica.com/science/metamorphosis",
-    "https://www.floridamuseum.ufl.edu/educators/resource/butterfly-life-cycle/"
+    "https://www.britannica.com/animal/butterfly-insect"
   ]
 }

@@ -1,15 +1,14 @@
 {
-  "tool": "GenerateImage",
-  "made": "2026-12-31",
+  "tool": "SVG written with scripts/paper-kit.mjs and scripts/paper-covers.mjs, rendered with sharp",
+  "made": "2027-01-02",
   "licence": "CC0-1.0",
   "checked": [
     "Half the plate is vegetables and fruit, with more vegetables than fruit",
-    "Rice takes more room than the side dishes",
-    "Glass of water beside the plate",
-    "No labels"
+    "Rice takes more room than fish and tempeh",
+    "Glass of water beside the plate, no labels"
   ],
   "sources": [
-    "https://ayosehat.kemkes.go.id/isi-piringku-pedoman-makan-kekinian-orang-indonesia",
+    "https://ayosehat.kemkes.go.id/isi-piringku",
     "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
   ]
 }

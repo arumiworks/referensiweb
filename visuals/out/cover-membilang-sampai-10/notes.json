@@ -1,10 +1,14 @@
 {
-  "tool": "GenerateImage",
-  "made": "2026-12-31",
+  "tool": "SVG written with scripts/paper-kit.mjs and scripts/paper-covers.mjs, rendered with sharp",
+  "made": "2027-01-02",
   "licence": "CC0-1.0",
   "checked": [
     "Exactly ten ducks, five in each row",
-    "No numeral",
-    "Semi-realistic 3D real ducks"
+    "No numeral in the picture",
+    "Ducks cross a wooden bridge"
+  ],
+  "sources": [
+    "https://www.britannica.com/animal/duck",
+    "https://www.britannica.com/technology/bridge-engineering"
   ]
 }

@@ -8,7 +8,5 @@
   "scene": "An island cut open like a slice of cake: sea at the left, mountain with a river at the right, clouds above, rain on the mountain, water soaking into brown soil layers.",
   "show": ["Sea, vapour, cloud, rain, river and groundwater are all visible"],
   "avoid": ["Arrows"],
-  "alt": "Pulau kecil dengan laut, awan, hujan, dan sungai",
-  "redo": true,
-  "missed": ["The vapour rose from the land. It must rise from the sea."]
+  "alt": "Pulau kecil dengan laut, awan, hujan, dan sungai"
 }

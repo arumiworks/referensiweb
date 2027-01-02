@@ -9,6 +9,5 @@
   "show": ["Both are completely under the desk", "Head protected"],
   "avoid": ["Falling ceilings, injuries, fear"],
   "alt": "Dua anak berlindung di bawah meja kokoh",
-  "cast": ["togar", "nona"],
-  "redo": true
+  "cast": ["togar", "nona"]
 }

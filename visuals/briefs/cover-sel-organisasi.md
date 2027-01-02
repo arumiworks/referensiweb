@@ -8,8 +8,6 @@ For: Sel sampai organisme (teen). Kind: image. Look: paper. Priority: 1.
 
 Adapt the wording to your tool. Never change the facts, the counts or the characters.
 
-A file is already delivered in `visuals/out/`. The owner wants a new one in the look below, so do not imitate the old one.
-
 ```text
 SCENE
 One plant cell opened like a box: stiff green wall, thin membrane, one large pale blue vacuole, one violet nucleus, five green chloroplasts, three orange mitochondria.

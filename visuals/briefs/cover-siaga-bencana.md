@@ -8,8 +8,6 @@ For: Siaga bencana (middle). Kind: image. Look: paper. Priority: 1.
 
 Adapt the wording to your tool. Never change the facts, the counts or the characters.
 
-A file is already delivered in `visuals/out/`. The owner wants a new one in the look below, so do not imitate the old one.
-
 ```text
 SCENE
 During an earthquake drill in a classroom, Togar and Nona crouch under a sturdy wooden desk, one arm covering the head, the other holding a desk leg. Calm faces.

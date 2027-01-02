@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema.json",
+  "id": "sumber-daya-alam",
+  "title": "Sumber daya alam Indonesia",
+  "summary": "Pilah jenis sumber daya alam, sebarannya, dan cara menjaganya.",
+  "subject": "ips",
+  "grades": [8],
+  "topics": ["SIGRAK-SMP-2026-R1-IPS-K8-01"],
+  "terms": [
+    {
+      "term": "hayati",
+      "meaning": "sumber daya yang berasal dari makhluk hidup"
+    },
+    {
+      "term": "nonhayati",
+      "meaning": "sumber daya yang berasal dari benda tak hidup"
+    },
+    {
+      "term": "nikel",
+      "meaning": "logam yang banyak ditambang di Sulawesi dan Maluku Utara"
+    },
+    {
+      "term": "timah",
+      "meaning": "logam yang banyak ditambang di Kepulauan Bangka Belitung"
+    },
+    {
+      "term": "hutan",
+      "meaning": "sumber daya hayati penghasil kayu dan penahan air"
+    },
+    {
+      "term": "reboisasi",
+      "meaning": "menanam kembali pohon di hutan yang rusak"
+    },
+    {
+      "term": "reklamasi",
+      "meaning": "memulihkan lahan bekas tambang agar bisa dipakai lagi"
+    },
+    {
+      "term": "tambang",
+      "meaning": "tempat mengambil bahan galian dari dalam bumi"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Dapat diperbarui",
+      "items": ["hutan", "ikan laut", "air sungai", "panas bumi"]
+    },
+    {
+      "name": "Tidak dapat diperbarui",
+      "items": ["minyak bumi", "batu bara", "gas alam", "bijih nikel"]
+    },
+    {
+      "set": 2,
+      "name": "Hayati",
+      "items": ["kayu jati", "rotan", "ikan tuna", "karet"]
+    },
+    {
+      "set": 2,
+      "name": "Nonhayati",
+      "items": ["emas", "pasir besi", "batu kapur", "garam"]
+    }
+  ],
+  "questions": [
+    {
+      "q": "Cadangan batu bara Indonesia banyak terdapat di",
+      "options": ["Kalimantan Timur dan Sumatera Selatan", "Bali dan Nusa Tenggara", "DKI Jakarta", "Kepulauan Riau saja"]
+    },
+    {
+      "q": "Timah di Indonesia banyak ditambang di",
+      "options": ["Kepulauan Bangka Belitung", "Papua Pegunungan", "Bali", "DI Yogyakarta"]
+    },
+    {
+      "q": "Nikel banyak terdapat di",
+      "options": ["Sulawesi dan Maluku Utara", "Jawa Tengah", "Bali", "Nusa Tenggara Barat"]
+    },
+    {
+      "q": "Minyak bumi banyak diolah dari wilayah",
+      "options": ["Riau dan sekitarnya", "Bali", "Nusa Tenggara Timur", "DI Yogyakarta"]
+    },
+    {
+      "q": "Panas bumi banyak dimanfaatkan di daerah",
+      "options": ["jalur gunung api", "padang pasir", "laut dalam tanpa gunung", "dataran es"]
+    },
+    {
+      "q": "Menangkap ikan dengan bahan peledak merusak karena",
+      "options": ["ikan kecil dan terumbu ikut hancur", "ikan menjadi lebih banyak", "air laut menjadi tawar", "nelayan selalu untung"]
+    },
+    {
+      "q": "Setelah tambang selesai, lahan sebaiknya",
+      "options": ["direklamasi dan ditanami", "dibiarkan terbuka", "dijadikan tempat sampah", "ditutup beton selamanya"]
+    },
+    {
+      "q": "Hutan bakau di pesisir berguna untuk",
+      "options": ["menahan abrasi dan menjadi rumah ikan", "mengeringkan laut", "mengusir nelayan", "menaikkan suhu air"]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Menjaga hutan produksi",
+      "steps": ["petakan pohon yang boleh ditebang", "tebang secara terbatas", "angkut kayu sesuai izin", "tanam bibit pengganti", "rawat tanaman muda"]
+    }
+  ],
+  "note": "Cadangan dan lokasi tambang berubah. Cocokkan dengan data Badan Geologi atau ESDM. Ajak murid menuliskan sumber daya di daerahnya.",
+  "status": "draft"
+}

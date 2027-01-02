@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { useEffect, useRef, useState } from 'react'
+import type { Question } from '../../../shared/questions.ts'
 import { cn } from '../../lib/cn.ts'
 import { AnswerPad } from '../answer-pad.tsx'
 import { Confetti } from '../confetti.tsx'
@@ -30,7 +31,8 @@ export function Versus({
 }) {
   const next = useMaker(ifp)
   const missed = useMissed()
-  const [qs, setQs] = useState(() => Array.from({ length: teams }, next))
+  const dealt = useRef<Question[] | null>(null)
+  const [qs, setQs] = useState(() => (dealt.current ??= Array.from({ length: teams }, next)))
   const pos = useRef(Array<number>(teams).fill(0))
   const [shown, setShown] = useState(pos.current)
   const [last, setLast] = useState<{ team: number; right: boolean; id: number } | null>(null)
@@ -48,7 +50,9 @@ export function Versus({
       setTimeout(() => finish({ winners: [w], summary: summary(pos.current, w), review: missed.list() }), 1100)
       return
     }
-    setQs((x) => x.map((q, i) => (i === t ? next() : q)))
+    // Draw the next question outside the updater. Strict Mode runs an updater twice, and that would skip a question.
+    const asked = next()
+    setQs((x) => x.map((q, i) => (i === t ? asked : q)))
   }
   const sceneShare = teams === 2 ? '42%' : teams === 3 ? '32%' : '28%'
   return (

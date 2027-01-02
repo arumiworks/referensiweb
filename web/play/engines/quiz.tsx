@@ -1,16 +1,20 @@
 import { useEffect, useRef, useState } from 'react'
+import type { Question } from '../../../shared/questions.ts'
+import { OWN_ID } from '../../../shared/teacher-questions.ts'
 import { AnswerPad } from '../answer-pad.tsx'
 import { useMaker, useMissed } from '../hooks.ts'
 import type { PlayProps } from '../types.ts'
 
-const TOTAL = 10
 export default function Quiz({ ifp, setStatus, finish }: PlayProps) {
+  const TOTAL = ifp.id === OWN_ID ? Math.min(10, ifp.questions.length) : 10
   const next = useMaker(ifp)
   const missed = useMissed()
   const [n, setN] = useState(0)
-  const [q, setQ] = useState(next)
+  // Strict Mode runs a useState initializer twice. Keep the first question so the second call does not skip one.
+  const first = useRef<Question | null>(null)
+  const [q, setQ] = useState(() => (first.current ??= next()))
   const right = useRef(0)
-  useEffect(() => setStatus(`Soal ${n + 1} dari ${TOTAL}`), [n, setStatus])
+  useEffect(() => setStatus(`Soal ${n + 1} dari ${TOTAL}`), [n, setStatus, TOTAL])
   const done = (ok: boolean) => {
     if (ok) right.current++
     else missed.add(q)

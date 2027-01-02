@@ -12,6 +12,7 @@ import { MODEL_NAMES, MODELS } from '../shared/models.ts'
 import type { Mode } from '../shared/modes.ts'
 import { MODES, modesOf } from '../shared/modes.ts'
 import { fixedQuestions } from '../shared/questions.ts'
+import { STORE_KEY } from '../shared/teacher-questions.ts'
 import { GamePicture } from '../web/components/game-picture.tsx'
 import { LAB_ART } from '../web/components/lab-art.tsx'
 import { MotionProvider } from '../web/lib/motion.tsx'
@@ -19,6 +20,7 @@ import { AnswerPad } from '../web/play/answer-pad.tsx'
 import { QuestionFigure } from '../web/play/figure.tsx'
 import { HOW } from '../web/play/how.ts'
 import { BUILD } from '../web/play/models/index.ts'
+import { OwnBoard } from '../web/play/own-board.tsx'
 import { Press } from '../web/play/press.tsx'
 import { ENGINES } from '../web/play/registry.tsx'
 import { PlayShell } from '../web/play/shell.tsx'
@@ -210,6 +212,39 @@ describe('play frame', () => {
       </MemoryRouter>,
     )
     expect(screen.queryByRole('button', { name: 'Keluar' })).toBeNull()
+  })
+})
+describe('teacher questions', () => {
+  it('saves a typed question on this device and offers both games', () => {
+    localStorage.removeItem(STORE_KEY)
+    render(
+      <MemoryRouter>
+        <MotionProvider>
+          <OwnBoard />
+        </MotionProvider>
+      </MemoryRouter>,
+    )
+    expect(screen.getByText('Belum ada soal. Tekan Tambah soal, lalu ketik soalnya.')).toBeTruthy()
+    fireEvent.click(screen.getByRole('button', { name: 'Tambah soal' }))
+    const type = (text: string) => {
+      for (const c of text) fireEvent.click(screen.getByRole('button', { name: c === ' ' ? 'Spasi' : c }))
+    }
+    type('ibukota?')
+    fireEvent.click(screen.getByRole('button', { name: 'Lanjut' }))
+    type('jakarta')
+    fireEvent.click(screen.getByRole('button', { name: 'Lanjut' }))
+    type('bandung')
+    fireEvent.click(screen.getByRole('button', { name: 'Simpan soal' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Tambah soal' }))
+    type('2+2')
+    fireEvent.click(screen.getByRole('button', { name: 'Lanjut' }))
+    type('4')
+    fireEvent.click(screen.getByRole('button', { name: 'Lanjut' }))
+    type('5')
+    fireEvent.click(screen.getByRole('button', { name: 'Simpan soal' }))
+    expect(screen.getByRole('button', { name: 'Kuis kilat' })).toHaveProperty('disabled', false)
+    expect(screen.getByRole('button', { name: 'Tarik tambang' })).toHaveProperty('disabled', false)
+    expect(JSON.parse(localStorage.getItem(STORE_KEY)!).questions).toHaveLength(2)
   })
 })
 

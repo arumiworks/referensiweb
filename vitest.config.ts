@@ -25,7 +25,10 @@ export default defineConfig(async () => ({
       },
       {
         plugins: [proIcons()],
-        test: { name: 'content', include: ['tests/content.test.ts', 'tests/games.test.ts', 'tests/icons.test.ts', 'tests/visuals.test.ts'] },
+        test: {
+          name: 'content',
+          include: ['tests/content.test.ts', 'tests/games.test.ts', 'tests/icons.test.ts', 'tests/visuals.test.ts', 'tests/teacher-questions.test.ts'],
+        },
       },
       { plugins: [proIcons()], test: { name: 'web', environment: 'jsdom', include: ['tests/web.test.tsx', 'tests/blocks.test.tsx'] } },
     ],

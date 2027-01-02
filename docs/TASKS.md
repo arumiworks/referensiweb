@@ -6,7 +6,6 @@ Each task has a result that can be checked. Take the first one that you can fini
 
 1. **Open visuals.** `pnpm visuals` lists them. Makers start at `visuals/AGENTS.md`, the installer uses `install-visual`. Done when the game pictures, covers and models with priority 1 are in `visuals/out/`.
 2. **Fill curriculum gaps.** `pnpm curriculum:gaps` lists them per subject. Done when a subject prints no open topic.
-3. **Teacher's own questions,** typed on the board and kept on that device only. Done when a class can play them in Kuis kilat and Tarik tambang.
 
 ## Waiting for the owner
 

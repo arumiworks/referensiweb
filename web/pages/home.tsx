@@ -86,6 +86,9 @@ export default function Home() {
             </p>
           </div>
           <SearchField value={q} onChange={setQ} />
+          <Button asChild>
+            <Link to="/soal-sendiri">Soal sendiri</Link>
+          </Button>
           <SideSheet
             title="Menu"
             trigger={
@@ -96,6 +99,9 @@ export default function Home() {
             }
           >
             <nav className="grid gap-4">
+              <Link className="font-display text-[1.75rem] font-bold" to="/soal-sendiri">
+                Soal sendiri
+              </Link>
               <Link className="font-display text-[1.75rem] font-bold" to="/kurikulum">
                 Kurikulum
               </Link>

@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema.json",
+  "id": "senam-lantai",
+  "title": "Senam lantai",
+  "summary": "Kenali guling, sikap lilin, kayang, dan cara merangkai gerak dengan aman.",
+  "subject": "pjok",
+  "grades": [3, 4, 7, 9],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K3-04", "SIGRAK-SD-2026-R1-PJOK-K4-03", "SIGRAK-SMP-2026-R1-PJOK-K7-06", "SIGRAK-SMP-2026-R1-PJOK-K9-03"],
+  "terms": [
+    { "term": "matras", "meaning": "alas empuk untuk senam lantai" },
+    { "term": "guling", "meaning": "tubuh berputar di matras ke depan atau belakang" },
+    { "term": "kayang", "meaning": "sikap tubuh melengkung, tangan dan kaki menumpu" },
+    { "term": "lilin", "meaning": "sikap telentang, kaki lurus ke atas, tangan menopang pinggang" },
+    { "term": "meroda", "meaning": "putaran menyamping dengan tumpuan tangan dan kaki" },
+    { "term": "bantuan", "meaning": "teman atau guru menolong agar gerak aman" },
+    { "term": "tumpuan", "meaning": "bagian tubuh yang menahan berat badan" },
+    { "term": "rangkaian", "meaning": "beberapa gerak yang disambung berurutan" }
+  ],
+  "groups": [
+    { "name": "Gerak guling", "items": ["guling depan", "guling belakang"] },
+    { "name": "Sikap diam", "items": ["sikap lilin", "kayang", "berdiri tangan"] },
+    { "set": 2, "name": "Aman", "items": ["pakai matras", "pemanasan", "minta bantuan"] },
+    { "set": 2, "name": "Berbahaya", "items": ["lantai licin", "dorong teman", "tanpa pemanasan"] }
+  ],
+  "questions": [
+    { "q": "Saat guling depan, dagu sebaiknya", "options": ["didekatkan ke dada", "ditengadah tinggi", "menoleh ke belakang", "digigit keras"] },
+    { "q": "Guling sebaiknya tidak bertumpu pada", "options": ["puncak kepala", "bahu", "punggung", "tengkuk"] },
+    { "q": "Sikap lilin ditahan dengan", "options": ["tangan menopang pinggang", "kepala menekan matras saja", "satu kaki saja", "duduk biasa"] },
+    { "q": "Kayang untuk pemula sebaiknya", "options": ["dilatih bertahap di matras", "dipaksa sampai jatuh", "dilakukan di lantai basah", "tanpa pemanasan"] },
+    {
+      "q": "Berdiri dengan tangan dan meroda perlu",
+      "options": ["ruang cukup, matras, dan bantuan bila perlu", "lantai licin", "penonton yang mendorong", "mata tertutup"]
+    },
+    {
+      "q": "Rangkaian senam yang baik",
+      "options": ["gerak disambung tanpa jeda berbahaya", "gerak acak tanpa awal", "hanya satu gerak dipaksa", "tanpa sikap akhir"]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Guling depan",
+      "steps": ["jongkok", "letak telapak tangan", "dagu ke dada", "guling ke depan", "jongkok lalu berdiri"]
+    },
+    {
+      "title": "Rangkaian sederhana",
+      "steps": ["sikap awal", "guling depan", "sikap lilin", "berdiri", "sikap akhir"]
+    }
+  ],
+  "note": "Gerak senam hanya dengan matras, ruang cukup, dan pengawasan guru. Jangan memaksa murid yang belum siap.",
+  "status": "draft"
+}

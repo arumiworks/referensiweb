@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema.json",
+  "id": "aktivitas-air",
+  "title": "Aktivitas air",
+  "summary": "Kenali pengenalan air, gaya bebas, dan aturan aman di kolam.",
+  "subject": "pjok",
+  "grades": [3, 8],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K3-06", "SIGRAK-SMP-2026-R1-PJOK-K8-06"],
+  "terms": [
+    { "term": "apung", "meaning": "tubuh tetap di permukaan air" },
+    { "term": "luncur", "meaning": "tubuh melaju lurus setelah menolak dinding" },
+    { "term": "napas", "meaning": "ambil udara lewat mulut, buang di air" },
+    { "term": "kayuh", "meaning": "gerak lengan menarik air ke belakang" },
+    { "term": "pelampung", "meaning": "alat yang membantu tubuh mengapung" },
+    { "term": "pengawas", "meaning": "orang dewasa yang menjaga keselamatan di air" }
+  ],
+  "groups": [
+    { "name": "Gerak dasar air", "items": ["jalan di air", "tiup gelembung", "meluncur"] },
+    { "name": "Gaya bebas", "items": ["kaki naik turun", "kayuh lengan", "napas samping"] },
+    { "set": 2, "name": "Aman di air", "items": ["ada pengawas", "pemanasan", "cek kedalaman"] },
+    { "set": 2, "name": "Berbahaya", "items": ["lari di tepi", "dorong teman", "renang sendiri"] }
+  ],
+  "questions": [
+    {
+      "q": "Pengenalan air bertujuan",
+      "options": ["membuat tubuh nyaman dan aman di air", "langsung lomba jauh", "menyelam tanpa napas lama", "bermain di laut deras"]
+    },
+    { "q": "Napas gaya bebas diambil saat", "options": ["kepala menoleh ke samping", "wajah tetap di dalam air", "mulut tertutup rapat", "berdiri di dasar"] },
+    { "q": "Gerak kaki gaya bebas berasal dari", "options": ["pangkal paha", "hanya lutut yang ditekuk lebar", "jari tangan", "leher"] },
+    {
+      "q": "Jika melihat teman kesulitan di air, anak sebaiknya",
+      "options": ["teriak minta bantuan dan jangan masuk sendiri", "langsung loncat menolong", "diam saja", "mendorong teman lain"]
+    },
+    {
+      "q": "Sebelum masuk kolam, lakukan",
+      "options": ["pemanasan dan dengar aturan guru", "lari di tepi kolam", "makan kenyang", "loncat dari tempat tinggi"]
+    },
+    {
+      "q": "Posisi tubuh gaya bebas yang baik",
+      "options": ["lurus mendatar seperti anak panah", "duduk di air", "kepala selalu tegak tinggi", "kaki diam di dasar"]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Belajar di air dengan aman",
+      "steps": ["dengar aturan guru", "pemanasan", "masuk kolam dangkal", "latihan napas dan kaki", "keluar dengan tertib"]
+    }
+  ],
+  "note": "Kegiatan air hanya dengan pengawas dewasa. Jangan memaksa murid memasukkan wajah jika belum siap.",
+  "status": "draft"
+}

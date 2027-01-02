@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema.json",
+  "id": "tubuh-bugar",
+  "title": "Sehatkan badanmu",
+  "summary": "Kenali latihan cepat, lentuk, seimbang, dan tanda tubuh setelah bergerak.",
+  "subject": "pjok",
+  "grades": [2],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K2-03"],
+  "terms": [
+    { "term": "cepat", "meaning": "bergerak dalam waktu singkat" },
+    { "term": "lentuk", "meaning": "tubuh mudah ditekuk dan diregang" },
+    { "term": "imbang", "meaning": "tubuh tidak mudah jatuh" },
+    { "term": "napas", "meaning": "udara yang masuk dan keluar tubuh" },
+    { "term": "keringat", "meaning": "air di kulit setelah tubuh bergerak" },
+    { "term": "denyut", "meaning": "detak jantung yang terasa di nadi" }
+  ],
+  "groups": [
+    { "name": "Latihan cepat", "items": ["lari pendek", "kejar teman"] },
+    { "name": "Latihan lentuk", "items": ["cium lutut", "putar lengan"] },
+    { "set": 2, "name": "Latihan imbang", "items": ["satu kaki", "jalan garis"] },
+    { "set": 2, "name": "Bukan latihan imbang", "items": ["lari jauh", "lempar bola"] }
+  ],
+  "questions": [
+    { "q": "Setelah berlari, napas biasanya", "options": ["lebih cepat", "berhenti", "hilang", "jadi dingin"] },
+    {
+      "q": "Keringat setelah bermain artinya",
+      "options": ["tubuh sedang mendinginkan diri", "tubuh sakit parah", "harus berhenti selamanya", "tidak perlu minum"]
+    },
+    {
+      "q": "Latihan keseimbangan yang aman",
+      "options": ["berdiri satu kaki dekat dinding", "berdiri di pagar tinggi", "tutup mata di tangga", "lompat dari meja"]
+    },
+    { "q": "Denyut nadi bisa dirasakan di", "options": ["pergelangan tangan", "rambut", "kuku", "alis"] },
+    {
+      "q": "Setelah latihan, tubuh perlu",
+      "options": ["minum air dan istirahat", "langsung tidur di lantai basah", "makan permen banyak", "lari lagi tanpa henti"]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Latihan yang aman",
+      "steps": ["pemanasan pelan", "latihan inti", "pendinginan", "minum dan istirahat"]
+    }
+  ],
+  "note": "Jangan membandingkan tubuh murid. Pilih gerak sesuai kemampuan masing-masing.",
+  "status": "draft"
+}

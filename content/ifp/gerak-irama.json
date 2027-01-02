@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema.json",
+  "id": "gerak-irama",
+  "title": "Gerak berirama",
+  "summary": "Padukan langkah kaki dan ayunan lengan mengikuti irama.",
+  "subject": "pjok",
+  "grades": [3, 4, 7],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K3-05", "SIGRAK-SD-2026-R1-PJOK-K4-03", "SIGRAK-SMP-2026-R1-PJOK-K7-07"],
+  "terms": [
+    { "term": "irama", "meaning": "ketukan yang teratur pada gerak atau musik" },
+    { "term": "langkah", "meaning": "gerak kaki berpindah mengikuti hitungan" },
+    { "term": "ayunan", "meaning": "gerak lengan ke depan, belakang, atau samping" },
+    { "term": "tempo", "meaning": "cepat lambatnya irama" },
+    { "term": "hitungan", "meaning": "angka yang menandai kapan gerak dimulai" },
+    { "term": "kompak", "meaning": "bergerak bersama tanpa saling mendahului" }
+  ],
+  "groups": [
+    { "name": "Langkah kaki", "items": ["langkah biasa", "langkah rapat", "langkah samping"] },
+    { "name": "Ayunan lengan", "items": ["satu lengan", "dua lengan", "ayun samping"] }
+  ],
+  "questions": [
+    { "q": "Gerak berirama mengikuti", "options": ["ketukan atau musik", "siapa yang paling keras", "warna baju", "arah angin"] },
+    { "q": "Langkah rapat artinya", "options": ["kaki melangkah lalu dirapatkan", "kaki diam terus", "hanya tangan bergerak", "lari tanpa hitungan"] },
+    {
+      "q": "Ayunan dua lengan ke samping dilakukan",
+      "options": ["bersama mengikuti hitungan", "satu orang lebih dulu selalu", "sambil duduk diam", "tanpa melihat teman"]
+    },
+    { "q": "Jika musik lebih cepat, gerak biasanya", "options": ["ikut lebih cepat", "berhenti", "jadi lebih lambat", "berganti jadi duduk"] },
+    { "q": "Tampil berkelompok perlu", "options": ["latihan bersama dan saling melihat", "bergerak sendiri-sendiri", "menutup telinga", "mendorong teman"] }
+  ],
+  "sequences": [
+    {
+      "title": "Menyusun gerak berirama",
+      "steps": ["dengar irama", "latih langkah kaki", "latih ayunan lengan", "gabungkan langkah dan ayunan", "tampilkan bersama"]
+    }
+  ],
+  "note": "Pilih musik yang pantas untuk kelas. Gerak disesuaikan ruang dan kemampuan murid.",
+  "status": "draft"
+}

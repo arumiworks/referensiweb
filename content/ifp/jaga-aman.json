@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema.json",
+  "id": "jaga-aman",
+  "title": "Sehat dan aman",
+  "summary": "Pilih kebiasaan sehat dan cara bergerak yang aman.",
+  "subject": "pjok",
+  "grades": [1, 2],
+  "topics": ["SIGRAK-SD-2026-R1-PJOK-K1-06", "SIGRAK-SD-2026-R1-PJOK-K2-05"],
+  "terms": [
+    { "term": "aktif", "meaning": "banyak bergerak, tidak hanya duduk" },
+    { "term": "helm", "meaning": "pelindung kepala saat naik sepeda" },
+    { "term": "bantuan", "meaning": "pertolongan dari orang dewasa atau petugas" },
+    { "term": "risiko", "meaning": "kemungkinan terjadi bahaya" },
+    { "term": "istirahat", "meaning": "waktu tubuh berhenti bergerak agar pulih" },
+    { "term": "aman", "meaning": "jauh dari bahaya" }
+  ],
+  "groups": [
+    { "name": "Kebiasaan sehat", "items": ["main di luar", "minum air"] },
+    { "name": "Kurang sehat", "items": ["duduk lama", "begadang"] },
+    { "set": 2, "name": "Aman", "items": ["pakai helm", "lihat kiri kanan"] },
+    { "set": 2, "name": "Berisiko", "items": ["lari di tangga", "main di jalan"] }
+  ],
+  "questions": [
+    { "q": "Saat bermain dan merasa pusing, kamu sebaiknya", "options": ["berhenti dan lapor guru", "terus berlari", "sembunyi", "minum soda"] },
+    { "q": "Jika teman jatuh dan menangis, langkah pertama", "options": ["panggil orang dewasa", "tinggalkan teman", "tertawa", "ajak lari lagi"] },
+    { "q": "Menyeberang jalan yang aman", "options": ["di zebra cross bersama orang dewasa", "lari tanpa melihat", "main di tengah jalan", "tutup mata"] },
+    { "q": "Nomor darurat terpadu di Indonesia", "options": ["112", "123", "999", "100"] },
+    {
+      "q": "Sebelum memakai alat bermain, periksa",
+      "options": ["alat tidak rusak dan lantai tidak licin", "warna kesukaan", "siapa yang paling cepat", "jumlah mainan di rumah"]
+    },
+    { "q": "Gaya hidup aktif artinya", "options": ["bergerak setiap hari", "duduk sepanjang hari", "tidur di kelas", "hanya menonton"] }
+  ],
+  "sequences": [
+    {
+      "title": "Minta bantuan saat cedera ringan",
+      "steps": ["berhenti bergerak", "duduk di tempat aman", "panggil guru atau orang dewasa", "ikuti arahan orang dewasa"]
+    }
+  ],
+  "note": "Layanan 112 belum aktif di semua daerah. Sesuaikan aturan aman dengan sekolah dan rumahmu.",
+  "status": "draft"
+}

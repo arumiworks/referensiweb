@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema.json",
+  "id": "atletik",
+  "title": "Jalan cepat, lari, dan lompat",
+  "summary": "Kenali teknik jalan cepat, lari, lompat jauh, dan tolak peluru.",
+  "subject": "pjok",
+  "grades": [7, 8],
+  "topics": ["SIGRAK-SMP-2026-R1-PJOK-K7-03", "SIGRAK-SMP-2026-R1-PJOK-K8-03"],
+  "terms": [
+    { "term": "tumpuan", "meaning": "kaki yang menapak dan menahan berat badan" },
+    { "term": "awalan", "meaning": "lari sebelum menolak pada lompat jauh" },
+    { "term": "layang", "meaning": "tubuh di udara setelah menolak" },
+    { "term": "peluru", "meaning": "bola logam yang ditolak dari bahu" },
+    { "term": "finis", "meaning": "garis akhir perlombaan" },
+    { "term": "start", "meaning": "sikap awal sebelum berlari" },
+    { "term": "tolakan", "meaning": "dorongan kaki atau tangan untuk mulai terbang atau menolak" },
+    { "term": "mendarat", "meaning": "saat tubuh turun ke bak pasir setelah melayang" }
+  ],
+  "groups": [
+    { "name": "Jalan cepat", "items": ["kaki menapak", "lutut lurus", "ayun lengan"] },
+    { "name": "Lari pendek", "items": ["start jongkok", "dorongan awal", "lari ke garis"] },
+    { "set": 2, "name": "Lompat jauh", "items": ["awalan", "tumpuan", "melayang", "mendarat"] },
+    { "set": 2, "name": "Tolak peluru", "items": ["pegang di bahu", "dorong bahu", "jaga batas"] }
+  ],
+  "questions": [
+    {
+      "q": "Pada jalan cepat, kaki depan harus",
+      "options": ["menyentuh tanah sebelum kaki belakang lepas", "melayang bersama kaki lain", "ditekuk terus", "melompat"]
+    },
+    { "q": "Lari jarak pendek biasanya dimulai dari", "options": ["start jongkok", "duduk selonjor", "jalan mundur", "lompat jauh"] },
+    {
+      "q": "Strategi lari jarak menengah yang baik",
+      "options": ["atur kecepatan agar tenaga cukup sampai finis", "lari secepat mungkin sejak awal selalu", "berhenti di tengah", "melihat penonton terus"]
+    },
+    {
+      "q": "Urutan lompat jauh yang benar",
+      "options": ["awalan, tumpuan, melayang, mendarat", "mendarat, awalan, tumpuan", "melayang, duduk, lari", "tolak peluru lalu renang"]
+    },
+    {
+      "q": "Tolak peluru berbeda dari lempar karena peluru",
+      "options": ["didorong dari bahu, bukan dilempar seperti bola", "ditendang", "digulingkan saja", "dilempar dengan dua tangan dari atas kepala"]
+    },
+    { "q": "Mendarat lompat jauh yang aman", "options": ["kedua kaki, lutut sedikit ditekuk", "satu tangan dulu", "kepala dulu", "punggung kaku"] },
+    {
+      "q": "Untuk menambah jarak lompatan, yang dilatih antara lain",
+      "options": ["kecepatan awalan dan kekuatan tumpuan", "hanya warna sepatu", "duduk lebih lama", "menutup mata saat menolak"]
+    }
+  ],
+  "sequences": [
+    {
+      "title": "Lompat jauh",
+      "steps": ["awalan", "tumpuan satu kaki", "melayang", "mendarat di pasir"]
+    },
+    {
+      "title": "Tolak peluru sederhana",
+      "steps": ["pegang peluru di bahu", "sikap awal", "tolak ke depan", "jaga keseimbangan", "keluar lingkaran dengan aman"]
+    }
+  ],
+  "note": "Berat peluru dan jarak awalan berbeda menurut usia dan aturan lomba. Latihan hanya dengan pengawasan guru.",
+  "status": "draft"
+}

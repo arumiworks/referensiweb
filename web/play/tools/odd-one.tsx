@@ -1,19 +1,21 @@
 import { useEffect, useRef, useState } from 'react'
 import { useAfter } from '../hooks.ts'
+import type { PictureName } from '../pictures.tsx'
+import { Picture } from '../pictures.tsx'
 import { MotionPress } from '../press.tsx'
 import type { PlayProps } from '../types.ts'
 
-const SETS: [string, string, string][] = [
-  ['🐶', '🐱', 'kucing di antara anjing'],
-  ['🍎', '🍅', 'tomat di antara apel'],
-  ['🌞', '🌝', 'bulan berwajah di antara matahari'],
-  ['🐢', '🐊', 'buaya di antara kura-kura'],
-  ['🚗', '🚕', 'taksi di antara mobil'],
-  ['🐝', '🐞', 'kepik di antara lebah'],
-  ['🍊', '🥭', 'mangga di antara jeruk'],
-  ['🦆', '🐓', 'ayam di antara bebek'],
-  ['😀', '😮', 'wajah terkejut di antara wajah senang'],
-  ['🌻', '🌼', 'bunga putih di antara bunga matahari'],
+const SETS: [PictureName, PictureName, string][] = [
+  ['dog', 'cat', 'kucing di antara anjing'],
+  ['apple', 'tomato', 'tomat di antara apel'],
+  ['sun', 'moon', 'bulan di antara matahari'],
+  ['turtle', 'crocodile', 'buaya di antara kura-kura'],
+  ['car', 'taxi', 'taksi di antara mobil'],
+  ['bee', 'ladybug', 'kepik di antara lebah'],
+  ['orange', 'mango', 'mangga di antara jeruk'],
+  ['duck', 'rooster', 'ayam di antara bebek'],
+  ['face-happy', 'face-surprised', 'wajah terkejut di antara wajah senang'],
+  ['sunflower', 'daisy', 'bunga putih di antara bunga matahari'],
 ]
 const SIZES = [2, 3, 3, 4, 4, 5, 5, 6, 6, 7]
 export default function OddOne({ setStatus, finish }: PlayProps) {
@@ -57,11 +59,11 @@ export default function OddOne({ setStatus, finish }: PlayProps) {
             key={`${n}-${i}`}
             onPress={() => tap(i)}
             animate={won && i === odd ? { scale: 1.25 } : bad === i ? { rotate: [0, -15, 15, 0] } : { scale: 1 }}
-            className="grid min-h-0 min-w-0 place-items-center leading-none"
-            style={{ fontSize: `${Math.min(6, 20 / s)}em`, opacity: won && i !== odd ? 0.25 : 1 }}
+            className="grid min-h-0 min-w-0 place-items-center"
+            style={{ opacity: won && i !== odd ? 0.25 : 1 }}
             aria-label={i === odd ? 'gambar berbeda' : 'gambar'}
           >
-            {i === odd ? b : a}
+            <Picture name={i === odd ? b : a} className="size-[78%]" />
           </MotionPress>
         ))}
       </div>

@@ -1,6 +1,8 @@
 import { motion } from 'motion/react'
 import { useState } from 'react'
 import { Die } from '../engines/dice.tsx'
+import type { PictureName } from '../pictures.tsx'
+import { Picture } from '../pictures.tsx'
 import { Press } from '../press.tsx'
 import { Act, Choice, Fact, Slider, say } from '../ui.tsx'
 import type { LabProps } from './lab.tsx'
@@ -392,11 +394,11 @@ export function Stats(p: LabProps) {
 }
 
 const BASE = [
-  ['Tepung', 200, 'g', '🌾'],
-  ['Telur', 2, 'butir', '🥚'],
-  ['Gula', 80, 'g', '🍚'],
-  ['Susu', 300, 'ml', '🥛'],
-] as const
+  ['Tepung', 200, 'g', 'flour'],
+  ['Telur', 2, 'butir', 'egg'],
+  ['Gula', 80, 'g', 'sugar'],
+  ['Susu', 300, 'ml', 'milk'],
+] as const satisfies readonly (readonly [string, number, string, PictureName])[]
 export function Recipe(p: LabProps) {
   const [n, setN] = useState(4)
   return (
@@ -410,11 +412,11 @@ export function Recipe(p: LabProps) {
       board={
         <div className="grid h-full content-center gap-[0.8em] p-[1.6em]">
           <p className="text-[2em]">Panekuk untuk {n} orang</p>
-          {BASE.map(([name, q, u, e]) => {
+          {BASE.map(([name, q, u, picture]) => {
             const v = (q * n) / 4
             return (
               <div key={name} className="grid grid-cols-[2.4em_5em_1fr_6em] items-center gap-[0.8em] text-[1.25em]">
-                <span className="text-[1.6em]">{e}</span>
+                <Picture name={picture} className="size-[2.2em]" />
                 <span>{name}</span>
                 <span className="h-[1em] bg-line">
                   <motion.span className="block h-full bg-ink" initial={false} animate={{ width: `${(n / 12) * 100}%` }} />
@@ -466,10 +468,10 @@ export function Zakat(p: LabProps) {
         <div className="grid h-full place-content-center gap-[0.6em] p-[1.6em] text-center">
           {kind === 'fitrah' ? (
             <>
-              <p className="flex max-w-[16em] flex-wrap justify-center gap-[0.2em] text-[3em]">
+              <p className="flex max-w-[16em] flex-wrap justify-center gap-[0.2em]">
                 {Array.from({ length: people }, (_, i) => (
                   <motion.span key={i} initial={{ scale: 0 }} animate={{ scale: 1 }}>
-                    🍚
+                    <Picture name="rice" className="size-[3em]" />
                   </motion.span>
                 ))}
               </p>
@@ -490,7 +492,7 @@ export function Zakat(p: LabProps) {
             </>
           ) : (
             <>
-              <p className="text-[4em]">🌾</p>
+              <Picture name="riceplant" className="mx-auto size-[4.5em]" />
               <p className="tnum text-[2.4em]">{cropDue ? `${rate}% × ${say(crop)} kg = ${say((crop * rate) / 100)} kg` : 'Belum mencapai nisab'}</p>
             </>
           )}

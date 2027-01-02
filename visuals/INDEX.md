@@ -110,6 +110,7 @@ A task is **open** when `visuals/out/<task>/` does not exist, or its brief says 
 | [game-tool-music](briefs/game-tool-music.md) | image | paper | 1600 x 1200 | the game Papan alat, music | 2 |
 | [game-tool-odd-one](briefs/game-tool-odd-one.md) | image | paper | 1600 x 1200 | the game Papan alat, odd-one | 2 |
 | [game-tool-one-stroke](briefs/game-tool-one-stroke.md) | image | paper | 1600 x 1200 | the game Papan alat, one-stroke | 2 |
+| [game-tool-peta](briefs/game-tool-peta.md) | image | paper | 1600 x 1200 | the game Papan alat, peta | 2 |
 | [game-tool-pipes](briefs/game-tool-pipes.md) | image | paper | 1600 x 1200 | the game Papan alat, pipes | 2 |
 | [game-tool-robot](briefs/game-tool-robot.md) | image | paper | 1600 x 1200 | the game Papan alat, robot | 2 |
 | [game-tool-ships](briefs/game-tool-ships.md) | image | paper | 1600 x 1200 | the game Papan alat, ships | 2 |

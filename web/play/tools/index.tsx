@@ -9,6 +9,7 @@ import Doodle from './doodle.tsx'
 import Music from './music.tsx'
 import OddOne from './odd-one.tsx'
 import OneStroke from './one-stroke.tsx'
+import Peta from './peta.tsx'
 import Pipes from './pipes.tsx'
 import Robot from './robot.tsx'
 import Ships from './ships.tsx'
@@ -35,6 +36,7 @@ const MAP: Record<(typeof TOOLS)[number], ComponentType<PlayProps>> = {
   doodle: Doodle,
   chain: Chain,
   tangram: Tangram,
+  peta: Peta,
 }
 export default function Tool(p: PlayProps) {
   const T = MAP[p.ifp.tool!]

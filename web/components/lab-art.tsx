@@ -370,4 +370,10 @@ export const LAB_ART: Record<string, ReactNode> = {
       <path d="M60 12v36" />
     </>
   ),
+  peta: (
+    <>
+      <path d="M18 38c8-16 18-18 28-10 8-12 22-14 30-4 10-8 22-4 26 8 6 2 10 10 6 16H22c-6-2-8-6-4-10z" />
+      <circle cx="78" cy="22" r="5" {...f} />
+    </>
+  ),
 }

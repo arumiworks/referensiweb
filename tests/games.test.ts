@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { readContent } from '../scripts/content.ts'
 import { seeded } from '../shared/generators.ts'
 import { MODE_ORDER, MODES, modesOf as modes, modesOf, orderModes } from '../shared/modes.ts'
+import { asksOf, hitRadius, PROVINCES, provinceAt } from '../shared/peta-nusantara.ts'
 import { locksOf } from '../web/play/engines/escape.tsx'
 import { spotRound } from '../web/play/engines/spot.tsx'
 import { countFrames, shiftText, sortFrames } from '../web/play/labs/code.tsx'
@@ -251,5 +252,26 @@ describe('the new games', () => {
       last = n
     }
     expect(moves(last, used)).toEqual([])
+  })
+  it('places all 38 provinces, each with a path a finger can hit', () => {
+    expect(PROVINCES).toHaveLength(38)
+    expect(new Set(PROVINCES.map((p) => p.name)).size).toBe(38)
+    for (const p of PROVINCES) {
+      expect(p.d.startsWith('M'), p.name).toBe(true)
+      expect(p.d.includes('Z'), p.name).toBe(true)
+      expect(Number.isFinite(p.cx) && Number.isFinite(p.cy), p.name).toBe(true)
+    }
+    expect(
+      PROVINCES.filter((p) => hitRadius(p) > 0)
+        .map((p) => p.name)
+        .sort(),
+    ).toEqual(['Bali', 'Banten', 'DKI Jakarta', 'Daerah Istimewa Yogyakarta', 'Gorontalo', 'Nusa Tenggara Barat'].sort())
+    const asks = asksOf(() => 0.3)
+    expect(asks).toHaveLength(8)
+    expect(asks.filter((p) => hitRadius(p) > 0)).toHaveLength(2)
+    const banten = PROVINCES.find((p) => p.name === 'Banten')!
+    const jakarta = PROVINCES.find((p) => p.name === 'DKI Jakarta')!
+    expect(provinceAt(banten.cx, banten.cy, () => false)?.name).toBe('Banten')
+    expect(provinceAt(jakarta.cx, jakarta.cy, () => false)?.name).toBe('DKI Jakarta')
   })
 })

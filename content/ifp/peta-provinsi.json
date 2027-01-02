@@ -88,5 +88,7 @@
       "options": ["38", "34", "33", "40"]
     }
   ],
+  "tool": "peta",
+  "note": "Ada 38 provinsi. Papua, Papua Barat, dan empat provinsi baru mengikuti pemekaran 2022. Batas peta dari BPS, lisensi CC BY 3.0 IGO.",
   "status": "draft"
 }

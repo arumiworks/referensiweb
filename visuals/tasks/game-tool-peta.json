@@ -1,0 +1,11 @@
+{
+  "id": "game-tool-peta",
+  "kind": "image",
+  "slot": "game",
+  "priority": 2,
+  "size": [1600, 1200],
+  "scene": "A paper map of the Indonesian islands on a pale sea. One island is lifted a little, as if a finger just chose it. A small cream pin stands on that island.",
+  "show": ["The islands sit apart like Sumatra, Java, Kalimantan, Sulawesi and Papua", "Exactly one island is lifted", "The pin stands on the lifted island"],
+  "avoid": ["Province names, letters or numbers", "A flag", "A globe"],
+  "alt": "Peta pulau-pulau di laut dengan satu pulau terangkat"
+}

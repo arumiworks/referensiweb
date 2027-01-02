@@ -4,6 +4,7 @@ One line for each merged pull request, the ten newest. Lessons go to `CONTEXT.md
 
 | Pull request | What came in                                                          |
 | ------------ | --------------------------------------------------------------------- |
+| #13          | Paper look, 16 by 9 play boards, five new games, and the visual queue |
 | #12          | Fifth batch of visuals, and the test player answers picture questions |
 | #11, #10, #9 | Batches two to four of the visuals                                    |
 | #8           | First ten visuals                                                     |

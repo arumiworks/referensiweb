@@ -27,6 +27,8 @@ Teachers of SD/MI and SMP/MTs in Indonesia open Pusat IFP on the touch panel in 
 ## Pitfalls
 
 - **Two teams touch at once.** A browser makes a `click` only from a tap with one finger. Use `Press` or `usePress` on the board.
+- **Teacher questions stay on that device.** `/soal-sendiri` keeps them in `localStorage`. Do not send them to the API, and do not store pupil answers.
+- **Do not draw a question inside a state updater.** Strict Mode runs the updater twice, so the class would skip a question. Draw it first, then set state.
 - **A missing file under `/media/` or `/assets/` must answer 404.** The site answers every other unknown address with the app itself and status 200.
 - **The content tables are rewritten on every deploy.** Never edit rows by hand, never rely on a row number.
 - **`wrangler versions upload` needs the real D1 id.** `wrangler.jsonc` holds a placeholder. `scripts/prepare-d1.ts` writes the real id, and it must run before the upload.

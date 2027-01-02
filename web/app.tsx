@@ -8,6 +8,8 @@ import Home from './pages/home.tsx'
 
 const Detail = lazy(() => import('./pages/detail.tsx'))
 const Play = lazy(() => import('./pages/play.tsx'))
+const Own = lazy(() => import('./pages/own.tsx'))
+const OwnPlay = lazy(() => import('./pages/own-play.tsx'))
 const Curriculum = lazy(() => import('./pages/curriculum.tsx'))
 const CurriculumOne = lazy(() => import('./pages/curriculum-one.tsx'))
 const Studio = lazy(() => import('./pages/studio.tsx'))
@@ -46,6 +48,8 @@ export function App() {
           <Route path="/" element={<Home />} />
           <Route path="/ifp/:id" element={<Detail />} />
           <Route path="/main/:id/:mode" element={<Play />} />
+          <Route path="/soal-sendiri" element={<Own />} />
+          <Route path="/soal-sendiri/:mode" element={<OwnPlay />} />
           <Route path="/kurikulum" element={<Curriculum />} />
           <Route path="/kurikulum/:id" element={<CurriculumOne />} />
           <Route path="/sumber" element={<Sources />} />

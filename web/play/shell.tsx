@@ -24,7 +24,21 @@ type Phase = 'intro' | 'play' | 'done'
  * The one frame every IFP lives in: goal on top, board in the middle, controls at the bottom edge
  * where children and seated players can reach them. Engines only draw the board.
  */
-export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; mode: Mode; goal?: string; embedded: boolean; autoStart?: boolean }) {
+export function PlayShell({
+  ifp,
+  mode,
+  goal,
+  embedded,
+  autoStart,
+  backTo,
+}: {
+  ifp: Ifp
+  mode: Mode
+  goal?: string
+  embedded: boolean
+  autoStart?: boolean
+  backTo?: string
+}) {
   const m = MODES[mode]
   const [min, max] = mode === 'tool' && ifp.tool === 'chain' ? ([2, 2] as const) : m.teams
   const [phase, setPhase] = useState<Phase>(autoStart ? 'play' : 'intro')
@@ -54,6 +68,7 @@ export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; 
   const Engine = ENGINES[mode],
     band = bandOf(ifp.grades)
   const cheer = band !== 'teen' && !still
+  const leave = backTo ?? `/ifp/${ifp.id}`
 
   return (
     <div className="play-stage">
@@ -141,14 +156,12 @@ export function PlayShell({ ifp, mode, goal, embedded, autoStart }: { ifp: Ifp; 
                   </Suspense>
                 </motion.div>
               )}
-              {phase === 'done' && result && (
-                <Done key="done" cheer={cheer} result={result} teams={teams} onAgain={start} onOther={() => go(`/ifp/${ifp.id}`)} />
-              )}
+              {phase === 'done' && result && <Done key="done" cheer={cheer} result={result} teams={teams} onAgain={start} onOther={() => go(leave)} />}
             </AnimatePresence>
           </main>
 
           <footer className="flex items-center gap-[0.5em] px-[0.7em] py-[0.45em]">
-            {!embedded && <Control icon="back" label="Keluar" onPress={() => go(`/ifp/${ifp.id}`)} />}
+            {!embedded && <Control icon="back" label="Keluar" onPress={() => go(leave)} />}
             {phase !== 'intro' && <Control icon="again" label="Ulangi" onPress={() => setPhase('intro')} />}
             <span className="ml-auto" />
             <Control icon={still ? 'play' : 'pause'} label={still ? 'Jalankan gerak' : 'Jeda gerak'} onPress={toggle} />

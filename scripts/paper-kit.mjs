@@ -1,6 +1,6 @@
 /**
  * Draws pictures in the paper look of visuals/MASTER.md, in code. Use it for a new picture where a count, an order or the same cast matters.
- * node scripts/paper-kit.mjs <tug|sort|cast|boss|boxes|cards|clip|crossword> <file.webp>
+ * node scripts/paper-kit.mjs <tug|sort|cast|boss|boxes|cards|clip|crossword|quiz|balloon|race|lane|climb> <file.webp>
  * A new picture: build it from `P`, `C`, `E` and `kid`, and wrap it with `picture(tint, back, body, over)`.
  */
 import { pathToFileURL } from 'node:url'
@@ -312,8 +312,222 @@ export const crossword = picture(
   ]),
 )
 
+const TINT = '#FFE0D4',
+  WASH = '#FFD0BF',
+  wash = `<path d="M170 250Q800 40 1430 250 1560 620 1400 930 800 1090 200 930 40 600 170 250Z" fill="${WASH}" opacity=".55"/>`,
+  R = (x, y, w, h, rx, fill) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${fill}" filter="url(#p)"/>`,
+  bits = (list) => confetti(list)
+
+const strip = (x, y, rot, fill, light) =>
+  `<g transform="translate(${x} ${y}) rotate(${rot})">${R(-300, -64, 600, 128, 42, fill)}${R(-268, -48, 220, 28, 14, light)}</g>`
+
+const schoolBell = `<g transform="translate(792 292) rotate(28)">
+  ${C(0, -228, 28, '#C9A24A')}
+  ${P('M-14-206 H14 V-168 H-14 Z', '#B8892E')}
+  ${P('M-40-168 Q-168-130 -176-8 Q-180 78 -118 104 H118 Q180 78 176-8 Q168-130 40-168 Z', '#E0C36A')}
+  ${P('M-40-168 Q-96-140 -112-40 Q-70-78 -16-86 Q-28-140 -40-168 Z', '#F0D98A')}
+  ${P('M-140 86 H140 Q162 86 162 108 Q162 132 132 132 H-132 Q-162 132-162 108 Q-162 86-140 86 Z', '#B8892E')}
+  ${C(8, 164, 30, '#8A6A28')}
+  ${P('M-4 132 H20 V164 H-4 Z', '#8A6A28')}
+</g>`
+
+export const quiz = picture(
+  TINT,
+  wash,
+  strip(680, 940, -9, '#FF7A59', '#FFB199') +
+    strip(710, 800, -3, '#4AA8FF', '#9AD0FF') +
+    strip(740, 660, 4, '#7AC74F', '#B6E08A') +
+    strip(1088, 548, 16, '#FFC233', '#FFE08A') +
+    schoolBell,
+  bits([
+    ['#FFC233', 0, 500, 270, 2.2],
+    ['#4AA8FF', 1, 1200, 230, 2.1, 16],
+    ['#2BB3A3', 2, 420, 420, 2.3, -12],
+    ['#8B6CF0', 3, 1260, 420, 2.0, 10],
+  ]),
+)
+
+const balloon = (x, y, fill, light, cardY) =>
+  `${E(x, y, 128, 158, fill)}${P(`M${x - 70} ${y - 40} Q${x - 40} ${y - 110} ${x + 10} ${y - 96} Q${x - 30} ${y - 50} ${x - 70} ${y - 40} Z`, light)}<path d="M${x} ${y + 156} Q${x + 12} ${y + 230} ${x} ${cardY - 40}" fill="none" stroke="#8A5A3B" stroke-width="8" stroke-linecap="round"/>${R(x - 50, cardY - 40, 100, 76, 12, '#FFF7EA')}`
+
+const roof = (x, y, w) =>
+  `${P(`M${x} ${y} L${x + w / 2} ${y - 86} L${x + w} ${y} Z`, '#C45A3A')}${P(`M${x + 18} ${y - 18} L${x + w / 2} ${y - 72} L${x + w - 18} ${y - 18} Z`, '#D97852')}<path d="M${x + 52} ${y - 28} H${x + w - 52} M${x + 78} ${y - 50} H${x + w - 78}" fill="none" stroke="#A8482E" stroke-width="6" stroke-linecap="round"/>${P(`M${x + 12} ${y} H${x + w - 12} V${y + 58} H${x + 12}Z`, '#E8C9A0')}${R(x + w / 2 - 18, y + 18, 36, 40, 5, '#8A5A3B')}`
+
+const pop = (x, y) =>
+  [0, 60, 120, 180, 240, 300]
+    .map((a) => `<g transform="translate(${x} ${y}) rotate(${a})">${E(0, -86, 50, 86, '#4AA8FF')}${E(-8, -96, 22, 40, '#9AD0FF')}</g>`)
+    .join('') +
+  C(x, y, 40, '#D7EEFF') +
+  `<path d="M${x + 6} ${y + 28} Q${x + 28} ${y + 100} ${x + 10} ${y + 168}" fill="none" stroke="#8A5A3B" stroke-width="8" stroke-linecap="round"/>` +
+  `<g transform="translate(${x + 36} ${y + 206}) rotate(22)">${R(-50, -38, 100, 76, 12, '#FFF7EA')}</g>`
+
+export const balloonPic = picture(
+  TINT,
+  wash,
+  roof(230, 990, 290) +
+    roof(520, 1002, 310) +
+    roof(830, 988, 300) +
+    roof(1130, 1004, 280) +
+    balloon(430, 420, '#FF7A59', '#FFB199', 770) +
+    pop(800, 340) +
+    balloon(1170, 440, '#7AC74F', '#B6E08A', 790),
+  bits([
+    ['#FFC233', 0, 620, 210, 2.1],
+    ['#FF7A59', 1, 990, 190, 2.0, 18],
+    ['#2BB3A3', 2, 560, 290, 2.2, -10],
+    ['#8B6CF0', 3, 1050, 270, 1.9, 8],
+  ]),
+)
+
+const sackKid = (who, x, y, s, lean) => {
+  const skin = { togar: '#C98A5B', nona: '#7D4A30' }[who],
+    shirt = { togar: '#007D79', nona: '#D02670' }[who],
+    dark = { togar: '#005E5B', nona: '#A31C57' }[who]
+  const hair =
+    who === 'togar'
+      ? P('M-92-400Q-100-510 0-514 100-510 92-400L66-436-66-436Z', INK)
+      : P('M-88-410Q-88-504 0-504 88-504 88-410 50-452 0-452-50-452-88-410Z', INK) + C(-92, -478, 50, INK) + C(92, -478, 50, INK)
+  const mark = who === 'togar' ? '<path d="M0-256 30-202H-30z" fill="#fff"/>' : '<path d="M0-258 32-226 0-194-32-226z" fill="#fff"/>'
+  const glasses =
+    who === 'togar'
+      ? `<g fill="none" stroke="${INK}" stroke-width="6"><circle cx="-24" cy="-396" r="24"/><circle cx="40" cy="-396" r="24"/><path d="M0-396h16"/></g>`
+      : ''
+  return `<g transform="translate(${x} ${y}) rotate(${lean}) scale(${s})">
+    ${P('M-118 18 Q-150 -40 -108 -250 Q0 -292 118 -268 Q156 -50 128 22 Q10 58 -118 18Z', '#D9AD6B')}
+    ${P('M-96 0 Q8 34 108 2 Q86 -34 4 -20 Q-78 -36 -96 0Z', '#C49658')}
+    ${P('M-70-300Q0-328 70-300L84-176Q0-154-84-176Z', shirt)}
+    <path d="M-70-256Q-128-228-100-184" fill="none" stroke="${skin}" stroke-width="40" stroke-linecap="round" filter="url(#p)"/>
+    <path d="M70-256Q128-228 100-184" fill="none" stroke="${skin}" stroke-width="40" stroke-linecap="round" filter="url(#p)"/>
+    ${C(-104, -176, 26, skin)}${C(104, -176, 26, skin)}
+    ${C(0, -406, 92, skin)}${hair}
+    <g fill="${INK}"><circle cx="-24" cy="-406" r="9"/><circle cx="40" cy="-406" r="9"/></g>
+    <path d="M-14-372q22 20 42 0" stroke="${INK}" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <g fill="#FF7A59" opacity=".45"><circle cx="-44" cy="-380" r="13"/><circle cx="58" cy="-380" r="13"/></g>
+    ${glasses}${mark}
+    <path d="M-70-256Q-100-238-112-220" fill="none" stroke="${dark}" stroke-width="50" stroke-linecap="round" filter="url(#p)"/>
+    <path d="M70-256Q100-238 112-220" fill="none" stroke="${dark}" stroke-width="50" stroke-linecap="round" filter="url(#p)"/>
+  </g>`
+}
+
+const pennant = (x, y, fill) => P(`M${x} ${y} L${x + 54} ${y + 22} L${x} ${y + 44} Z`, fill)
+
+export const race = picture(
+  TINT,
+  wash,
+  P('M170 500 H1430 V1048 Q800 1090 170 1048 Z', '#7AC74F') +
+    P('M170 500 H1430 V530 H170 Z', '#5FAE3B') +
+    P('M170 768 H1430 V808 H170 Z', '#5FAE3B') +
+    P('M170 1018 H1430 V1048 H170 Z', '#5FAE3B') +
+    E(640, 752, 118, 20, '#5FAE3B') +
+    E(1020, 1000, 118, 20, '#5FAE3B') +
+    sackKid('togar', 620, 668, 1.02, -14) +
+    sackKid('nona', 1000, 916, 1.02, -14) +
+    `<path d="M980 236 H1400" fill="none" stroke="#8A5A3B" stroke-width="8" stroke-linecap="round"/>` +
+    pennant(1000, 236, '#FF7A59') +
+    pennant(1084, 244, '#FFC233') +
+    pennant(1168, 236, '#4AA8FF') +
+    pennant(1252, 244, '#7AC74F') +
+    pennant(1336, 236, '#8B6CF0'),
+  bits([
+    ['#FFC233', 0, 360, 250, 2.2],
+    ['#4AA8FF', 1, 300, 330, 2.0, 14],
+    ['#2BB3A3', 2, 250, 400, 2.1, -8],
+    ['#FF7A59', 3, 390, 180, 1.9, 6],
+  ]),
+)
+
+const gate = (x, y, edge) =>
+  `${R(x - 16, y, 30, 236, 8, '#C4A06A')}${R(x + 156, y, 30, 236, 8, '#C4A06A')}${R(x - 28, y - 20, 226, 30, 10, '#B5834A')}${R(x + 22, y + 30, 126, 90, 12, edge)}${R(x + 36, y + 44, 98, 62, 8, '#FFF7EA')}`
+
+const becak = (x, y, turn) =>
+  `<g transform="translate(${x} ${y}) rotate(${turn})">
+    ${C(-128, 132, 70, '#3A3640')}${C(128, 132, 70, '#3A3640')}
+    ${C(-128, 132, 34, '#F4EFE8')}${C(128, 132, 34, '#F4EFE8')}
+    ${P('M-128 118 H128 V146 H-128 Z', '#8A5A3B')}
+    ${C(0, -252, 30, '#3A3640')}${C(0, -252, 14, '#F4EFE8')}
+    ${P('M-118-188 Q0-236 118-188 L128-78 H-128 Z', '#E07A3A')}
+    ${P('M-96-176 Q0-214 96-176 L100-96 H-100 Z', '#F0B070')}
+    ${R(-112, -92, 224, 148, 26, '#FF7A59')}
+    ${R(-84, -70, 168, 78, 16, '#FFF7EA')}
+    ${P('M-8-92 H8 V-188 H-8 Z', '#8A5A3B')}
+    ${P('M-58 18 Q0-22 58 18 L66 92 H-66 Z', '#007D79')}
+    ${C(0, -8, 40, '#C98A5B')}
+    ${P('M-38-28 Q0-62 38-28 L42 2 H-42 Z', INK)}
+    ${P('M-78 8 H-48', '#8A5A3B')}${P('M48 8 H78', '#8A5A3B')}
+    ${P('M-86-78 H86', '#8A5A3B')}
+  </g>`
+
+export const lane = picture(
+  TINT,
+  wash,
+  P('M200 1060 L500 450 H1100 L1400 1060 Z', '#8F8A99') +
+    `<path d="M430 1060 L640 450" fill="none" stroke="#FFF7EA" stroke-width="12" stroke-dasharray="30 24"/>
+     <path d="M800 1060 L800 450" fill="none" stroke="#FFF7EA" stroke-width="12" stroke-dasharray="30 24"/>
+     <path d="M1170 1060 L960 450" fill="none" stroke="#FFF7EA" stroke-width="12" stroke-dasharray="30 24"/>` +
+    gate(488, 292, '#FF7A59') +
+    gate(716, 284, '#4AA8FF') +
+    gate(944, 292, '#7AC74F') +
+    becak(900, 860, 18),
+  bits([
+    ['#FFC233', 0, 340, 270, 2.1],
+    ['#4AA8FF', 1, 1260, 250, 2.0, 12],
+    ['#2BB3A3', 2, 290, 370, 2.2, -14],
+    ['#8B6CF0', 3, 1300, 370, 1.9, 8],
+  ]),
+)
+
+const prize = (x, y, kind) => {
+  const wrap = R(x - 52, y, 104, 96, 14, '#FFF7EA')
+  const inner =
+    kind === 'kite'
+      ? `${P(`M${x} ${y + 16} L${x + 30} ${y + 48} L${x} ${y + 80} L${x - 30} ${y + 48} Z`, '#FF7A59')}<path d="M${x} ${y + 80} Q${x + 10} ${y + 96} ${x} ${y + 108}" fill="none" stroke="#FF7A59" stroke-width="6"/>`
+      : kind === 'ball'
+        ? `${C(x, y + 50, 28, '#4AA8FF')}${E(x - 8, y + 40, 10, 8, '#9AD0FF')}`
+        : kind === 'book'
+          ? `${R(x - 28, y + 22, 56, 54, 6, '#7AC74F')}${R(x - 28, y + 22, 12, 54, 3, '#4E9A2B')}`
+          : `${R(x - 26, y + 34, 52, 44, 10, '#FFC233')}${P(`M${x - 14} ${y + 34} Q${x} ${y + 14} ${x + 14} ${y + 34}`, '#D49A12')}`
+  return `<path d="M${x} ${y - 36} V${y}" fill="none" stroke="#8A5A3B" stroke-width="7"/>${wrap}${inner}`
+}
+
+const climber = (x, y) =>
+  `<g transform="translate(${x} ${y})">
+    ${P('M-20 70 Q-150 96 -142 176 Q-86 206 -28 148 Q-8 108 -20 70 Z', '#45414A')}
+    ${P('M24 78 Q156 112 146 190 Q88 216 22 154 Q8 112 24 78 Z', '#45414A')}
+    ${C(-142, 184, 26, '#F4EFE8')}${C(148, 198, 26, '#F4EFE8')}
+    ${P('M-78-188Q0-220 78-188L96 18Q0 42-96 18Z', '#D02670')}
+    <path d="M-62-150Q-168-40 -70 70" fill="none" stroke="#7D4A30" stroke-width="42" stroke-linecap="round" filter="url(#p)"/>
+    <path d="M62-158Q168-268 108-392" fill="none" stroke="#7D4A30" stroke-width="42" stroke-linecap="round" filter="url(#p)"/>
+    ${C(-78, 78, 28, '#7D4A30')}${C(112, -404, 28, '#7D4A30')}
+    ${C(-18, -286, 90, '#7D4A30')}
+    ${P('M-100-300Q-100-392 -18-392 64-392 64-300 28-342-18-342-64-342-100-300Z', INK)}
+    ${C(-104, -362, 50, INK)}${C(68, -362, 50, INK)}
+    <g fill="${INK}"><circle cx="-42" cy="-286" r="8"/><circle cx="16" cy="-286" r="8"/></g>
+    <path d="M-32-256q20 18 40 0" stroke="${INK}" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <g fill="#FF7A59" opacity=".45"><circle cx="-60" cy="-264" r="12"/><circle cx="32" cy="-264" r="12"/></g>
+    <path d="M0-128 26-102 0-76-26-102z" fill="#fff"/>
+  </g>`
+
+export const climb = picture(
+  TINT,
+  wash,
+  P('M742 1100 Q718 680 752 250 Q800 214 848 250 Q882 680 858 1100 Z', '#8A5A3B') +
+    P('M768 1100 Q754 680 778 270 Q800 248 822 270 Q846 680 832 1100 Z', '#A9783F') +
+    `<ellipse cx="800" cy="196" rx="210" ry="44" fill="none" stroke="#C4A06A" stroke-width="26" filter="url(#p)"/>` +
+    prize(500, 268, 'kite') +
+    prize(640, 286, 'ball') +
+    prize(960, 286, 'book') +
+    prize(1100, 268, 'bag') +
+    climber(800, 640),
+  bits([
+    ['#FFC233', 0, 500, 250, 2.2],
+    ['#4AA8FF', 1, 1100, 230, 2.0, 16],
+    ['#2BB3A3', 2, 460, 350, 2.1, -10],
+    ['#8B6CF0', 3, 1140, 350, 1.9, 8],
+  ]),
+)
+
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const made = { tug, sort, cast, boss, boxes, cards, clip, crossword },
+  const made = { tug, sort, cast, boss, boxes, cards, clip, crossword, quiz, balloon: balloonPic, race, lane, climb },
     [name, to] = process.argv.slice(2)
   if (!made[name] || !to) throw new Error(`node scripts/paper-kit.mjs <${Object.keys(made).join('|')}> <file.webp>`)
   const sharp = (await import('sharp')).default

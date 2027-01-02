@@ -1,0 +1,13 @@
+{
+  "tool": "SVG written by a coding agent, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
+  "checked": [
+    "Exactly three lanes and three bamboo gates",
+    "Each gate has a blank cream board with a different colour edge",
+    "The pedicab is between the middle and the right lane",
+    "Four confetti pieces, one of each team shape",
+    "No letters, racing cars or harmful obstacles",
+    "Clear at 200 pixels wide and in grey"
+  ]
+}

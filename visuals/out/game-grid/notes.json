@@ -1,0 +1,14 @@
+{
+  "tool": "SVG written by a coding agent with scripts/paper-kit.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
+  "checked": [
+    "Nine tiles on a tilted square board",
+    "Three violet circles on one diagonal",
+    "Two orange squares on other tiles",
+    "A mitten hand puts the last violet circle down",
+    "No crosses, noughts or chess pieces",
+    "No letters, ticks, crosses or buttons",
+    "Clear at 200 pixels wide"
+  ]
+}

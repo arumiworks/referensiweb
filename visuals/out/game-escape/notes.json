@@ -1,0 +1,14 @@
+{
+  "tool": "SVG written by a coding agent with scripts/paper-kit.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
+  "checked": [
+    "Four locks in a row: circle, square, triangle, diamond",
+    "Lock colours violet, orange, teal, magenta",
+    "Only the first lock is open",
+    "Warm yellow light in the door gap",
+    "Barn stands on posts, no chains, no numbers",
+    "No letters, ticks, crosses or buttons",
+    "Clear at 200 pixels wide"
+  ]
+}

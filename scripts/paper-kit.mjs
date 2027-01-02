@@ -27,7 +27,7 @@ export const picture = (tint, back, body, over = '') =>
 
 // A child about three heads tall, drawn around its feet at 0,0, looking to the right. lean turns it, arms hold something in front.
 const INK = '#2B1D1A'
-export const kid = (who, x, y, s, lean, flip, arms) => {
+export const kid = (who, x, y, s, lean, flip, arms, look = 0) => {
   const k = {
     bima: ['#A86B43', '#6929C4', '#51209B'],
     zahra: ['#E0AC7E', '#BA4E00', '#8F3C00'],
@@ -66,8 +66,8 @@ export const kid = (who, x, y, s, lean, flip, arms) => {
   ${P('M-58-130 -64-20-22-20-8-110 8-110 22-20 64-20 58-130Z', '#45414A')}${P('M-82-26h62q6 0 6 8v12q0 6-6 6h-68q-8 0-8-8 0-14 14-18z', '#F4EFE8')}${P('M20-26h62q14 4 14 18 0 8-8 8H20q-6 0-6-6v-12q0-8 6-8z', '#F4EFE8')}
   ${P('M-70-290Q0-318 70-290L88-110Q0-88-88-110Z', k[1])}
   ${C(0, -396, 92, k[0])}${head}${hijab}
-  <g fill="${INK}"><circle cx="-24" cy="-396" r="9"/><circle cx="40" cy="-396" r="9"/></g><path d="M-14-362q22 20 42 0" stroke="${INK}" stroke-width="8" stroke-linecap="round" fill="none"/><g fill="#FF7A59" opacity=".45"><circle cx="-44" cy="-370" r="13"/><circle cx="58" cy="-370" r="13"/></g>
-  ${who === 'togar' ? `<g fill="none" stroke="${INK}" stroke-width="6"><circle cx="-24" cy="-396" r="24"/><circle cx="40" cy="-396" r="24"/><path d="M0-396h16"/></g>` : ''}
+  <g fill="${INK}"><circle cx="-24" cy="${-396 + look}" r="9"/><circle cx="40" cy="${-396 + look}" r="9"/></g><path d="M-14-362q22 20 42 0" stroke="${INK}" stroke-width="8" stroke-linecap="round" fill="none"/><g fill="#FF7A59" opacity=".45"><circle cx="-44" cy="-370" r="13"/><circle cx="58" cy="-370" r="13"/></g>
+  ${who === 'togar' ? `<g fill="none" stroke="${INK}" stroke-width="6"><circle cx="-24" cy="${-396 + look}" r="24"/><circle cx="40" cy="${-396 + look}" r="24"/><path d="M0${-396 + look}h16"/></g>` : ''}
   ${arms(k)}${mark}</g>`
 }
 // An arm along a path. Short sleeves end after `short`, long ones cover the whole arm.

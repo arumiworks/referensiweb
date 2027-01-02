@@ -1,0 +1,14 @@
+{
+  "tool": "SVG written by a coding agent with scripts/paper-kit.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
+  "checked": [
+    "Exactly six cards in two rows of three",
+    "Two cards face up and show the same red hibiscus",
+    "The two face-up cards lift toward each other",
+    "Four cards face down with a teal back and a diamond",
+    "No brain, no second pair face up",
+    "No letters, ticks, crosses or buttons",
+    "Clear at 200 pixels wide"
+  ]
+}

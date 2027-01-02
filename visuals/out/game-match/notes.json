@@ -1,0 +1,13 @@
+{
+  "tool": "SVG written by a coding agent with scripts/paper-kit.mjs, rendered with sharp",
+  "made": "2027-01-02",
+  "licence": "CC0-1.0",
+  "checked": [
+    "Exactly two puzzle pieces",
+    "The tab and the gap fit",
+    "Mother hen on the left piece, chick on the right",
+    "No lines or strings between the pieces",
+    "No letters, ticks, crosses or buttons",
+    "Clear at 200 pixels wide"
+  ]
+}

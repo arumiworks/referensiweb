@@ -1,6 +1,6 @@
 /**
  * Draws pictures in the paper look of visuals/MASTER.md, in code. Use it for a new picture where a count, an order or the same cast matters.
- * node scripts/paper-kit.mjs <tug|sort|cast> <file.webp>
+ * node scripts/paper-kit.mjs <tug|sort|cast|boss|boxes|cards|clip|crossword> <file.webp>
  * A new picture: build it from `P`, `C`, `E` and `kid`, and wrap it with `picture(tint, back, body, over)`.
  */
 import { pathToFileURL } from 'node:url'
@@ -138,8 +138,182 @@ export const sort = picture(
 /** The character sheet, 2 by 1. */
 export const cast = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1200" width="2400" height="1200">${DEFS}<rect width="2400" height="1200" fill="#FFF3D6"/>${['bima', 'zahra', 'togar', 'nona'].map((w, i) => `<g filter="url(#cut)">${kid(w, 345 + i * 570, 1050, 1.72, 0, false, stand)}</g>`).join('')}<rect width="2400" height="1200" filter="url(#grain)" opacity=".5"/></svg>`
 
+const CAST = {
+  bima: ['#A86B43', '#6929C4', '#51209B'],
+  zahra: ['#E0AC7E', '#BA4E00', '#8F3C00'],
+  togar: ['#C98A5B', '#007D79', '#005E5B'],
+  nona: ['#7D4A30', '#D02670', '#A31C57'],
+}
+const blob = (d, fill) => `<path d="${d}" fill="${fill}" opacity=".55"/>`
+const hold = (k) =>
+  arm(k, 'M-58-248Q-128-330-70-470', 'M-58-248Q-96-300-92-360') +
+  arm(k, 'M58-248Q128-330 70-470', 'M58-248Q96-300 92-360') +
+  C(-70, -488, 26, k[0]) +
+  C(70, -488, 26, k[0])
+/** Same child as `kid`, seen from behind, feet at 0,0. */
+const kidBack = (who, x, y, s, arms) => {
+  const k = { ...CAST[who], long: who === 'zahra' }
+  const hair =
+    who === 'bima'
+      ? `<g fill="${INK}" filter="url(#p)">${[
+          [-70, -452, 34],
+          [-38, -490, 38],
+          [6, -504, 40],
+          [48, -488, 36],
+          [76, -450, 32],
+        ]
+          .map(([a, b, r]) => `<circle cx="${a}" cy="${b}" r="${r}"/>`)
+          .join('')}${C(0, -430, 78, INK)}</g>`
+      : who === 'togar'
+        ? P('M-92-360Q-100-510 0-514 100-510 92-360 70-400 0-404-70-400-92-360Z', INK)
+        : who === 'nona'
+          ? P('M-88-370Q-88-504 0-504 88-504 88-370 50-430 0-430-50-430-88-370Z', INK)
+          : ''
+  const back = who === 'nona' ? C(-92, -478, 50, INK) + C(92, -478, 50, INK) : ''
+  const hijab =
+    who === 'zahra'
+      ? P('M0-528C-96-528-128-456-124-378-122-328-136-300-148-278-70-242 70-242 148-278 136-300 122-328 124-378 128-456 96-528 0-528Z', '#A9D5FF')
+      : ''
+  const mark = {
+    bima: '<circle cx="0" cy="-226" r="27" fill="#fff"/>',
+    zahra: '<rect x="-24" y="-232" width="48" height="48" rx="4" fill="#fff"/>',
+    togar: '<path d="M0-256 30-202H-30z" fill="#fff"/>',
+    nona: '<path d="M0-258 32-226 0-194-32-226z" fill="#fff"/>',
+  }[who]
+  return `<g transform="translate(${x} ${y}) scale(${s})">${back}
+  ${P('M-58-130 -64-20-22-20-8-110 8-110 22-20 64-20 58-130Z', '#45414A')}${P('M-82-26h62q6 0 6 8v12q0 6-6 6h-68q-8 0-8-8 0-14 14-18z', '#F4EFE8')}${P('M20-26h62q14 4 14 18 0 8-8 8H20q-6 0-6-6v-12q0-8 6-8z', '#F4EFE8')}
+  ${P('M-70-290Q0-318 70-290L88-110Q0-88-88-110Z', k[1])}
+  ${C(0, -396, 92, k[0])}${hair}${hijab}
+  ${arms(k)}${mark}</g>`
+}
+const lantern = (x, y, s = 1) =>
+  `<g transform="translate(${x} ${y}) scale(${s})">${P('M-7-92h14v36h-14z', '#C98A4A')}${P('M-26-62h52q8 0 8 10v8h-68v-8q0-10 8-10z', '#E8A317')}${E(0, 8, 46, 58, '#FFC233')}${E(0, 8, 28, 38, '#FFE08A')}${P('M-22 62h44q6 0 6 8v8h-56v-8q0-8 6-8z', '#E8A317')}</g>`
+const peel = (d, fill, inner) => `${P(d, fill)}${P(inner, '#A9C8FF')}`
+const leafHorn = (x, y, r) =>
+  `<g transform="translate(${x} ${y}) rotate(${r})">${P('M0 28C-28 10-26-36 0-52 26-36 28 10 0 28Z', '#7AC74F')}${P('M0 16C-14 6-12-22 0-32 12-22 14 6 0 16Z', '#5FAE3B')}</g>`
+
+export const boss = picture(
+  '#FFE0D4',
+  blob('M170 250Q800 40 1430 250 1560 620 1400 930 800 1090 200 930 40 600 170 250Z', '#FFD0BF'),
+  `${E(760, 400, 400, 350, '#6B4FD4')}${E(760, 420, 348, 308, '#8B6CF0')}${E(760, 470, 250, 214, '#4AA8FF')}${E(760, 500, 188, 152, '#7EB6FF')}
+  ${peel('M860 540Q1040 500 1220 470 1260 560 1180 620 1020 640 880 600Q900 560 860 540Z', '#8B6CF0', 'M900 560Q1060 530 1200 510 1220 570 1160 600 1040 610 920 590Z')}
+  ${peel('M880 610Q1080 600 1260 590 1280 690 1180 740 1020 750 900 700Q920 650 880 610Z', '#6B4FD4', 'M920 640Q1080 630 1220 620 1230 690 1160 720 1040 720 940 680Z')}
+  ${peel('M840 680Q1040 720 1240 780 1220 880 1100 900 940 880 860 800Q880 730 840 680Z', '#4AA8FF', 'M880 720Q1040 760 1180 800 1160 860 1080 870 960 850 900 790Z')}
+  ${leafHorn(660, 90, -28)}${leafHorn(720, 58, -8)}${leafHorn(800, 58, 8)}${leafHorn(860, 90, 28)}
+  ${C(670, 370, 58, '#FFF7EA')}${C(850, 370, 58, '#FFF7EA')}${C(682, 378, 26, INK)}${C(862, 378, 26, INK)}
+  ${E(760, 470, 28, 34, '#2B1D1A')}${E(760, 478, 16, 18, '#FF8FB1')}
+  <g fill="#FF7A59" opacity=".45"><circle cx="600" cy="440" r="22"/><circle cx="920" cy="440" r="22"/></g>
+  ${kidBack('bima', 430, 1080, 0.56, hold)}${lantern(430, 790, 0.7)}
+  ${kidBack('zahra', 680, 1080, 0.56, hold)}${lantern(680, 790, 0.7)}
+  ${kidBack('togar', 930, 1080, 0.56, hold)}${lantern(930, 790, 0.7)}
+  ${kidBack('nona', 1180, 1080, 0.56, hold)}${lantern(1180, 790, 0.7)}`,
+  confetti([
+    ['#FFC233', 0, 500, 200, 2.2],
+    ['#FF7A59', 1, 400, 280, 2.1, 18],
+    ['#2BB3A3', 2, 1320, 220, 2.3, -12],
+    ['#8B6CF0', 3, 1380, 330, 2.1, 10],
+  ]),
+)
+
+const weave = (x, y, w, h) =>
+  `<g stroke="#3E7F22" stroke-width="8" fill="none" opacity=".55">${[0, 1, 2, 3, 4]
+    .map((i) => `<path d="M${x + 18} ${y + 28 + i * ((h - 50) / 4)}h${w - 36}"/>`)
+    .join('')}${[0, 1, 2, 3, 4, 5].map((i) => `<path d="M${x + 28 + i * ((w - 56) / 5)} ${y + 18}v${h - 36}"/>`).join('')}</g>`
+const pandan = (x, y, ribbon, open) => {
+  const w = 300,
+    h = 250
+  return `<g transform="translate(${x} ${y})">${P(`M0 40h${w}v${h}q0 28-28 28H28q-28 0-28-28z`, '#5FAE3B')}${
+    open
+      ? `${P(`M22 52h${w - 44}v96H22z`, '#2F6A1C')}${P(`M16 130h${w - 32}v${h - 110}q0 16-16 16H32q-16 0-16-16z`, '#7AC74F')}${weave(0, 120, w, h - 80)}`
+      : `${P(`M16 56h${w - 32}v${h - 36}q0 16-16 16H32q-16 0-16-16z`, '#7AC74F')}${weave(0, 40, w, h)}${P(`M-10 0h${w + 20}v70q0 18-18 18H8q-18 0-18-18z`, '#4E9A2B')}${P(`M8 10h${w - 16}v42H8z`, '#7AC74F')}`
+  }${P(`M${w / 2 - 18} ${open ? 148 : 8}h36v${open ? 70 : 86}h-36z`, ribbon)}${C(w / 2, open ? 148 : 18, 22, ribbon)}</g>`
+}
+const star = (x, y, s, r = 0) =>
+  `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${P('M0-92 22-28 90-28 36 12 56 78 0 40-56 78-36 12-90-28-22-28Z', '#FFC233')}${P('M0-58 14-18 56-18 22 8 34 48 0 26-34 48-22 8-56-18-14-18Z', '#FFE08A')}</g>`
+const lid = (x, y, r) =>
+  `<g transform="translate(${x} ${y}) rotate(${r})">${P('M-160-36h320q18 0 18 18v54q0 18-18 18h-320q-18 0-18-18v-54q0-18 18-18z', '#4E9A2B')}${P('M-142-22h284v40h-284z', '#7AC74F')}${P('M-18-48h36v70h-36z', '#FFC233')}${C(0, -48, 22, '#FFC233')}</g>`
+
+export const boxes = picture(
+  '#FFE0D4',
+  blob('M200 220Q820 50 1420 230 1540 620 1390 980 800 1120 210 980 50 600 200 220Z', '#FFD0BF'),
+  `${pandan(340, 250, '#FF7A59', false)}${pandan(860, 250, '#4AA8FF', false)}${pandan(340, 640, '#FFC233', true)}${pandan(860, 640, '#2BB3A3', false)}`,
+  `<g filter="url(#cut)">${lid(500, 430, -28)}${star(490, 600, 1.25, -8)}</g>` +
+    confetti([
+      ['#FFC233', 0, 760, 180, 2.2],
+      ['#FF7A59', 1, 700, 250, 2.1, 16],
+      ['#2BB3A3', 2, 860, 210, 2.3, -10],
+      ['#4AA8FF', 3, 640, 140, 2],
+    ]),
+)
+
+const card = (x, y, r, fill, inner, shape) =>
+  `<g transform="translate(${x} ${y}) rotate(${r})">${P('M-150-210h300q18 0 18 18v384q0 18-18 18h-300q-18 0-18-18v-384q0-18 18-18z', fill)}${P('M-128-188h256v360h-256z', inner)}
+    ${shape === 0 ? C(0, -10, 62, '#FFF7EA') : shape === 1 ? '<rect x="-58" y="-68" width="116" height="116" rx="10" fill="#FFF7EA" filter="url(#p)"/>' : P('M0-80 78 52H-78Z', '#FFF7EA')}</g>`
+const bird = (x, y, s, r) =>
+  `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${E(0, 0, 70, 46, '#FFC233')}${E(18, -8, 36, 28, '#FFE08A')}${P('M-20-10Q-90-70-40-8Q-80 20-10 8Z', '#E8A317')}${P('M60 0 108 10 60 22Z', '#FF7A59')}${C(28, -16, 8, INK)}${P('M-60 10Q-110 40-70 28Q-90 8-50 16Z', '#E8A317')}</g>`
+
+export const cards = picture(
+  '#CFE8FF',
+  blob('M190 210Q800 40 1410 220 1540 620 1400 980 800 1120 200 980 40 600 190 210Z', '#B7DCFF'),
+  `${card(500, 640, -32, '#6929C4', '#7A3AD4', 0)}${card(700, 600, -12, '#007D79', '#1A918C', 1)}${card(900, 610, 10, '#D02670', '#E04A86', 2)}
+  <g transform="translate(1080 670) rotate(26)">${P('M-150-210h150q18 0 18 18v384q0 18-18 18h-150q-18 0-18-18v-384q0-18 18-18z', '#BA4E00')}${P('M-128-188h106v360h-106z', '#D46820')}${P('M-10-200h150q40 20 28 70l-18 300q-8 40-40 48H-10z', '#FFF7EA')}${P('M12-176h108v340H12z', '#FFF3D6')}${P('M70-200q90 10 86 100-70-8-86-100z', '#E8D7B0')}</g>`,
+  `<g filter="url(#cut)">${bird(1080, 430, 1.35, -24)}</g>` +
+    confetti([
+      ['#FFC233', 0, 430, 200, 2.2],
+      ['#4AA8FF', 1, 360, 290, 2.1, 18],
+      ['#2BB3A3', 2, 1320, 540, 2.3, -12],
+      ['#8B6CF0', 3, 300, 430, 2],
+    ]),
+)
+
+const bamboo = (x, y, w, h, vertical) =>
+  vertical
+    ? `${P(`M${x} ${y}h${w}v${h}h-${w}z`, '#C9A15A')}${[0, 1, 2, 3, 4].map((i) => P(`M${x - 6} ${y + 40 + i * ((h - 50) / 4)}h${w + 12}v16h-${w + 12}z`, '#A9783F')).join('')}`
+    : `${P(`M${x} ${y}h${w}v${h}h-${w}z`, '#C9A15A')}${[0, 1, 2, 3, 4, 5].map((i) => P(`M${x + 50 + i * ((w - 70) / 5)} ${y - 6}h16v${h + 12}h-16z`, '#A9783F')).join('')}`
+const headBack = (x, y, hair) =>
+  `<g transform="translate(${x} ${y})">${P('M-70 40Q-78-20-40-36h80q38 16 30 56-40 24-70 24T-70 40Z', '#C98A5B')}${C(0, -70, 78, '#C98A5B')}${hair}</g>`
+
+export const clip = picture(
+  '#CFE8FF',
+  blob('M180 200Q800 30 1420 210 1550 620 1400 990 800 1130 200 990 40 600 180 200Z', '#B7DCFF'),
+  `${grass(900)}
+  ${bamboo(430, 800, 54, 200, true)}${bamboo(1116, 800, 54, 200, true)}
+  ${bamboo(340, 190, 920, 54, false)}${bamboo(340, 760, 920, 54, false)}${bamboo(340, 190, 54, 624, true)}${bamboo(1206, 190, 54, 624, true)}
+  ${P('M400 250h800v500H400z', '#FFF7EA')}
+  ${P('M430 280h740v440H430z', '#EAF6FF')}
+  ${E(800, 640, 86, 32, '#8A5A3B')}${E(800, 618, 28, 20, '#E8C9A0')}${P('M788 618h24v-160h-24z', '#5FAE3B')}${P('M800 500C726 458 680 500 670 552 734 536 778 518 800 500Z', '#7AC74F')}${P('M800 500C874 458 920 500 930 552 866 536 822 518 800 500Z', '#5FAE3B')}
+  ${headBack(520, 1040, P('M-78-70Q-80-150 0-156 80-150 78-70 40-110 0-112-40-110-78-70Z', INK))}
+  ${headBack(800, 1060, P('M0-168C-70-168-96-120-94-70-70-40 70-40 94-70 96-120 70-168 0-168Z', '#A9D5FF'))}
+  ${headBack(1080, 1040, C(-70, -140, 42, INK) + C(70, -140, 42, INK) + P('M-78-70Q-80-150 0-156 80-150 78-70 40-110 0-112-40-110-78-70Z', INK))}`,
+  confetti([
+    ['#FFC233', 0, 1320, 180, 2.2],
+    ['#FF7A59', 1, 270, 200, 2.1, 16],
+    ['#2BB3A3', 2, 1360, 290, 2.3, -10],
+    ['#8B6CF0', 3, 240, 310, 2],
+  ]),
+)
+
+const tile = (x, y, fill) =>
+  `${P(`M${x} ${y}h148q12 0 12 12v148q0 12-12 12H${x}q-12 0-12-12V${y + 12}q0-12 12-12z`, fill)}${P(`M${x + 12} ${y + 12}h124v124h-124z`, fill === '#FF7A59' ? '#FF9A80' : '#FFFDF6')}`
+const pencil = (x, y, r) =>
+  `<g transform="translate(${x} ${y}) rotate(${r})">${P('M-32-340h64v360h-64z', '#FFC233')}${P('M-32-340h64v42h-64z', '#E8A317')}${P('M-32 20 0 108 32 20Z', '#E8C9A0')}${P('M-12 74 0 108 12 74Z', '#2B1D1A')}${P('M-20-292h12v300h-12z', '#FFE08A')}</g>`
+
+export const crossword = picture(
+  '#FFEFC2',
+  blob('M200 210Q820 40 1420 220 1540 620 1390 990 800 1130 210 990 50 600 200 210Z', '#FFE29A'),
+  `${tile(280, 548, '#FFF7EA')}${tile(456, 548, '#FFF7EA')}${tile(632, 548, '#FFF7EA')}${tile(808, 548, '#FF7A59')}${tile(984, 548, '#FFF7EA')}
+  ${tile(808, 196, '#FFF7EA')}${tile(808, 372, '#FFF7EA')}${tile(808, 724, '#FFF7EA')}
+  ${pencil(896, 628, 6)}`,
+  confetti([
+    ['#FFC233', 0, 360, 200, 2.2],
+    ['#FF7A59', 1, 450, 290, 2.1, 18],
+    ['#2BB3A3', 2, 1280, 250, 2.3, -12],
+    ['#4AA8FF', 3, 1220, 170, 2],
+  ]),
+)
+
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const made = { tug, sort, cast },
+  const made = { tug, sort, cast, boss, boxes, cards, clip, crossword },
     [name, to] = process.argv.slice(2)
   if (!made[name] || !to) throw new Error(`node scripts/paper-kit.mjs <${Object.keys(made).join('|')}> <file.webp>`)
   const sharp = (await import('sharp')).default

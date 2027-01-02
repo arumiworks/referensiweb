@@ -35,3 +35,4 @@ Teachers of SD/MI and SMP/MTs in Indonesia open Pusat IFP on the touch panel in 
 - **A picture tool is bad at counting.** When a task failed for that reason, its brief says so. Build it in code.
 - **BodyParts3D is CC BY 4.0.** A model made from it keeps the attribution on the board. Do not record that file as CC0.
 - **Facts about regions are easily wrong.** Name the region and two sources in `notes.json`.
+- **Province outlines** on the peta tool come from BPS COD-AB on HDX, CC BY 3.0 IGO. The 2022 Papua splits are dissolved from kabupaten, not drawn by hand.

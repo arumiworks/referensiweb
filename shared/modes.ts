@@ -64,6 +64,7 @@ export const TOOLS = [
   'doodle',
   'chain',
   'tangram',
+  'peta',
 ] as const
 
 export type Mode = keyof typeof MODES

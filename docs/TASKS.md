@@ -8,7 +8,6 @@ Each task has a result that can be checked. Take the first one that you can fini
 2. **Fill curriculum gaps.** `pnpm curriculum:gaps` lists them per subject. Done when a subject prints no open topic.
 3. **Teacher's own questions,** typed on the board and kept on that device only. Done when a class can play them in Kuis kilat and Tarik tambang.
 4. **Peta Nusantara:** place the provinces on a map. Needs outlines of all 38 provinces under an open licence, with the source named. Done when `peta-provinsi` has it and every province can be hit with a finger.
-5. **Tangram** as a board tool for `bangun-datar`. Done when every shown figure can be laid, which a test proves.
 
 ## Waiting for the owner
 

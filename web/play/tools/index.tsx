@@ -14,6 +14,7 @@ import Robot from './robot.tsx'
 import Ships from './ships.tsx'
 import Shop from './shop.tsx'
 import Slide from './slide.tsx'
+import Tangram from './tangram.tsx'
 import Trace from './trace.tsx'
 import Wheel from './wheel.tsx'
 
@@ -33,6 +34,7 @@ const MAP: Record<(typeof TOOLS)[number], ComponentType<PlayProps>> = {
   'odd-one': OddOne,
   doodle: Doodle,
   chain: Chain,
+  tangram: Tangram,
 }
 export default function Tool(p: PlayProps) {
   const T = MAP[p.ifp.tool!]

@@ -363,4 +363,11 @@ export const LAB_ART: Record<string, ReactNode> = {
       <path d="M40 30h8M72 30h8" />
     </>
   ),
+  tangram: (
+    <>
+      <path d="M28 12H92V48H28z" />
+      <path d="M28 12 60 48 92 12M28 48h64" />
+      <path d="M60 12v36" />
+    </>
+  ),
 }

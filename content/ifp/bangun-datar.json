@@ -6,6 +6,7 @@
   "subject": "matematika",
   "grades": [1, 2, 3, 4, 5],
   "topics": ["SIGRAK-SD-2026-R1-MTK-K1-04", "SIGRAK-SD-2026-R1-MTK-K3-04", "SIGRAK-SD-2026-R1-MTK-K4-05", "SIGRAK-SD-2026-R1-MTK-K5-07"],
+  "tool": "tangram",
   "terms": [
     {
       "term": "persegi",

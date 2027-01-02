@@ -73,7 +73,9 @@ jobs:
             echo "::error::Switch failed. Go back with: pnpm exec wrangler rollback"
             exit 1
           fi
-          URL=$(grep -oE 'https://[^ ]+\.workers\.dev' deploy.txt | head -1)
+          # A successful switch may print no workers.dev address. pipefail would then
+          # fail this step and skip the live check, even though traffic already moved.
+          URL=$(grep -oE 'https://[^ ]+\.workers\.dev' deploy.txt | head -1 || true)
           echo "URL=${URL:-https://pusat-ifp.sigrakapp.workers.dev}" >> "$GITHUB_ENV"
       - name: Check the live site
         run: |
